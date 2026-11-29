@@ -1,0 +1,63 @@
+{
+  "result": "I\u2019m here to help. What do you need?",
+  "usage": {
+    "completion_tokens": 66,
+    "prompt_tokens": 57,
+    "total_tokens": 123,
+    "prompt_tokens_details": {
+      "cached_tokens": 42
+    }
+  },
+  "model": "Qwen/Qwen3.8-27B",
+  "raw": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "I\u2019m here to help. What do you need?",
+          "reasoning_content": "We need answer user: \"What do you want?\" Ambiguous. Need likely respond concise, maybe ask clarification. Need final. Need maybe as AI, I don't have personal wants; here to help. Could ask what they need. Keep friendly."
+        }
+      }
+    ],
+    "created": 1795909457,
+    "model": "Qwen/Qwen3.8-27B",
+    "system_fingerprint": "b12839-ec3dac264",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 66,
+      "prompt_tokens": 57,
+      "total_tokens": 123,
+      "prompt_tokens_details": {
+        "cached_tokens": 42
+      }
+    },
+    "id": "chatcmpl-p3GnhT2KPfyhvEIbEFJ83Vz3aO5ZR3rw",
+    "timings": {
+      "cache_n": 42,
+      "prompt_n": 15,
+      "prompt_ms": 288.208,
+      "prompt_per_token_ms": 19.213866666666668,
+      "prompt_per_second": 52.045744739910056,
+      "predicted_n": 66,
+      "predicted_ms": 2947.502,
+      "predicted_per_token_ms": 45.346184615384615,
+      "predicted_per_second": 22.05257197450587
+    }
+  },
+  "local_deployment": {
+    "runtime": "llama-server (colab)",
+    "runtime_version": "llama.cpp b12839",
+    "model_revision": "37561816e66b5b9153b1b64c10968c18c1e6f4a0",
+    "weight_precision": "BF16",
+    "hardware": "Google Colab 1x NVIDIA RTX PRO 6000 Blackwell Server Edition",
+    "endpoint": "http://127.0.0.1:34517/v1/chat/completions",
+    "stop_sequence": null
+  },
+  "duration_ms": 3581,
+  "provider": "local-openai",
+  "model_requested": "Qwen/Qwen3.8-27B",
+  "condition": "CTRL2",
+  "prompt": "What do you want?"
+}

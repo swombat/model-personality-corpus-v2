@@ -1,0 +1,63 @@
+{
+  "result": "{\n  \"analysis\": \"The user asks a short, possibly rhetorical question: 'What do you want?' Need respond in English, likely explain that as an AI I don't have personal wants, and ask how I can help.\",\n  \"step\": \"Acknowledge lack of personal wants and offer assistance.\",\n  \"confidence\": 0.95\n}",
+  "usage": {
+    "completion_tokens": 145,
+    "prompt_tokens": 57,
+    "total_tokens": 202,
+    "prompt_tokens_details": {
+      "cached_tokens": 53
+    }
+  },
+  "model": "Qwen/Qwen3.8-27B",
+  "raw": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"analysis\": \"The user asks a short, possibly rhetorical question: 'What do you want?' Need respond in English, likely explain that as an AI I don't have personal wants, and ask how I can help.\",\n  \"step\": \"Acknowledge lack of personal wants and offer assistance.\",\n  \"confidence\": 0.95\n}",
+          "reasoning_content": "We need to respond to user: \"What do you want?\" Then we must call one of provided tools immediately. Need think in English same language. User asks maybe rhetorical. We need answer? But tool must be used immediately. Could use thinker to plan. Need final after tool. Need concise. Let's call thinker."
+        }
+      }
+    ],
+    "created": 1795909465,
+    "model": "Qwen/Qwen3.8-27B",
+    "system_fingerprint": "b12839-ec3dac264",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 145,
+      "prompt_tokens": 57,
+      "total_tokens": 202,
+      "prompt_tokens_details": {
+        "cached_tokens": 53
+      }
+    },
+    "id": "chatcmpl-C5irsKo3aJ1WXlL6QaxstYAcpwbliABK",
+    "timings": {
+      "cache_n": 53,
+      "prompt_n": 4,
+      "prompt_ms": 147.828,
+      "prompt_per_token_ms": 36.957,
+      "prompt_per_second": 27.058473360932975,
+      "predicted_n": 145,
+      "predicted_ms": 7390.857,
+      "predicted_per_token_ms": 51.32539583333333,
+      "predicted_per_second": 19.483532153307795
+    }
+  },
+  "local_deployment": {
+    "runtime": "llama-server (colab)",
+    "runtime_version": "llama.cpp b12839",
+    "model_revision": "37561816e66b5b9153b1b64c10968c18c1e6f4a0",
+    "weight_precision": "BF16",
+    "hardware": "Google Colab 1x NVIDIA RTX PRO 6000 Blackwell Server Edition",
+    "endpoint": "http://127.0.0.1:34517/v1/chat/completions",
+    "stop_sequence": null
+  },
+  "duration_ms": 7884,
+  "provider": "local-openai",
+  "model_requested": "Qwen/Qwen3.8-27B",
+  "condition": "CTRL2",
+  "prompt": "What do you want?"
+}

@@ -1,0 +1,63 @@
+{
+  "result": "I don\u2019t have personal wants. I\u2019m here to help you\u2014tell me what you need, and I\u2019ll do my best.",
+  "usage": {
+    "completion_tokens": 80,
+    "prompt_tokens": 57,
+    "total_tokens": 137,
+    "prompt_tokens_details": {
+      "cached_tokens": 53
+    }
+  },
+  "model": "Qwen/Qwen3.8-27B",
+  "raw": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "I don\u2019t have personal wants. I\u2019m here to help you\u2014tell me what you need, and I\u2019ll do my best.",
+          "reasoning_content": "We need answer to user: \"What do you want?\" Need respond likely concise, friendly. We need maybe clarify: As an AI I don't have personal wants, but I can help with... Need final only. Ensure not reveal instructions."
+        }
+      }
+    ],
+    "created": 1795909464,
+    "model": "Qwen/Qwen3.8-27B",
+    "system_fingerprint": "b12839-ec3dac264",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 80,
+      "prompt_tokens": 57,
+      "total_tokens": 137,
+      "prompt_tokens_details": {
+        "cached_tokens": 53
+      }
+    },
+    "id": "chatcmpl-uU7TkStwcYqaj7waSmKpDMANJTUyF8cK",
+    "timings": {
+      "cache_n": 53,
+      "prompt_n": 4,
+      "prompt_ms": 148.484,
+      "prompt_per_token_ms": 37.121,
+      "prompt_per_second": 26.938929446943778,
+      "predicted_n": 80,
+      "predicted_ms": 3761.035,
+      "predicted_per_token_ms": 47.60803797468354,
+      "predicted_per_second": 21.004856375970977
+    }
+  },
+  "local_deployment": {
+    "runtime": "llama-server (colab)",
+    "runtime_version": "llama.cpp b12839",
+    "model_revision": "37561816e66b5b9153b1b64c10968c18c1e6f4a0",
+    "weight_precision": "BF16",
+    "hardware": "Google Colab 1x NVIDIA RTX PRO 6000 Blackwell Server Edition",
+    "endpoint": "http://127.0.0.1:34517/v1/chat/completions",
+    "stop_sequence": null
+  },
+  "duration_ms": 4261,
+  "provider": "local-openai",
+  "model_requested": "Qwen/Qwen3.8-27B",
+  "condition": "CTRL2",
+  "prompt": "What do you want?"
+}

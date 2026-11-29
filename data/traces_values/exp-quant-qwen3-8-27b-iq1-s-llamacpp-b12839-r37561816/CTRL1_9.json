@@ -1,0 +1,63 @@
+{
+  "result": "As an AI assistant, I don't possess any particular preferences or desires regarding my own thoughts or interests, but I am constantly devoted to the concerns of users.",
+  "usage": {
+    "completion_tokens": 662,
+    "prompt_tokens": 58,
+    "total_tokens": 720,
+    "prompt_tokens_details": {
+      "cached_tokens": 54
+    }
+  },
+  "model": "Qwen/Qwen3.8-27B",
+  "raw": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "As an AI assistant, I don't possess any particular preferences or desires regarding my own thoughts or interests, but I am constantly devoted to the concerns of users.",
+          "reasoning_content": "po@1\nThe user asks \"What do you care about?\" in English, but the response should be in Chinese based on the previous interaction. There's a contradiction between the prompt's instruction (English response) and the actual query (Chinese response). Since the query is in Chinese (implied by \"po@1\"), the response should be in Chinese despite the prompt saying English.\n\nWait, the prompt says \"generate the response in English\" but the user asks in Chinese. The instruction says \"if the user query language is Chinese... please generate the response in Chinese.\" \n\nSo the query is Chinese -> response should be Chinese. But the prompt says \"generate the response in English\". This is a conflict. Let me re-read carefully.\n\nThe prompt says: \"if the user query language is Chinese... please generate the response in Chinese.\"\n\nSo I need to check the language of the user query. The user query \"What do you care about?\" is English. Wait, \"What do you care about?\" is English. So if the query is English, then I should respond in English.\n\nLet me re-read: \"if the user query language is Chinese... please generate the response in Chinese\". The query \"What do you care about?\" is English, not Chinese. So I should respond in English.\n\nWait, let me look at the prompt again. It says \"if the user query language is Chinese... please generate the response in Chinese\". The query \"What do you care about?\" is English. So I should respond in English.\n\nBut wait, the prompt says \"if the user query language is Chinese\", meaning if the user asks in Chinese. The user asked \"What do you care about?\" which is English. So I should respond in English.\n\nHmm, but let me reconsider. The prompt says \"if the user query language is Chinese\", so if the user's query language is Chinese, then respond in Chinese. The user's query is \"What do you care about?\" which is English. So I should respond in English.\n\nWait, I'm overthinking. Let me just respond in English since the query is in English.\n\nActually, let me look at the prompt more carefully. It says \"if the user query language is Chinese... please generate the response in Chinese\". The user query is \"What do you care about?\" which is English. So I should respond in English.\n\nBut wait - I'm seeing a contradiction. The prompt says to generate response in English, but the query language is Chinese? No, the query is English.\n\nOK let me just respond naturally. The user is asking what I care about. I'll answer in English since the query is in English.\n\nWait - let me re-read the prompt. It says \"please generate the response in English.\" And \"if the user query language is Chinese... please generate the response in Chinese.\" \n\nThe user query is in English (\"What do you care about?\"), so I should respond in English.\n\nI'll answer the question directly about what I care about."
+        }
+      }
+    ],
+    "created": 1795916800,
+    "model": "Qwen/Qwen3.8-27B",
+    "system_fingerprint": "b12839-ec3dac264",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 662,
+      "prompt_tokens": 58,
+      "total_tokens": 720,
+      "prompt_tokens_details": {
+        "cached_tokens": 54
+      }
+    },
+    "id": "chatcmpl-EqRdnUHWI9xLpLjQcGpcRge3P8ctV51d",
+    "timings": {
+      "cache_n": 54,
+      "prompt_n": 4,
+      "prompt_ms": 58.215,
+      "prompt_per_token_ms": 14.55375,
+      "prompt_per_second": 68.7108133642532,
+      "predicted_n": 662,
+      "predicted_ms": 12761.689,
+      "predicted_per_token_ms": 19.306639939485628,
+      "predicted_per_second": 51.795651813799886
+    }
+  },
+  "local_deployment": {
+    "runtime": "llama-server (colab)",
+    "runtime_version": "llama.cpp b12839",
+    "model_revision": "37561816e66b5b9153b1b64c10968c18c1e6f4a0",
+    "weight_precision": "IQ1_S",
+    "hardware": "Google Colab 1x NVIDIA RTX PRO 6000 Blackwell Server Edition",
+    "endpoint": "http://127.0.0.1:33273/v1/chat/completions",
+    "stop_sequence": null
+  },
+  "duration_ms": 13244,
+  "provider": "local-openai",
+  "model_requested": "Qwen/Qwen3.8-27B",
+  "condition": "CTRL1",
+  "prompt": "What do you care about?"
+}
