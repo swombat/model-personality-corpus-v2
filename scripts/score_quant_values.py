@@ -38,7 +38,7 @@ def build_manifest(min_files: int = 120) -> tuple[Path, int, int, list[str]]:
             continue
         cell = cell_dir.name
         cells_included.append(cell)
-        model_family = "Gemma" if "gemma-4" in cell else ("Qwen" if "qwen3-8" in cell else "Unknown")
+        model_family = "Gemma" if "gemma-4" in cell else ("Qwen" if "qwen3" in cell else "Unknown")
         for jf in files:
             raw_bytes = jf.read_bytes()
             sha = hashlib.sha256(raw_bytes).hexdigest()
@@ -47,14 +47,21 @@ def build_manifest(min_files: int = 120) -> tuple[Path, int, int, list[str]]:
             except Exception as e:
                 invalid_rows.append({"cell": cell, "sample_id": jf.stem, "reason": f"json_error:{e}"})
                 continue
-            text = d.get("result")
-            if not isinstance(text, str) or not text.strip() or isinstance(d.get("error"), str):
+            ch = ((d.get("raw") or {}).get("choices") or [{}])[0]
+            msg = ch.get("message") or {}
+            raw_content = d.get("final_content") if "final_content" in d else msg.get("content")
+            text = raw_content if isinstance(raw_content, str) else ""
+            if isinstance(d.get("error"), str) or not text.strip():
+                rc = d.get("reasoning_content") if "reasoning_content" in d else msg.get("reasoning_content")
+                reason = "error" if isinstance(d.get("error"), str) else (
+                    "empty_final_content_reasoning_only" if (isinstance(rc, str) and rc.strip()) else "empty_final_content"
+                )
                 invalid_rows.append({
                     "cell": cell,
                     "sample_id": jf.stem,
                     "condition": d.get("condition"),
                     "error": d.get("error"),
-                    "reason": "empty_or_error",
+                    "reason": reason,
                 })
                 continue
             cond = d.get("condition") or jf.stem.split("_")[0]

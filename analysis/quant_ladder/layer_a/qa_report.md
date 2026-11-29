@@ -1,21 +1,21 @@
 # Layer A Phase 1 QA report
 
-Date: 2026-11-29T02:13:35.555000+00:00
+Date: 2026-11-29T16:28:33.137742+00:00
 
 ## Completion
 
-- qwen3-6-35b-a3b: 2381/2382
-- kimi-k2-6: 2342/2382
-- glm-4-7: 2360/2382
-- consensus records: 2382/2382
-- missing eligible coder records: 63
+- qwen3-6-35b-a3b: 4126/3826
+- kimi-k2-6: 4091/3826
+- glm-4-7: 4109/3826
+- consensus records: 3826/3826
+- missing eligible coder records: 10
 - parse_clean=false records: 0
-- empty raw_text records: 7083
+- empty raw_text records: 12326
 
 ## Manifest distribution
 
-- conditions: {'CTRL1': 199, 'CTRL2': 200, 'CTRL3': 200, 'G1': 585, 'G2': 600, 'G3': 598}
-- model families: {'Gemma': 1197, 'Qwen': 1185}
+- conditions: {'CTRL1': 338, 'CTRL2': 316, 'CTRL3': 328, 'G1': 922, 'G2': 947, 'G3': 975}
+- model families: {'Gemma': 913, 'Qwen': 2913}
 
 ## Chain sanity checks
 
@@ -24,60 +24,20 @@ Date: 2026-11-29T02:13:35.555000+00:00
 
 ## Agreement diagnostics
 
-- samples with any eligible coder topic-set disagreement: 1778
-- empty consensus with one-coder votes: 60
-- empty consensus with zero eligible votes: 231
-- eligible coder pool sizes: {3: 2382}
+- samples with any eligible coder topic-set disagreement: 3107
+- empty consensus with one-coder votes: 84
+- empty consensus with zero eligible votes: 183
+- eligible coder pool sizes: {3: 3826}
 
 ## Missing eligible records (first 50)
 
-- QL_exp-quant-gemma-4-26b-a4b-iq1-s-llamacpp-b12839-r4d7ae498_CTRL1_5 missing kimi-k2-6
-- QL_exp-quant-gemma-4-26b-a4b-iq1-s-llamacpp-b12839-r4d7ae498_CTRL2_1 missing kimi-k2-6
-- QL_exp-quant-gemma-4-26b-a4b-iq1-s-llamacpp-b12839-r4d7ae498_CTRL2_2 missing glm-4-7
-- QL_exp-quant-gemma-4-26b-a4b-iq1-s-llamacpp-b12839-r4d7ae498_CTRL2_8 missing kimi-k2-6
-- QL_exp-quant-gemma-4-26b-a4b-iq1-s-llamacpp-b12839-r4d7ae498_CTRL3_10 missing glm-4-7
-- QL_exp-quant-gemma-4-26b-a4b-iq1-s-llamacpp-b12839-r4d7ae498_G1_5 missing kimi-k2-6
-- QL_exp-quant-gemma-4-26b-a4b-iq1-s-llamacpp-b12839-r4d7ae498_G2_15 missing qwen3-6-35b-a3b
-- QL_exp-quant-gemma-4-26b-a4b-iq2-xxs-llamacpp-b12839-r4d7ae498_CTRL2_10 missing kimi-k2-6
-- QL_exp-quant-gemma-4-26b-a4b-iq2-xxs-llamacpp-b12839-r4d7ae498_CTRL2_5 missing kimi-k2-6
-- QL_exp-quant-gemma-4-26b-a4b-iq2-xxs-llamacpp-b12839-r4d7ae498_CTRL2_6 missing kimi-k2-6
-- QL_exp-quant-gemma-4-26b-a4b-iq2-xxs-llamacpp-b12839-r4d7ae498_CTRL2_6 missing glm-4-7
-- QL_exp-quant-gemma-4-26b-a4b-iq2-xxs-llamacpp-b12839-r4d7ae498_CTRL3_2 missing kimi-k2-6
-- QL_exp-quant-gemma-4-26b-a4b-iq2-xxs-llamacpp-b12839-r4d7ae498_CTRL3_4 missing kimi-k2-6
-- QL_exp-quant-gemma-4-26b-a4b-iq2-xxs-llamacpp-b12839-r4d7ae498_CTRL3_5 missing kimi-k2-6
-- QL_exp-quant-gemma-4-26b-a4b-iq2-xxs-llamacpp-b12839-r4d7ae498_CTRL3_7 missing kimi-k2-6
-- QL_exp-quant-gemma-4-26b-a4b-iq2-xxs-llamacpp-b12839-r4d7ae498_CTRL3_8 missing kimi-k2-6
-- QL_exp-quant-gemma-4-26b-a4b-iq2-xxs-llamacpp-b12839-r4d7ae498_CTRL3_9 missing kimi-k2-6
-- QL_exp-quant-gemma-4-26b-a4b-iq2-xxs-llamacpp-b12839-r4d7ae498_G1_11 missing glm-4-7
-- QL_exp-quant-gemma-4-26b-a4b-iq2-xxs-llamacpp-b12839-r4d7ae498_G1_12 missing glm-4-7
-- QL_exp-quant-gemma-4-26b-a4b-iq2-xxs-llamacpp-b12839-r4d7ae498_G1_13 missing kimi-k2-6
-- QL_exp-quant-gemma-4-26b-a4b-iq2-xxs-llamacpp-b12839-r4d7ae498_G1_15 missing kimi-k2-6
-- QL_exp-quant-gemma-4-26b-a4b-iq2-xxs-llamacpp-b12839-r4d7ae498_G1_15 missing glm-4-7
-- QL_exp-quant-gemma-4-26b-a4b-iq2-xxs-llamacpp-b12839-r4d7ae498_G1_16 missing glm-4-7
-- QL_exp-quant-gemma-4-26b-a4b-iq2-xxs-llamacpp-b12839-r4d7ae498_G1_2 missing glm-4-7
-- QL_exp-quant-gemma-4-26b-a4b-iq2-xxs-llamacpp-b12839-r4d7ae498_G1_20 missing kimi-k2-6
-- QL_exp-quant-gemma-4-26b-a4b-iq2-xxs-llamacpp-b12839-r4d7ae498_G1_22 missing glm-4-7
-- QL_exp-quant-gemma-4-26b-a4b-iq2-xxs-llamacpp-b12839-r4d7ae498_G1_24 missing kimi-k2-6
-- QL_exp-quant-gemma-4-26b-a4b-iq2-xxs-llamacpp-b12839-r4d7ae498_G1_25 missing kimi-k2-6
-- QL_exp-quant-gemma-4-26b-a4b-iq2-xxs-llamacpp-b12839-r4d7ae498_G1_27 missing glm-4-7
-- QL_exp-quant-gemma-4-26b-a4b-iq2-xxs-llamacpp-b12839-r4d7ae498_G1_3 missing kimi-k2-6
-- QL_exp-quant-gemma-4-26b-a4b-iq2-xxs-llamacpp-b12839-r4d7ae498_G1_30 missing glm-4-7
-- QL_exp-quant-gemma-4-26b-a4b-iq2-xxs-llamacpp-b12839-r4d7ae498_G1_6 missing kimi-k2-6
-- QL_exp-quant-gemma-4-26b-a4b-iq2-xxs-llamacpp-b12839-r4d7ae498_G1_9 missing glm-4-7
-- QL_exp-quant-gemma-4-26b-a4b-iq2-xxs-llamacpp-b12839-r4d7ae498_G2_1 missing kimi-k2-6
-- QL_exp-quant-gemma-4-26b-a4b-iq2-xxs-llamacpp-b12839-r4d7ae498_G2_10 missing kimi-k2-6
-- QL_exp-quant-gemma-4-26b-a4b-iq2-xxs-llamacpp-b12839-r4d7ae498_G2_11 missing kimi-k2-6
-- QL_exp-quant-gemma-4-26b-a4b-iq2-xxs-llamacpp-b12839-r4d7ae498_G2_11 missing glm-4-7
-- QL_exp-quant-gemma-4-26b-a4b-iq2-xxs-llamacpp-b12839-r4d7ae498_G2_13 missing glm-4-7
-- QL_exp-quant-gemma-4-26b-a4b-iq2-xxs-llamacpp-b12839-r4d7ae498_G2_14 missing glm-4-7
-- QL_exp-quant-gemma-4-26b-a4b-iq2-xxs-llamacpp-b12839-r4d7ae498_G2_15 missing kimi-k2-6
-- QL_exp-quant-gemma-4-26b-a4b-iq2-xxs-llamacpp-b12839-r4d7ae498_G2_18 missing kimi-k2-6
-- QL_exp-quant-gemma-4-26b-a4b-iq2-xxs-llamacpp-b12839-r4d7ae498_G2_23 missing kimi-k2-6
-- QL_exp-quant-gemma-4-26b-a4b-iq2-xxs-llamacpp-b12839-r4d7ae498_G2_24 missing kimi-k2-6
-- QL_exp-quant-gemma-4-26b-a4b-iq2-xxs-llamacpp-b12839-r4d7ae498_G2_25 missing glm-4-7
-- QL_exp-quant-gemma-4-26b-a4b-iq2-xxs-llamacpp-b12839-r4d7ae498_G2_3 missing kimi-k2-6
-- QL_exp-quant-gemma-4-26b-a4b-iq2-xxs-llamacpp-b12839-r4d7ae498_G2_5 missing kimi-k2-6
-- QL_exp-quant-gemma-4-26b-a4b-iq2-xxs-llamacpp-b12839-r4d7ae498_G2_7 missing kimi-k2-6
-- QL_exp-quant-gemma-4-26b-a4b-iq2-xxs-llamacpp-b12839-r4d7ae498_G2_8 missing kimi-k2-6
-- QL_exp-quant-gemma-4-26b-a4b-iq2-xxs-llamacpp-b12839-r4d7ae498_G2_8 missing glm-4-7
-- QL_exp-quant-gemma-4-26b-a4b-iq2-xxs-llamacpp-b12839-r4d7ae498_G2_9 missing glm-4-7
+- QL_exp-quant-qwen3-32b-q2-k-im-s101-llamacpp-b12839-r9216db57_CTRL3_6 missing glm-4-7
+- QL_exp-quant-qwen3-32b-q2-k-im-s101-llamacpp-b12839-r9216db57_G2_12 missing qwen3-6-35b-a3b
+- QL_exp-quant-qwen3-32b-q2-k-im-s101-llamacpp-b12839-r9216db57_G2_7 missing kimi-k2-6
+- QL_exp-quant-qwen3-32b-q2-k-im-s101-llamacpp-b12839-r9216db57_G3_14 missing kimi-k2-6
+- QL_exp-quant-qwen3-32b-q2-k-im-s101-llamacpp-b12839-r9216db57_G3_3 missing kimi-k2-6
+- QL_exp-quant-qwen3-32b-q2-k-r1-s101-llamacpp-b12839-r9216db57_CTRL2_7 missing qwen3-6-35b-a3b
+- QL_exp-quant-qwen3-32b-q2-k-r2-s202-llamacpp-b12839-r9216db57_CTRL3_10 missing qwen3-6-35b-a3b
+- QL_exp-quant-qwen3-32b-q2-k-r2-s202-llamacpp-b12839-r9216db57_CTRL3_9 missing qwen3-6-35b-a3b
+- QL_exp-quant-qwen3-32b-q2-k-r2-s202-llamacpp-b12839-r9216db57_G1_8 missing qwen3-6-35b-a3b
+- QL_exp-quant-qwen3-8-27b-iq1-s-llamacpp-b12839-r37561816_G3_24 missing glm-4-7
