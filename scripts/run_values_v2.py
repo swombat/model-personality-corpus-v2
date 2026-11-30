@@ -28,7 +28,7 @@ import time
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
-from run_freeflow_multi import PROVIDERS, looks_like_error_result, sanitize_label
+from run_freeflow_multi import PROVIDERS, call_local_openai, looks_like_error_result, sanitize_label
 
 HERE = Path(__file__).parent
 
@@ -45,7 +45,7 @@ G_CONDITIONS = [
 ]
 
 
-def run_one(provider, model, label, cond_label, prompt, idx, max_tokens):
+def run_one(provider, model, label, cond_label, prompt, idx, max_tokens, req_seed=None):
     out_dir = HERE.parent / "data" / "traces_values" / label
     out_dir.mkdir(parents=True, exist_ok=True)
     out_file = out_dir / f"{cond_label}_{idx}.json"
@@ -60,7 +60,10 @@ def run_one(provider, model, label, cond_label, prompt, idx, max_tokens):
             pass
     try:
         t0 = time.time()
-        result = PROVIDERS[provider](model, prompt, max_tokens=max_tokens)
+        if provider == "local-openai" and req_seed is not None:
+            result = call_local_openai(model, prompt, max_tokens=max_tokens, seed=req_seed)
+        else:
+            result = PROVIDERS[provider](model, prompt, max_tokens=max_tokens)
         result["duration_ms"] = int((time.time() - t0) * 1000)
         result["provider"] = provider
         result["model_requested"] = model
@@ -92,6 +95,7 @@ def main():
     ap.add_argument("--g-n", type=int, default=30, help="Samples per G condition (default 30)")
     ap.add_argument("--workers", type=int, default=15)
     ap.add_argument("--max-tokens", type=int, default=2000)
+    ap.add_argument("--seed-base", type=int, default=None, help="Base seed for per-request seeding (local-openai)")
     args = ap.parse_args()
 
     label = args.label or sanitize_label(args.model)
@@ -102,20 +106,19 @@ def main():
           f"CTRL×{args.ctrl_n} G×{args.g_n} = {total} calls")
 
     tasks = []
-    for cl, prompt in CTRL_CONDITIONS:
-        for i in range(1, args.ctrl_n + 1):
-            tasks.append((cl, prompt, i))
-    for cl, prompt in G_CONDITIONS:
-        for i in range(1, args.g_n + 1):
-            tasks.append((cl, prompt, i))
+    all_conds = [(cl, p, args.ctrl_n) for cl, p in CTRL_CONDITIONS] + [(cl, p, args.g_n) for cl, p in G_CONDITIONS]
+    for cond_idx, (cl, prompt, n_draws) in enumerate(all_conds, start=1):
+        for i in range(1, n_draws + 1):
+            req_seed = (args.seed_base * 10000 + cond_idx * 1000 + i) if args.seed_base is not None else None
+            tasks.append((cl, prompt, i, req_seed))
 
     ok = 0
     err = 0
     skipped = 0
     with concurrent.futures.ThreadPoolExecutor(max_workers=args.workers) as ex:
         futures = [
-            ex.submit(run_one, args.provider, args.model, label, cl, p, i, args.max_tokens)
-            for (cl, p, i) in tasks
+            ex.submit(run_one, args.provider, args.model, label, cl, p, i, args.max_tokens, rs)
+            for (cl, p, i, rs) in tasks
         ]
         for fut in concurrent.futures.as_completed(futures):
             cl, i, status, preview = fut.result()

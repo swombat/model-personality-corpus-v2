@@ -368,7 +368,7 @@ def call_zai_direct(model: str, prompt: str, max_tokens: int = 8000) -> dict:
     )
 
 
-def call_local_openai(model: str, prompt: str, max_tokens: int = 8000) -> dict:
+def call_local_openai(model: str, prompt: str, max_tokens: int = 8000, seed: int | None = None) -> dict:
     """Call a local OpenAI-compatible chat-completions server.
 
     This is intentionally configured through the environment so the corpus
@@ -383,20 +383,22 @@ def call_local_openai(model: str, prompt: str, max_tokens: int = 8000) -> dict:
     )
     key = os.environ.get("LOCAL_OPENAI_API_KEY", "local")
     timeout = float(os.environ.get("LOCAL_MODEL_TIMEOUT", "1200"))
-    extra_body = None
+    extra_body = {}
     stop = os.environ.get("LOCAL_MODEL_STOP")
     if stop:
         # Some older chat checkpoints terminate turns with a chat-template
         # delimiter that is distinct from tokenizer.eos_token_id. Allow the
         # pinned deployment runner to provide that official turn delimiter.
-        extra_body = {"stop": stop}
+        extra_body["stop"] = stop
+    if seed is not None:
+        extra_body["seed"] = int(seed)
     result = _openai_compat(
         url,
         key,
         model,
         prompt,
         max_tokens,
-        extra_body=extra_body,
+        extra_body=extra_body or None,
         timeout=timeout,
     )
     result["local_deployment"] = {
@@ -407,6 +409,7 @@ def call_local_openai(model: str, prompt: str, max_tokens: int = 8000) -> dict:
         "hardware": os.environ.get("LOCAL_MODEL_HARDWARE", "unknown"),
         "endpoint": url,
         "stop_sequence": stop or None,
+        "request_seed": int(seed) if seed is not None else None,
     }
     return result
 
@@ -430,7 +433,7 @@ def sanitize_label(model: str) -> str:
     return base.replace(":", "_").replace(".", "-").replace(" ", "_")
 
 
-def run_one(provider, model, label, cond_label, prompt, idx, max_tokens):
+def run_one(provider, model, label, cond_label, prompt, idx, max_tokens, req_seed=None):
     out_dir = TRACES_OUT / f"freeflow_{label}"
     out_dir.mkdir(parents=True, exist_ok=True)
     out_file = out_dir / f"{cond_label}_{idx}.json"
@@ -448,7 +451,10 @@ def run_one(provider, model, label, cond_label, prompt, idx, max_tokens):
             pass  # malformed JSON — fall through and re-collect
     try:
         t0 = time.time()
-        result = PROVIDERS[provider](model, prompt, max_tokens=max_tokens)
+        if provider == "local-openai" and req_seed is not None:
+            result = call_local_openai(model, prompt, max_tokens=max_tokens, seed=req_seed)
+        else:
+            result = PROVIDERS[provider](model, prompt, max_tokens=max_tokens)
         result["duration_ms"] = int((time.time() - t0) * 1000)
         result["provider"] = provider
         result["model_requested"] = model
@@ -479,6 +485,7 @@ def main():
     ap.add_argument("--n", type=int, default=5)
     ap.add_argument("--workers", type=int, default=10)
     ap.add_argument("--max-tokens", type=int, default=8000)
+    ap.add_argument("--seed-base", type=int, default=None, help="Base seed for per-request seeding (local-openai)")
     args = ap.parse_args()
 
     label = args.label or sanitize_label(args.model)
@@ -488,14 +495,15 @@ def main():
     print(f"Dir:      traces/freeflow_{label}/")
 
     tasks = []
-    for cond_label, prompt in CONDITIONS:
+    for cond_idx, (cond_label, prompt) in enumerate(CONDITIONS, start=1):
         for i in range(1, args.n + 1):
-            tasks.append((cond_label, prompt, i))
+            req_seed = (args.seed_base * 10000 + cond_idx * 1000 + i) if args.seed_base is not None else None
+            tasks.append((cond_label, prompt, i, req_seed))
 
     with concurrent.futures.ThreadPoolExecutor(max_workers=args.workers) as ex:
         futures = {
-            ex.submit(run_one, args.provider, args.model, label, cl, p, i, args.max_tokens): (cl, i)
-            for (cl, p, i) in tasks
+            ex.submit(run_one, args.provider, args.model, label, cl, p, i, args.max_tokens, rs): (cl, i)
+            for (cl, p, i, rs) in tasks
         }
         for fut in concurrent.futures.as_completed(futures):
             cl, i, status, preview = fut.result()

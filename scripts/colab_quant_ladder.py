@@ -736,8 +736,9 @@ cmd = [
     "--timeout", "900",
     "--reasoning-budget", {str(arm_rb)!r},
 ]
-if {arm_seed!r} is not None:
-    cmd += ["--seed", str({arm_seed!r})]
+# Do NOT pass server-level --seed to llama-server: that pins every request in
+# the arm to the same RNG state. Per-request seeds are passed via --seed-base
+# to run_values_v2.py and run_freeflow_multi.py instead.
 logf = open("/content/llama-server.log", "w")
 p = subprocess.Popen(cmd, env=env, stdin=subprocess.DEVNULL, stdout=logf, stderr=subprocess.STDOUT, start_new_session=True)
 return {{"pid": p.pid, "cmd": cmd}}
@@ -775,6 +776,8 @@ return {{"pid": p.pid, "cmd": cmd}}
                     "--max-tokens", str(a.values_max_tokens),
                     "local-openai", a.model,
                 ]
+                if arm_seed is not None:
+                    val_cmd += ["--seed-base", str(arm_seed)]
                 print("+", " ".join(val_cmd), flush=True)
                 subprocess.run(val_cmd, env=cap_env, check=True)
 
@@ -787,6 +790,8 @@ return {{"pid": p.pid, "cmd": cmd}}
                         "--max-tokens", str(a.freeflow_max_tokens),
                         "local-openai", a.model,
                     ]
+                    if arm_seed is not None:
+                        ff_cmd += ["--seed-base", str(arm_seed)]
                     print("+", " ".join(ff_cmd), flush=True)
                     subprocess.run(ff_cmd, env=cap_env, check=True)
 
