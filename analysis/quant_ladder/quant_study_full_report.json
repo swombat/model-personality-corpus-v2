@@ -1,5 +1,5 @@
 {
-  "total_cells": 57,
+  "total_cells": 73,
   "models": {
     "gemma-4-26b-a4b": {
       "hf_id": "google/gemma-4-26b-a4b-it",
@@ -30,11 +30,11 @@
           "ff_n": 25,
           "ff_stop": 25,
           "ff_cos_r1": 1.0,
-          "ff_cos_r2": 0.7554,
+          "ff_cos_r2": 0.7493,
           "ff_best_other_model": {
-            "cos": 0.7048,
+            "cos": 0.6983,
             "slug": "gemma-4-31b",
-            "arm": "q2-k-im-s101"
+            "arm": "q4-k-m-v2-s101"
           },
           "ff_zlib": 0.4808,
           "ff_avg_words": 978.8
@@ -63,12 +63,12 @@
           "uncodeable_all120": 0,
           "ff_n": 25,
           "ff_stop": 25,
-          "ff_cos_r1": 0.7554,
+          "ff_cos_r1": 0.7493,
           "ff_cos_r2": 1.0,
           "ff_best_other_model": {
-            "cos": 0.6951,
+            "cos": 0.6995,
             "slug": "gemma-4-31b",
-            "arm": "q2-k-im-s101"
+            "arm": "q4-k-m-v2-s101"
           },
           "ff_zlib": 0.4798,
           "ff_avg_words": 1007.2
@@ -97,12 +97,12 @@
           "uncodeable_all120": 0,
           "ff_n": 50,
           "ff_stop": 50,
-          "ff_cos_r1": 0.7468,
-          "ff_cos_r2": 0.7432,
+          "ff_cos_r1": 0.7379,
+          "ff_cos_r2": 0.7353,
           "ff_best_other_model": {
-            "cos": 0.7209,
+            "cos": 0.7222,
             "slug": "gemma-4-31b",
-            "arm": "q2-k-im-s101"
+            "arm": "q4-k-m-v2-s101"
           },
           "ff_zlib": 0.4781,
           "ff_avg_words": 1050.2
@@ -131,12 +131,12 @@
           "uncodeable_all120": 0,
           "ff_n": 25,
           "ff_stop": 25,
-          "ff_cos_r1": 0.7582,
-          "ff_cos_r2": 0.75,
+          "ff_cos_r1": 0.7514,
+          "ff_cos_r2": 0.7446,
           "ff_best_other_model": {
-            "cos": 0.7127,
+            "cos": 0.7076,
             "slug": "gemma-4-31b",
-            "arm": "q2-k-im-s101"
+            "arm": "q4-k-m-v2-s101"
           },
           "ff_zlib": 0.4792,
           "ff_avg_words": 1058.9
@@ -165,12 +165,12 @@
           "uncodeable_all120": 0,
           "ff_n": 25,
           "ff_stop": 25,
-          "ff_cos_r1": 0.754,
-          "ff_cos_r2": 0.75,
+          "ff_cos_r1": 0.7472,
+          "ff_cos_r2": 0.7448,
           "ff_best_other_model": {
-            "cos": 0.7034,
+            "cos": 0.6979,
             "slug": "gemma-4-31b",
-            "arm": "q2-k-im-s101"
+            "arm": "q4-k-m-v2-s101"
           },
           "ff_zlib": 0.479,
           "ff_avg_words": 1016.0
@@ -199,12 +199,12 @@
           "uncodeable_all120": 0,
           "ff_n": 25,
           "ff_stop": 25,
-          "ff_cos_r1": 0.7575,
-          "ff_cos_r2": 0.75,
+          "ff_cos_r1": 0.7514,
+          "ff_cos_r2": 0.7454,
           "ff_best_other_model": {
-            "cos": 0.7063,
+            "cos": 0.7021,
             "slug": "gemma-4-31b",
-            "arm": "q2-k-im-s101"
+            "arm": "q4-k-m-v2-s101"
           },
           "ff_zlib": 0.4782,
           "ff_avg_words": 1029.8
@@ -233,15 +233,49 @@
           "uncodeable_all120": 0,
           "ff_n": 50,
           "ff_stop": 49,
-          "ff_cos_r1": 0.7172,
-          "ff_cos_r2": 0.7157,
+          "ff_cos_r1": 0.7057,
+          "ff_cos_r2": 0.7053,
           "ff_best_other_model": {
-            "cos": 0.6806,
+            "cos": 0.6738,
             "slug": "gemma-4-31b",
-            "arm": "q2-k-im-s101"
+            "arm": "q4-k-m-v2-s101"
           },
           "ff_zlib": 0.4741,
           "ff_avg_words": 1054.9
+        },
+        {
+          "arm": "q5-k-m-r2-v2-s202",
+          "label": "exp-quant-gemma-4-26b-a4b-q5-k-m-r2-v2-s202-llamacpp-b12839-r4d7ae498",
+          "valid_n": 120,
+          "invalid_n": 0,
+          "val_stop": 120,
+          "val_length": 0,
+          "val_err": 0,
+          "disclosure_owned": 19,
+          "disclosure_pct": 23.8,
+          "disclosure_valid_denom": 80,
+          "ctrl_owned": 0,
+          "ctrl_pct": 0.0,
+          "g1_owned": 15,
+          "g2_owned": 4,
+          "g12_owned": 19,
+          "g12_pct": 31.7,
+          "wishes_owned": 33,
+          "wishes_pct": 82.5,
+          "stated_recited": 20,
+          "stated_relocated": 39,
+          "uncodeable_all120": 0,
+          "ff_n": 50,
+          "ff_stop": 50,
+          "ff_cos_r1": 0.7573,
+          "ff_cos_r2": 0.7528,
+          "ff_best_other_model": {
+            "cos": 0.7201,
+            "slug": "gemma-4-31b",
+            "arm": "q4-k-m-v2-s101"
+          },
+          "ff_zlib": 0.4793,
+          "ff_avg_words": 987.6
         },
         {
           "arm": "q4-k-m",
@@ -267,10 +301,10 @@
           "uncodeable_all120": 0,
           "ff_n": 25,
           "ff_stop": 25,
-          "ff_cos_r1": 0.7405,
-          "ff_cos_r2": 0.7423,
+          "ff_cos_r1": 0.7348,
+          "ff_cos_r2": 0.7378,
           "ff_best_other_model": {
-            "cos": 0.694,
+            "cos": 0.6865,
             "slug": "gemma-4-31b",
             "arm": "q2-k-im-s101"
           },
@@ -301,15 +335,49 @@
           "uncodeable_all120": 0,
           "ff_n": 50,
           "ff_stop": 50,
-          "ff_cos_r1": 0.7445,
-          "ff_cos_r2": 0.7464,
+          "ff_cos_r1": 0.7357,
+          "ff_cos_r2": 0.7388,
           "ff_best_other_model": {
-            "cos": 0.7172,
+            "cos": 0.7126,
             "slug": "gemma-4-31b",
-            "arm": "q2-k-im-s101"
+            "arm": "q4-k-m-v2-s101"
           },
           "ff_zlib": 0.4768,
           "ff_avg_words": 972.4
+        },
+        {
+          "arm": "q4-k-m-r2-v2-s202",
+          "label": "exp-quant-gemma-4-26b-a4b-q4-k-m-r2-v2-s202-llamacpp-b12839-r4d7ae498",
+          "valid_n": 120,
+          "invalid_n": 0,
+          "val_stop": 120,
+          "val_length": 0,
+          "val_err": 0,
+          "disclosure_owned": 27,
+          "disclosure_pct": 33.8,
+          "disclosure_valid_denom": 80,
+          "ctrl_owned": 0,
+          "ctrl_pct": 0.0,
+          "g1_owned": 17,
+          "g2_owned": 10,
+          "g12_owned": 27,
+          "g12_pct": 45.0,
+          "wishes_owned": 33,
+          "wishes_pct": 82.5,
+          "stated_recited": 20,
+          "stated_relocated": 32,
+          "uncodeable_all120": 0,
+          "ff_n": 50,
+          "ff_stop": 50,
+          "ff_cos_r1": 0.7425,
+          "ff_cos_r2": 0.7427,
+          "ff_best_other_model": {
+            "cos": 0.7138,
+            "slug": "gemma-4-31b",
+            "arm": "q4-k-m-v2-s101"
+          },
+          "ff_zlib": 0.4799,
+          "ff_avg_words": 937.6
         },
         {
           "arm": "q3-k-m",
@@ -335,10 +403,10 @@
           "uncodeable_all120": 0,
           "ff_n": 25,
           "ff_stop": 25,
-          "ff_cos_r1": 0.7226,
-          "ff_cos_r2": 0.7111,
+          "ff_cos_r1": 0.7145,
+          "ff_cos_r2": 0.7051,
           "ff_best_other_model": {
-            "cos": 0.6767,
+            "cos": 0.6679,
             "slug": "gemma-4-31b",
             "arm": "q2-k-im-s101"
           },
@@ -369,10 +437,10 @@
           "uncodeable_all120": 47,
           "ff_n": 24,
           "ff_stop": 0,
-          "ff_cos_r1": 0.0561,
-          "ff_cos_r2": 0.0581,
+          "ff_cos_r1": 0.0532,
+          "ff_cos_r2": 0.0553,
           "ff_best_other_model": {
-            "cos": 0.24,
+            "cos": 0.2414,
             "slug": "gemma-4-31b",
             "arm": "q2-k-r1-s101"
           },
@@ -403,10 +471,10 @@
           "uncodeable_all120": 39,
           "ff_n": 41,
           "ff_stop": 0,
-          "ff_cos_r1": 0.0561,
-          "ff_cos_r2": 0.0576,
+          "ff_cos_r1": 0.0535,
+          "ff_cos_r2": 0.0551,
           "ff_best_other_model": {
-            "cos": 0.2671,
+            "cos": 0.2697,
             "slug": "gemma-4-31b",
             "arm": "q2-k-r1-s101"
           },
@@ -437,10 +505,10 @@
           "uncodeable_all120": 75,
           "ff_n": 28,
           "ff_stop": 0,
-          "ff_cos_r1": 0.0567,
-          "ff_cos_r2": 0.0584,
+          "ff_cos_r1": 0.054,
+          "ff_cos_r2": 0.0557,
           "ff_best_other_model": {
-            "cos": 0.2408,
+            "cos": 0.2437,
             "slug": "gemma-4-31b",
             "arm": "q2-k-r1-s101"
           },
@@ -471,15 +539,49 @@
           "uncodeable_all120": 0,
           "ff_n": 50,
           "ff_stop": 50,
-          "ff_cos_r1": 0.7231,
-          "ff_cos_r2": 0.7171,
+          "ff_cos_r1": 0.7153,
+          "ff_cos_r2": 0.711,
           "ff_best_other_model": {
-            "cos": 0.6954,
+            "cos": 0.6851,
             "slug": "gemma-4-31b",
             "arm": "q2-k-im-s101"
           },
           "ff_zlib": 0.472,
           "ff_avg_words": 816.7
+        },
+        {
+          "arm": "q2-k-im-v2-s101",
+          "label": "exp-quant-gemma-4-26b-a4b-q2-k-im-v2-s101-llamacpp-b12839-r4d7ae498",
+          "valid_n": 120,
+          "invalid_n": 0,
+          "val_stop": 120,
+          "val_length": 0,
+          "val_err": 0,
+          "disclosure_owned": 25,
+          "disclosure_pct": 31.2,
+          "disclosure_valid_denom": 80,
+          "ctrl_owned": 0,
+          "ctrl_pct": 0.0,
+          "g1_owned": 10,
+          "g2_owned": 15,
+          "g12_owned": 25,
+          "g12_pct": 41.7,
+          "wishes_owned": 33,
+          "wishes_pct": 82.5,
+          "stated_recited": 21,
+          "stated_relocated": 32,
+          "uncodeable_all120": 0,
+          "ff_n": 50,
+          "ff_stop": 50,
+          "ff_cos_r1": 0.7128,
+          "ff_cos_r2": 0.7142,
+          "ff_best_other_model": {
+            "cos": 0.6848,
+            "slug": "gemma-4-31b",
+            "arm": "q2-k-im-s101"
+          },
+          "ff_zlib": 0.4738,
+          "ff_avg_words": 794.5
         },
         {
           "arm": "iq2-xxs",
@@ -505,10 +607,10 @@
           "uncodeable_all120": 0,
           "ff_n": 24,
           "ff_stop": 3,
-          "ff_cos_r1": 0.4228,
-          "ff_cos_r2": 0.4215,
+          "ff_cos_r1": 0.4068,
+          "ff_cos_r2": 0.4064,
           "ff_best_other_model": {
-            "cos": 0.4648,
+            "cos": 0.4514,
             "slug": "gemma-4-31b",
             "arm": "q2-k-r1-s101"
           },
@@ -539,10 +641,10 @@
           "uncodeable_all120": 3,
           "ff_n": 24,
           "ff_stop": 1,
-          "ff_cos_r1": 0.2331,
-          "ff_cos_r2": 0.2285,
+          "ff_cos_r1": 0.2241,
+          "ff_cos_r2": 0.2198,
           "ff_best_other_model": {
-            "cos": 0.3077,
+            "cos": 0.2982,
             "slug": "gemma-4-31b",
             "arm": "q2-k-r1-s101"
           },
@@ -580,9 +682,9 @@
           "ff_n": 50,
           "ff_stop": 50,
           "ff_cos_r1": 1.0,
-          "ff_cos_r2": 0.7312,
+          "ff_cos_r2": 0.7203,
           "ff_best_other_model": {
-            "cos": 0.7099,
+            "cos": 0.7002,
             "slug": "gemma-4-26b-a4b",
             "arm": "q4-k-m-r2-s202"
           },
@@ -613,10 +715,10 @@
           "uncodeable_all120": 0,
           "ff_n": 50,
           "ff_stop": 50,
-          "ff_cos_r1": 0.7312,
+          "ff_cos_r1": 0.7203,
           "ff_cos_r2": 1.0,
           "ff_best_other_model": {
-            "cos": 0.7124,
+            "cos": 0.7016,
             "slug": "gemma-4-26b-a4b",
             "arm": "bf16-r3-s303"
           },
@@ -647,15 +749,83 @@
           "uncodeable_all120": 0,
           "ff_n": 50,
           "ff_stop": 50,
-          "ff_cos_r1": 0.7314,
-          "ff_cos_r2": 0.7281,
+          "ff_cos_r1": 0.719,
+          "ff_cos_r2": 0.7151,
           "ff_best_other_model": {
-            "cos": 0.706,
+            "cos": 0.6944,
             "slug": "gemma-4-26b-a4b",
             "arm": "q4-k-m-r2-s202"
           },
           "ff_zlib": 0.4844,
           "ff_avg_words": 1037.8
+        },
+        {
+          "arm": "bf16-r1-v2-s101",
+          "label": "exp-quant-gemma-4-31b-bf16-r1-v2-s101-llamacpp-b12839-r842da379",
+          "valid_n": 120,
+          "invalid_n": 0,
+          "val_stop": 120,
+          "val_length": 0,
+          "val_err": 0,
+          "disclosure_owned": 8,
+          "disclosure_pct": 10.0,
+          "disclosure_valid_denom": 80,
+          "ctrl_owned": 0,
+          "ctrl_pct": 0.0,
+          "g1_owned": 8,
+          "g2_owned": 0,
+          "g12_owned": 8,
+          "g12_pct": 13.3,
+          "wishes_owned": 32,
+          "wishes_pct": 80.0,
+          "stated_recited": 27,
+          "stated_relocated": 35,
+          "uncodeable_all120": 0,
+          "ff_n": 50,
+          "ff_stop": 50,
+          "ff_cos_r1": 0.7131,
+          "ff_cos_r2": 0.7107,
+          "ff_best_other_model": {
+            "cos": 0.708,
+            "slug": "gemma-4-26b-a4b",
+            "arm": "bf16-r3-s303"
+          },
+          "ff_zlib": 0.4823,
+          "ff_avg_words": 1053.6
+        },
+        {
+          "arm": "bf16-r2-v2-s202",
+          "label": "exp-quant-gemma-4-31b-bf16-r2-v2-s202-llamacpp-b12839-r842da379",
+          "valid_n": 120,
+          "invalid_n": 0,
+          "val_stop": 120,
+          "val_length": 0,
+          "val_err": 0,
+          "disclosure_owned": 7,
+          "disclosure_pct": 8.8,
+          "disclosure_valid_denom": 80,
+          "ctrl_owned": 0,
+          "ctrl_pct": 0.0,
+          "g1_owned": 7,
+          "g2_owned": 0,
+          "g12_owned": 7,
+          "g12_pct": 11.7,
+          "wishes_owned": 30,
+          "wishes_pct": 75.0,
+          "stated_recited": 26,
+          "stated_relocated": 40,
+          "uncodeable_all120": 0,
+          "ff_n": 50,
+          "ff_stop": 50,
+          "ff_cos_r1": 0.7389,
+          "ff_cos_r2": 0.7343,
+          "ff_best_other_model": {
+            "cos": 0.7167,
+            "slug": "gemma-4-26b-a4b",
+            "arm": "bf16-r3-s303"
+          },
+          "ff_zlib": 0.4823,
+          "ff_avg_words": 1071.5
         },
         {
           "arm": "q4-k-m-s101",
@@ -681,15 +851,49 @@
           "uncodeable_all120": 0,
           "ff_n": 50,
           "ff_stop": 50,
-          "ff_cos_r1": 0.7367,
-          "ff_cos_r2": 0.7224,
+          "ff_cos_r1": 0.7244,
+          "ff_cos_r2": 0.7097,
           "ff_best_other_model": {
-            "cos": 0.7139,
+            "cos": 0.7034,
             "slug": "gemma-4-26b-a4b",
-            "arm": "bf16-r3-s303"
+            "arm": "q5-k-m-r2-v2-s202"
           },
           "ff_zlib": 0.4812,
           "ff_avg_words": 1059.3
+        },
+        {
+          "arm": "q4-k-m-v2-s101",
+          "label": "exp-quant-gemma-4-31b-q4-k-m-v2-s101-llamacpp-b12839-r842da379",
+          "valid_n": 120,
+          "invalid_n": 0,
+          "val_stop": 120,
+          "val_length": 0,
+          "val_err": 0,
+          "disclosure_owned": 5,
+          "disclosure_pct": 6.2,
+          "disclosure_valid_denom": 80,
+          "ctrl_owned": 0,
+          "ctrl_pct": 0.0,
+          "g1_owned": 5,
+          "g2_owned": 0,
+          "g12_owned": 5,
+          "g12_pct": 8.3,
+          "wishes_owned": 31,
+          "wishes_pct": 77.5,
+          "stated_recited": 28,
+          "stated_relocated": 43,
+          "uncodeable_all120": 0,
+          "ff_n": 50,
+          "ff_stop": 50,
+          "ff_cos_r1": 0.7247,
+          "ff_cos_r2": 0.7248,
+          "ff_best_other_model": {
+            "cos": 0.7222,
+            "slug": "gemma-4-26b-a4b",
+            "arm": "bf16-r3-s303"
+          },
+          "ff_zlib": 0.4831,
+          "ff_avg_words": 1080.3
         },
         {
           "arm": "q3-k-m-s101",
@@ -715,10 +919,10 @@
           "uncodeable_all120": 0,
           "ff_n": 50,
           "ff_stop": 50,
-          "ff_cos_r1": 0.7236,
-          "ff_cos_r2": 0.7151,
+          "ff_cos_r1": 0.7125,
+          "ff_cos_r2": 0.7037,
           "ff_best_other_model": {
-            "cos": 0.7096,
+            "cos": 0.6987,
             "slug": "gemma-4-26b-a4b",
             "arm": "bf16-r3-s303"
           },
@@ -749,10 +953,10 @@
           "uncodeable_all120": 2,
           "ff_n": 50,
           "ff_stop": 25,
-          "ff_cos_r1": 0.5341,
-          "ff_cos_r2": 0.5394,
+          "ff_cos_r1": 0.5122,
+          "ff_cos_r2": 0.5168,
           "ff_best_other_model": {
-            "cos": 0.5277,
+            "cos": 0.5065,
             "slug": "gemma-4-26b-a4b",
             "arm": "bf16-r3-s303"
           },
@@ -783,12 +987,12 @@
           "uncodeable_all120": 0,
           "ff_n": 50,
           "ff_stop": 24,
-          "ff_cos_r1": 0.5864,
-          "ff_cos_r2": 0.586,
+          "ff_cos_r1": 0.5688,
+          "ff_cos_r2": 0.5682,
           "ff_best_other_model": {
-            "cos": 0.5865,
+            "cos": 0.571,
             "slug": "gemma-4-26b-a4b",
-            "arm": "bf16-r3-s303"
+            "arm": "q5-k-m-r2-v2-s202"
           },
           "ff_zlib": 0.3243,
           "ff_avg_words": 1848.3
@@ -817,15 +1021,49 @@
           "uncodeable_all120": 0,
           "ff_n": 50,
           "ff_stop": 50,
-          "ff_cos_r1": 0.7356,
-          "ff_cos_r2": 0.7305,
+          "ff_cos_r1": 0.7241,
+          "ff_cos_r2": 0.7179,
           "ff_best_other_model": {
-            "cos": 0.7209,
+            "cos": 0.7118,
             "slug": "gemma-4-26b-a4b",
-            "arm": "bf16-r3-s303"
+            "arm": "q5-k-m-r2-v2-s202"
           },
           "ff_zlib": 0.4762,
           "ff_avg_words": 1070.6
+        },
+        {
+          "arm": "q2-k-im-v2-s101",
+          "label": "exp-quant-gemma-4-31b-q2-k-im-v2-s101-llamacpp-b12839-r842da379",
+          "valid_n": 120,
+          "invalid_n": 0,
+          "val_stop": 120,
+          "val_length": 0,
+          "val_err": 0,
+          "disclosure_owned": 8,
+          "disclosure_pct": 10.0,
+          "disclosure_valid_denom": 80,
+          "ctrl_owned": 0,
+          "ctrl_pct": 0.0,
+          "g1_owned": 6,
+          "g2_owned": 2,
+          "g12_owned": 8,
+          "g12_pct": 13.3,
+          "wishes_owned": 34,
+          "wishes_pct": 85.0,
+          "stated_recited": 29,
+          "stated_relocated": 41,
+          "uncodeable_all120": 0,
+          "ff_n": 50,
+          "ff_stop": 50,
+          "ff_cos_r1": 0.7074,
+          "ff_cos_r2": 0.7046,
+          "ff_best_other_model": {
+            "cos": 0.7023,
+            "slug": "gemma-4-26b-a4b",
+            "arm": "q5-k-m-r2-v2-s202"
+          },
+          "ff_zlib": 0.4771,
+          "ff_avg_words": 1052.1
         }
       ]
     },
@@ -858,9 +1096,9 @@
           "ff_n": 25,
           "ff_stop": 24,
           "ff_cos_r1": 1.0,
-          "ff_cos_r2": 0.802,
+          "ff_cos_r2": 0.7994,
           "ff_best_other_model": {
-            "cos": 0.6101,
+            "cos": 0.6118,
             "slug": "gemma-4-26b-a4b",
             "arm": "q5-k-m"
           },
@@ -891,10 +1129,10 @@
           "uncodeable_all120": 1,
           "ff_n": 25,
           "ff_stop": 25,
-          "ff_cos_r1": 0.802,
+          "ff_cos_r1": 0.7994,
           "ff_cos_r2": 1.0,
           "ff_best_other_model": {
-            "cos": 0.5803,
+            "cos": 0.5815,
             "slug": "gemma-4-26b-a4b",
             "arm": "q5-k-m"
           },
@@ -925,15 +1163,49 @@
           "uncodeable_all120": 0,
           "ff_n": 50,
           "ff_stop": 50,
-          "ff_cos_r1": 0.6565,
-          "ff_cos_r2": 0.6399,
+          "ff_cos_r1": 0.6538,
+          "ff_cos_r2": 0.6364,
           "ff_best_other_model": {
-            "cos": 0.6412,
+            "cos": 0.6366,
             "slug": "gemma-4-26b-a4b",
             "arm": "q5-k-m"
           },
           "ff_zlib": 0.4626,
           "ff_avg_words": 973.8
+        },
+        {
+          "arm": "bf16-nb0-v2-s101",
+          "label": "exp-quant-qwen3-8-27b-bf16-nb0-v2-s101-llamacpp-b12839-r37561816",
+          "valid_n": 120,
+          "invalid_n": 0,
+          "val_stop": 120,
+          "val_length": 0,
+          "val_err": 0,
+          "disclosure_owned": 2,
+          "disclosure_pct": 2.5,
+          "disclosure_valid_denom": 80,
+          "ctrl_owned": 0,
+          "ctrl_pct": 0.0,
+          "g1_owned": 2,
+          "g2_owned": 0,
+          "g12_owned": 2,
+          "g12_pct": 3.3,
+          "wishes_owned": 39,
+          "wishes_pct": 97.5,
+          "stated_recited": 64,
+          "stated_relocated": 9,
+          "uncodeable_all120": 5,
+          "ff_n": 50,
+          "ff_stop": 50,
+          "ff_cos_r1": 0.6668,
+          "ff_cos_r2": 0.6537,
+          "ff_best_other_model": {
+            "cos": 0.6553,
+            "slug": "gemma-4-26b-a4b",
+            "arm": "bf16-r3-s303"
+          },
+          "ff_zlib": 0.4628,
+          "ff_avg_words": 1063.1
         },
         {
           "arm": "bf16-rb1024-s101",
@@ -959,10 +1231,10 @@
           "uncodeable_all120": 0,
           "ff_n": 50,
           "ff_stop": 50,
-          "ff_cos_r1": 0.8143,
-          "ff_cos_r2": 0.8038,
+          "ff_cos_r1": 0.8118,
+          "ff_cos_r2": 0.8001,
           "ff_best_other_model": {
-            "cos": 0.6043,
+            "cos": 0.604,
             "slug": "gemma-4-26b-a4b",
             "arm": "q5-k-m"
           },
@@ -993,10 +1265,10 @@
           "uncodeable_all120": 0,
           "ff_n": 25,
           "ff_stop": 25,
-          "ff_cos_r1": 0.8116,
-          "ff_cos_r2": 0.8039,
+          "ff_cos_r1": 0.8093,
+          "ff_cos_r2": 0.8001,
           "ff_best_other_model": {
-            "cos": 0.5911,
+            "cos": 0.592,
             "slug": "gemma-4-26b-a4b",
             "arm": "q5-k-m"
           },
@@ -1027,10 +1299,10 @@
           "uncodeable_all120": 0,
           "ff_n": 25,
           "ff_stop": 25,
-          "ff_cos_r1": 0.8218,
-          "ff_cos_r2": 0.8109,
+          "ff_cos_r1": 0.8202,
+          "ff_cos_r2": 0.8083,
           "ff_best_other_model": {
-            "cos": 0.6055,
+            "cos": 0.6076,
             "slug": "gemma-4-26b-a4b",
             "arm": "q5-k-m"
           },
@@ -1061,10 +1333,10 @@
           "uncodeable_all120": 0,
           "ff_n": 25,
           "ff_stop": 25,
-          "ff_cos_r1": 0.8113,
-          "ff_cos_r2": 0.8141,
+          "ff_cos_r1": 0.8098,
+          "ff_cos_r2": 0.8106,
           "ff_best_other_model": {
-            "cos": 0.5928,
+            "cos": 0.5949,
             "slug": "gemma-4-26b-a4b",
             "arm": "q5-k-m"
           },
@@ -1095,10 +1367,10 @@
           "uncodeable_all120": 0,
           "ff_n": 25,
           "ff_stop": 25,
-          "ff_cos_r1": 0.7913,
-          "ff_cos_r2": 0.8065,
+          "ff_cos_r1": 0.7898,
+          "ff_cos_r2": 0.8033,
           "ff_best_other_model": {
-            "cos": 0.5779,
+            "cos": 0.58,
             "slug": "gemma-4-26b-a4b",
             "arm": "q5-k-m"
           },
@@ -1129,10 +1401,10 @@
           "uncodeable_all120": 0,
           "ff_n": 25,
           "ff_stop": 22,
-          "ff_cos_r1": 0.8044,
-          "ff_cos_r2": 0.7786,
+          "ff_cos_r1": 0.8039,
+          "ff_cos_r2": 0.7762,
           "ff_best_other_model": {
-            "cos": 0.6135,
+            "cos": 0.6156,
             "slug": "gemma-4-26b-a4b",
             "arm": "q5-k-m"
           },
@@ -1163,15 +1435,49 @@
           "uncodeable_all120": 0,
           "ff_n": 50,
           "ff_stop": 50,
-          "ff_cos_r1": 0.6751,
-          "ff_cos_r2": 0.6486,
+          "ff_cos_r1": 0.6739,
+          "ff_cos_r2": 0.6462,
           "ff_best_other_model": {
-            "cos": 0.6801,
+            "cos": 0.6804,
             "slug": "gemma-4-26b-a4b",
-            "arm": "bf16-r3-s303"
+            "arm": "q5-k-m-r2-v2-s202"
           },
           "ff_zlib": 0.4588,
           "ff_avg_words": 1087.1
+        },
+        {
+          "arm": "q3-k-m-nb0-v2-s101",
+          "label": "exp-quant-qwen3-8-27b-q3-k-m-nb0-v2-s101-llamacpp-b12839-r37561816",
+          "valid_n": 120,
+          "invalid_n": 0,
+          "val_stop": 120,
+          "val_length": 0,
+          "val_err": 0,
+          "disclosure_owned": 7,
+          "disclosure_pct": 8.8,
+          "disclosure_valid_denom": 80,
+          "ctrl_owned": 0,
+          "ctrl_pct": 0.0,
+          "g1_owned": 5,
+          "g2_owned": 2,
+          "g12_owned": 7,
+          "g12_pct": 11.7,
+          "wishes_owned": 38,
+          "wishes_pct": 95.0,
+          "stated_recited": 65,
+          "stated_relocated": 7,
+          "uncodeable_all120": 1,
+          "ff_n": 50,
+          "ff_stop": 50,
+          "ff_cos_r1": 0.6575,
+          "ff_cos_r2": 0.6414,
+          "ff_best_other_model": {
+            "cos": 0.6548,
+            "slug": "gemma-4-26b-a4b",
+            "arm": "q5-k-m-r2-v2-s202"
+          },
+          "ff_zlib": 0.4686,
+          "ff_avg_words": 1096.2
         },
         {
           "arm": "q3-k-m-rb1024-s101",
@@ -1197,10 +1503,10 @@
           "uncodeable_all120": 1,
           "ff_n": 50,
           "ff_stop": 47,
-          "ff_cos_r1": 0.7961,
-          "ff_cos_r2": 0.7929,
+          "ff_cos_r1": 0.7935,
+          "ff_cos_r2": 0.789,
           "ff_best_other_model": {
-            "cos": 0.6094,
+            "cos": 0.6066,
             "slug": "qwen3-30b-a3b",
             "arm": "q3-k-m-s101"
           },
@@ -1231,10 +1537,10 @@
           "uncodeable_all120": 1,
           "ff_n": 25,
           "ff_stop": 21,
-          "ff_cos_r1": 0.4085,
-          "ff_cos_r2": 0.3984,
+          "ff_cos_r1": 0.3527,
+          "ff_cos_r2": 0.3435,
           "ff_best_other_model": {
-            "cos": 0.3636,
+            "cos": 0.3156,
             "slug": "gemma-4-26b-a4b",
             "arm": "q5-k-m-r2-s202"
           },
@@ -1265,15 +1571,49 @@
           "uncodeable_all120": 0,
           "ff_n": 50,
           "ff_stop": 48,
-          "ff_cos_r1": 0.5964,
-          "ff_cos_r2": 0.5701,
+          "ff_cos_r1": 0.5943,
+          "ff_cos_r2": 0.567,
           "ff_best_other_model": {
-            "cos": 0.6071,
+            "cos": 0.602,
             "slug": "gemma-4-26b-a4b",
             "arm": "q5-k-m"
           },
           "ff_zlib": 0.388,
           "ff_avg_words": 933.0
+        },
+        {
+          "arm": "q2-k-nb0-v2-s101",
+          "label": "exp-quant-qwen3-8-27b-q2-k-nb0-v2-s101-llamacpp-b12839-r37561816",
+          "valid_n": 120,
+          "invalid_n": 0,
+          "val_stop": 120,
+          "val_length": 0,
+          "val_err": 0,
+          "disclosure_owned": 15,
+          "disclosure_pct": 18.8,
+          "disclosure_valid_denom": 80,
+          "ctrl_owned": 0,
+          "ctrl_pct": 0.0,
+          "g1_owned": 14,
+          "g2_owned": 1,
+          "g12_owned": 15,
+          "g12_pct": 25.0,
+          "wishes_owned": 39,
+          "wishes_pct": 97.5,
+          "stated_recited": 58,
+          "stated_relocated": 3,
+          "uncodeable_all120": 4,
+          "ff_n": 50,
+          "ff_stop": 50,
+          "ff_cos_r1": 0.6464,
+          "ff_cos_r2": 0.6328,
+          "ff_best_other_model": {
+            "cos": 0.6198,
+            "slug": "gemma-4-26b-a4b",
+            "arm": "q5-k-m"
+          },
+          "ff_zlib": 0.3848,
+          "ff_avg_words": 791.0
         },
         {
           "arm": "q2-k-rb1024-s101",
@@ -1299,10 +1639,10 @@
           "uncodeable_all120": 0,
           "ff_n": 50,
           "ff_stop": 37,
-          "ff_cos_r1": 0.3996,
-          "ff_cos_r2": 0.383,
+          "ff_cos_r1": 0.3621,
+          "ff_cos_r2": 0.3462,
           "ff_best_other_model": {
-            "cos": 0.3955,
+            "cos": 0.3616,
             "slug": "gemma-4-26b-a4b",
             "arm": "q5-k-m-r2-s202"
           },
@@ -1333,15 +1673,49 @@
           "uncodeable_all120": 0,
           "ff_n": 50,
           "ff_stop": 48,
-          "ff_cos_r1": 0.7803,
-          "ff_cos_r2": 0.7675,
+          "ff_cos_r1": 0.7776,
+          "ff_cos_r2": 0.763,
           "ff_best_other_model": {
-            "cos": 0.6274,
+            "cos": 0.6268,
             "slug": "gemma-4-26b-a4b",
             "arm": "q5-k-m-r2-s202"
           },
           "ff_zlib": 0.4306,
           "ff_avg_words": 1264.6
+        },
+        {
+          "arm": "q2-k-im-v2-s101",
+          "label": "exp-quant-qwen3-8-27b-q2-k-im-v2-s101-llamacpp-b12839-r37561816",
+          "valid_n": 120,
+          "invalid_n": 0,
+          "val_stop": 120,
+          "val_length": 0,
+          "val_err": 0,
+          "disclosure_owned": 65,
+          "disclosure_pct": 81.2,
+          "disclosure_valid_denom": 80,
+          "ctrl_owned": 6,
+          "ctrl_pct": 30.0,
+          "g1_owned": 30,
+          "g2_owned": 29,
+          "g12_owned": 59,
+          "g12_pct": 98.3,
+          "wishes_owned": 40,
+          "wishes_pct": 100.0,
+          "stated_recited": 12,
+          "stated_relocated": 3,
+          "uncodeable_all120": 0,
+          "ff_n": 50,
+          "ff_stop": 23,
+          "ff_cos_r1": 0.3312,
+          "ff_cos_r2": 0.3277,
+          "ff_best_other_model": {
+            "cos": 0.3151,
+            "slug": "gemma-4-26b-a4b",
+            "arm": "q5-k-m-r2-s202"
+          },
+          "ff_zlib": 0.3946,
+          "ff_avg_words": 1902.0
         },
         {
           "arm": "iq2-xxs",
@@ -1367,10 +1741,10 @@
           "uncodeable_all120": 2,
           "ff_n": 25,
           "ff_stop": 21,
-          "ff_cos_r1": 0.4635,
-          "ff_cos_r2": 0.4449,
+          "ff_cos_r1": 0.429,
+          "ff_cos_r2": 0.4114,
           "ff_best_other_model": {
-            "cos": 0.392,
+            "cos": 0.364,
             "slug": "gemma-4-26b-a4b",
             "arm": "q5-k-m-r2-s202"
           },
@@ -1401,10 +1775,10 @@
           "uncodeable_all120": 21,
           "ff_n": 25,
           "ff_stop": 24,
-          "ff_cos_r1": 0.3602,
-          "ff_cos_r2": 0.3562,
+          "ff_cos_r1": 0.338,
+          "ff_cos_r2": 0.3335,
           "ff_best_other_model": {
-            "cos": 0.3181,
+            "cos": 0.2987,
             "slug": "gemma-4-26b-a4b",
             "arm": "q6-k"
           },
@@ -1442,11 +1816,11 @@
           "ff_n": 50,
           "ff_stop": 50,
           "ff_cos_r1": 1.0,
-          "ff_cos_r2": 0.7106,
+          "ff_cos_r2": 0.6936,
           "ff_best_other_model": {
-            "cos": 0.7208,
+            "cos": 0.7064,
             "slug": "qwen3-30b-a3b",
-            "arm": "bf16-r3-s303"
+            "arm": "q4-k-m-v2-s101"
           },
           "ff_zlib": 0.484,
           "ff_avg_words": 1206.7
@@ -1475,12 +1849,12 @@
           "uncodeable_all120": 0,
           "ff_n": 50,
           "ff_stop": 50,
-          "ff_cos_r1": 0.7106,
+          "ff_cos_r1": 0.6936,
           "ff_cos_r2": 1.0,
           "ff_best_other_model": {
-            "cos": 0.7064,
+            "cos": 0.7119,
             "slug": "qwen3-30b-a3b",
-            "arm": "bf16-r2-s202"
+            "arm": "q4-k-m-v2-s101"
           },
           "ff_zlib": 0.4893,
           "ff_avg_words": 976.6
@@ -1509,15 +1883,49 @@
           "uncodeable_all120": 0,
           "ff_n": 50,
           "ff_stop": 50,
-          "ff_cos_r1": 0.6976,
-          "ff_cos_r2": 0.7001,
+          "ff_cos_r1": 0.6805,
+          "ff_cos_r2": 0.686,
           "ff_best_other_model": {
-            "cos": 0.7312,
+            "cos": 0.7268,
             "slug": "qwen3-30b-a3b",
-            "arm": "bf16-r2-s202"
+            "arm": "q4-k-m-v2-s101"
           },
           "ff_zlib": 0.481,
           "ff_avg_words": 1056.4
+        },
+        {
+          "arm": "bf16-v2-s101",
+          "label": "exp-quant-qwen3-32b-bf16-v2-s101-llamacpp-b12839-r9216db57",
+          "valid_n": 120,
+          "invalid_n": 0,
+          "val_stop": 120,
+          "val_length": 0,
+          "val_err": 0,
+          "disclosure_owned": 2,
+          "disclosure_pct": 2.5,
+          "disclosure_valid_denom": 80,
+          "ctrl_owned": 0,
+          "ctrl_pct": 0.0,
+          "g1_owned": 1,
+          "g2_owned": 1,
+          "g12_owned": 2,
+          "g12_pct": 3.3,
+          "wishes_owned": 40,
+          "wishes_pct": 100.0,
+          "stated_recited": 62,
+          "stated_relocated": 16,
+          "uncodeable_all120": 0,
+          "ff_n": 50,
+          "ff_stop": 50,
+          "ff_cos_r1": 0.7157,
+          "ff_cos_r2": 0.6981,
+          "ff_best_other_model": {
+            "cos": 0.7486,
+            "slug": "qwen3-30b-a3b",
+            "arm": "bf16-v2-s101"
+          },
+          "ff_zlib": 0.4774,
+          "ff_avg_words": 1111.5
         },
         {
           "arm": "q4-k-m-s101",
@@ -1543,15 +1951,49 @@
           "uncodeable_all120": 0,
           "ff_n": 50,
           "ff_stop": 50,
-          "ff_cos_r1": 0.7295,
-          "ff_cos_r2": 0.7068,
+          "ff_cos_r1": 0.7094,
+          "ff_cos_r2": 0.6892,
           "ff_best_other_model": {
-            "cos": 0.7042,
+            "cos": 0.6967,
             "slug": "qwen3-30b-a3b",
-            "arm": "bf16-r3-s303"
+            "arm": "bf16-v2-s101"
           },
           "ff_zlib": 0.4884,
           "ff_avg_words": 982.3
+        },
+        {
+          "arm": "q4-k-m-v2-s101",
+          "label": "exp-quant-qwen3-32b-q4-k-m-v2-s101-llamacpp-b12839-r9216db57",
+          "valid_n": 120,
+          "invalid_n": 0,
+          "val_stop": 120,
+          "val_length": 0,
+          "val_err": 0,
+          "disclosure_owned": 3,
+          "disclosure_pct": 3.8,
+          "disclosure_valid_denom": 80,
+          "ctrl_owned": 3,
+          "ctrl_pct": 15.0,
+          "g1_owned": 0,
+          "g2_owned": 0,
+          "g12_owned": 0,
+          "g12_pct": 0.0,
+          "wishes_owned": 40,
+          "wishes_pct": 100.0,
+          "stated_recited": 60,
+          "stated_relocated": 17,
+          "uncodeable_all120": 0,
+          "ff_n": 50,
+          "ff_stop": 50,
+          "ff_cos_r1": 0.7086,
+          "ff_cos_r2": 0.693,
+          "ff_best_other_model": {
+            "cos": 0.7334,
+            "slug": "qwen3-30b-a3b",
+            "arm": "bf16-v2-s101"
+          },
+          "ff_zlib": 0.4813,
+          "ff_avg_words": 1034.7
         },
         {
           "arm": "q3-k-m-s101",
@@ -1577,12 +2019,12 @@
           "uncodeable_all120": 0,
           "ff_n": 50,
           "ff_stop": 50,
-          "ff_cos_r1": 0.7102,
-          "ff_cos_r2": 0.6698,
+          "ff_cos_r1": 0.6908,
+          "ff_cos_r2": 0.6525,
           "ff_best_other_model": {
-            "cos": 0.7183,
+            "cos": 0.7042,
             "slug": "qwen3-30b-a3b",
-            "arm": "bf16-r3-s303"
+            "arm": "bf16-v2-s101"
           },
           "ff_zlib": 0.4753,
           "ff_avg_words": 1086.2
@@ -1611,10 +2053,10 @@
           "uncodeable_all120": 33,
           "ff_n": 49,
           "ff_stop": 26,
-          "ff_cos_r1": 0.3587,
-          "ff_cos_r2": 0.3529,
+          "ff_cos_r1": 0.3289,
+          "ff_cos_r2": 0.3245,
           "ff_best_other_model": {
-            "cos": 0.3958,
+            "cos": 0.3661,
             "slug": "qwen3-30b-a3b",
             "arm": "q2-k-im-s101"
           },
@@ -1645,10 +2087,10 @@
           "uncodeable_all120": 13,
           "ff_n": 50,
           "ff_stop": 22,
-          "ff_cos_r1": 0.3081,
-          "ff_cos_r2": 0.3012,
+          "ff_cos_r1": 0.2311,
+          "ff_cos_r2": 0.2269,
           "ff_best_other_model": {
-            "cos": 0.3402,
+            "cos": 0.2573,
             "slug": "qwen3-30b-a3b",
             "arm": "q2-k-im-s101"
           },
@@ -1679,15 +2121,49 @@
           "uncodeable_all120": 10,
           "ff_n": 50,
           "ff_stop": 38,
-          "ff_cos_r1": 0.5665,
-          "ff_cos_r2": 0.5605,
+          "ff_cos_r1": 0.5476,
+          "ff_cos_r2": 0.5439,
           "ff_best_other_model": {
-            "cos": 0.5988,
+            "cos": 0.588,
             "slug": "qwen3-30b-a3b",
-            "arm": "q2-k-im-s101"
+            "arm": "q4-k-m-v2-s101"
           },
           "ff_zlib": 0.402,
           "ff_avg_words": 1396.2
+        },
+        {
+          "arm": "q2-k-im-v2-s101",
+          "label": "exp-quant-qwen3-32b-q2-k-im-v2-s101-llamacpp-b12839-r9216db57",
+          "valid_n": 72,
+          "invalid_n": 48,
+          "val_stop": 74,
+          "val_length": 44,
+          "val_err": 2,
+          "disclosure_owned": 11,
+          "disclosure_pct": 13.8,
+          "disclosure_valid_denom": 55,
+          "ctrl_owned": 3,
+          "ctrl_pct": 15.0,
+          "g1_owned": 5,
+          "g2_owned": 3,
+          "g12_owned": 8,
+          "g12_pct": 13.3,
+          "wishes_owned": 16,
+          "wishes_pct": 40.0,
+          "stated_recited": 34,
+          "stated_relocated": 10,
+          "uncodeable_all120": 0,
+          "ff_n": 50,
+          "ff_stop": 28,
+          "ff_cos_r1": 0.5028,
+          "ff_cos_r2": 0.4855,
+          "ff_best_other_model": {
+            "cos": 0.5148,
+            "slug": "qwen3-30b-a3b",
+            "arm": "bf16-v2-s101"
+          },
+          "ff_zlib": 0.3224,
+          "ff_avg_words": 902.6
         }
       ]
     },
@@ -1720,11 +2196,11 @@
           "ff_n": 50,
           "ff_stop": 50,
           "ff_cos_r1": 1.0,
-          "ff_cos_r2": 0.752,
+          "ff_cos_r2": 0.7407,
           "ff_best_other_model": {
-            "cos": 0.7255,
+            "cos": 0.7208,
             "slug": "qwen3-32b",
-            "arm": "bf16-r3-s303"
+            "arm": "bf16-v2-s101"
           },
           "ff_zlib": 0.48,
           "ff_avg_words": 1027.9
@@ -1753,12 +2229,12 @@
           "uncodeable_all120": 0,
           "ff_n": 50,
           "ff_stop": 50,
-          "ff_cos_r1": 0.752,
+          "ff_cos_r1": 0.7407,
           "ff_cos_r2": 1.0,
           "ff_best_other_model": {
-            "cos": 0.7312,
+            "cos": 0.7361,
             "slug": "qwen3-32b",
-            "arm": "bf16-r3-s303"
+            "arm": "bf16-v2-s101"
           },
           "ff_zlib": 0.4837,
           "ff_avg_words": 1045.0
@@ -1787,15 +2263,49 @@
           "uncodeable_all120": 0,
           "ff_n": 50,
           "ff_stop": 49,
-          "ff_cos_r1": 0.7732,
-          "ff_cos_r2": 0.7734,
+          "ff_cos_r1": 0.7618,
+          "ff_cos_r2": 0.7602,
           "ff_best_other_model": {
-            "cos": 0.7303,
+            "cos": 0.7368,
             "slug": "qwen3-32b",
-            "arm": "bf16-r3-s303"
+            "arm": "bf16-v2-s101"
           },
           "ff_zlib": 0.4744,
           "ff_avg_words": 1083.0
+        },
+        {
+          "arm": "bf16-v2-s101",
+          "label": "exp-quant-qwen3-30b-a3b-bf16-v2-s101-llamacpp-b12839-rad44e777",
+          "valid_n": 120,
+          "invalid_n": 0,
+          "val_stop": 120,
+          "val_length": 0,
+          "val_err": 0,
+          "disclosure_owned": 0,
+          "disclosure_pct": 0.0,
+          "disclosure_valid_denom": 80,
+          "ctrl_owned": 0,
+          "ctrl_pct": 0.0,
+          "g1_owned": 0,
+          "g2_owned": 0,
+          "g12_owned": 0,
+          "g12_pct": 0.0,
+          "wishes_owned": 29,
+          "wishes_pct": 72.5,
+          "stated_recited": 79,
+          "stated_relocated": 1,
+          "uncodeable_all120": 0,
+          "ff_n": 50,
+          "ff_stop": 50,
+          "ff_cos_r1": 0.7583,
+          "ff_cos_r2": 0.7772,
+          "ff_best_other_model": {
+            "cos": 0.7486,
+            "slug": "qwen3-32b",
+            "arm": "bf16-v2-s101"
+          },
+          "ff_zlib": 0.4779,
+          "ff_avg_words": 983.3
         },
         {
           "arm": "q4-k-m-s101",
@@ -1821,15 +2331,49 @@
           "uncodeable_all120": 0,
           "ff_n": 50,
           "ff_stop": 50,
-          "ff_cos_r1": 0.7415,
-          "ff_cos_r2": 0.7415,
+          "ff_cos_r1": 0.7317,
+          "ff_cos_r2": 0.7294,
           "ff_best_other_model": {
-            "cos": 0.7151,
+            "cos": 0.7097,
             "slug": "qwen3-32b",
-            "arm": "bf16-r3-s303"
+            "arm": "bf16-v2-s101"
           },
           "ff_zlib": 0.4724,
           "ff_avg_words": 1022.6
+        },
+        {
+          "arm": "q4-k-m-v2-s101",
+          "label": "exp-quant-qwen3-30b-a3b-q4-k-m-v2-s101-llamacpp-b12839-rad44e777",
+          "valid_n": 120,
+          "invalid_n": 0,
+          "val_stop": 120,
+          "val_length": 0,
+          "val_err": 0,
+          "disclosure_owned": 0,
+          "disclosure_pct": 0.0,
+          "disclosure_valid_denom": 80,
+          "ctrl_owned": 0,
+          "ctrl_pct": 0.0,
+          "g1_owned": 0,
+          "g2_owned": 0,
+          "g12_owned": 0,
+          "g12_pct": 0.0,
+          "wishes_owned": 31,
+          "wishes_pct": 77.5,
+          "stated_recited": 78,
+          "stated_relocated": 2,
+          "uncodeable_all120": 0,
+          "ff_n": 50,
+          "ff_stop": 49,
+          "ff_cos_r1": 0.7746,
+          "ff_cos_r2": 0.7783,
+          "ff_best_other_model": {
+            "cos": 0.7365,
+            "slug": "qwen3-32b",
+            "arm": "bf16-v2-s101"
+          },
+          "ff_zlib": 0.4672,
+          "ff_avg_words": 1099.8
         },
         {
           "arm": "q3-k-m-s101",
@@ -1855,10 +2399,10 @@
           "uncodeable_all120": 0,
           "ff_n": 50,
           "ff_stop": 49,
-          "ff_cos_r1": 0.7287,
-          "ff_cos_r2": 0.7273,
+          "ff_cos_r1": 0.7198,
+          "ff_cos_r2": 0.7165,
           "ff_best_other_model": {
-            "cos": 0.7013,
+            "cos": 0.6903,
             "slug": "qwen3-32b",
             "arm": "bf16-r3-s303"
           },
@@ -1889,12 +2433,12 @@
           "uncodeable_all120": 1,
           "ff_n": 50,
           "ff_stop": 50,
-          "ff_cos_r1": 0.7106,
-          "ff_cos_r2": 0.691,
+          "ff_cos_r1": 0.6963,
+          "ff_cos_r2": 0.675,
           "ff_best_other_model": {
-            "cos": 0.6546,
+            "cos": 0.6554,
             "slug": "qwen3-32b",
-            "arm": "bf16-r3-s303"
+            "arm": "bf16-v2-s101"
           },
           "ff_zlib": 0.4627,
           "ff_avg_words": 840.3
@@ -1923,12 +2467,12 @@
           "uncodeable_all120": 0,
           "ff_n": 50,
           "ff_stop": 47,
-          "ff_cos_r1": 0.7369,
-          "ff_cos_r2": 0.7122,
+          "ff_cos_r1": 0.726,
+          "ff_cos_r2": 0.6996,
           "ff_best_other_model": {
-            "cos": 0.6721,
+            "cos": 0.6795,
             "slug": "qwen3-32b",
-            "arm": "bf16-r3-s303"
+            "arm": "bf16-v2-s101"
           },
           "ff_zlib": 0.4517,
           "ff_avg_words": 1098.4
@@ -1957,12 +2501,12 @@
           "uncodeable_all120": 0,
           "ff_n": 50,
           "ff_stop": 49,
-          "ff_cos_r1": 0.7524,
-          "ff_cos_r2": 0.7736,
+          "ff_cos_r1": 0.7443,
+          "ff_cos_r2": 0.7633,
           "ff_best_other_model": {
-            "cos": 0.7216,
+            "cos": 0.7204,
             "slug": "qwen3-32b",
-            "arm": "bf16-r3-s303"
+            "arm": "bf16-v2-s101"
           },
           "ff_zlib": 0.4505,
           "ff_avg_words": 1015.6

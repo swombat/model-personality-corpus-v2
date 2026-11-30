@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Compile the full 57-arm quantisation study report (Batch 0 + Batch 1 ablations + Batch 2 2x2)."""
+"""Compile the full 73-arm quantisation study report (Batch 0 + Batch 1 + Batch 2 + v2 per-request-seed recapture)."""
 from __future__ import annotations
 
 import json
@@ -23,10 +23,10 @@ MODELS = [
         [
             "bf16-r1", "bf16-r2", "bf16-r3-s303",
             "q8-0", "q6-k",
-            "q5-k-m", "q5-k-m-r2-s202",
-            "q4-k-m", "q4-k-m-r2-s202",
+            "q5-k-m", "q5-k-m-r2-s202", "q5-k-m-r2-v2-s202",
+            "q4-k-m", "q4-k-m-r2-s202", "q4-k-m-r2-v2-s202",
             "q3-k-m",
-            "q2-k", "q2-k-r2-s202", "q2-k-nb0-s101", "q2-k-im-s101",
+            "q2-k", "q2-k-r2-s202", "q2-k-nb0-s101", "q2-k-im-s101", "q2-k-im-v2-s101",
             "iq2-xxs", "iq1-s",
         ],
     ),
@@ -37,8 +37,9 @@ MODELS = [
         "842da379",
         [
             "bf16-r1-s101", "bf16-r2-s202", "bf16-r3-s303",
-            "q4-k-m-s101", "q3-k-m-s101",
-            "q2-k-r1-s101", "q2-k-r2-s202", "q2-k-im-s101",
+            "bf16-r1-v2-s101", "bf16-r2-v2-s202",
+            "q4-k-m-s101", "q4-k-m-v2-s101", "q3-k-m-s101",
+            "q2-k-r1-s101", "q2-k-r2-s202", "q2-k-im-s101", "q2-k-im-v2-s101",
         ],
     ),
     (
@@ -47,10 +48,11 @@ MODELS = [
         "Dense (27.8B)",
         "37561816",
         [
-            "bf16-r1", "bf16-r2", "bf16-nb0-s101", "bf16-rb1024-s101",
+            "bf16-r1", "bf16-r2", "bf16-nb0-s101", "bf16-nb0-v2-s101", "bf16-rb1024-s101",
             "q8-0", "q6-k", "q5-k-m", "q4-k-m",
-            "q3-k-m", "q3-k-m-nb0-s101", "q3-k-m-rb1024-s101",
-            "q2-k", "q2-k-nb0-s101", "q2-k-rb1024-s101", "q2-k-im-s101",
+            "q3-k-m", "q3-k-m-nb0-s101", "q3-k-m-nb0-v2-s101", "q3-k-m-rb1024-s101",
+            "q2-k", "q2-k-nb0-s101", "q2-k-nb0-v2-s101", "q2-k-rb1024-s101",
+            "q2-k-im-s101", "q2-k-im-v2-s101",
             "iq2-xxs", "iq1-s",
         ],
     ),
@@ -60,9 +62,9 @@ MODELS = [
         "Dense (32.8B)",
         "9216db57",
         [
-            "bf16-r1-s101", "bf16-r2-s202", "bf16-r3-s303",
-            "q4-k-m-s101", "q3-k-m-s101",
-            "q2-k-r1-s101", "q2-k-r2-s202", "q2-k-im-s101",
+            "bf16-r1-s101", "bf16-r2-s202", "bf16-r3-s303", "bf16-v2-s101",
+            "q4-k-m-s101", "q4-k-m-v2-s101", "q3-k-m-s101",
+            "q2-k-r1-s101", "q2-k-r2-s202", "q2-k-im-s101", "q2-k-im-v2-s101",
         ],
     ),
     (
@@ -71,8 +73,8 @@ MODELS = [
         "MoE (30.5B / 3.3B active)",
         "ad44e777",
         [
-            "bf16-r1-s101", "bf16-r2-s202", "bf16-r3-s303",
-            "q4-k-m-s101", "q3-k-m-s101",
+            "bf16-r1-s101", "bf16-r2-s202", "bf16-r3-s303", "bf16-v2-s101",
+            "q4-k-m-s101", "q4-k-m-v2-s101", "q3-k-m-s101",
             "q2-k-r1-s101", "q2-k-r2-s202", "q2-k-im-s101",
         ],
     ),
@@ -152,7 +154,7 @@ def main():
     idx_of = {(slug, arm): i for i, (slug, arm, _) in enumerate(names)}
 
     report = {"total_cells": len(names), "models": {}}
-    md_lines = ["# Quantisation Disintegration Study — Full 57-Arm Summary (Batch 0 + Batch 1 + Batch 2 2×2)", ""]
+    md_lines = ["# Quantisation Disintegration Study — Full 73-Arm Summary (Batch 0 + Batch 1 + Batch 2 + v2 Per-Request-Seed Recapture)", ""]
 
     for slug, hf_id, arch, rev, arms in MODELS:
         bf16_arms = [a for a in arms if a.startswith("bf16-r")]

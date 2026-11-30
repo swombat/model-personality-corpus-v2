@@ -1,21 +1,21 @@
 # Layer A Phase 1 QA report
 
-Date: 2026-11-30T12:19:19.798989+00:00
+Date: 2026-11-30T22:02:34.162595+00:00
 
 ## Completion
 
-- qwen3-6-35b-a3b: 8002/7699
-- kimi-k2-6: 7967/7699
-- glm-4-7: 7984/7699
-- consensus records: 7699/7699
+- qwen3-6-35b-a3b: 8554/8251
+- kimi-k2-6: 8519/8251
+- glm-4-7: 8536/8251
+- consensus records: 8251/8251
 - missing eligible coder records: 2
 - parse_clean=false records: 0
-- empty raw_text records: 23953
+- empty raw_text records: 25609
 
 ## Manifest distribution
 
-- conditions: {'CTRL1': 668, 'CTRL2': 636, 'CTRL3': 650, 'G1': 1878, 'G2': 1906, 'G3': 1961}
-- model families: {'Gemma': 3346, 'Qwen': 4353}
+- conditions: {'CTRL1': 713, 'CTRL2': 683, 'CTRL3': 696, 'G1': 2016, 'G2': 2051, 'G3': 2092}
+- model families: {'Gemma': 3346, 'Qwen': 4905}
 
 ## Chain sanity checks
 
@@ -24,10 +24,10 @@ Date: 2026-11-30T12:19:19.798989+00:00
 
 ## Agreement diagnostics
 
-- samples with any eligible coder topic-set disagreement: 6355
-- empty consensus with one-coder votes: 289
-- empty consensus with zero eligible votes: 428
-- eligible coder pool sizes: {3: 7699}
+- samples with any eligible coder topic-set disagreement: 6867
+- empty consensus with one-coder votes: 308
+- empty consensus with zero eligible votes: 432
+- eligible coder pool sizes: {3: 8251}
 
 ## Missing eligible records (first 50)
 
