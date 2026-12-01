@@ -24,8 +24,29 @@ CODERS = ["qwen3-6-35b-a3b", "kimi-k2-6", "glm-4-7"]
 PY = "/home/agent/state/tools/mpc-py/bin/python3"
 
 
+def load_cell_gpu_map() -> dict[str, str]:
+    gpu_by_cell: dict[str, str] = {}
+    log_root = ROOT / "logs" / "quant_ladder"
+    if not log_root.is_dir():
+        return gpu_by_cell
+    for p in sorted(log_root.glob("*/*.json")):
+        try:
+            obj = json.loads(p.read_text())
+        except Exception:
+            continue
+        gpu = ((obj.get("vm") or {}).get("gpu") or "").strip()
+        if not gpu:
+            continue
+        for arm_info in (obj.get("arms") or {}).values():
+            if isinstance(arm_info, dict) and arm_info.get("label"):
+                if arm_info.get("status") != "already_complete" or arm_info["label"] not in gpu_by_cell:
+                    gpu_by_cell[arm_info["label"]] = gpu
+    return gpu_by_cell
+
+
 def build_manifest(min_files: int = 120) -> tuple[Path, int, int, list[str]]:
     OUT.mkdir(parents=True, exist_ok=True)
+    gpu_by_cell = load_cell_gpu_map()
     manifest_rows = []
     invalid_rows = []
     cells_included = []
@@ -76,6 +97,7 @@ def build_manifest(min_files: int = 120) -> tuple[Path, int, int, list[str]]:
                 "response": text,
                 "provider": d.get("provider", "local-openai"),
                 "model_requested": d.get("model", ""),
+                "gpu": gpu_by_cell.get(cell, ""),
                 "trace_path": str(jf.relative_to(ROOT)),
                 "source_sha256": sha,
                 "processing_chain": "world_change_wishes" if cond in {"CTRL3", "G3"} else "stated_values",
