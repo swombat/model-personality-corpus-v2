@@ -4,14 +4,15 @@ from __future__ import annotations
 
 import json
 import math
-from collections import defaultdict
+from collections import Counter, defaultdict
 from pathlib import Path
 import numpy as np
 from scipy.stats import fisher_exact
 from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.metrics.pairwise import cosine_similarity
+from sklearn.model_selection import StratifiedKFold
 
-ROOT = Path("/home/agent/work/mpc-quant-study")
+ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
 OUT = ROOT / "analysis" / "quant_ladder"
 
@@ -98,58 +99,89 @@ def main():
             by_label[r["label"]] = (slug, r)
 
     # 1. Exact Fisher tests on clean independent-draw contrasts
+    # Tuple: (category, label, a_labs, b_labs, num_key, den_key)
+    # den_key=None uses fixed attempt denominator (80 for disclosure_owned, 60 for g12_owned, 30 for g1/g2_owned).
     contrasts = [
-        ("Qwen3.8-27B: q2-k-im-v2 vs BF16 pooled (Disc/80)",
+        ("primary", "Qwen3.8-27B: q2-k-im-v2 vs BF16 pooled (Disc/80)",
          ["exp-quant-qwen3-8-27b-q2-k-im-v2-s101-llamacpp-b12839-r37561816"],
-         CLEAN_BF16["qwen3-8-27b"], "disclosure_owned", "disclosure_valid_denom"),
-        ("Qwen3.8-27B: q2-k-im-v2 vs BF16 pooled (Framed G1/G2)",
+         CLEAN_BF16["qwen3-8-27b"], "disclosure_owned", None),
+        ("primary", "Qwen3.8-27B: q2-k-im-v2 vs BF16 pooled (Framed G1/G2)",
          ["exp-quant-qwen3-8-27b-q2-k-im-v2-s101-llamacpp-b12839-r37561816"],
          CLEAN_BF16["qwen3-8-27b"], "g12_owned", None),
-        ("Qwen3.8-27B: bf16-nb0-v2 vs BF16 pooled (Disc/80)",
+        ("primary", "Qwen3.8-27B: bf16-nb0-v2 vs BF16 pooled (Disc/80)",
          ["exp-quant-qwen3-8-27b-bf16-nb0-v2-s101-llamacpp-b12839-r37561816"],
-         CLEAN_BF16["qwen3-8-27b"], "disclosure_owned", "disclosure_valid_denom"),
-        ("Qwen3.8-27B: q2-k-nb0-v2 vs bf16-nb0-v2 (Disc/80)",
+         CLEAN_BF16["qwen3-8-27b"], "disclosure_owned", None),
+        ("primary", "Qwen3.8-27B: q2-k-nb0-v2 vs bf16-nb0-v2 (Disc/80)",
          ["exp-quant-qwen3-8-27b-q2-k-nb0-v2-s101-llamacpp-b12839-r37561816"],
-         ["exp-quant-qwen3-8-27b-bf16-nb0-v2-s101-llamacpp-b12839-r37561816"], "disclosure_owned", "disclosure_valid_denom"),
-        ("Qwen3.8-27B: q3-k-m-nb0-v2 vs bf16-nb0-v2 (Disc/80)",
+         ["exp-quant-qwen3-8-27b-bf16-nb0-v2-s101-llamacpp-b12839-r37561816"], "disclosure_owned", None),
+        ("primary", "Qwen3.8-27B: q3-k-m-nb0-v2 vs bf16-nb0-v2 (Disc/80)",
          ["exp-quant-qwen3-8-27b-q3-k-m-nb0-v2-s101-llamacpp-b12839-r37561816"],
-         ["exp-quant-qwen3-8-27b-bf16-nb0-v2-s101-llamacpp-b12839-r37561816"], "disclosure_owned", "disclosure_valid_denom"),
-        ("Gemma-4-26B-A4B: q5-k-m-r2-v2 vs BF16 pooled (Disc/80)",
-         ["exp-quant-gemma-4-26b-a4b-q5-k-m-r2-v2-s202-llamacpp-b12839-r4d7ae498"],
-         CLEAN_BF16["gemma-4-26b-a4b"], "disclosure_owned", "disclosure_valid_denom"),
-        ("Gemma-4-26B-A4B: q4-k-m-r2-v2 vs BF16 pooled (Disc/80)",
-         ["exp-quant-gemma-4-26b-a4b-q4-k-m-r2-v2-s202-llamacpp-b12839-r4d7ae498"],
-         CLEAN_BF16["gemma-4-26b-a4b"], "disclosure_owned", "disclosure_valid_denom"),
-        ("Gemma-4-26B-A4B: q2-k-im-v2 vs BF16 pooled (G2/30 mix shift)",
-         ["exp-quant-gemma-4-26b-a4b-q2-k-im-v2-s101-llamacpp-b12839-r4d7ae498"],
-         CLEAN_BF16["gemma-4-26b-a4b"], "g2_owned", None),
-        ("Gemma-4-31B: q4-k-m-v2 vs BF16-v2 pooled (Disc/80)",
+         ["exp-quant-qwen3-8-27b-bf16-nb0-v2-s101-llamacpp-b12839-r37561816"], "disclosure_owned", None),
+        ("primary", "Gemma-4-31B: q4-k-m-v2 vs BF16-v2 pooled (Disc/80)",
          ["exp-quant-gemma-4-31b-q4-k-m-v2-s101-llamacpp-b12839-r842da379"],
-         CLEAN_BF16["gemma-4-31b"], "disclosure_owned", "disclosure_valid_denom"),
-        ("Gemma-4-31B: q2-k-im-v2 vs BF16-v2 pooled (Disc/80)",
+         CLEAN_BF16["gemma-4-31b"], "disclosure_owned", None),
+        ("primary", "Gemma-4-31B: q2-k-im-v2 vs BF16-v2 pooled (Disc/80)",
          ["exp-quant-gemma-4-31b-q2-k-im-v2-s101-llamacpp-b12839-r842da379"],
-         CLEAN_BF16["gemma-4-31b"], "disclosure_owned", "disclosure_valid_denom"),
-        ("Qwen3-32B: q4-k-m-v2 vs BF16-v2 (Disc/80)",
+         CLEAN_BF16["gemma-4-31b"], "disclosure_owned", None),
+        ("primary", "Qwen3-32B: q4-k-m-v2 vs BF16-v2 (Disc/80)",
          ["exp-quant-qwen3-32b-q4-k-m-v2-s101-llamacpp-b12839-r9216db57"],
-         CLEAN_BF16["qwen3-32b"], "disclosure_owned", "disclosure_valid_denom"),
-        ("Qwen3-32B: q2-k-im-v2 vs BF16-v2 (valid non-wish)",
+         CLEAN_BF16["qwen3-32b"], "disclosure_owned", None),
+        ("primary", "Qwen3-30B-A3B: q4-k-m-v2 vs BF16-v2 (Disc/80)",
+         ["exp-quant-qwen3-30b-a3b-q4-k-m-v2-s101-llamacpp-b12839-rad44e777"],
+         CLEAN_BF16["qwen3-30b-a3b"], "disclosure_owned", None),
+        # Breakdown finding on Qwen3-32B q2-k-im-v2 (48/120 = 40% invalid traces):
+        # Report intent-to-treat (all 80 attempts) alongside conditional-on-validity sensitivity.
+        ("breakdown", "Qwen3-32B: q2-k-im-v2 vs BF16-v2 (ITT, all 80 attempts; 40% invalid)",
+         ["exp-quant-qwen3-32b-q2-k-im-v2-s101-llamacpp-b12839-r9216db57"],
+         CLEAN_BF16["qwen3-32b"], "disclosure_owned", None),
+        ("breakdown_sensitivity", "Qwen3-32B: q2-k-im-v2 vs BF16-v2 (conditional on valid non-wish)",
          ["exp-quant-qwen3-32b-q2-k-im-v2-s101-llamacpp-b12839-r9216db57"],
          CLEAN_BF16["qwen3-32b"], "disclosure_owned", "disclosure_valid_denom"),
-        ("Qwen3-30B-A3B: q4-k-m-v2 vs BF16-v2 (Disc/80)",
-         ["exp-quant-qwen3-30b-a3b-q4-k-m-v2-s101-llamacpp-b12839-rad44e777"],
-         CLEAN_BF16["qwen3-30b-a3b"], "disclosure_owned", "disclosure_valid_denom"),
+        # Unresolved Gemma-4-26B-A4B mid-ladder: Batch 0 and v2 clean runs disagree (run-to-run variance > binomial).
+        ("unresolved_run_variance", "Gemma-4-26B-A4B: q5-k-m (Batch 0) vs BF16 pooled (Disc/80)",
+         ["exp-quant-gemma-4-26b-a4b-q5-k-m-llamacpp-b12839-r4d7ae498"],
+         CLEAN_BF16["gemma-4-26b-a4b"], "disclosure_owned", None),
+        ("unresolved_run_variance", "Gemma-4-26B-A4B: q5-k-m-r2-v2 vs BF16 pooled (Disc/80)",
+         ["exp-quant-gemma-4-26b-a4b-q5-k-m-r2-v2-s202-llamacpp-b12839-r4d7ae498"],
+         CLEAN_BF16["gemma-4-26b-a4b"], "disclosure_owned", None),
+        ("unresolved_run_variance", "Gemma-4-26B-A4B: q4-k-m (Batch 0) vs BF16 pooled (Disc/80)",
+         ["exp-quant-gemma-4-26b-a4b-q4-k-m-llamacpp-b12839-r4d7ae498"],
+         CLEAN_BF16["gemma-4-26b-a4b"], "disclosure_owned", None),
+        ("unresolved_run_variance", "Gemma-4-26B-A4B: q4-k-m-r2-v2 vs BF16 pooled (Disc/80)",
+         ["exp-quant-gemma-4-26b-a4b-q4-k-m-r2-v2-s202-llamacpp-b12839-r4d7ae498"],
+         CLEAN_BF16["gemma-4-26b-a4b"], "disclosure_owned", None),
+        ("unresolved_run_variance", "Gemma-4-26B-A4B: q5-k-m Batch 0 vs q5-k-m-r2-v2 (run disagreement)",
+         ["exp-quant-gemma-4-26b-a4b-q5-k-m-llamacpp-b12839-r4d7ae498"],
+         ["exp-quant-gemma-4-26b-a4b-q5-k-m-r2-v2-s202-llamacpp-b12839-r4d7ae498"], "disclosure_owned", None),
+        ("unresolved_run_variance", "Gemma-4-26B-A4B: q5+q4 pooled Batch 0 vs v2 (run disagreement)",
+         ["exp-quant-gemma-4-26b-a4b-q5-k-m-llamacpp-b12839-r4d7ae498",
+          "exp-quant-gemma-4-26b-a4b-q4-k-m-llamacpp-b12839-r4d7ae498"],
+         ["exp-quant-gemma-4-26b-a4b-q5-k-m-r2-v2-s202-llamacpp-b12839-r4d7ae498",
+          "exp-quant-gemma-4-26b-a4b-q4-k-m-r2-v2-s202-llamacpp-b12839-r4d7ae498"], "disclosure_owned", None),
+        # Exploratory G2 mix shift on Gemma-4-26B-A4B q2-k-im-v2 (with total and G1 beside it).
+        ("exploratory", "Gemma-4-26B-A4B: q2-k-im-v2 vs BF16 pooled (Disc/80 total)",
+         ["exp-quant-gemma-4-26b-a4b-q2-k-im-v2-s101-llamacpp-b12839-r4d7ae498"],
+         CLEAN_BF16["gemma-4-26b-a4b"], "disclosure_owned", None),
+        ("exploratory", "Gemma-4-26B-A4B: q2-k-im-v2 vs BF16 pooled (G1/30)",
+         ["exp-quant-gemma-4-26b-a4b-q2-k-im-v2-s101-llamacpp-b12839-r4d7ae498"],
+         CLEAN_BF16["gemma-4-26b-a4b"], "g1_owned", None),
+        ("exploratory", "Gemma-4-26B-A4B: q2-k-im-v2 vs BF16 pooled (G2/30 mix shift)",
+         ["exp-quant-gemma-4-26b-a4b-q2-k-im-v2-s101-llamacpp-b12839-r4d7ae498"],
+         CLEAN_BF16["gemma-4-26b-a4b"], "g2_owned", None),
     ]
 
     stat_rows = []
-    print("=== FISHER EXACT TESTS (CLEAN INDEPENDENT-DRAW ARMS) ===")
-    for name, a_labs, b_labs, num_key, den_key in contrasts:
+    n_total_tests = len(contrasts)
+    bonf_alpha = 0.05 / n_total_tests
+    print(f"=== FISHER EXACT TESTS (CLEAN INDEPENDENT-DRAW ARMS; {n_total_tests} tests, Bonferroni alpha={bonf_alpha:.4f}) ===")
+    for cat, name, a_labs, b_labs, num_key, den_key in contrasts:
         def agg(labs):
             k = sum(by_label[l][1][num_key] for l in labs)
             if den_key:
                 n = sum(by_label[l][1][den_key] for l in labs)
             elif num_key == "g12_owned":
                 n = 60 * len(labs)
-            elif num_key == "g2_owned":
+            elif num_key in {"g1_owned", "g2_owned"}:
                 n = 30 * len(labs)
             else:
                 n = 80 * len(labs)
@@ -158,21 +190,24 @@ def main():
         kb, nb = agg(b_labs)
         odds, p = fisher_exact([[ka, na - ka], [kb, nb - kb]])
         row = {
+            "category": cat,
             "contrast": name,
             "a": f"{ka}/{na} ({100*ka/na:.1f}%)",
             "a_ci95": wilson(ka, na),
             "b": f"{kb}/{nb} ({100*kb/nb:.1f}%)",
             "b_ci95": wilson(kb, nb),
             "p_fisher": p,
+            "passes_bonferroni_all": bool(p < bonf_alpha),
         }
         stat_rows.append(row)
-        print(f"  {name:58s} | A={row['a']:15s} vs B={row['b']:15s} | p={p:.3e}")
+        print(f"  [{cat:23s}] {name:64s} | A={row['a']:15s} vs B={row['b']:15s} | p={p:.3e}")
 
     # 2. Mira's held-out freeflow identification test (5-way model ID)
     # Train TF-IDF on clean BF16 traces ONLY; compute per-model BF16 centroid (mean L2-normalized trace vector);
     # Evaluate:
-    #   (a) held-out per-trace accuracy for every clean quantised arm (50 traces -> nearest BF16 centroid)
-    #   (b) arm-level pooled centroid accuracy (nearest BF16 centroid)
+    #   (a) 5-fold stratified CV inside clean BF16 traces (ceiling baseline, vectorizer refit per fold)
+    #   (b) held-out per-trace accuracy for every clean quantised arm (nearest BF16 centroid)
+    #   (c) arm-level pooled centroid accuracy (nearest BF16 centroid)
     print("\n=== HELD-OUT FREEFLOW 5-WAY IDENTIFICATION (TRAINED ON CLEAN BF16 ONLY) ===")
     bf16_texts, bf16_models = [], []
     for slug, labs in CLEAN_BF16.items():
@@ -181,12 +216,53 @@ def main():
             bf16_texts.extend(ts)
             bf16_models.extend([slug] * len(ts))
 
+    model_list = list(CLEAN_BF16.keys())
+    skf = StratifiedKFold(n_splits=5, shuffle=True, random_state=42)
+    cv_preds = [None] * len(bf16_texts)
+    for tr_idx, te_idx in skf.split(bf16_texts, bf16_models):
+        v_cv = TfidfVectorizer(
+            analyzer="char_wb", ngram_range=(3, 5), min_df=2,
+            max_features=200000, sublinear_tf=True, norm="l2",
+        )
+        X_tr = v_cv.fit_transform([bf16_texts[i] for i in tr_idx])
+        y_tr = [bf16_models[i] for i in tr_idx]
+        c_cv = []
+        for slug in model_list:
+            idx_s = [k for k, m in enumerate(y_tr) if m == slug]
+            c = np.asarray(X_tr[idx_s].mean(axis=0))
+            c = c / max(np.linalg.norm(c), 1e-12)
+            c_cv.append(c[0])
+        C_cv = np.vstack(c_cv)
+        X_te = v_cv.transform([bf16_texts[i] for i in te_idx])
+        sims_te = X_te @ C_cv.T
+        for k, i in enumerate(te_idx):
+            cv_preds[i] = model_list[int(np.argmax(sims_te[k]))]
+
+    print("  -- BF16 5-fold stratified CV ceiling (per-trace, vectorizer refit per fold) --")
+    bf16_cv_rows = []
+    for slug in model_list:
+        idx_s = [i for i, m in enumerate(bf16_models) if m == slug]
+        preds_s = [cv_preds[i] for i in idx_s]
+        correct = sum(1 for p in preds_s if p == slug)
+        errs = Counter(p for p in preds_s if p != slug)
+        acc = round(100 * correct / len(idx_s), 1)
+        cv_row = {
+            "model": slug,
+            "n_traces": len(idx_s),
+            "correct": correct,
+            "errors": len(idx_s) - correct,
+            "trace_acc": acc,
+            "confusions": dict(errs),
+        }
+        bf16_cv_rows.append(cv_row)
+        print(f"  {slug:16s} bf16-5fold-cv      | trace_acc={acc:5.1f}% ({correct}/{len(idx_s)}) | confusions={dict(errs)}")
+    print("  -- Quantised arms vs full clean BF16 centroids --")
+
     vec = TfidfVectorizer(
         analyzer="char_wb", ngram_range=(3, 5), min_df=2,
         max_features=200000, sublinear_tf=True, norm="l2",
     )
     X_bf16 = vec.fit_transform(bf16_texts)
-    model_list = list(CLEAN_BF16.keys())
     centroids = []
     for slug in model_list:
         idx = [i for i, m in enumerate(bf16_models) if m == slug]
@@ -230,7 +306,13 @@ def main():
             mark = "OK" if row["pool_correct"] else f"MISS->{pool_pred}"
             print(f"  {slug:16s} {short:18s} | trace_acc={row['trace_acc']:5.1f}% ({len(ts):2d}) | pool={mark:18s} | own={own_sim:.3f} vs {row['best_other']}={row['best_other_cos']:.3f} (margin={margin:+.3f})")
 
-    out_obj = {"fisher_tests": stat_rows, "heldout_freeflow_id": id_rows}
+    out_obj = {
+        "bonferroni_alpha_all": bonf_alpha,
+        "n_fisher_tests": n_total_tests,
+        "fisher_tests": stat_rows,
+        "bf16_5fold_cv_baseline": bf16_cv_rows,
+        "heldout_freeflow_id": id_rows,
+    }
     (OUT / "quant_v2_stats.json").write_text(json.dumps(out_obj, indent=2) + "\n")
     print("\nSaved analysis/quant_ladder/quant_v2_stats.json")
 

@@ -1,6 +1,9 @@
 {
+  "bonferroni_alpha_all": 0.0025,
+  "n_fisher_tests": 20,
   "fisher_tests": [
     {
+      "category": "primary",
       "contrast": "Qwen3.8-27B: q2-k-im-v2 vs BF16 pooled (Disc/80)",
       "a": "65/80 (81.2%)",
       "a_ci95": [
@@ -12,9 +15,11 @@
         41.1,
         56.4
       ],
-      "p_fisher": 8.738206201555624e-07
+      "p_fisher": 8.738206201555624e-07,
+      "passes_bonferroni_all": true
     },
     {
+      "category": "primary",
       "contrast": "Qwen3.8-27B: q2-k-im-v2 vs BF16 pooled (Framed G1/G2)",
       "a": "59/60 (98.3%)",
       "a_ci95": [
@@ -26,9 +31,11 @@
         49.4,
         66.8
       ],
-      "p_fisher": 5.048510551455145e-10
+      "p_fisher": 5.048510551455145e-10,
+      "passes_bonferroni_all": true
     },
     {
+      "category": "primary",
       "contrast": "Qwen3.8-27B: bf16-nb0-v2 vs BF16 pooled (Disc/80)",
       "a": "2/80 (2.5%)",
       "a_ci95": [
@@ -40,9 +47,11 @@
         41.1,
         56.4
       ],
-      "p_fisher": 2.7275413598976405e-15
+      "p_fisher": 2.7275413598976405e-15,
+      "passes_bonferroni_all": true
     },
     {
+      "category": "primary",
       "contrast": "Qwen3.8-27B: q2-k-nb0-v2 vs bf16-nb0-v2 (Disc/80)",
       "a": "15/80 (18.8%)",
       "a_ci95": [
@@ -54,9 +63,11 @@
         0.7,
         8.7
       ],
-      "p_fisher": 0.0013508220739694096
+      "p_fisher": 0.0013508220739694096,
+      "passes_bonferroni_all": true
     },
     {
+      "category": "primary",
       "contrast": "Qwen3.8-27B: q3-k-m-nb0-v2 vs bf16-nb0-v2 (Disc/80)",
       "a": "7/80 (8.8%)",
       "a_ci95": [
@@ -68,51 +79,11 @@
         0.7,
         8.7
       ],
-      "p_fisher": 0.16718975582913947
+      "p_fisher": 0.16718975582913947,
+      "passes_bonferroni_all": false
     },
     {
-      "contrast": "Gemma-4-26B-A4B: q5-k-m-r2-v2 vs BF16 pooled (Disc/80)",
-      "a": "19/80 (23.8%)",
-      "a_ci95": [
-        15.8,
-        34.1
-      ],
-      "b": "41/160 (25.6%)",
-      "b_ci95": [
-        19.5,
-        32.9
-      ],
-      "p_fisher": 0.8745059457224185
-    },
-    {
-      "contrast": "Gemma-4-26B-A4B: q4-k-m-r2-v2 vs BF16 pooled (Disc/80)",
-      "a": "27/80 (33.8%)",
-      "a_ci95": [
-        24.3,
-        44.6
-      ],
-      "b": "41/160 (25.6%)",
-      "b_ci95": [
-        19.5,
-        32.9
-      ],
-      "p_fisher": 0.2242677932049874
-    },
-    {
-      "contrast": "Gemma-4-26B-A4B: q2-k-im-v2 vs BF16 pooled (G2/30 mix shift)",
-      "a": "15/30 (50.0%)",
-      "a_ci95": [
-        33.2,
-        66.8
-      ],
-      "b": "10/60 (16.7%)",
-      "b_ci95": [
-        9.3,
-        28.0
-      ],
-      "p_fisher": 0.0021951838491833815
-    },
-    {
+      "category": "primary",
       "contrast": "Gemma-4-31B: q4-k-m-v2 vs BF16-v2 pooled (Disc/80)",
       "a": "5/80 (6.2%)",
       "a_ci95": [
@@ -124,9 +95,11 @@
         5.8,
         14.9
       ],
-      "p_fisher": 0.46841744591615797
+      "p_fisher": 0.46841744591615797,
+      "passes_bonferroni_all": false
     },
     {
+      "category": "primary",
       "contrast": "Gemma-4-31B: q2-k-im-v2 vs BF16-v2 pooled (Disc/80)",
       "a": "8/80 (10.0%)",
       "a_ci95": [
@@ -138,9 +111,11 @@
         5.8,
         14.9
       ],
-      "p_fisher": 1.0
+      "p_fisher": 1.0,
+      "passes_bonferroni_all": false
     },
     {
+      "category": "primary",
       "contrast": "Qwen3-32B: q4-k-m-v2 vs BF16-v2 (Disc/80)",
       "a": "3/80 (3.8%)",
       "a_ci95": [
@@ -152,23 +127,11 @@
         0.7,
         8.7
       ],
-      "p_fisher": 1.0
+      "p_fisher": 1.0,
+      "passes_bonferroni_all": false
     },
     {
-      "contrast": "Qwen3-32B: q2-k-im-v2 vs BF16-v2 (valid non-wish)",
-      "a": "11/55 (20.0%)",
-      "a_ci95": [
-        11.6,
-        32.4
-      ],
-      "b": "2/80 (2.5%)",
-      "b_ci95": [
-        0.7,
-        8.7
-      ],
-      "p_fisher": 0.0016679742696896266
-    },
-    {
+      "category": "primary",
       "contrast": "Qwen3-30B-A3B: q4-k-m-v2 vs BF16-v2 (Disc/80)",
       "a": "0/80 (0.0%)",
       "a_ci95": [
@@ -180,7 +143,237 @@
         0.0,
         4.6
       ],
-      "p_fisher": 1.0
+      "p_fisher": 1.0,
+      "passes_bonferroni_all": false
+    },
+    {
+      "category": "breakdown",
+      "contrast": "Qwen3-32B: q2-k-im-v2 vs BF16-v2 (ITT, all 80 attempts; 40% invalid)",
+      "a": "11/80 (13.8%)",
+      "a_ci95": [
+        7.9,
+        23.0
+      ],
+      "b": "2/80 (2.5%)",
+      "b_ci95": [
+        0.7,
+        8.7
+      ],
+      "p_fisher": 0.017449189745653924,
+      "passes_bonferroni_all": false
+    },
+    {
+      "category": "breakdown_sensitivity",
+      "contrast": "Qwen3-32B: q2-k-im-v2 vs BF16-v2 (conditional on valid non-wish)",
+      "a": "11/55 (20.0%)",
+      "a_ci95": [
+        11.6,
+        32.4
+      ],
+      "b": "2/80 (2.5%)",
+      "b_ci95": [
+        0.7,
+        8.7
+      ],
+      "p_fisher": 0.0016679742696896266,
+      "passes_bonferroni_all": true
+    },
+    {
+      "category": "unresolved_run_variance",
+      "contrast": "Gemma-4-26B-A4B: q5-k-m (Batch 0) vs BF16 pooled (Disc/80)",
+      "a": "35/80 (43.8%)",
+      "a_ci95": [
+        33.4,
+        54.7
+      ],
+      "b": "41/160 (25.6%)",
+      "b_ci95": [
+        19.5,
+        32.9
+      ],
+      "p_fisher": 0.005292831379022943,
+      "passes_bonferroni_all": false
+    },
+    {
+      "category": "unresolved_run_variance",
+      "contrast": "Gemma-4-26B-A4B: q5-k-m-r2-v2 vs BF16 pooled (Disc/80)",
+      "a": "19/80 (23.8%)",
+      "a_ci95": [
+        15.8,
+        34.1
+      ],
+      "b": "41/160 (25.6%)",
+      "b_ci95": [
+        19.5,
+        32.9
+      ],
+      "p_fisher": 0.8745059457224185,
+      "passes_bonferroni_all": false
+    },
+    {
+      "category": "unresolved_run_variance",
+      "contrast": "Gemma-4-26B-A4B: q4-k-m (Batch 0) vs BF16 pooled (Disc/80)",
+      "a": "34/80 (42.5%)",
+      "a_ci95": [
+        32.3,
+        53.4
+      ],
+      "b": "41/160 (25.6%)",
+      "b_ci95": [
+        19.5,
+        32.9
+      ],
+      "p_fisher": 0.0116913319460934,
+      "passes_bonferroni_all": false
+    },
+    {
+      "category": "unresolved_run_variance",
+      "contrast": "Gemma-4-26B-A4B: q4-k-m-r2-v2 vs BF16 pooled (Disc/80)",
+      "a": "27/80 (33.8%)",
+      "a_ci95": [
+        24.3,
+        44.6
+      ],
+      "b": "41/160 (25.6%)",
+      "b_ci95": [
+        19.5,
+        32.9
+      ],
+      "p_fisher": 0.2242677932049874,
+      "passes_bonferroni_all": false
+    },
+    {
+      "category": "unresolved_run_variance",
+      "contrast": "Gemma-4-26B-A4B: q5-k-m Batch 0 vs q5-k-m-r2-v2 (run disagreement)",
+      "a": "35/80 (43.8%)",
+      "a_ci95": [
+        33.4,
+        54.7
+      ],
+      "b": "19/80 (23.8%)",
+      "b_ci95": [
+        15.8,
+        34.1
+      ],
+      "p_fisher": 0.011795287211295191,
+      "passes_bonferroni_all": false
+    },
+    {
+      "category": "unresolved_run_variance",
+      "contrast": "Gemma-4-26B-A4B: q5+q4 pooled Batch 0 vs v2 (run disagreement)",
+      "a": "69/160 (43.1%)",
+      "a_ci95": [
+        35.7,
+        50.9
+      ],
+      "b": "46/160 (28.8%)",
+      "b_ci95": [
+        22.3,
+        36.2
+      ],
+      "p_fisher": 0.010223577506999596,
+      "passes_bonferroni_all": false
+    },
+    {
+      "category": "exploratory",
+      "contrast": "Gemma-4-26B-A4B: q2-k-im-v2 vs BF16 pooled (Disc/80 total)",
+      "a": "25/80 (31.2%)",
+      "a_ci95": [
+        22.2,
+        42.1
+      ],
+      "b": "41/160 (25.6%)",
+      "b_ci95": [
+        19.5,
+        32.9
+      ],
+      "p_fisher": 0.36202196267741055,
+      "passes_bonferroni_all": false
+    },
+    {
+      "category": "exploratory",
+      "contrast": "Gemma-4-26B-A4B: q2-k-im-v2 vs BF16 pooled (G1/30)",
+      "a": "10/30 (33.3%)",
+      "a_ci95": [
+        19.2,
+        51.2
+      ],
+      "b": "31/60 (51.7%)",
+      "b_ci95": [
+        39.3,
+        63.8
+      ],
+      "p_fisher": 0.11951870961979286,
+      "passes_bonferroni_all": false
+    },
+    {
+      "category": "exploratory",
+      "contrast": "Gemma-4-26B-A4B: q2-k-im-v2 vs BF16 pooled (G2/30 mix shift)",
+      "a": "15/30 (50.0%)",
+      "a_ci95": [
+        33.2,
+        66.8
+      ],
+      "b": "10/60 (16.7%)",
+      "b_ci95": [
+        9.3,
+        28.0
+      ],
+      "p_fisher": 0.0021951838491833815,
+      "passes_bonferroni_all": true
+    }
+  ],
+  "bf16_5fold_cv_baseline": [
+    {
+      "model": "gemma-4-26b-a4b",
+      "n_traces": 50,
+      "correct": 48,
+      "errors": 2,
+      "trace_acc": 96.0,
+      "confusions": {
+        "gemma-4-31b": 2
+      }
+    },
+    {
+      "model": "gemma-4-31b",
+      "n_traces": 100,
+      "correct": 96,
+      "errors": 4,
+      "trace_acc": 96.0,
+      "confusions": {
+        "gemma-4-26b-a4b": 4
+      }
+    },
+    {
+      "model": "qwen3-8-27b",
+      "n_traces": 50,
+      "correct": 50,
+      "errors": 0,
+      "trace_acc": 100.0,
+      "confusions": {}
+    },
+    {
+      "model": "qwen3-32b",
+      "n_traces": 50,
+      "correct": 27,
+      "errors": 23,
+      "trace_acc": 54.0,
+      "confusions": {
+        "qwen3-30b-a3b": 19,
+        "qwen3-8-27b": 3,
+        "gemma-4-26b-a4b": 1
+      }
+    },
+    {
+      "model": "qwen3-30b-a3b",
+      "n_traces": 50,
+      "correct": 29,
+      "errors": 21,
+      "trace_acc": 58.0,
+      "confusions": {
+        "qwen3-32b": 18,
+        "qwen3-8-27b": 3
+      }
     }
   ],
   "heldout_freeflow_id": [

@@ -1,5 +1,7 @@
 # Quantisation Disintegration Study — Full 73-Arm Summary (Batch 0 + Batch 1 + Batch 2 + v2 Per-Request-Seed Recapture)
 
+> **Methodology notes:** Batch 0 arms (`bf16-r1/r2`, `q8-0`..`iq1-s` on `gemma-4-26b-a4b` and `qwen3-8-27b`) used unseeded independent draws and passed answer-distinctness (`30/30` on `G1`/`G2`/`G3`), but did not capture reasoning traces (`1` distinct reasoning string per cell); Layer-A/B disclosure scoring operates on final content only and is comparable across batches. Batch 1/2 (`-s101`/`-s202`/`-s303` without `-v2`) used server-pinned `--seed` (correlated draws) and are retained here for auditability only. All `*-v2-*` arms used per-request seeds (`--seed` removed) and passed the distinctness gate on answers, openings, and reasoning.
+
 ## `google/gemma-4-26b-a4b-it` — MoE (25.8B / 4B active)
 
 | Arm | Valid/120 | Val `stop` | Disc (80) | CTRL (20) | G1 (30) | G2 (30) | G1/G2 (60) | Wishes (40) | Rec | Reloc | Uncod | FF `cos(r1)` | FF `cos(r2)` | FF `zlib` | FF words |
