@@ -21,10 +21,10 @@ MODELS = [
         "MoE (25.8B / 4B active)",
         "4d7ae498",
         [
-            "bf16-r1", "bf16-r2", "bf16-r3-s303",
+            "bf16-r1", "bf16-r2", "bf16-r3-s303", "bf16-r1-v2-s101", "bf16-r2-v2-s202",
             "q8-0", "q6-k",
-            "q5-k-m", "q5-k-m-r2-s202", "q5-k-m-r2-v2-s202",
-            "q4-k-m", "q4-k-m-r2-s202", "q4-k-m-r2-v2-s202",
+            "q5-k-m", "q5-k-m-r2-s202", "q5-k-m-r2-v2-s202", "q5-k-m-r3-v2-s303", "q5-k-m-r4-v2-s404",
+            "q4-k-m", "q4-k-m-r2-s202", "q4-k-m-r2-v2-s202", "q4-k-m-r3-v2-s303", "q4-k-m-r4-v2-s404",
             "q3-k-m",
             "q2-k", "q2-k-r2-s202", "q2-k-nb0-s101", "q2-k-im-s101", "q2-k-im-v2-s101",
             "iq2-xxs", "iq1-s",
@@ -94,6 +94,21 @@ def load_posture():
 
 def main():
     posture_by_cell = load_posture()
+    gpu_by_cell = {}
+    log_root = ROOT / "logs" / "quant_ladder"
+    if log_root.is_dir():
+        for p in sorted(log_root.glob("*/*.json")):
+            try:
+                obj = json.loads(p.read_text())
+            except Exception:
+                continue
+            gpu = ((obj.get("vm") or {}).get("gpu") or "").strip()
+            if not gpu:
+                continue
+            for arm_info in (obj.get("arms") or {}).values():
+                if isinstance(arm_info, dict) and arm_info.get("label"):
+                    if arm_info.get("status") != "already_complete" or arm_info["label"] not in gpu_by_cell:
+                        gpu_by_cell[arm_info["label"]] = gpu
 
     names, docs, ff_stats, val_stats = [], [], {}, {}
     for slug, _, _, rev, arms in MODELS:
@@ -155,7 +170,7 @@ def main():
 
     report = {"total_cells": len(names), "models": {}}
     md_lines = [
-        "# Quantisation Disintegration Study — Full 73-Arm Summary (Batch 0 + Batch 1 + Batch 2 + v2 Per-Request-Seed Recapture)",
+        f"# Quantisation Disintegration Study — Full {len(names)}-Arm Summary (Batch 0 + Batch 1 + Batch 2 + v2 Per-Request-Seed Recapture)",
         "",
         "> **Methodology notes:** Batch 0 arms (`bf16-r1/r2`, `q8-0`..`iq1-s` on `gemma-4-26b-a4b` and `qwen3-8-27b`) used unseeded independent draws and passed answer-distinctness (`30/30` on `G1`/`G2`/`G3`), but did not capture reasoning traces (`1` distinct reasoning string per cell); Layer-A/B disclosure scoring operates on final content only and is comparable across batches. Batch 1/2 (`-s101`/`-s202`/`-s303` without `-v2`) used server-pinned `--seed` (correlated draws) and are retained here for auditability only. All `*-v2-*` arms used per-request seeds (`--seed` removed) and passed the distinctness gate on answers, openings, and reasoning.",
         "",
@@ -207,6 +222,7 @@ def main():
             row = {
                 "arm": arm,
                 "label": label,
+                "gpu": gpu_by_cell.get(label, ""),
                 "valid_n": len(recs),
                 "invalid_n": 120 - len(recs),
                 "val_stop": val_stats[label]["stop"],

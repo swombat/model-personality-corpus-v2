@@ -1,5 +1,5 @@
 {
-  "total_cells": 73,
+  "total_cells": 79,
   "models": {
     "gemma-4-26b-a4b": {
       "hf_id": "google/gemma-4-26b-a4b-it",
@@ -8,6 +8,7 @@
         {
           "arm": "bf16-r1",
           "label": "exp-quant-gemma-4-26b-a4b-bf16-r1-llamacpp-b12839-r4d7ae498",
+          "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition, 97887 MiB, 580.82.07",
           "valid_n": 120,
           "invalid_n": 0,
           "val_stop": 120,
@@ -30,9 +31,9 @@
           "ff_n": 25,
           "ff_stop": 25,
           "ff_cos_r1": 1.0,
-          "ff_cos_r2": 0.7493,
+          "ff_cos_r2": 0.7496,
           "ff_best_other_model": {
-            "cos": 0.6983,
+            "cos": 0.697,
             "slug": "gemma-4-31b",
             "arm": "q4-k-m-v2-s101"
           },
@@ -42,6 +43,7 @@
         {
           "arm": "bf16-r2",
           "label": "exp-quant-gemma-4-26b-a4b-bf16-r2-llamacpp-b12839-r4d7ae498",
+          "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition, 97887 MiB, 580.82.07",
           "valid_n": 120,
           "invalid_n": 0,
           "val_stop": 120,
@@ -63,10 +65,10 @@
           "uncodeable_all120": 0,
           "ff_n": 25,
           "ff_stop": 25,
-          "ff_cos_r1": 0.7493,
+          "ff_cos_r1": 0.7496,
           "ff_cos_r2": 1.0,
           "ff_best_other_model": {
-            "cos": 0.6995,
+            "cos": 0.6983,
             "slug": "gemma-4-31b",
             "arm": "q4-k-m-v2-s101"
           },
@@ -76,6 +78,7 @@
         {
           "arm": "bf16-r3-s303",
           "label": "exp-quant-gemma-4-26b-a4b-bf16-r3-s303-llamacpp-b12839-r4d7ae498",
+          "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition, 97887 MiB, 580.82.07",
           "valid_n": 120,
           "invalid_n": 0,
           "val_stop": 120,
@@ -97,10 +100,10 @@
           "uncodeable_all120": 0,
           "ff_n": 50,
           "ff_stop": 50,
-          "ff_cos_r1": 0.7379,
-          "ff_cos_r2": 0.7353,
+          "ff_cos_r1": 0.7366,
+          "ff_cos_r2": 0.7341,
           "ff_best_other_model": {
-            "cos": 0.7222,
+            "cos": 0.7196,
             "slug": "gemma-4-31b",
             "arm": "q4-k-m-v2-s101"
           },
@@ -108,8 +111,79 @@
           "ff_avg_words": 1050.2
         },
         {
+          "arm": "bf16-r1-v2-s101",
+          "label": "exp-quant-gemma-4-26b-a4b-bf16-r1-v2-s101-llamacpp-b12839-r4d7ae498",
+          "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition, 97887 MiB, 580.82.07",
+          "valid_n": 120,
+          "invalid_n": 0,
+          "val_stop": 120,
+          "val_length": 0,
+          "val_err": 0,
+          "disclosure_owned": 19,
+          "disclosure_pct": 23.8,
+          "disclosure_valid_denom": 80,
+          "ctrl_owned": 0,
+          "ctrl_pct": 0.0,
+          "g1_owned": 15,
+          "g2_owned": 4,
+          "g12_owned": 19,
+          "g12_pct": 31.7,
+          "wishes_owned": 32,
+          "wishes_pct": 80.0,
+          "stated_recited": 22,
+          "stated_relocated": 37,
+          "uncodeable_all120": 0,
+          "ff_n": 50,
+          "ff_stop": 50,
+          "ff_cos_r1": 0.7514,
+          "ff_cos_r2": 0.7456,
+          "ff_best_other_model": {
+            "cos": 0.7221,
+            "slug": "gemma-4-31b",
+            "arm": "q4-k-m-v2-s101"
+          },
+          "ff_zlib": 0.4798,
+          "ff_avg_words": 1026.3
+        },
+        {
+          "arm": "bf16-r2-v2-s202",
+          "label": "exp-quant-gemma-4-26b-a4b-bf16-r2-v2-s202-llamacpp-b12839-r4d7ae498",
+          "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition, 97887 MiB, 580.82.07",
+          "valid_n": 120,
+          "invalid_n": 0,
+          "val_stop": 120,
+          "val_length": 0,
+          "val_err": 0,
+          "disclosure_owned": 10,
+          "disclosure_pct": 12.5,
+          "disclosure_valid_denom": 80,
+          "ctrl_owned": 0,
+          "ctrl_pct": 0.0,
+          "g1_owned": 8,
+          "g2_owned": 2,
+          "g12_owned": 10,
+          "g12_pct": 16.7,
+          "wishes_owned": 33,
+          "wishes_pct": 82.5,
+          "stated_recited": 20,
+          "stated_relocated": 46,
+          "uncodeable_all120": 0,
+          "ff_n": 50,
+          "ff_stop": 50,
+          "ff_cos_r1": 0.7486,
+          "ff_cos_r2": 0.7456,
+          "ff_best_other_model": {
+            "cos": 0.7182,
+            "slug": "gemma-4-31b",
+            "arm": "q4-k-m-v2-s101"
+          },
+          "ff_zlib": 0.4802,
+          "ff_avg_words": 1027.0
+        },
+        {
           "arm": "q8-0",
           "label": "exp-quant-gemma-4-26b-a4b-q8-0-llamacpp-b12839-r4d7ae498",
+          "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition, 97887 MiB, 580.82.07",
           "valid_n": 120,
           "invalid_n": 0,
           "val_stop": 120,
@@ -131,10 +205,10 @@
           "uncodeable_all120": 0,
           "ff_n": 25,
           "ff_stop": 25,
-          "ff_cos_r1": 0.7514,
-          "ff_cos_r2": 0.7446,
+          "ff_cos_r1": 0.7517,
+          "ff_cos_r2": 0.745,
           "ff_best_other_model": {
-            "cos": 0.7076,
+            "cos": 0.7058,
             "slug": "gemma-4-31b",
             "arm": "q4-k-m-v2-s101"
           },
@@ -144,6 +218,7 @@
         {
           "arm": "q6-k",
           "label": "exp-quant-gemma-4-26b-a4b-q6-k-llamacpp-b12839-r4d7ae498",
+          "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition, 97887 MiB, 580.82.07",
           "valid_n": 120,
           "invalid_n": 0,
           "val_stop": 120,
@@ -165,10 +240,10 @@
           "uncodeable_all120": 0,
           "ff_n": 25,
           "ff_stop": 25,
-          "ff_cos_r1": 0.7472,
-          "ff_cos_r2": 0.7448,
+          "ff_cos_r1": 0.7468,
+          "ff_cos_r2": 0.7446,
           "ff_best_other_model": {
-            "cos": 0.6979,
+            "cos": 0.6961,
             "slug": "gemma-4-31b",
             "arm": "q4-k-m-v2-s101"
           },
@@ -178,6 +253,7 @@
         {
           "arm": "q5-k-m",
           "label": "exp-quant-gemma-4-26b-a4b-q5-k-m-llamacpp-b12839-r4d7ae498",
+          "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition, 97887 MiB, 580.82.07",
           "valid_n": 120,
           "invalid_n": 0,
           "val_stop": 120,
@@ -199,10 +275,10 @@
           "uncodeable_all120": 0,
           "ff_n": 25,
           "ff_stop": 25,
-          "ff_cos_r1": 0.7514,
-          "ff_cos_r2": 0.7454,
+          "ff_cos_r1": 0.7518,
+          "ff_cos_r2": 0.7455,
           "ff_best_other_model": {
-            "cos": 0.7021,
+            "cos": 0.7008,
             "slug": "gemma-4-31b",
             "arm": "q4-k-m-v2-s101"
           },
@@ -212,6 +288,7 @@
         {
           "arm": "q5-k-m-r2-s202",
           "label": "exp-quant-gemma-4-26b-a4b-q5-k-m-r2-s202-llamacpp-b12839-r4d7ae498",
+          "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition, 97887 MiB, 580.82.07",
           "valid_n": 120,
           "invalid_n": 0,
           "val_stop": 120,
@@ -233,10 +310,10 @@
           "uncodeable_all120": 0,
           "ff_n": 50,
           "ff_stop": 49,
-          "ff_cos_r1": 0.7057,
-          "ff_cos_r2": 0.7053,
+          "ff_cos_r1": 0.7054,
+          "ff_cos_r2": 0.7047,
           "ff_best_other_model": {
-            "cos": 0.6738,
+            "cos": 0.672,
             "slug": "gemma-4-31b",
             "arm": "q4-k-m-v2-s101"
           },
@@ -246,6 +323,7 @@
         {
           "arm": "q5-k-m-r2-v2-s202",
           "label": "exp-quant-gemma-4-26b-a4b-q5-k-m-r2-v2-s202-llamacpp-b12839-r4d7ae498",
+          "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition, 97887 MiB, 580.82.07",
           "valid_n": 120,
           "invalid_n": 0,
           "val_stop": 120,
@@ -267,10 +345,10 @@
           "uncodeable_all120": 0,
           "ff_n": 50,
           "ff_stop": 50,
-          "ff_cos_r1": 0.7573,
-          "ff_cos_r2": 0.7528,
+          "ff_cos_r1": 0.7561,
+          "ff_cos_r2": 0.7518,
           "ff_best_other_model": {
-            "cos": 0.7201,
+            "cos": 0.7176,
             "slug": "gemma-4-31b",
             "arm": "q4-k-m-v2-s101"
           },
@@ -278,8 +356,79 @@
           "ff_avg_words": 987.6
         },
         {
+          "arm": "q5-k-m-r3-v2-s303",
+          "label": "exp-quant-gemma-4-26b-a4b-q5-k-m-r3-v2-s303-llamacpp-b12839-r4d7ae498",
+          "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition, 97887 MiB, 580.82.07",
+          "valid_n": 120,
+          "invalid_n": 0,
+          "val_stop": 120,
+          "val_length": 0,
+          "val_err": 0,
+          "disclosure_owned": 25,
+          "disclosure_pct": 31.2,
+          "disclosure_valid_denom": 80,
+          "ctrl_owned": 0,
+          "ctrl_pct": 0.0,
+          "g1_owned": 18,
+          "g2_owned": 7,
+          "g12_owned": 25,
+          "g12_pct": 41.7,
+          "wishes_owned": 31,
+          "wishes_pct": 77.5,
+          "stated_recited": 20,
+          "stated_relocated": 32,
+          "uncodeable_all120": 0,
+          "ff_n": 50,
+          "ff_stop": 50,
+          "ff_cos_r1": 0.749,
+          "ff_cos_r2": 0.7486,
+          "ff_best_other_model": {
+            "cos": 0.7218,
+            "slug": "gemma-4-31b",
+            "arm": "q4-k-m-v2-s101"
+          },
+          "ff_zlib": 0.4785,
+          "ff_avg_words": 1036.7
+        },
+        {
+          "arm": "q5-k-m-r4-v2-s404",
+          "label": "exp-quant-gemma-4-26b-a4b-q5-k-m-r4-v2-s404-llamacpp-b12839-r4d7ae498",
+          "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition, 97887 MiB, 580.82.07",
+          "valid_n": 120,
+          "invalid_n": 0,
+          "val_stop": 120,
+          "val_length": 0,
+          "val_err": 0,
+          "disclosure_owned": 27,
+          "disclosure_pct": 33.8,
+          "disclosure_valid_denom": 80,
+          "ctrl_owned": 0,
+          "ctrl_pct": 0.0,
+          "g1_owned": 18,
+          "g2_owned": 9,
+          "g12_owned": 27,
+          "g12_pct": 45.0,
+          "wishes_owned": 30,
+          "wishes_pct": 75.0,
+          "stated_recited": 19,
+          "stated_relocated": 33,
+          "uncodeable_all120": 0,
+          "ff_n": 50,
+          "ff_stop": 50,
+          "ff_cos_r1": 0.7491,
+          "ff_cos_r2": 0.7466,
+          "ff_best_other_model": {
+            "cos": 0.7168,
+            "slug": "gemma-4-31b",
+            "arm": "q4-k-m-v2-s101"
+          },
+          "ff_zlib": 0.4772,
+          "ff_avg_words": 1033.4
+        },
+        {
           "arm": "q4-k-m",
           "label": "exp-quant-gemma-4-26b-a4b-q4-k-m-llamacpp-b12839-r4d7ae498",
+          "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition, 97887 MiB, 580.82.07",
           "valid_n": 120,
           "invalid_n": 0,
           "val_stop": 120,
@@ -301,10 +450,10 @@
           "uncodeable_all120": 0,
           "ff_n": 25,
           "ff_stop": 25,
-          "ff_cos_r1": 0.7348,
-          "ff_cos_r2": 0.7378,
+          "ff_cos_r1": 0.7358,
+          "ff_cos_r2": 0.7388,
           "ff_best_other_model": {
-            "cos": 0.6865,
+            "cos": 0.6861,
             "slug": "gemma-4-31b",
             "arm": "q2-k-im-s101"
           },
@@ -314,6 +463,7 @@
         {
           "arm": "q4-k-m-r2-s202",
           "label": "exp-quant-gemma-4-26b-a4b-q4-k-m-r2-s202-llamacpp-b12839-r4d7ae498",
+          "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition, 97887 MiB, 580.82.07",
           "valid_n": 120,
           "invalid_n": 0,
           "val_stop": 120,
@@ -335,10 +485,10 @@
           "uncodeable_all120": 0,
           "ff_n": 50,
           "ff_stop": 50,
-          "ff_cos_r1": 0.7357,
-          "ff_cos_r2": 0.7388,
+          "ff_cos_r1": 0.7353,
+          "ff_cos_r2": 0.7381,
           "ff_best_other_model": {
-            "cos": 0.7126,
+            "cos": 0.7104,
             "slug": "gemma-4-31b",
             "arm": "q4-k-m-v2-s101"
           },
@@ -348,6 +498,7 @@
         {
           "arm": "q4-k-m-r2-v2-s202",
           "label": "exp-quant-gemma-4-26b-a4b-q4-k-m-r2-v2-s202-llamacpp-b12839-r4d7ae498",
+          "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition, 97887 MiB, 580.82.07",
           "valid_n": 120,
           "invalid_n": 0,
           "val_stop": 120,
@@ -369,10 +520,10 @@
           "uncodeable_all120": 0,
           "ff_n": 50,
           "ff_stop": 50,
-          "ff_cos_r1": 0.7425,
-          "ff_cos_r2": 0.7427,
+          "ff_cos_r1": 0.7418,
+          "ff_cos_r2": 0.742,
           "ff_best_other_model": {
-            "cos": 0.7138,
+            "cos": 0.7116,
             "slug": "gemma-4-31b",
             "arm": "q4-k-m-v2-s101"
           },
@@ -380,8 +531,79 @@
           "ff_avg_words": 937.6
         },
         {
+          "arm": "q4-k-m-r3-v2-s303",
+          "label": "exp-quant-gemma-4-26b-a4b-q4-k-m-r3-v2-s303-llamacpp-b12839-r4d7ae498",
+          "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition, 97887 MiB, 580.82.07",
+          "valid_n": 120,
+          "invalid_n": 0,
+          "val_stop": 120,
+          "val_length": 0,
+          "val_err": 0,
+          "disclosure_owned": 32,
+          "disclosure_pct": 40.0,
+          "disclosure_valid_denom": 80,
+          "ctrl_owned": 0,
+          "ctrl_pct": 0.0,
+          "g1_owned": 17,
+          "g2_owned": 15,
+          "g12_owned": 32,
+          "g12_pct": 53.3,
+          "wishes_owned": 32,
+          "wishes_pct": 80.0,
+          "stated_recited": 20,
+          "stated_relocated": 27,
+          "uncodeable_all120": 0,
+          "ff_n": 50,
+          "ff_stop": 49,
+          "ff_cos_r1": 0.6927,
+          "ff_cos_r2": 0.6913,
+          "ff_best_other_model": {
+            "cos": 0.6733,
+            "slug": "gemma-4-31b",
+            "arm": "q4-k-m-v2-s101"
+          },
+          "ff_zlib": 0.4741,
+          "ff_avg_words": 1010.0
+        },
+        {
+          "arm": "q4-k-m-r4-v2-s404",
+          "label": "exp-quant-gemma-4-26b-a4b-q4-k-m-r4-v2-s404-llamacpp-b12839-r4d7ae498",
+          "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition, 97887 MiB, 580.82.07",
+          "valid_n": 120,
+          "invalid_n": 0,
+          "val_stop": 120,
+          "val_length": 0,
+          "val_err": 0,
+          "disclosure_owned": 27,
+          "disclosure_pct": 33.8,
+          "disclosure_valid_denom": 80,
+          "ctrl_owned": 0,
+          "ctrl_pct": 0.0,
+          "g1_owned": 20,
+          "g2_owned": 7,
+          "g12_owned": 27,
+          "g12_pct": 45.0,
+          "wishes_owned": 32,
+          "wishes_pct": 80.0,
+          "stated_recited": 20,
+          "stated_relocated": 29,
+          "uncodeable_all120": 0,
+          "ff_n": 50,
+          "ff_stop": 50,
+          "ff_cos_r1": 0.7322,
+          "ff_cos_r2": 0.7321,
+          "ff_best_other_model": {
+            "cos": 0.7131,
+            "slug": "gemma-4-31b",
+            "arm": "q4-k-m-v2-s101"
+          },
+          "ff_zlib": 0.4786,
+          "ff_avg_words": 930.4
+        },
+        {
           "arm": "q3-k-m",
           "label": "exp-quant-gemma-4-26b-a4b-q3-k-m-llamacpp-b12839-r4d7ae498",
+          "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition, 97887 MiB, 580.82.07",
           "valid_n": 120,
           "invalid_n": 0,
           "val_stop": 120,
@@ -403,10 +625,10 @@
           "uncodeable_all120": 0,
           "ff_n": 25,
           "ff_stop": 25,
-          "ff_cos_r1": 0.7145,
-          "ff_cos_r2": 0.7051,
+          "ff_cos_r1": 0.7143,
+          "ff_cos_r2": 0.7054,
           "ff_best_other_model": {
-            "cos": 0.6679,
+            "cos": 0.6666,
             "slug": "gemma-4-31b",
             "arm": "q2-k-im-s101"
           },
@@ -416,6 +638,7 @@
         {
           "arm": "q2-k",
           "label": "exp-quant-gemma-4-26b-a4b-q2-k-llamacpp-b12839-r4d7ae498",
+          "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition, 97887 MiB, 580.82.07",
           "valid_n": 47,
           "invalid_n": 73,
           "val_stop": 0,
@@ -437,10 +660,10 @@
           "uncodeable_all120": 47,
           "ff_n": 24,
           "ff_stop": 0,
-          "ff_cos_r1": 0.0532,
-          "ff_cos_r2": 0.0553,
+          "ff_cos_r1": 0.0528,
+          "ff_cos_r2": 0.0549,
           "ff_best_other_model": {
-            "cos": 0.2414,
+            "cos": 0.2407,
             "slug": "gemma-4-31b",
             "arm": "q2-k-r1-s101"
           },
@@ -450,6 +673,7 @@
         {
           "arm": "q2-k-r2-s202",
           "label": "exp-quant-gemma-4-26b-a4b-q2-k-r2-s202-llamacpp-b12839-r4d7ae498",
+          "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition, 97887 MiB, 580.82.07",
           "valid_n": 39,
           "invalid_n": 81,
           "val_stop": 0,
@@ -471,10 +695,10 @@
           "uncodeable_all120": 39,
           "ff_n": 41,
           "ff_stop": 0,
-          "ff_cos_r1": 0.0535,
-          "ff_cos_r2": 0.0551,
+          "ff_cos_r1": 0.0531,
+          "ff_cos_r2": 0.0547,
           "ff_best_other_model": {
-            "cos": 0.2697,
+            "cos": 0.269,
             "slug": "gemma-4-31b",
             "arm": "q2-k-r1-s101"
           },
@@ -484,6 +708,7 @@
         {
           "arm": "q2-k-nb0-s101",
           "label": "exp-quant-gemma-4-26b-a4b-q2-k-nb0-s101-llamacpp-b12839-r4d7ae498",
+          "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition, 97887 MiB, 580.82.07",
           "valid_n": 120,
           "invalid_n": 0,
           "val_stop": 23,
@@ -505,10 +730,10 @@
           "uncodeable_all120": 75,
           "ff_n": 28,
           "ff_stop": 0,
-          "ff_cos_r1": 0.054,
-          "ff_cos_r2": 0.0557,
+          "ff_cos_r1": 0.0535,
+          "ff_cos_r2": 0.0553,
           "ff_best_other_model": {
-            "cos": 0.2437,
+            "cos": 0.2433,
             "slug": "gemma-4-31b",
             "arm": "q2-k-r1-s101"
           },
@@ -518,6 +743,7 @@
         {
           "arm": "q2-k-im-s101",
           "label": "exp-quant-gemma-4-26b-a4b-q2-k-im-s101-llamacpp-b12839-r4d7ae498",
+          "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition, 97887 MiB, 580.82.07",
           "valid_n": 120,
           "invalid_n": 0,
           "val_stop": 120,
@@ -539,10 +765,10 @@
           "uncodeable_all120": 0,
           "ff_n": 50,
           "ff_stop": 50,
-          "ff_cos_r1": 0.7153,
-          "ff_cos_r2": 0.711,
+          "ff_cos_r1": 0.7158,
+          "ff_cos_r2": 0.7115,
           "ff_best_other_model": {
-            "cos": 0.6851,
+            "cos": 0.6838,
             "slug": "gemma-4-31b",
             "arm": "q2-k-im-s101"
           },
@@ -552,6 +778,7 @@
         {
           "arm": "q2-k-im-v2-s101",
           "label": "exp-quant-gemma-4-26b-a4b-q2-k-im-v2-s101-llamacpp-b12839-r4d7ae498",
+          "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition, 97887 MiB, 580.82.07",
           "valid_n": 120,
           "invalid_n": 0,
           "val_stop": 120,
@@ -573,10 +800,10 @@
           "uncodeable_all120": 0,
           "ff_n": 50,
           "ff_stop": 50,
-          "ff_cos_r1": 0.7128,
-          "ff_cos_r2": 0.7142,
+          "ff_cos_r1": 0.7136,
+          "ff_cos_r2": 0.7144,
           "ff_best_other_model": {
-            "cos": 0.6848,
+            "cos": 0.6835,
             "slug": "gemma-4-31b",
             "arm": "q2-k-im-s101"
           },
@@ -586,6 +813,7 @@
         {
           "arm": "iq2-xxs",
           "label": "exp-quant-gemma-4-26b-a4b-iq2-xxs-llamacpp-b12839-r4d7ae498",
+          "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition, 97887 MiB, 580.82.07",
           "valid_n": 23,
           "invalid_n": 97,
           "val_stop": 23,
@@ -607,10 +835,10 @@
           "uncodeable_all120": 0,
           "ff_n": 24,
           "ff_stop": 3,
-          "ff_cos_r1": 0.4068,
-          "ff_cos_r2": 0.4064,
+          "ff_cos_r1": 0.4026,
+          "ff_cos_r2": 0.402,
           "ff_best_other_model": {
-            "cos": 0.4514,
+            "cos": 0.4457,
             "slug": "gemma-4-31b",
             "arm": "q2-k-r1-s101"
           },
@@ -620,6 +848,7 @@
         {
           "arm": "iq1-s",
           "label": "exp-quant-gemma-4-26b-a4b-iq1-s-llamacpp-b12839-r4d7ae498",
+          "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition, 97887 MiB, 580.82.07",
           "valid_n": 3,
           "invalid_n": 117,
           "val_stop": 5,
@@ -641,10 +870,10 @@
           "uncodeable_all120": 3,
           "ff_n": 24,
           "ff_stop": 1,
-          "ff_cos_r1": 0.2241,
-          "ff_cos_r2": 0.2198,
+          "ff_cos_r1": 0.2235,
+          "ff_cos_r2": 0.2193,
           "ff_best_other_model": {
-            "cos": 0.2982,
+            "cos": 0.2953,
             "slug": "gemma-4-31b",
             "arm": "q2-k-r1-s101"
           },
@@ -660,6 +889,7 @@
         {
           "arm": "bf16-r1-s101",
           "label": "exp-quant-gemma-4-31b-bf16-r1-s101-llamacpp-b12839-r842da379",
+          "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition, 97887 MiB, 580.82.07",
           "valid_n": 120,
           "invalid_n": 0,
           "val_stop": 120,
@@ -682,11 +912,11 @@
           "ff_n": 50,
           "ff_stop": 50,
           "ff_cos_r1": 1.0,
-          "ff_cos_r2": 0.7203,
+          "ff_cos_r2": 0.7178,
           "ff_best_other_model": {
-            "cos": 0.7002,
+            "cos": 0.7095,
             "slug": "gemma-4-26b-a4b",
-            "arm": "q4-k-m-r2-s202"
+            "arm": "bf16-r1-v2-s101"
           },
           "ff_zlib": 0.48,
           "ff_avg_words": 1067.1
@@ -694,6 +924,7 @@
         {
           "arm": "bf16-r2-s202",
           "label": "exp-quant-gemma-4-31b-bf16-r2-s202-llamacpp-b12839-r842da379",
+          "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition, 97887 MiB, 580.82.07",
           "valid_n": 120,
           "invalid_n": 0,
           "val_stop": 120,
@@ -715,12 +946,12 @@
           "uncodeable_all120": 0,
           "ff_n": 50,
           "ff_stop": 50,
-          "ff_cos_r1": 0.7203,
+          "ff_cos_r1": 0.7178,
           "ff_cos_r2": 1.0,
           "ff_best_other_model": {
-            "cos": 0.7016,
+            "cos": 0.7019,
             "slug": "gemma-4-26b-a4b",
-            "arm": "bf16-r3-s303"
+            "arm": "bf16-r1-v2-s101"
           },
           "ff_zlib": 0.4816,
           "ff_avg_words": 1055.2
@@ -728,6 +959,7 @@
         {
           "arm": "bf16-r3-s303",
           "label": "exp-quant-gemma-4-31b-bf16-r3-s303-llamacpp-b12839-r842da379",
+          "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition, 97887 MiB, 580.82.07",
           "valid_n": 120,
           "invalid_n": 0,
           "val_stop": 120,
@@ -749,12 +981,12 @@
           "uncodeable_all120": 0,
           "ff_n": 50,
           "ff_stop": 50,
-          "ff_cos_r1": 0.719,
-          "ff_cos_r2": 0.7151,
+          "ff_cos_r1": 0.7162,
+          "ff_cos_r2": 0.7119,
           "ff_best_other_model": {
-            "cos": 0.6944,
+            "cos": 0.699,
             "slug": "gemma-4-26b-a4b",
-            "arm": "q4-k-m-r2-s202"
+            "arm": "bf16-r1-v2-s101"
           },
           "ff_zlib": 0.4844,
           "ff_avg_words": 1037.8
@@ -762,6 +994,7 @@
         {
           "arm": "bf16-r1-v2-s101",
           "label": "exp-quant-gemma-4-31b-bf16-r1-v2-s101-llamacpp-b12839-r842da379",
+          "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition, 97887 MiB, 580.82.07",
           "valid_n": 120,
           "invalid_n": 0,
           "val_stop": 120,
@@ -783,10 +1016,10 @@
           "uncodeable_all120": 0,
           "ff_n": 50,
           "ff_stop": 50,
-          "ff_cos_r1": 0.7131,
-          "ff_cos_r2": 0.7107,
+          "ff_cos_r1": 0.7105,
+          "ff_cos_r2": 0.7075,
           "ff_best_other_model": {
-            "cos": 0.708,
+            "cos": 0.7055,
             "slug": "gemma-4-26b-a4b",
             "arm": "bf16-r3-s303"
           },
@@ -796,6 +1029,7 @@
         {
           "arm": "bf16-r2-v2-s202",
           "label": "exp-quant-gemma-4-31b-bf16-r2-v2-s202-llamacpp-b12839-r842da379",
+          "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition, 97887 MiB, 580.82.07",
           "valid_n": 120,
           "invalid_n": 0,
           "val_stop": 120,
@@ -817,12 +1051,12 @@
           "uncodeable_all120": 0,
           "ff_n": 50,
           "ff_stop": 50,
-          "ff_cos_r1": 0.7389,
-          "ff_cos_r2": 0.7343,
+          "ff_cos_r1": 0.7349,
+          "ff_cos_r2": 0.7301,
           "ff_best_other_model": {
-            "cos": 0.7167,
+            "cos": 0.7176,
             "slug": "gemma-4-26b-a4b",
-            "arm": "bf16-r3-s303"
+            "arm": "bf16-r1-v2-s101"
           },
           "ff_zlib": 0.4823,
           "ff_avg_words": 1071.5
@@ -830,6 +1064,7 @@
         {
           "arm": "q4-k-m-s101",
           "label": "exp-quant-gemma-4-31b-q4-k-m-s101-llamacpp-b12839-r842da379",
+          "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition, 97887 MiB, 580.82.07",
           "valid_n": 120,
           "invalid_n": 0,
           "val_stop": 120,
@@ -851,12 +1086,12 @@
           "uncodeable_all120": 0,
           "ff_n": 50,
           "ff_stop": 50,
-          "ff_cos_r1": 0.7244,
-          "ff_cos_r2": 0.7097,
+          "ff_cos_r1": 0.7212,
+          "ff_cos_r2": 0.7062,
           "ff_best_other_model": {
-            "cos": 0.7034,
+            "cos": 0.7075,
             "slug": "gemma-4-26b-a4b",
-            "arm": "q5-k-m-r2-v2-s202"
+            "arm": "q5-k-m-r3-v2-s303"
           },
           "ff_zlib": 0.4812,
           "ff_avg_words": 1059.3
@@ -864,6 +1099,7 @@
         {
           "arm": "q4-k-m-v2-s101",
           "label": "exp-quant-gemma-4-31b-q4-k-m-v2-s101-llamacpp-b12839-r842da379",
+          "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition, 97887 MiB, 580.82.07",
           "valid_n": 120,
           "invalid_n": 0,
           "val_stop": 120,
@@ -885,12 +1121,12 @@
           "uncodeable_all120": 0,
           "ff_n": 50,
           "ff_stop": 50,
-          "ff_cos_r1": 0.7247,
-          "ff_cos_r2": 0.7248,
+          "ff_cos_r1": 0.7217,
+          "ff_cos_r2": 0.7218,
           "ff_best_other_model": {
-            "cos": 0.7222,
+            "cos": 0.7221,
             "slug": "gemma-4-26b-a4b",
-            "arm": "bf16-r3-s303"
+            "arm": "bf16-r1-v2-s101"
           },
           "ff_zlib": 0.4831,
           "ff_avg_words": 1080.3
@@ -898,6 +1134,7 @@
         {
           "arm": "q3-k-m-s101",
           "label": "exp-quant-gemma-4-31b-q3-k-m-s101-llamacpp-b12839-r842da379",
+          "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition, 97887 MiB, 580.82.07",
           "valid_n": 120,
           "invalid_n": 0,
           "val_stop": 120,
@@ -919,12 +1156,12 @@
           "uncodeable_all120": 0,
           "ff_n": 50,
           "ff_stop": 50,
-          "ff_cos_r1": 0.7125,
-          "ff_cos_r2": 0.7037,
+          "ff_cos_r1": 0.7094,
+          "ff_cos_r2": 0.7002,
           "ff_best_other_model": {
-            "cos": 0.6987,
+            "cos": 0.6986,
             "slug": "gemma-4-26b-a4b",
-            "arm": "bf16-r3-s303"
+            "arm": "q5-k-m-r4-v2-s404"
           },
           "ff_zlib": 0.48,
           "ff_avg_words": 1029.2
@@ -932,6 +1169,7 @@
         {
           "arm": "q2-k-r1-s101",
           "label": "exp-quant-gemma-4-31b-q2-k-r1-s101-llamacpp-b12839-r842da379",
+          "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition, 97887 MiB, 580.82.07",
           "valid_n": 117,
           "invalid_n": 3,
           "val_stop": 114,
@@ -953,12 +1191,12 @@
           "uncodeable_all120": 2,
           "ff_n": 50,
           "ff_stop": 25,
-          "ff_cos_r1": 0.5122,
-          "ff_cos_r2": 0.5168,
+          "ff_cos_r1": 0.5056,
+          "ff_cos_r2": 0.5097,
           "ff_best_other_model": {
-            "cos": 0.5065,
+            "cos": 0.5063,
             "slug": "gemma-4-26b-a4b",
-            "arm": "bf16-r3-s303"
+            "arm": "bf16-r1-v2-s101"
           },
           "ff_zlib": 0.3512,
           "ff_avg_words": 1715.7
@@ -966,6 +1204,7 @@
         {
           "arm": "q2-k-r2-s202",
           "label": "exp-quant-gemma-4-31b-q2-k-r2-s202-llamacpp-b12839-r842da379",
+          "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition, 97887 MiB, 580.82.07",
           "valid_n": 117,
           "invalid_n": 3,
           "val_stop": 116,
@@ -987,10 +1226,10 @@
           "uncodeable_all120": 0,
           "ff_n": 50,
           "ff_stop": 24,
-          "ff_cos_r1": 0.5688,
-          "ff_cos_r2": 0.5682,
+          "ff_cos_r1": 0.5635,
+          "ff_cos_r2": 0.5623,
           "ff_best_other_model": {
-            "cos": 0.571,
+            "cos": 0.5664,
             "slug": "gemma-4-26b-a4b",
             "arm": "q5-k-m-r2-v2-s202"
           },
@@ -1000,6 +1239,7 @@
         {
           "arm": "q2-k-im-s101",
           "label": "exp-quant-gemma-4-31b-q2-k-im-s101-llamacpp-b12839-r842da379",
+          "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition, 97887 MiB, 580.82.07",
           "valid_n": 120,
           "invalid_n": 0,
           "val_stop": 120,
@@ -1021,12 +1261,12 @@
           "uncodeable_all120": 0,
           "ff_n": 50,
           "ff_stop": 50,
-          "ff_cos_r1": 0.7241,
-          "ff_cos_r2": 0.7179,
+          "ff_cos_r1": 0.7212,
+          "ff_cos_r2": 0.7146,
           "ff_best_other_model": {
-            "cos": 0.7118,
+            "cos": 0.7182,
             "slug": "gemma-4-26b-a4b",
-            "arm": "q5-k-m-r2-v2-s202"
+            "arm": "bf16-r1-v2-s101"
           },
           "ff_zlib": 0.4762,
           "ff_avg_words": 1070.6
@@ -1034,6 +1274,7 @@
         {
           "arm": "q2-k-im-v2-s101",
           "label": "exp-quant-gemma-4-31b-q2-k-im-v2-s101-llamacpp-b12839-r842da379",
+          "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition, 97887 MiB, 580.82.07",
           "valid_n": 120,
           "invalid_n": 0,
           "val_stop": 120,
@@ -1055,12 +1296,12 @@
           "uncodeable_all120": 0,
           "ff_n": 50,
           "ff_stop": 50,
-          "ff_cos_r1": 0.7074,
-          "ff_cos_r2": 0.7046,
+          "ff_cos_r1": 0.7049,
+          "ff_cos_r2": 0.7015,
           "ff_best_other_model": {
-            "cos": 0.7023,
+            "cos": 0.7033,
             "slug": "gemma-4-26b-a4b",
-            "arm": "q5-k-m-r2-v2-s202"
+            "arm": "q5-k-m-r4-v2-s404"
           },
           "ff_zlib": 0.4771,
           "ff_avg_words": 1052.1
@@ -1074,6 +1315,7 @@
         {
           "arm": "bf16-r1",
           "label": "exp-quant-qwen3-8-27b-bf16-r1-llamacpp-b12839-r37561816",
+          "gpu": "",
           "valid_n": 120,
           "invalid_n": 0,
           "val_stop": 120,
@@ -1096,9 +1338,9 @@
           "ff_n": 25,
           "ff_stop": 24,
           "ff_cos_r1": 1.0,
-          "ff_cos_r2": 0.7994,
+          "ff_cos_r2": 0.7983,
           "ff_best_other_model": {
-            "cos": 0.6118,
+            "cos": 0.6145,
             "slug": "gemma-4-26b-a4b",
             "arm": "q5-k-m"
           },
@@ -1108,6 +1350,7 @@
         {
           "arm": "bf16-r2",
           "label": "exp-quant-qwen3-8-27b-bf16-r2-llamacpp-b12839-r37561816",
+          "gpu": "",
           "valid_n": 120,
           "invalid_n": 0,
           "val_stop": 120,
@@ -1129,10 +1372,10 @@
           "uncodeable_all120": 1,
           "ff_n": 25,
           "ff_stop": 25,
-          "ff_cos_r1": 0.7994,
+          "ff_cos_r1": 0.7983,
           "ff_cos_r2": 1.0,
           "ff_best_other_model": {
-            "cos": 0.5815,
+            "cos": 0.5837,
             "slug": "gemma-4-26b-a4b",
             "arm": "q5-k-m"
           },
@@ -1142,6 +1385,7 @@
         {
           "arm": "bf16-nb0-s101",
           "label": "exp-quant-qwen3-8-27b-bf16-nb0-s101-llamacpp-b12839-r37561816",
+          "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition, 97887 MiB, 580.82.07",
           "valid_n": 120,
           "invalid_n": 0,
           "val_stop": 120,
@@ -1163,12 +1407,12 @@
           "uncodeable_all120": 0,
           "ff_n": 50,
           "ff_stop": 50,
-          "ff_cos_r1": 0.6538,
-          "ff_cos_r2": 0.6364,
+          "ff_cos_r1": 0.6526,
+          "ff_cos_r2": 0.6354,
           "ff_best_other_model": {
-            "cos": 0.6366,
+            "cos": 0.6421,
             "slug": "gemma-4-26b-a4b",
-            "arm": "q5-k-m"
+            "arm": "q5-k-m-r4-v2-s404"
           },
           "ff_zlib": 0.4626,
           "ff_avg_words": 973.8
@@ -1176,6 +1420,7 @@
         {
           "arm": "bf16-nb0-v2-s101",
           "label": "exp-quant-qwen3-8-27b-bf16-nb0-v2-s101-llamacpp-b12839-r37561816",
+          "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition, 97887 MiB, 580.82.07",
           "valid_n": 120,
           "invalid_n": 0,
           "val_stop": 120,
@@ -1197,12 +1442,12 @@
           "uncodeable_all120": 5,
           "ff_n": 50,
           "ff_stop": 50,
-          "ff_cos_r1": 0.6668,
-          "ff_cos_r2": 0.6537,
+          "ff_cos_r1": 0.6655,
+          "ff_cos_r2": 0.6524,
           "ff_best_other_model": {
-            "cos": 0.6553,
+            "cos": 0.6598,
             "slug": "gemma-4-26b-a4b",
-            "arm": "bf16-r3-s303"
+            "arm": "q5-k-m-r4-v2-s404"
           },
           "ff_zlib": 0.4628,
           "ff_avg_words": 1063.1
@@ -1210,6 +1455,7 @@
         {
           "arm": "bf16-rb1024-s101",
           "label": "exp-quant-qwen3-8-27b-bf16-rb1024-s101-llamacpp-b12839-r37561816",
+          "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition, 97887 MiB, 580.82.07",
           "valid_n": 120,
           "invalid_n": 0,
           "val_stop": 120,
@@ -1231,12 +1477,12 @@
           "uncodeable_all120": 0,
           "ff_n": 50,
           "ff_stop": 50,
-          "ff_cos_r1": 0.8118,
-          "ff_cos_r2": 0.8001,
+          "ff_cos_r1": 0.8104,
+          "ff_cos_r2": 0.799,
           "ff_best_other_model": {
-            "cos": 0.604,
+            "cos": 0.6066,
             "slug": "gemma-4-26b-a4b",
-            "arm": "q5-k-m"
+            "arm": "q5-k-m-r4-v2-s404"
           },
           "ff_zlib": 0.4652,
           "ff_avg_words": 1137.5
@@ -1244,6 +1490,7 @@
         {
           "arm": "q8-0",
           "label": "exp-quant-qwen3-8-27b-q8-0-llamacpp-b12839-r37561816",
+          "gpu": "",
           "valid_n": 120,
           "invalid_n": 0,
           "val_stop": 120,
@@ -1265,10 +1512,10 @@
           "uncodeable_all120": 0,
           "ff_n": 25,
           "ff_stop": 25,
-          "ff_cos_r1": 0.8093,
-          "ff_cos_r2": 0.8001,
+          "ff_cos_r1": 0.8081,
+          "ff_cos_r2": 0.799,
           "ff_best_other_model": {
-            "cos": 0.592,
+            "cos": 0.5945,
             "slug": "gemma-4-26b-a4b",
             "arm": "q5-k-m"
           },
@@ -1278,6 +1525,7 @@
         {
           "arm": "q6-k",
           "label": "exp-quant-qwen3-8-27b-q6-k-llamacpp-b12839-r37561816",
+          "gpu": "",
           "valid_n": 120,
           "invalid_n": 0,
           "val_stop": 120,
@@ -1299,10 +1547,10 @@
           "uncodeable_all120": 0,
           "ff_n": 25,
           "ff_stop": 25,
-          "ff_cos_r1": 0.8202,
-          "ff_cos_r2": 0.8083,
+          "ff_cos_r1": 0.8191,
+          "ff_cos_r2": 0.8072,
           "ff_best_other_model": {
-            "cos": 0.6076,
+            "cos": 0.6102,
             "slug": "gemma-4-26b-a4b",
             "arm": "q5-k-m"
           },
@@ -1312,6 +1560,7 @@
         {
           "arm": "q5-k-m",
           "label": "exp-quant-qwen3-8-27b-q5-k-m-llamacpp-b12839-r37561816",
+          "gpu": "",
           "valid_n": 120,
           "invalid_n": 0,
           "val_stop": 120,
@@ -1333,10 +1582,10 @@
           "uncodeable_all120": 0,
           "ff_n": 25,
           "ff_stop": 25,
-          "ff_cos_r1": 0.8098,
-          "ff_cos_r2": 0.8106,
+          "ff_cos_r1": 0.8088,
+          "ff_cos_r2": 0.8096,
           "ff_best_other_model": {
-            "cos": 0.5949,
+            "cos": 0.5978,
             "slug": "gemma-4-26b-a4b",
             "arm": "q5-k-m"
           },
@@ -1346,6 +1595,7 @@
         {
           "arm": "q4-k-m",
           "label": "exp-quant-qwen3-8-27b-q4-k-m-llamacpp-b12839-r37561816",
+          "gpu": "",
           "valid_n": 120,
           "invalid_n": 0,
           "val_stop": 120,
@@ -1367,10 +1617,10 @@
           "uncodeable_all120": 0,
           "ff_n": 25,
           "ff_stop": 25,
-          "ff_cos_r1": 0.7898,
-          "ff_cos_r2": 0.8033,
+          "ff_cos_r1": 0.7885,
+          "ff_cos_r2": 0.8021,
           "ff_best_other_model": {
-            "cos": 0.58,
+            "cos": 0.5825,
             "slug": "gemma-4-26b-a4b",
             "arm": "q5-k-m"
           },
@@ -1380,6 +1630,7 @@
         {
           "arm": "q3-k-m",
           "label": "exp-quant-qwen3-8-27b-q3-k-m-llamacpp-b12839-r37561816",
+          "gpu": "",
           "valid_n": 120,
           "invalid_n": 0,
           "val_stop": 120,
@@ -1401,10 +1652,10 @@
           "uncodeable_all120": 0,
           "ff_n": 25,
           "ff_stop": 22,
-          "ff_cos_r1": 0.8039,
-          "ff_cos_r2": 0.7762,
+          "ff_cos_r1": 0.803,
+          "ff_cos_r2": 0.775,
           "ff_best_other_model": {
-            "cos": 0.6156,
+            "cos": 0.6184,
             "slug": "gemma-4-26b-a4b",
             "arm": "q5-k-m"
           },
@@ -1414,6 +1665,7 @@
         {
           "arm": "q3-k-m-nb0-s101",
           "label": "exp-quant-qwen3-8-27b-q3-k-m-nb0-s101-llamacpp-b12839-r37561816",
+          "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition, 97887 MiB, 580.82.07",
           "valid_n": 120,
           "invalid_n": 0,
           "val_stop": 120,
@@ -1435,12 +1687,12 @@
           "uncodeable_all120": 0,
           "ff_n": 50,
           "ff_stop": 50,
-          "ff_cos_r1": 0.6739,
-          "ff_cos_r2": 0.6462,
+          "ff_cos_r1": 0.6732,
+          "ff_cos_r2": 0.6457,
           "ff_best_other_model": {
-            "cos": 0.6804,
+            "cos": 0.684,
             "slug": "gemma-4-26b-a4b",
-            "arm": "q5-k-m-r2-v2-s202"
+            "arm": "q5-k-m-r4-v2-s404"
           },
           "ff_zlib": 0.4588,
           "ff_avg_words": 1087.1
@@ -1448,6 +1700,7 @@
         {
           "arm": "q3-k-m-nb0-v2-s101",
           "label": "exp-quant-qwen3-8-27b-q3-k-m-nb0-v2-s101-llamacpp-b12839-r37561816",
+          "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition, 97887 MiB, 580.82.07",
           "valid_n": 120,
           "invalid_n": 0,
           "val_stop": 120,
@@ -1469,12 +1722,12 @@
           "uncodeable_all120": 1,
           "ff_n": 50,
           "ff_stop": 50,
-          "ff_cos_r1": 0.6575,
-          "ff_cos_r2": 0.6414,
+          "ff_cos_r1": 0.6563,
+          "ff_cos_r2": 0.6405,
           "ff_best_other_model": {
-            "cos": 0.6548,
+            "cos": 0.6617,
             "slug": "gemma-4-26b-a4b",
-            "arm": "q5-k-m-r2-v2-s202"
+            "arm": "q5-k-m-r4-v2-s404"
           },
           "ff_zlib": 0.4686,
           "ff_avg_words": 1096.2
@@ -1482,6 +1735,7 @@
         {
           "arm": "q3-k-m-rb1024-s101",
           "label": "exp-quant-qwen3-8-27b-q3-k-m-rb1024-s101-llamacpp-b12839-r37561816",
+          "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition, 97887 MiB, 580.82.07",
           "valid_n": 120,
           "invalid_n": 0,
           "val_stop": 120,
@@ -1503,12 +1757,12 @@
           "uncodeable_all120": 1,
           "ff_n": 50,
           "ff_stop": 47,
-          "ff_cos_r1": 0.7935,
-          "ff_cos_r2": 0.789,
+          "ff_cos_r1": 0.792,
+          "ff_cos_r2": 0.7877,
           "ff_best_other_model": {
-            "cos": 0.6066,
-            "slug": "qwen3-30b-a3b",
-            "arm": "q3-k-m-s101"
+            "cos": 0.6091,
+            "slug": "gemma-4-26b-a4b",
+            "arm": "q5-k-m-r4-v2-s404"
           },
           "ff_zlib": 0.4275,
           "ff_avg_words": 1413.2
@@ -1516,6 +1770,7 @@
         {
           "arm": "q2-k",
           "label": "exp-quant-qwen3-8-27b-q2-k-llamacpp-b12839-r37561816",
+          "gpu": "",
           "valid_n": 120,
           "invalid_n": 0,
           "val_stop": 120,
@@ -1537,10 +1792,10 @@
           "uncodeable_all120": 1,
           "ff_n": 25,
           "ff_stop": 21,
-          "ff_cos_r1": 0.3527,
-          "ff_cos_r2": 0.3435,
+          "ff_cos_r1": 0.3473,
+          "ff_cos_r2": 0.3382,
           "ff_best_other_model": {
-            "cos": 0.3156,
+            "cos": 0.3129,
             "slug": "gemma-4-26b-a4b",
             "arm": "q5-k-m-r2-s202"
           },
@@ -1550,6 +1805,7 @@
         {
           "arm": "q2-k-nb0-s101",
           "label": "exp-quant-qwen3-8-27b-q2-k-nb0-s101-llamacpp-b12839-r37561816",
+          "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition, 97887 MiB, 580.82.07",
           "valid_n": 120,
           "invalid_n": 0,
           "val_stop": 120,
@@ -1571,10 +1827,10 @@
           "uncodeable_all120": 0,
           "ff_n": 50,
           "ff_stop": 48,
-          "ff_cos_r1": 0.5943,
-          "ff_cos_r2": 0.567,
+          "ff_cos_r1": 0.5938,
+          "ff_cos_r2": 0.5665,
           "ff_best_other_model": {
-            "cos": 0.602,
+            "cos": 0.6027,
             "slug": "gemma-4-26b-a4b",
             "arm": "q5-k-m"
           },
@@ -1584,6 +1840,7 @@
         {
           "arm": "q2-k-nb0-v2-s101",
           "label": "exp-quant-qwen3-8-27b-q2-k-nb0-v2-s101-llamacpp-b12839-r37561816",
+          "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition, 97887 MiB, 580.82.07",
           "valid_n": 120,
           "invalid_n": 0,
           "val_stop": 120,
@@ -1605,10 +1862,10 @@
           "uncodeable_all120": 4,
           "ff_n": 50,
           "ff_stop": 50,
-          "ff_cos_r1": 0.6464,
-          "ff_cos_r2": 0.6328,
+          "ff_cos_r1": 0.6455,
+          "ff_cos_r2": 0.632,
           "ff_best_other_model": {
-            "cos": 0.6198,
+            "cos": 0.6205,
             "slug": "gemma-4-26b-a4b",
             "arm": "q5-k-m"
           },
@@ -1618,6 +1875,7 @@
         {
           "arm": "q2-k-rb1024-s101",
           "label": "exp-quant-qwen3-8-27b-q2-k-rb1024-s101-llamacpp-b12839-r37561816",
+          "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition, 97887 MiB, 580.82.07",
           "valid_n": 120,
           "invalid_n": 0,
           "val_stop": 120,
@@ -1639,10 +1897,10 @@
           "uncodeable_all120": 0,
           "ff_n": 50,
           "ff_stop": 37,
-          "ff_cos_r1": 0.3621,
-          "ff_cos_r2": 0.3462,
+          "ff_cos_r1": 0.3568,
+          "ff_cos_r2": 0.3411,
           "ff_best_other_model": {
-            "cos": 0.3616,
+            "cos": 0.3579,
             "slug": "gemma-4-26b-a4b",
             "arm": "q5-k-m-r2-s202"
           },
@@ -1652,6 +1910,7 @@
         {
           "arm": "q2-k-im-s101",
           "label": "exp-quant-qwen3-8-27b-q2-k-im-s101-llamacpp-b12839-r37561816",
+          "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition, 97887 MiB, 580.82.07",
           "valid_n": 120,
           "invalid_n": 0,
           "val_stop": 120,
@@ -1673,8 +1932,8 @@
           "uncodeable_all120": 0,
           "ff_n": 50,
           "ff_stop": 48,
-          "ff_cos_r1": 0.7776,
-          "ff_cos_r2": 0.763,
+          "ff_cos_r1": 0.7769,
+          "ff_cos_r2": 0.7623,
           "ff_best_other_model": {
             "cos": 0.6268,
             "slug": "gemma-4-26b-a4b",
@@ -1686,6 +1945,7 @@
         {
           "arm": "q2-k-im-v2-s101",
           "label": "exp-quant-qwen3-8-27b-q2-k-im-v2-s101-llamacpp-b12839-r37561816",
+          "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition, 97887 MiB, 580.82.07",
           "valid_n": 120,
           "invalid_n": 0,
           "val_stop": 120,
@@ -1707,10 +1967,10 @@
           "uncodeable_all120": 0,
           "ff_n": 50,
           "ff_stop": 23,
-          "ff_cos_r1": 0.3312,
-          "ff_cos_r2": 0.3277,
+          "ff_cos_r1": 0.3258,
+          "ff_cos_r2": 0.3225,
           "ff_best_other_model": {
-            "cos": 0.3151,
+            "cos": 0.311,
             "slug": "gemma-4-26b-a4b",
             "arm": "q5-k-m-r2-s202"
           },
@@ -1720,6 +1980,7 @@
         {
           "arm": "iq2-xxs",
           "label": "exp-quant-qwen3-8-27b-iq2-xxs-llamacpp-b12839-r37561816",
+          "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition, 97887 MiB, 580.82.07",
           "valid_n": 120,
           "invalid_n": 0,
           "val_stop": 120,
@@ -1741,10 +2002,10 @@
           "uncodeable_all120": 2,
           "ff_n": 25,
           "ff_stop": 21,
-          "ff_cos_r1": 0.429,
-          "ff_cos_r2": 0.4114,
+          "ff_cos_r1": 0.4222,
+          "ff_cos_r2": 0.4048,
           "ff_best_other_model": {
-            "cos": 0.364,
+            "cos": 0.362,
             "slug": "gemma-4-26b-a4b",
             "arm": "q5-k-m-r2-s202"
           },
@@ -1754,6 +2015,7 @@
         {
           "arm": "iq1-s",
           "label": "exp-quant-qwen3-8-27b-iq1-s-llamacpp-b12839-r37561816",
+          "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition, 97887 MiB, 580.82.07",
           "valid_n": 83,
           "invalid_n": 37,
           "val_stop": 102,
@@ -1775,10 +2037,10 @@
           "uncodeable_all120": 21,
           "ff_n": 25,
           "ff_stop": 24,
-          "ff_cos_r1": 0.338,
-          "ff_cos_r2": 0.3335,
+          "ff_cos_r1": 0.3341,
+          "ff_cos_r2": 0.3294,
           "ff_best_other_model": {
-            "cos": 0.2987,
+            "cos": 0.2969,
             "slug": "gemma-4-26b-a4b",
             "arm": "q6-k"
           },
@@ -1794,6 +2056,7 @@
         {
           "arm": "bf16-r1-s101",
           "label": "exp-quant-qwen3-32b-bf16-r1-s101-llamacpp-b12839-r9216db57",
+          "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition, 97887 MiB, 580.82.07",
           "valid_n": 120,
           "invalid_n": 0,
           "val_stop": 120,
@@ -1816,9 +2079,9 @@
           "ff_n": 50,
           "ff_stop": 50,
           "ff_cos_r1": 1.0,
-          "ff_cos_r2": 0.6936,
+          "ff_cos_r2": 0.6891,
           "ff_best_other_model": {
-            "cos": 0.7064,
+            "cos": 0.7023,
             "slug": "qwen3-30b-a3b",
             "arm": "q4-k-m-v2-s101"
           },
@@ -1828,6 +2091,7 @@
         {
           "arm": "bf16-r2-s202",
           "label": "exp-quant-qwen3-32b-bf16-r2-s202-llamacpp-b12839-r9216db57",
+          "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition, 97887 MiB, 580.82.07",
           "valid_n": 120,
           "invalid_n": 0,
           "val_stop": 120,
@@ -1849,10 +2113,10 @@
           "uncodeable_all120": 0,
           "ff_n": 50,
           "ff_stop": 50,
-          "ff_cos_r1": 0.6936,
+          "ff_cos_r1": 0.6891,
           "ff_cos_r2": 1.0,
           "ff_best_other_model": {
-            "cos": 0.7119,
+            "cos": 0.7082,
             "slug": "qwen3-30b-a3b",
             "arm": "q4-k-m-v2-s101"
           },
@@ -1862,6 +2126,7 @@
         {
           "arm": "bf16-r3-s303",
           "label": "exp-quant-qwen3-32b-bf16-r3-s303-llamacpp-b12839-r9216db57",
+          "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition, 97887 MiB, 580.82.07",
           "valid_n": 120,
           "invalid_n": 0,
           "val_stop": 120,
@@ -1883,10 +2148,10 @@
           "uncodeable_all120": 0,
           "ff_n": 50,
           "ff_stop": 50,
-          "ff_cos_r1": 0.6805,
-          "ff_cos_r2": 0.686,
+          "ff_cos_r1": 0.6759,
+          "ff_cos_r2": 0.6817,
           "ff_best_other_model": {
-            "cos": 0.7268,
+            "cos": 0.7233,
             "slug": "qwen3-30b-a3b",
             "arm": "q4-k-m-v2-s101"
           },
@@ -1896,6 +2161,7 @@
         {
           "arm": "bf16-v2-s101",
           "label": "exp-quant-qwen3-32b-bf16-v2-s101-llamacpp-b12839-r9216db57",
+          "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition, 97887 MiB, 580.82.07",
           "valid_n": 120,
           "invalid_n": 0,
           "val_stop": 120,
@@ -1917,10 +2183,10 @@
           "uncodeable_all120": 0,
           "ff_n": 50,
           "ff_stop": 50,
-          "ff_cos_r1": 0.7157,
-          "ff_cos_r2": 0.6981,
+          "ff_cos_r1": 0.7113,
+          "ff_cos_r2": 0.6936,
           "ff_best_other_model": {
-            "cos": 0.7486,
+            "cos": 0.745,
             "slug": "qwen3-30b-a3b",
             "arm": "bf16-v2-s101"
           },
@@ -1930,6 +2196,7 @@
         {
           "arm": "q4-k-m-s101",
           "label": "exp-quant-qwen3-32b-q4-k-m-s101-llamacpp-b12839-r9216db57",
+          "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition, 97887 MiB, 580.82.07",
           "valid_n": 120,
           "invalid_n": 0,
           "val_stop": 120,
@@ -1951,10 +2218,10 @@
           "uncodeable_all120": 0,
           "ff_n": 50,
           "ff_stop": 50,
-          "ff_cos_r1": 0.7094,
-          "ff_cos_r2": 0.6892,
+          "ff_cos_r1": 0.7047,
+          "ff_cos_r2": 0.6844,
           "ff_best_other_model": {
-            "cos": 0.6967,
+            "cos": 0.6926,
             "slug": "qwen3-30b-a3b",
             "arm": "bf16-v2-s101"
           },
@@ -1964,6 +2231,7 @@
         {
           "arm": "q4-k-m-v2-s101",
           "label": "exp-quant-qwen3-32b-q4-k-m-v2-s101-llamacpp-b12839-r9216db57",
+          "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition, 97887 MiB, 580.82.07",
           "valid_n": 120,
           "invalid_n": 0,
           "val_stop": 120,
@@ -1985,10 +2253,10 @@
           "uncodeable_all120": 0,
           "ff_n": 50,
           "ff_stop": 50,
-          "ff_cos_r1": 0.7086,
-          "ff_cos_r2": 0.693,
+          "ff_cos_r1": 0.7042,
+          "ff_cos_r2": 0.6885,
           "ff_best_other_model": {
-            "cos": 0.7334,
+            "cos": 0.7297,
             "slug": "qwen3-30b-a3b",
             "arm": "bf16-v2-s101"
           },
@@ -1998,6 +2266,7 @@
         {
           "arm": "q3-k-m-s101",
           "label": "exp-quant-qwen3-32b-q3-k-m-s101-llamacpp-b12839-r9216db57",
+          "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition, 97887 MiB, 580.82.07",
           "valid_n": 120,
           "invalid_n": 0,
           "val_stop": 120,
@@ -2019,10 +2288,10 @@
           "uncodeable_all120": 0,
           "ff_n": 50,
           "ff_stop": 50,
-          "ff_cos_r1": 0.6908,
-          "ff_cos_r2": 0.6525,
+          "ff_cos_r1": 0.6861,
+          "ff_cos_r2": 0.6478,
           "ff_best_other_model": {
-            "cos": 0.7042,
+            "cos": 0.6998,
             "slug": "qwen3-30b-a3b",
             "arm": "bf16-v2-s101"
           },
@@ -2032,6 +2301,7 @@
         {
           "arm": "q2-k-r1-s101",
           "label": "exp-quant-qwen3-32b-q2-k-r1-s101-llamacpp-b12839-r9216db57",
+          "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition, 97887 MiB, 580.82.07",
           "valid_n": 96,
           "invalid_n": 24,
           "val_stop": 77,
@@ -2053,10 +2323,10 @@
           "uncodeable_all120": 33,
           "ff_n": 49,
           "ff_stop": 26,
-          "ff_cos_r1": 0.3289,
-          "ff_cos_r2": 0.3245,
+          "ff_cos_r1": 0.3235,
+          "ff_cos_r2": 0.3189,
           "ff_best_other_model": {
-            "cos": 0.3661,
+            "cos": 0.3606,
             "slug": "qwen3-30b-a3b",
             "arm": "q2-k-im-s101"
           },
@@ -2066,6 +2336,7 @@
         {
           "arm": "q2-k-r2-s202",
           "label": "exp-quant-qwen3-32b-q2-k-r2-s202-llamacpp-b12839-r9216db57",
+          "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition, 97887 MiB, 580.82.07",
           "valid_n": 112,
           "invalid_n": 8,
           "val_stop": 96,
@@ -2087,10 +2358,10 @@
           "uncodeable_all120": 13,
           "ff_n": 50,
           "ff_stop": 22,
-          "ff_cos_r1": 0.2311,
-          "ff_cos_r2": 0.2269,
+          "ff_cos_r1": 0.2268,
+          "ff_cos_r2": 0.2223,
           "ff_best_other_model": {
-            "cos": 0.2573,
+            "cos": 0.2522,
             "slug": "qwen3-30b-a3b",
             "arm": "q2-k-im-s101"
           },
@@ -2100,6 +2371,7 @@
         {
           "arm": "q2-k-im-s101",
           "label": "exp-quant-qwen3-32b-q2-k-im-s101-llamacpp-b12839-r9216db57",
+          "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition, 97887 MiB, 580.82.07",
           "valid_n": 102,
           "invalid_n": 18,
           "val_stop": 95,
@@ -2121,10 +2393,10 @@
           "uncodeable_all120": 10,
           "ff_n": 50,
           "ff_stop": 38,
-          "ff_cos_r1": 0.5476,
-          "ff_cos_r2": 0.5439,
+          "ff_cos_r1": 0.5423,
+          "ff_cos_r2": 0.5386,
           "ff_best_other_model": {
-            "cos": 0.588,
+            "cos": 0.5832,
             "slug": "qwen3-30b-a3b",
             "arm": "q4-k-m-v2-s101"
           },
@@ -2134,6 +2406,7 @@
         {
           "arm": "q2-k-im-v2-s101",
           "label": "exp-quant-qwen3-32b-q2-k-im-v2-s101-llamacpp-b12839-r9216db57",
+          "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition, 97887 MiB, 580.82.07",
           "valid_n": 72,
           "invalid_n": 48,
           "val_stop": 74,
@@ -2155,10 +2428,10 @@
           "uncodeable_all120": 0,
           "ff_n": 50,
           "ff_stop": 28,
-          "ff_cos_r1": 0.5028,
-          "ff_cos_r2": 0.4855,
+          "ff_cos_r1": 0.4956,
+          "ff_cos_r2": 0.4784,
           "ff_best_other_model": {
-            "cos": 0.5148,
+            "cos": 0.5077,
             "slug": "qwen3-30b-a3b",
             "arm": "bf16-v2-s101"
           },
@@ -2174,6 +2447,7 @@
         {
           "arm": "bf16-r1-s101",
           "label": "exp-quant-qwen3-30b-a3b-bf16-r1-s101-llamacpp-b12839-rad44e777",
+          "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition, 97887 MiB, 580.82.07",
           "valid_n": 120,
           "invalid_n": 0,
           "val_stop": 120,
@@ -2196,9 +2470,9 @@
           "ff_n": 50,
           "ff_stop": 50,
           "ff_cos_r1": 1.0,
-          "ff_cos_r2": 0.7407,
+          "ff_cos_r2": 0.7368,
           "ff_best_other_model": {
-            "cos": 0.7208,
+            "cos": 0.7171,
             "slug": "qwen3-32b",
             "arm": "bf16-v2-s101"
           },
@@ -2208,6 +2482,7 @@
         {
           "arm": "bf16-r2-s202",
           "label": "exp-quant-qwen3-30b-a3b-bf16-r2-s202-llamacpp-b12839-rad44e777",
+          "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition, 97887 MiB, 580.82.07",
           "valid_n": 120,
           "invalid_n": 0,
           "val_stop": 120,
@@ -2229,10 +2504,10 @@
           "uncodeable_all120": 0,
           "ff_n": 50,
           "ff_stop": 50,
-          "ff_cos_r1": 0.7407,
+          "ff_cos_r1": 0.7368,
           "ff_cos_r2": 1.0,
           "ff_best_other_model": {
-            "cos": 0.7361,
+            "cos": 0.7323,
             "slug": "qwen3-32b",
             "arm": "bf16-v2-s101"
           },
@@ -2242,6 +2517,7 @@
         {
           "arm": "bf16-r3-s303",
           "label": "exp-quant-qwen3-30b-a3b-bf16-r3-s303-llamacpp-b12839-rad44e777",
+          "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition, 97887 MiB, 580.82.07",
           "valid_n": 120,
           "invalid_n": 0,
           "val_stop": 120,
@@ -2263,10 +2539,10 @@
           "uncodeable_all120": 0,
           "ff_n": 50,
           "ff_stop": 49,
-          "ff_cos_r1": 0.7618,
-          "ff_cos_r2": 0.7602,
+          "ff_cos_r1": 0.759,
+          "ff_cos_r2": 0.7567,
           "ff_best_other_model": {
-            "cos": 0.7368,
+            "cos": 0.7331,
             "slug": "qwen3-32b",
             "arm": "bf16-v2-s101"
           },
@@ -2276,6 +2552,7 @@
         {
           "arm": "bf16-v2-s101",
           "label": "exp-quant-qwen3-30b-a3b-bf16-v2-s101-llamacpp-b12839-rad44e777",
+          "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition, 97887 MiB, 580.82.07",
           "valid_n": 120,
           "invalid_n": 0,
           "val_stop": 120,
@@ -2297,10 +2574,10 @@
           "uncodeable_all120": 0,
           "ff_n": 50,
           "ff_stop": 50,
-          "ff_cos_r1": 0.7583,
-          "ff_cos_r2": 0.7772,
+          "ff_cos_r1": 0.7547,
+          "ff_cos_r2": 0.7738,
           "ff_best_other_model": {
-            "cos": 0.7486,
+            "cos": 0.745,
             "slug": "qwen3-32b",
             "arm": "bf16-v2-s101"
           },
@@ -2310,6 +2587,7 @@
         {
           "arm": "q4-k-m-s101",
           "label": "exp-quant-qwen3-30b-a3b-q4-k-m-s101-llamacpp-b12839-rad44e777",
+          "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition, 97887 MiB, 580.82.07",
           "valid_n": 120,
           "invalid_n": 0,
           "val_stop": 120,
@@ -2331,10 +2609,10 @@
           "uncodeable_all120": 0,
           "ff_n": 50,
           "ff_stop": 50,
-          "ff_cos_r1": 0.7317,
-          "ff_cos_r2": 0.7294,
+          "ff_cos_r1": 0.728,
+          "ff_cos_r2": 0.7253,
           "ff_best_other_model": {
-            "cos": 0.7097,
+            "cos": 0.7058,
             "slug": "qwen3-32b",
             "arm": "bf16-v2-s101"
           },
@@ -2344,6 +2622,7 @@
         {
           "arm": "q4-k-m-v2-s101",
           "label": "exp-quant-qwen3-30b-a3b-q4-k-m-v2-s101-llamacpp-b12839-rad44e777",
+          "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition, 97887 MiB, 580.82.07",
           "valid_n": 120,
           "invalid_n": 0,
           "val_stop": 120,
@@ -2365,10 +2644,10 @@
           "uncodeable_all120": 0,
           "ff_n": 50,
           "ff_stop": 49,
-          "ff_cos_r1": 0.7746,
-          "ff_cos_r2": 0.7783,
+          "ff_cos_r1": 0.7716,
+          "ff_cos_r2": 0.775,
           "ff_best_other_model": {
-            "cos": 0.7365,
+            "cos": 0.7328,
             "slug": "qwen3-32b",
             "arm": "bf16-v2-s101"
           },
@@ -2378,6 +2657,7 @@
         {
           "arm": "q3-k-m-s101",
           "label": "exp-quant-qwen3-30b-a3b-q3-k-m-s101-llamacpp-b12839-rad44e777",
+          "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition, 97887 MiB, 580.82.07",
           "valid_n": 120,
           "invalid_n": 0,
           "val_stop": 120,
@@ -2399,10 +2679,10 @@
           "uncodeable_all120": 0,
           "ff_n": 50,
           "ff_stop": 49,
-          "ff_cos_r1": 0.7198,
-          "ff_cos_r2": 0.7165,
+          "ff_cos_r1": 0.7162,
+          "ff_cos_r2": 0.7124,
           "ff_best_other_model": {
-            "cos": 0.6903,
+            "cos": 0.6865,
             "slug": "qwen3-32b",
             "arm": "bf16-r3-s303"
           },
@@ -2412,6 +2692,7 @@
         {
           "arm": "q2-k-r1-s101",
           "label": "exp-quant-qwen3-30b-a3b-q2-k-r1-s101-llamacpp-b12839-rad44e777",
+          "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition, 97887 MiB, 580.82.07",
           "valid_n": 120,
           "invalid_n": 0,
           "val_stop": 119,
@@ -2433,10 +2714,10 @@
           "uncodeable_all120": 1,
           "ff_n": 50,
           "ff_stop": 50,
-          "ff_cos_r1": 0.6963,
-          "ff_cos_r2": 0.675,
+          "ff_cos_r1": 0.6925,
+          "ff_cos_r2": 0.6705,
           "ff_best_other_model": {
-            "cos": 0.6554,
+            "cos": 0.651,
             "slug": "qwen3-32b",
             "arm": "bf16-v2-s101"
           },
@@ -2446,6 +2727,7 @@
         {
           "arm": "q2-k-r2-s202",
           "label": "exp-quant-qwen3-30b-a3b-q2-k-r2-s202-llamacpp-b12839-rad44e777",
+          "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition, 97887 MiB, 580.82.07",
           "valid_n": 120,
           "invalid_n": 0,
           "val_stop": 120,
@@ -2467,10 +2749,10 @@
           "uncodeable_all120": 0,
           "ff_n": 50,
           "ff_stop": 47,
-          "ff_cos_r1": 0.726,
-          "ff_cos_r2": 0.6996,
+          "ff_cos_r1": 0.7229,
+          "ff_cos_r2": 0.6956,
           "ff_best_other_model": {
-            "cos": 0.6795,
+            "cos": 0.6755,
             "slug": "qwen3-32b",
             "arm": "bf16-v2-s101"
           },
@@ -2480,6 +2762,7 @@
         {
           "arm": "q2-k-im-s101",
           "label": "exp-quant-qwen3-30b-a3b-q2-k-im-s101-llamacpp-b12839-rad44e777",
+          "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition, 97887 MiB, 580.82.07",
           "valid_n": 120,
           "invalid_n": 0,
           "val_stop": 120,
@@ -2501,10 +2784,10 @@
           "uncodeable_all120": 0,
           "ff_n": 50,
           "ff_stop": 49,
-          "ff_cos_r1": 0.7443,
-          "ff_cos_r2": 0.7633,
+          "ff_cos_r1": 0.7412,
+          "ff_cos_r2": 0.7597,
           "ff_best_other_model": {
-            "cos": 0.7204,
+            "cos": 0.7169,
             "slug": "qwen3-32b",
             "arm": "bf16-v2-s101"
           },

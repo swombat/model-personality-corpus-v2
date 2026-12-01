@@ -323,6 +323,104 @@
       "passes_bonferroni_all": true
     }
   ],
+  "preregistered_26b_v2": [
+    {
+      "category": "prereg_primary",
+      "contrast": "Gemma-4-26B-A4B (prereg): pooled v2 q5-k-m (3x80=240) vs pooled v2 BF16 (2x80=160)",
+      "a": "71/240 (29.6%)",
+      "a_ci95": [
+        24.2,
+        35.6
+      ],
+      "b": "29/160 (18.1%)",
+      "b_ci95": [
+        12.9,
+        24.8
+      ],
+      "p_fisher": 0.009682118431546729,
+      "passes_bonferroni_2": true
+    },
+    {
+      "category": "prereg_primary",
+      "contrast": "Gemma-4-26B-A4B (prereg): pooled v2 q4-k-m (3x80=240) vs pooled v2 BF16 (2x80=160)",
+      "a": "86/240 (35.8%)",
+      "a_ci95": [
+        30.0,
+        42.1
+      ],
+      "b": "29/160 (18.1%)",
+      "b_ci95": [
+        12.9,
+        24.8
+      ],
+      "p_fisher": 0.00011984503929579553,
+      "passes_bonferroni_2": true
+    },
+    {
+      "category": "prereg_variance",
+      "contrast": "Gemma-4-26B-A4B (variance): bf16-r1-v2 vs bf16-r2-v2 (Disc/80)",
+      "a": "19/80 (23.8%)",
+      "a_ci95": [
+        15.8,
+        34.1
+      ],
+      "b": "10/80 (12.5%)",
+      "b_ci95": [
+        6.9,
+        21.5
+      ],
+      "p_fisher": 0.09952520061375919,
+      "passes_bonferroni_2": null
+    },
+    {
+      "category": "prereg_variance",
+      "contrast": "Gemma-4-26B-A4B (variance): pooled v2 BF16 (160) vs Batch 0 BF16 (160)",
+      "a": "29/160 (18.1%)",
+      "a_ci95": [
+        12.9,
+        24.8
+      ],
+      "b": "41/160 (25.6%)",
+      "b_ci95": [
+        19.5,
+        32.9
+      ],
+      "p_fisher": 0.13654190718878717,
+      "passes_bonferroni_2": null
+    },
+    {
+      "category": "prereg_variance",
+      "contrast": "Gemma-4-26B-A4B (variance): pooled v2 q5-k-m (240) vs Batch 0 q5-k-m (80)",
+      "a": "71/240 (29.6%)",
+      "a_ci95": [
+        24.2,
+        35.6
+      ],
+      "b": "35/80 (43.8%)",
+      "b_ci95": [
+        33.4,
+        54.7
+      ],
+      "p_fisher": 0.02772477050214164,
+      "passes_bonferroni_2": null
+    },
+    {
+      "category": "prereg_variance",
+      "contrast": "Gemma-4-26B-A4B (variance): pooled v2 q4-k-m (240) vs Batch 0 q4-k-m (80)",
+      "a": "86/240 (35.8%)",
+      "a_ci95": [
+        30.0,
+        42.1
+      ],
+      "b": "34/80 (42.5%)",
+      "b_ci95": [
+        32.3,
+        53.4
+      ],
+      "p_fisher": 0.28965967386339686,
+      "passes_bonferroni_2": null
+    }
+  ],
   "bf16_5fold_cv_baseline": [
     {
       "model": "gemma-4-26b-a4b",
@@ -427,6 +525,30 @@
     },
     {
       "model": "gemma-4-26b-a4b",
+      "arm": "q5-k-m-r3-v2-s303",
+      "n_traces": 50,
+      "trace_acc": 90.0,
+      "pool_pred": "gemma-4-26b-a4b",
+      "pool_correct": true,
+      "own_cos": 0.644,
+      "best_other": "gemma-4-31b",
+      "best_other_cos": 0.619,
+      "margin": 0.025
+    },
+    {
+      "model": "gemma-4-26b-a4b",
+      "arm": "q5-k-m-r4-v2-s404",
+      "n_traces": 50,
+      "trace_acc": 88.0,
+      "pool_pred": "gemma-4-26b-a4b",
+      "pool_correct": true,
+      "own_cos": 0.644,
+      "best_other": "gemma-4-31b",
+      "best_other_cos": 0.618,
+      "margin": 0.026
+    },
+    {
+      "model": "gemma-4-26b-a4b",
       "arm": "q4-k-m",
       "n_traces": 25,
       "trace_acc": 92.0,
@@ -448,6 +570,30 @@
       "best_other": "gemma-4-31b",
       "best_other_cos": 0.613,
       "margin": 0.029
+    },
+    {
+      "model": "gemma-4-26b-a4b",
+      "arm": "q4-k-m-r3-v2-s303",
+      "n_traces": 50,
+      "trace_acc": 92.0,
+      "pool_pred": "gemma-4-26b-a4b",
+      "pool_correct": true,
+      "own_cos": 0.628,
+      "best_other": "gemma-4-31b",
+      "best_other_cos": 0.607,
+      "margin": 0.021
+    },
+    {
+      "model": "gemma-4-26b-a4b",
+      "arm": "q4-k-m-r4-v2-s404",
+      "n_traces": 50,
+      "trace_acc": 92.0,
+      "pool_pred": "gemma-4-26b-a4b",
+      "pool_correct": true,
+      "own_cos": 0.634,
+      "best_other": "gemma-4-31b",
+      "best_other_cos": 0.617,
+      "margin": 0.018
     },
     {
       "model": "gemma-4-26b-a4b",

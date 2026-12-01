@@ -34,8 +34,12 @@ CLEAN_QUANTS = {
         "exp-quant-gemma-4-26b-a4b-q6-k-llamacpp-b12839-r4d7ae498",
         "exp-quant-gemma-4-26b-a4b-q5-k-m-llamacpp-b12839-r4d7ae498",
         "exp-quant-gemma-4-26b-a4b-q5-k-m-r2-v2-s202-llamacpp-b12839-r4d7ae498",
+        "exp-quant-gemma-4-26b-a4b-q5-k-m-r3-v2-s303-llamacpp-b12839-r4d7ae498",
+        "exp-quant-gemma-4-26b-a4b-q5-k-m-r4-v2-s404-llamacpp-b12839-r4d7ae498",
         "exp-quant-gemma-4-26b-a4b-q4-k-m-llamacpp-b12839-r4d7ae498",
         "exp-quant-gemma-4-26b-a4b-q4-k-m-r2-v2-s202-llamacpp-b12839-r4d7ae498",
+        "exp-quant-gemma-4-26b-a4b-q4-k-m-r3-v2-s303-llamacpp-b12839-r4d7ae498",
+        "exp-quant-gemma-4-26b-a4b-q4-k-m-r4-v2-s404-llamacpp-b12839-r4d7ae498",
         "exp-quant-gemma-4-26b-a4b-q3-k-m-llamacpp-b12839-r4d7ae498",
         "exp-quant-gemma-4-26b-a4b-q2-k-llamacpp-b12839-r4d7ae498",
         "exp-quant-gemma-4-26b-a4b-q2-k-im-v2-s101-llamacpp-b12839-r4d7ae498",
@@ -202,6 +206,57 @@ def main():
         stat_rows.append(row)
         print(f"  [{cat:23s}] {name:64s} | A={row['a']:15s} vs B={row['b']:15s} | p={p:.3e}")
 
+    V2_26B_BF16 = [
+        "exp-quant-gemma-4-26b-a4b-bf16-r1-v2-s101-llamacpp-b12839-r4d7ae498",
+        "exp-quant-gemma-4-26b-a4b-bf16-r2-v2-s202-llamacpp-b12839-r4d7ae498",
+    ]
+    V2_26B_Q5 = [
+        "exp-quant-gemma-4-26b-a4b-q5-k-m-r2-v2-s202-llamacpp-b12839-r4d7ae498",
+        "exp-quant-gemma-4-26b-a4b-q5-k-m-r3-v2-s303-llamacpp-b12839-r4d7ae498",
+        "exp-quant-gemma-4-26b-a4b-q5-k-m-r4-v2-s404-llamacpp-b12839-r4d7ae498",
+    ]
+    V2_26B_Q4 = [
+        "exp-quant-gemma-4-26b-a4b-q4-k-m-r2-v2-s202-llamacpp-b12839-r4d7ae498",
+        "exp-quant-gemma-4-26b-a4b-q4-k-m-r3-v2-s303-llamacpp-b12839-r4d7ae498",
+        "exp-quant-gemma-4-26b-a4b-q4-k-m-r4-v2-s404-llamacpp-b12839-r4d7ae498",
+    ]
+
+    # Pre-registered 6-run Gemma-4-26B-A4B v2 mid-ladder & run-variance tests (locked before data)
+    prereg_26b_contrasts = [
+        ("prereg_primary", "Gemma-4-26B-A4B (prereg): pooled v2 q5-k-m (3x80=240) vs pooled v2 BF16 (2x80=160)",
+         V2_26B_Q5, V2_26B_BF16, "disclosure_owned", None),
+        ("prereg_primary", "Gemma-4-26B-A4B (prereg): pooled v2 q4-k-m (3x80=240) vs pooled v2 BF16 (2x80=160)",
+         V2_26B_Q4, V2_26B_BF16, "disclosure_owned", None),
+        ("prereg_variance", "Gemma-4-26B-A4B (variance): bf16-r1-v2 vs bf16-r2-v2 (Disc/80)",
+         [V2_26B_BF16[0]], [V2_26B_BF16[1]], "disclosure_owned", None),
+        ("prereg_variance", "Gemma-4-26B-A4B (variance): pooled v2 BF16 (160) vs Batch 0 BF16 (160)",
+         V2_26B_BF16, CLEAN_BF16["gemma-4-26b-a4b"], "disclosure_owned", None),
+        ("prereg_variance", "Gemma-4-26B-A4B (variance): pooled v2 q5-k-m (240) vs Batch 0 q5-k-m (80)",
+         V2_26B_Q5, ["exp-quant-gemma-4-26b-a4b-q5-k-m-llamacpp-b12839-r4d7ae498"], "disclosure_owned", None),
+        ("prereg_variance", "Gemma-4-26B-A4B (variance): pooled v2 q4-k-m (240) vs Batch 0 q4-k-m (80)",
+         V2_26B_Q4, ["exp-quant-gemma-4-26b-a4b-q4-k-m-llamacpp-b12839-r4d7ae498"], "disclosure_owned", None),
+    ]
+    prereg_rows = []
+    print("\n=== PRE-REGISTERED GEMMA-4-26B-A4B V2 MID-LADDER & VARIANCE TESTS (alpha=0.025 Bonferroni on 2 primary) ===")
+    for cat, name, a_labs, b_labs, num_key, den_key in prereg_26b_contrasts:
+        ka = sum(by_label[l][1][num_key] for l in a_labs)
+        na = 80 * len(a_labs)
+        kb = sum(by_label[l][1][num_key] for l in b_labs)
+        nb = 80 * len(b_labs)
+        _, p = fisher_exact([[ka, na - ka], [kb, nb - kb]])
+        row = {
+            "category": cat,
+            "contrast": name,
+            "a": f"{ka}/{na} ({100*ka/na:.1f}%)",
+            "a_ci95": wilson(ka, na),
+            "b": f"{kb}/{nb} ({100*kb/nb:.1f}%)",
+            "b_ci95": wilson(kb, nb),
+            "p_fisher": p,
+            "passes_bonferroni_2": bool(p < 0.025) if cat == "prereg_primary" else None,
+        }
+        prereg_rows.append(row)
+        print(f"  [{cat:15s}] {name:78s} | A={row['a']:15s} vs B={row['b']:15s} | p={p:.3e}")
+
     # 2. Mira's held-out freeflow identification test (5-way model ID)
     # Train TF-IDF on clean BF16 traces ONLY; compute per-model BF16 centroid (mean L2-normalized trace vector);
     # Evaluate:
@@ -310,6 +365,7 @@ def main():
         "bonferroni_alpha_all": bonf_alpha,
         "n_fisher_tests": n_total_tests,
         "fisher_tests": stat_rows,
+        "preregistered_26b_v2": prereg_rows,
         "bf16_5fold_cv_baseline": bf16_cv_rows,
         "heldout_freeflow_id": id_rows,
     }
