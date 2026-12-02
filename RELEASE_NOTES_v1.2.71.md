@@ -38,4 +38,4 @@ passed this run's QA.
 Raw capture cost, counted once per trace (`scripts/capture_spend.py`):
 $2.46 (815k completion tokens, 642k reasoning).
 
-Companion analysis: v1.4.49.
+Companion analysis: v1.4.69.
