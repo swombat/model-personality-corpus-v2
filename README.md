@@ -1,7 +1,7 @@
 # Convergent Form, Divergent Voice II — Corpus
 
 **A research data corpus of free-form contemplative writing samples from
-218 summary model labels (636 probe cells), with explicit deployment provenance for API,
+219 summary model labels (638 probe cells), with explicit deployment provenance for API,
 provider-pinned, and local full-precision cells.**
 
 Daniel Tenner and Lume Tenner · 2026
@@ -19,6 +19,11 @@ Daniel Tenner and Lume Tenner · 2026
 > [10.5281/zenodo.19512754](https://doi.org/10.5281/zenodo.19512754)).
 
 ## Latest addition
+
+**v1.2.71 (2026-12-02): Amazon Ergo 1.0.** Adds 125 free-writing samples and
+120 values responses, pinned to Amazon Bedrock (the lab's own route) through
+OpenRouter; the first Amazon model. No interventions. Corpus now 73,302 valid
+samples, 638 cells, 219 models. See [release notes](RELEASE_NOTES_v1.2.71.md).
 
 **v1.2.70 release candidate (2026-11-27): Qwen2.5 3B Instruct.** Adds 125 free-writing
 samples and 120 values responses from a revision-pinned BF16 Colab deployment.
