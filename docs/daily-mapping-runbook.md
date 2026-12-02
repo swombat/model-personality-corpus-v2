@@ -230,6 +230,11 @@ historical backfill. See [the backtest and boundary examples](posture-tie-backte
 
 Analysis repo (`~/work/mpac`), on a branch named after the slug, then
 fast-forward main:
+0. First `git fetch && git checkout main && git pull --ff-only` in `~/work/mpac`
+   and confirm `git log -1` matches `origin/main`. Amazon Ergo (2026-12-02) was
+   built on a checkout 20 releases stale (v1.4.48 vs v1.4.68) and only the
+   refused push caught it. Version numbers, the map and the ladder all depend
+   on the current main.
 1. Check the harness wrote the card/profile/values merges (it does them
    additively). Check `analysis/values-probe/final/data/QA.md` counts.
 2. `website/scripts/generate_data.py`: add `"<slug>": "<openrouter id>"` to
