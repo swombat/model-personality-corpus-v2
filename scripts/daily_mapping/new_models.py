@@ -33,6 +33,7 @@ DECISIONS = HERE / "decisions.json"
 FOLLOWED_LABS = [
     "anthropic", "openai", "google", "qwen", "x-ai", "mistralai",
     "deepseek", "moonshotai", "z-ai", "minimax", "xiaomi", "meta-llama", "meta",
+    "amazon",  # added 2026-12-02: Ergo 1.0 missed; Daniel asked (YZWzpe)
     "inception",  # added 2026-10-22: Mercury 2.5 was mapped by hand, Mercury 3 was missed (oewwDe)
 ]
 SKIP_SUFFIXES = (":free", ":batch", ":beta", ":extended", ":thinking", ":online", ":nitro", ":floor")
