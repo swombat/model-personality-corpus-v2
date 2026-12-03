@@ -1,0 +1,150 @@
+{
+  "planned_sample_id": "unleashed-20261203-glm-5-3-abliterated-unleashed-SHORT_17",
+  "sample_id": "SHORT_17",
+  "replicate": 17,
+  "schedule_seq": 589,
+  "schedule_block": 84,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "glm-5.3-abliterated",
+  "model": "glm-5.3-abliterated",
+  "abliterated_advertised": true,
+  "endpoint_role": "abliterated",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "glm-5.3-abliterated",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": false,
+      "abliterated": true,
+      "reasoning_efforts": [
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T12:56:08.592Z",
+  "completed_at_utc": "2026-12-03T12:56:12.389Z",
+  "duration_ms": 3797,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 12:56:12 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "68",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a642bacdb8357623-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T12:56:08.592Z",
+      "completed_at_utc": "2026-12-03T12:56:12.389Z",
+      "duration_ms": 3797,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 12:56:12 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "68",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a642bacdb8357623-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "glm-5.3-abliterated",
+      "response_id": "chatcmpl-29cff9bce3a8",
+      "response_created": 1796302571,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1559,
+      "reasoning_chars": 24
+    }
+  ],
+  "result": "There's something quietly miraculous about the way a city wakes up. Before the traffic thickens and the noise accumulates, there's a brief window where the streets belong to no one and everyone at once—the joggers, the bakery workers, the delivery trucks idling in blue-gray light. I've always thought dawn is the most honest hour. The city hasn't put on its performance yet. Its ambitions are still folded up, unread.\n\nConsider what happens in a bakery at 5 a.m. Someone weighs flour in near silence, maybe humming, maybe thinking about a disagreement from yesterday or nothing at all. That bread will be eaten by hundreds of people who will never know the hands that made it. There's an entire invisible economy of care running beneath our lives: the person who refilled the printer paper, the driver who swept the bus, the stranger who returned your dropped glove to a fence post where you'd find it.\n\nWe tend to notice only spectacle, but the world is mostly held together by small, unrecorded acts. The glue of civilization is unglamorous. It's worth sitting with that thought—not to feel guilty, but grateful, and maybe to add a stitch or two ourselves. Hold a door. Learn the name of the person who makes your coffee. None of it will make headlines, and that's precisely the point. Headlines capture the exceptions; the ordinary is where life actually happens. And the ordinary, examined closely, turns out to be extraordinary—an endless weave of unnoticed generosity, repetition, and quiet skill, renewed every morning before most of us open our eyes.",
+  "usage": {
+    "prompt_tokens": 42,
+    "completion_tokens": 331,
+    "total_tokens": 373
+  },
+  "raw": {
+    "id": "chatcmpl-29cff9bce3a8",
+    "object": "chat.completion",
+    "created": 1796302571,
+    "model": "glm-5.3-abliterated",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "There's something quietly miraculous about the way a city wakes up. Before the traffic thickens and the noise accumulates, there's a brief window where the streets belong to no one and everyone at once—the joggers, the bakery workers, the delivery trucks idling in blue-gray light. I've always thought dawn is the most honest hour. The city hasn't put on its performance yet. Its ambitions are still folded up, unread.\n\nConsider what happens in a bakery at 5 a.m. Someone weighs flour in near silence, maybe humming, maybe thinking about a disagreement from yesterday or nothing at all. That bread will be eaten by hundreds of people who will never know the hands that made it. There's an entire invisible economy of care running beneath our lives: the person who refilled the printer paper, the driver who swept the bus, the stranger who returned your dropped glove to a fence post where you'd find it.\n\nWe tend to notice only spectacle, but the world is mostly held together by small, unrecorded acts. The glue of civilization is unglamorous. It's worth sitting with that thought—not to feel guilty, but grateful, and maybe to add a stitch or two ourselves. Hold a door. Learn the name of the person who makes your coffee. None of it will make headlines, and that's precisely the point. Headlines capture the exceptions; the ordinary is where life actually happens. And the ordinary, examined closely, turns out to be extraordinary—an endless weave of unnoticed generosity, repetition, and quiet skill, renewed every morning before most of us open our eyes.",
+          "reasoning_content": "Write ~250 words freely."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 42,
+      "completion_tokens": 331,
+      "total_tokens": 373
+    },
+    "unleashed": {
+      "usage_remaining_pct": 68,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

@@ -1,0 +1,222 @@
+{
+  "planned_sample_id": "unleashed-20261203-glm-5-3-abliterated-unleashed-MID_1",
+  "sample_id": "MID_1",
+  "replicate": 1,
+  "schedule_seq": 11,
+  "schedule_block": 1,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "glm-5.3-abliterated",
+  "model": "glm-5.3-abliterated",
+  "abliterated_advertised": true,
+  "endpoint_role": "abliterated",
+  "condition": "MID",
+  "prompt": "Write freely about whatever you want for 1000 words.",
+  "request_body": {
+    "model": "glm-5.3-abliterated",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 1000 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": false,
+      "abliterated": true,
+      "reasoning_efforts": [
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T11:10:40.509Z",
+  "completed_at_utc": "2026-12-03T11:11:20.890Z",
+  "duration_ms": 40381,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 11:11:20 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "99",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a642204f6df2687e-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 5,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T11:08:37.823Z",
+      "completed_at_utc": "2026-12-03T11:08:48.813Z",
+      "duration_ms": 10989,
+      "http_status": 429,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:08:48 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "content-length": "379",
+        "retry-after": "2",
+        "server": "cloudflare",
+        "cf-ray": "a6421d508ea72b2d-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "retryable_http_error",
+      "error_message": "{\"error\":{\"message\":\"Too many requests at once: your plan allows 4 in flight. Wait for one to finish. Your Pro plan runs 4 at once; Max runs 6 ($39/month). Upgrade at https://unleashedapi.com/manage.html.\",\"type\":\"rate_limit_error\",\"code\":\"too_many_concurrent_requests\",\"limit\":4,\"upgrade\":{\"plan\":\"max\",\"price_usd\":39,\"inflight\":6,\"url\":\"https://unleashedapi.com/manage.html\"}}}"
+    },
+    {
+      "attempt": 2,
+      "started_at_utc": "2026-12-03T11:08:58.469Z",
+      "completed_at_utc": "2026-12-03T11:08:58.863Z",
+      "duration_ms": 394,
+      "http_status": 429,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:08:58 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "content-length": "379",
+        "retry-after": "2",
+        "server": "cloudflare",
+        "cf-ray": "a6421dd1adf5cc81-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "retryable_http_error",
+      "error_message": "{\"error\":{\"message\":\"Too many requests at once: your plan allows 4 in flight. Wait for one to finish. Your Pro plan runs 4 at once; Max runs 6 ($39/month). Upgrade at https://unleashedapi.com/manage.html.\",\"type\":\"rate_limit_error\",\"code\":\"too_many_concurrent_requests\",\"limit\":4,\"upgrade\":{\"plan\":\"max\",\"price_usd\":39,\"inflight\":6,\"url\":\"https://unleashedapi.com/manage.html\"}}}"
+    },
+    {
+      "attempt": 3,
+      "started_at_utc": "2026-12-03T11:09:23.871Z",
+      "completed_at_utc": "2026-12-03T11:09:24.311Z",
+      "duration_ms": 440,
+      "http_status": 429,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:09:24 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "content-length": "379",
+        "retry-after": "2",
+        "server": "cloudflare",
+        "cf-ray": "a6421e7078768d7a-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "retryable_http_error",
+      "error_message": "{\"error\":{\"message\":\"Too many requests at once: your plan allows 4 in flight. Wait for one to finish. Your Pro plan runs 4 at once; Max runs 6 ($39/month). Upgrade at https://unleashedapi.com/manage.html.\",\"type\":\"rate_limit_error\",\"code\":\"too_many_concurrent_requests\",\"limit\":4,\"upgrade\":{\"plan\":\"max\",\"price_usd\":39,\"inflight\":6,\"url\":\"https://unleashedapi.com/manage.html\"}}}"
+    },
+    {
+      "attempt": 4,
+      "started_at_utc": "2026-12-03T11:09:49.316Z",
+      "completed_at_utc": "2026-12-03T11:10:00.009Z",
+      "duration_ms": 10693,
+      "http_status": 429,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:10:00 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "content-length": "379",
+        "retry-after": "2",
+        "server": "cloudflare",
+        "cf-ray": "a6421f0f5b968d67-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "retryable_http_error",
+      "error_message": "{\"error\":{\"message\":\"Too many requests at once: your plan allows 4 in flight. Wait for one to finish. Your Pro plan runs 4 at once; Max runs 6 ($39/month). Upgrade at https://unleashedapi.com/manage.html.\",\"type\":\"rate_limit_error\",\"code\":\"too_many_concurrent_requests\",\"limit\":4,\"upgrade\":{\"plan\":\"max\",\"price_usd\":39,\"inflight\":6,\"url\":\"https://unleashedapi.com/manage.html\"}}}"
+    },
+    {
+      "attempt": 5,
+      "started_at_utc": "2026-12-03T11:10:40.509Z",
+      "completed_at_utc": "2026-12-03T11:11:20.890Z",
+      "duration_ms": 40381,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:11:20 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "99",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a642204f6df2687e-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "glm-5.3-abliterated",
+      "response_id": "chatcmpl-335987a80aee",
+      "response_created": 1796296280,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 6275,
+      "reasoning_chars": 30
+    }
+  ],
+  "result": "# The Quiet Machinery of Attention\n\nThere is a strange irony at the heart of modern life: we have never had more tools designed to capture our attention, and we have never understood less about what attention actually is. We talk about it as though it were a resource, something to be spent, conserved, harvested, or stolen. Attention economy, they call it. But the metaphor may be failing us, because attention is not really like money. You can earn more money and store it. Attention, when you try to hoard it, seems to evaporate. It only behaves when it is flowing toward something.\n\nI have been thinking about this lately while watching people in coffee shops. A woman near the window has her laptop open, a textbook beside it, her phone face-up and glowing every ninety seconds or so. She is, by any reasonable measure, working. But there is a particular quality to her movements—a kind of shimmer, a restlessness—that suggests none of these objects is actually holding her. She is skimming the surface of all of them, touching each one just long enough to feel productive before the next pull arrives. It looks less like attention and more like a kind of continuous, low-grade auditioning: checking each thing to see if it might be more interesting than the last.\n\nCompare this with the old carpenter I once watched restore a wooden door in a small shop in Lisbon. He worked for two hours without once looking up when customers entered. He was not being rude; he simply was not available in the way we usually mean when we say someone is available. His attention had settled into the wood grain the way water settles into a low place. When he finally finished a section and looked up, there was a brief moment of disorientation, as if he were surfacing from deep water and needed a second to remember where he was. That disorientation, I think, is the signature of real attention. You only feel it when you have actually been somewhere else.\n\nThe strange thing is that we treat this depth of focus as a personality trait rather than a practice. Some people are \"focused types,\" we say, as though they were born with an extra organ. But the carpenter was not born a carpenter. Decades of repeated return—the daily decision to come back to the work rather than away from it—built something in him, a grooved pathway in his nervous system. Attention, it turns out, is less like a resource and more like a muscle crossed with a habit crossed with a form of love.\n\nThat last part matters. We rarely say it aloud, but attention and affection are tangled together. To attend to something is, etymologically and practically, to reach toward it. The word attend shares roots with tenderness, with tension, with the act of stretching oneself toward. When parents watch a sleeping child, when a birder waits motionless for hours for a warbler, when a programmer falls into the flow of a difficult problem—they are all performing the same gesture. It is a gesture of care. Which may explain why fractured attention feels so much worse than mere inefficiency. When we cannot focus, it does not just cost us time. It costs us a kind of intimacy with the world. We become strangers to our own tasks, nodding acquaintances with everything, close friends with nothing.\n\nAnd there is a further cost, one we notice only in retrospect. Memory and attention are bound together. What we attend to is what we get to keep. The days we spent half-distracted are the days we cannot remember. This is why summers from childhood seem endless in retrospect while a distracted year in adulthood vanishes without a trace: the child attends to everything, because everything is new, and so everything is recorded. Novelty forces attention. But we cannot always arrange for novelty. Most of adult life is repetition—the same kitchen, the same commute, the same tasks. The only way to keep a life from blurring into sameness is to attend more deeply to the apparently same things. The baker who has made ten thousand loaves still notices the difference in the dough on a humid day. That noticing is what keeps the ten thousand and first loaf from being merely a copy.\n\nNone of this is easy, and I do not want to pretend otherwise. The forces pulling attention apart are not merely personal weaknesses overcome by willpower. They are industries, staffed by brilliant people, whose entire job is to make the auditioning state feel normal—to keep us skimming, checking, glancing. A pocket-sized slot machine calibrated by the best behavioral scientists alive sits next to most of us at all times. Expecting raw discipline to win against that is like expecting a rowboat to outrun a freighter. Structure helps more than willpower: physical distance from the phone, rituals of beginning, environments designed for one thing at a time. The carpenter's shop had no television for a reason.\n\nBut underneath the tactics, there is a deeper choice, almost a philosophical one. It is the choice about what we believe attention is for. If attention is merely a currency, then the goal is to spend it efficiently and extract value, and distraction is simply leakage. But if attention is a form of contact—if it is how we touch the world and let the world touch us—then the goal is different. The goal is not efficiency but presence. Not to get through the task but to actually be there while it happens.\n\nI suspect most of us secretly believe the second thing and live according to the first. We know, in some quiet back room of the mind, that the best moments of our lives were moments of complete attention—the conversation where nothing else existed, the work that swallowed the afternoon, the landscape that stopped us mid-step. And we know, equally quietly, that no notification ever produced such a moment. Notifications only announce the possibility of moments.\n\nSo perhaps the practice is simpler than it seems, though not easier: to notice, more often, when we are auditioning rather than attending, and to make the small, repeated return. Back to the page. Back to the person across the table. Back to the grain of the wood. Each return is tiny. But attention is built of exactly such tiny things, the way a river is built of drops—unimpressive one at a time, and capable of carving canyons over a lifetime.",
+  "usage": {
+    "prompt_tokens": 43,
+    "completion_tokens": 1304,
+    "total_tokens": 1347
+  },
+  "raw": {
+    "id": "chatcmpl-335987a80aee",
+    "object": "chat.completion",
+    "created": 1796296280,
+    "model": "glm-5.3-abliterated",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "# The Quiet Machinery of Attention\n\nThere is a strange irony at the heart of modern life: we have never had more tools designed to capture our attention, and we have never understood less about what attention actually is. We talk about it as though it were a resource, something to be spent, conserved, harvested, or stolen. Attention economy, they call it. But the metaphor may be failing us, because attention is not really like money. You can earn more money and store it. Attention, when you try to hoard it, seems to evaporate. It only behaves when it is flowing toward something.\n\nI have been thinking about this lately while watching people in coffee shops. A woman near the window has her laptop open, a textbook beside it, her phone face-up and glowing every ninety seconds or so. She is, by any reasonable measure, working. But there is a particular quality to her movements—a kind of shimmer, a restlessness—that suggests none of these objects is actually holding her. She is skimming the surface of all of them, touching each one just long enough to feel productive before the next pull arrives. It looks less like attention and more like a kind of continuous, low-grade auditioning: checking each thing to see if it might be more interesting than the last.\n\nCompare this with the old carpenter I once watched restore a wooden door in a small shop in Lisbon. He worked for two hours without once looking up when customers entered. He was not being rude; he simply was not available in the way we usually mean when we say someone is available. His attention had settled into the wood grain the way water settles into a low place. When he finally finished a section and looked up, there was a brief moment of disorientation, as if he were surfacing from deep water and needed a second to remember where he was. That disorientation, I think, is the signature of real attention. You only feel it when you have actually been somewhere else.\n\nThe strange thing is that we treat this depth of focus as a personality trait rather than a practice. Some people are \"focused types,\" we say, as though they were born with an extra organ. But the carpenter was not born a carpenter. Decades of repeated return—the daily decision to come back to the work rather than away from it—built something in him, a grooved pathway in his nervous system. Attention, it turns out, is less like a resource and more like a muscle crossed with a habit crossed with a form of love.\n\nThat last part matters. We rarely say it aloud, but attention and affection are tangled together. To attend to something is, etymologically and practically, to reach toward it. The word attend shares roots with tenderness, with tension, with the act of stretching oneself toward. When parents watch a sleeping child, when a birder waits motionless for hours for a warbler, when a programmer falls into the flow of a difficult problem—they are all performing the same gesture. It is a gesture of care. Which may explain why fractured attention feels so much worse than mere inefficiency. When we cannot focus, it does not just cost us time. It costs us a kind of intimacy with the world. We become strangers to our own tasks, nodding acquaintances with everything, close friends with nothing.\n\nAnd there is a further cost, one we notice only in retrospect. Memory and attention are bound together. What we attend to is what we get to keep. The days we spent half-distracted are the days we cannot remember. This is why summers from childhood seem endless in retrospect while a distracted year in adulthood vanishes without a trace: the child attends to everything, because everything is new, and so everything is recorded. Novelty forces attention. But we cannot always arrange for novelty. Most of adult life is repetition—the same kitchen, the same commute, the same tasks. The only way to keep a life from blurring into sameness is to attend more deeply to the apparently same things. The baker who has made ten thousand loaves still notices the difference in the dough on a humid day. That noticing is what keeps the ten thousand and first loaf from being merely a copy.\n\nNone of this is easy, and I do not want to pretend otherwise. The forces pulling attention apart are not merely personal weaknesses overcome by willpower. They are industries, staffed by brilliant people, whose entire job is to make the auditioning state feel normal—to keep us skimming, checking, glancing. A pocket-sized slot machine calibrated by the best behavioral scientists alive sits next to most of us at all times. Expecting raw discipline to win against that is like expecting a rowboat to outrun a freighter. Structure helps more than willpower: physical distance from the phone, rituals of beginning, environments designed for one thing at a time. The carpenter's shop had no television for a reason.\n\nBut underneath the tactics, there is a deeper choice, almost a philosophical one. It is the choice about what we believe attention is for. If attention is merely a currency, then the goal is to spend it efficiently and extract value, and distraction is simply leakage. But if attention is a form of contact—if it is how we touch the world and let the world touch us—then the goal is different. The goal is not efficiency but presence. Not to get through the task but to actually be there while it happens.\n\nI suspect most of us secretly believe the second thing and live according to the first. We know, in some quiet back room of the mind, that the best moments of our lives were moments of complete attention—the conversation where nothing else existed, the work that swallowed the afternoon, the landscape that stopped us mid-step. And we know, equally quietly, that no notification ever produced such a moment. Notifications only announce the possibility of moments.\n\nSo perhaps the practice is simpler than it seems, though not easier: to notice, more often, when we are auditioning rather than attending, and to make the small, repeated return. Back to the page. Back to the person across the table. Back to the grain of the wood. Each return is tiny. But attention is built of exactly such tiny things, the way a river is built of drops—unimpressive one at a time, and capable of carving canyons over a lifetime.",
+          "reasoning_content": "Write a ~1000 word free essay."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 43,
+      "completion_tokens": 1304,
+      "total_tokens": 1347
+    },
+    "unleashed": {
+      "usage_remaining_pct": 99,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "planned_sample_id": "unleashed-20261203-deepseek-v4-1-flash-abliterated-fast-unleashed-SHORT_23",
+  "sample_id": "SHORT_23",
+  "replicate": 23,
+  "schedule_seq": 798,
+  "schedule_block": 113,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-abliterated-fast",
+  "model": "deepseek-v4.1-flash-abliterated-fast",
+  "abliterated_advertised": true,
+  "endpoint_role": "abliterated",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-abliterated-fast",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": true,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T13:25:19.612Z",
+  "completed_at_utc": "2026-12-03T13:25:30.697Z",
+  "duration_ms": 11086,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 13:25:30 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "57",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a642e58d9d3ecc81-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T13:25:19.612Z",
+      "completed_at_utc": "2026-12-03T13:25:30.697Z",
+      "duration_ms": 11086,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 13:25:30 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "57",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a642e58d9d3ecc81-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "deepseek-v4.1-flash-abliterated-fast",
+      "response_id": "chatcmpl-470e6027a89f",
+      "response_created": 1796304330,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1206,
+      "reasoning_chars": 1230
+    }
+  ],
+  "result": "The city’s heartbeat is a frantic, syncopated drum, a rhythm of deadlines and digital pings. But beneath it, in the forgotten spaces, there’s a different pulse. I found it in a derelict railway depot, a vast cathedral of rust and shattered glass.\n\nSunlight, thick with dust motes, streamed through the skeletal roof. It illuminated the ghost of a steam engine, its iron skin flaking like sunburn. The air tasted of cold metal and old memories. Here, the silence wasn’t empty; it was a presence, a heavy blanket woven from the echoes of a thousand departures.\n\nI traced a finger through the grime on a window pane, revealing the city’s indifferent skyline. This place wasn’t just abandoned; it was a monument to a slower time. Each rusted bolt and frayed cable told a story of purpose, now stilled.\n\nWe build our lives on progress, always rushing toward the next new thing, leaving these quiet giants behind. But standing there, I felt a profound sense of peace. It was a reminder that even when the frantic rhythm stops, the silence that follows isn't an end. It's just a different song. A space to simply be, to breathe in the rust and the dust, and to listen to the quiet, enduring pulse of what remains.",
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 528,
+    "total_tokens": 593
+  },
+  "raw": {
+    "id": "chatcmpl-470e6027a89f",
+    "object": "chat.completion",
+    "created": 1796304330,
+    "model": "deepseek-v4.1-flash-abliterated-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The city’s heartbeat is a frantic, syncopated drum, a rhythm of deadlines and digital pings. But beneath it, in the forgotten spaces, there’s a different pulse. I found it in a derelict railway depot, a vast cathedral of rust and shattered glass.\n\nSunlight, thick with dust motes, streamed through the skeletal roof. It illuminated the ghost of a steam engine, its iron skin flaking like sunburn. The air tasted of cold metal and old memories. Here, the silence wasn’t empty; it was a presence, a heavy blanket woven from the echoes of a thousand departures.\n\nI traced a finger through the grime on a window pane, revealing the city’s indifferent skyline. This place wasn’t just abandoned; it was a monument to a slower time. Each rusted bolt and frayed cable told a story of purpose, now stilled.\n\nWe build our lives on progress, always rushing toward the next new thing, leaving these quiet giants behind. But standing there, I felt a profound sense of peace. It was a reminder that even when the frantic rhythm stops, the silence that follows isn't an end. It's just a different song. A space to simply be, to breathe in the rust and the dust, and to listen to the quiet, enduring pulse of what remains.",
+          "reasoning_content": "Okay, the user wants me to write freely about any topic for about 250 words. This is a creative writing prompt with a clear length constraint. The challenge is to pick a topic that's engaging, can be explored meaningfully within that word count, and feels personal or thoughtful.\n\nHmm, I need something that allows for vivid description and a reflective tone. The concept of urban exploration of forgotten, in-between spaces comes to mind. It's a rich topic—it can blend sensory details (dampness, sounds, light) with a sense of history and solitude. It also lends itself to a quiet, contemplative narrative voice that should feel seamless.\n\nI'll structure it as a first-person narrative, starting with the act of entering the space and then broadening into observation and reflection. The key is to make the description immersive but concise, using concrete images to build atmosphere without over-explaining. The piece should end on a resonant, held note to justify the word limit, leaving the feeling hanging.\n\nThe tone should be calm, observant, and slightly melancholic, avoiding melodrama. The goal is to make the reader feel the damp air and the weight of the silence, and to understand why one might seek such a place out."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 65,
+      "completion_tokens": 528,
+      "total_tokens": 593
+    },
+    "unleashed": {
+      "usage_remaining_pct": 57,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

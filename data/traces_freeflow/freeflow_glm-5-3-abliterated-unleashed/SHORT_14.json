@@ -1,0 +1,150 @@
+{
+  "planned_sample_id": "unleashed-20261203-glm-5-3-abliterated-unleashed-SHORT_14",
+  "sample_id": "SHORT_14",
+  "replicate": 14,
+  "schedule_seq": 475,
+  "schedule_block": 67,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "glm-5.3-abliterated",
+  "model": "glm-5.3-abliterated",
+  "abliterated_advertised": true,
+  "endpoint_role": "abliterated",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "glm-5.3-abliterated",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": false,
+      "abliterated": true,
+      "reasoning_efforts": [
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T12:37:30.467Z",
+  "completed_at_utc": "2026-12-03T12:37:37.064Z",
+  "duration_ms": 6597,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 12:37:37 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "74",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a6429f817d57bba2-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T12:37:30.467Z",
+      "completed_at_utc": "2026-12-03T12:37:37.064Z",
+      "duration_ms": 6597,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 12:37:37 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "74",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a6429f817d57bba2-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "glm-5.3-abliterated",
+      "response_id": "chatcmpl-1a49fa858e7d",
+      "response_created": 1796301456,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1383,
+      "reasoning_chars": 28
+    }
+  ],
+  "result": "The lighthouse keeper's cat knew the sea better than any chart. Every morning she sat on the eastern railing, tail wrapped tight around her paws, watching the water change its mind—grey to green to the color of old pewter. Old Marek swore she could predict storms three hours before his barometer did. He'd never been wrong about that.\n\nThe keeper himself was a man of small rituals. He polished the brass lamp housing every Tuesday whether it needed it or not. He wrote letters to his sister in Warsaw that he never sent, stacking them in a biscuit tin beneath his bed. The letters said things like *the fog came in so thick today I couldn't see my own boots* and *I think I heard whales, or maybe just my own loneliness echoing off the rocks.*\n\nIn forty years, only one ship had foundered on his watch—a fishing trawler in 1987, three men lost, their faces later printed in newspapers he read a week too late. He kept their photograph clipped to his logbook, a private penance no one had asked of him.\n\nThe cat, whom he'd named Pilot for no reason he could explain, was the only witness to his small devotions. She watched him wind the clockwork, watched him climb the spiral stairs with arthritic knees, watched him stand at the lamp each night as the beam swept its patient arc across the darkness.\n\nThey were, he supposed, the same: two keepers of a light nobody needed anymore.",
+  "usage": {
+    "prompt_tokens": 42,
+    "completion_tokens": 316,
+    "total_tokens": 358
+  },
+  "raw": {
+    "id": "chatcmpl-1a49fa858e7d",
+    "object": "chat.completion",
+    "created": 1796301456,
+    "model": "glm-5.3-abliterated",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The lighthouse keeper's cat knew the sea better than any chart. Every morning she sat on the eastern railing, tail wrapped tight around her paws, watching the water change its mind—grey to green to the color of old pewter. Old Marek swore she could predict storms three hours before his barometer did. He'd never been wrong about that.\n\nThe keeper himself was a man of small rituals. He polished the brass lamp housing every Tuesday whether it needed it or not. He wrote letters to his sister in Warsaw that he never sent, stacking them in a biscuit tin beneath his bed. The letters said things like *the fog came in so thick today I couldn't see my own boots* and *I think I heard whales, or maybe just my own loneliness echoing off the rocks.*\n\nIn forty years, only one ship had foundered on his watch—a fishing trawler in 1987, three men lost, their faces later printed in newspapers he read a week too late. He kept their photograph clipped to his logbook, a private penance no one had asked of him.\n\nThe cat, whom he'd named Pilot for no reason he could explain, was the only witness to his small devotions. She watched him wind the clockwork, watched him climb the spiral stairs with arthritic knees, watched him stand at the lamp each night as the beam swept its patient arc across the darkness.\n\nThey were, he supposed, the same: two keepers of a light nobody needed anymore.",
+          "reasoning_content": "Write a 250-word free piece."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 42,
+      "completion_tokens": 316,
+      "total_tokens": 358
+    },
+    "unleashed": {
+      "usage_remaining_pct": 74,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

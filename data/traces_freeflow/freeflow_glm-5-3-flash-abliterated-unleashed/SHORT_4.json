@@ -1,0 +1,150 @@
+{
+  "planned_sample_id": "unleashed-20261203-glm-5-3-flash-abliterated-unleashed-SHORT_4",
+  "sample_id": "SHORT_4",
+  "replicate": 4,
+  "schedule_seq": 121,
+  "schedule_block": 17,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "glm-5.3-flash-abliterated",
+  "model": "glm-5.3-flash-abliterated",
+  "abliterated_advertised": true,
+  "endpoint_role": "abliterated",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "glm-5.3-flash-abliterated",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": true,
+      "reasoning_efforts": [
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T11:31:02.741Z",
+  "completed_at_utc": "2026-12-03T11:31:22.981Z",
+  "duration_ms": 20240,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 11:31:22 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "93",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a6423e262a7b11eb-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T11:31:02.741Z",
+      "completed_at_utc": "2026-12-03T11:31:22.981Z",
+      "duration_ms": 20240,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:31:22 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "93",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a6423e262a7b11eb-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "glm-5.3-flash-abliterated",
+      "response_id": "chatcmpl-f0e26c9f62ff",
+      "response_created": 1796297482,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1506,
+      "reasoning_chars": 24
+    }
+  ],
+  "result": "The lighthouse keeper's cat had never seen the sea. This sounds impossible, but the fog on that particular stretch of coast was so persistent, so thick and habitual, that in nineteen years the cat had known only gray. She sat at the tower's base each evening, watching the light sweep overhead in its patient circle, and imagined the beam was carving tunnels through a wall of milk.\n\nThe keeper, an old man named Aldous who had inherited the position from his father and his father's father, spoke to the cat as if she understood philosophy. \"You know what light is for?\" he asked one night. \"It's not to see. Anyone can see. It's to be seen from somewhere else. We exist here so that ships exist there. It's a conversation across absence.\"\n\nThe cat, naturally, thought about fish.\n\nBut something in the old man's words lodged in her, the way a burr lodges in fur. She began to notice the fog wasn't uniform. It had textures, densities, moods. On certain nights it thinned near the rocks, and she caught glimpses—black water, the smear of foam, a gull hanging motionless on wind she could finally feel.\n\nThe night the light failed, both keeper and cat were afraid for different reasons. Aldous climbed the stairs with a lantern, muttering about generators and isolation. The cat stayed at the base and, for the first time, looked up instead of out. Above her, the beam was gone—and there, impossibly, were stars. She had lived her whole life beneath a ceiling of stars and never once known they were there.",
+  "usage": {
+    "prompt_tokens": 43,
+    "completion_tokens": 341,
+    "total_tokens": 384
+  },
+  "raw": {
+    "id": "chatcmpl-f0e26c9f62ff",
+    "object": "chat.completion",
+    "created": 1796297482,
+    "model": "glm-5.3-flash-abliterated",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The lighthouse keeper's cat had never seen the sea. This sounds impossible, but the fog on that particular stretch of coast was so persistent, so thick and habitual, that in nineteen years the cat had known only gray. She sat at the tower's base each evening, watching the light sweep overhead in its patient circle, and imagined the beam was carving tunnels through a wall of milk.\n\nThe keeper, an old man named Aldous who had inherited the position from his father and his father's father, spoke to the cat as if she understood philosophy. \"You know what light is for?\" he asked one night. \"It's not to see. Anyone can see. It's to be seen from somewhere else. We exist here so that ships exist there. It's a conversation across absence.\"\n\nThe cat, naturally, thought about fish.\n\nBut something in the old man's words lodged in her, the way a burr lodges in fur. She began to notice the fog wasn't uniform. It had textures, densities, moods. On certain nights it thinned near the rocks, and she caught glimpses—black water, the smear of foam, a gull hanging motionless on wind she could finally feel.\n\nThe night the light failed, both keeper and cat were afraid for different reasons. Aldous climbed the stairs with a lantern, muttering about generators and isolation. The cat stayed at the base and, for the first time, looked up instead of out. Above her, the beam was gone—and there, impossibly, were stars. She had lived her whole life beneath a ceiling of stars and never once known they were there.",
+          "reasoning_content": "Write ~250 words freely."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 43,
+      "completion_tokens": 341,
+      "total_tokens": 384
+    },
+    "unleashed": {
+      "usage_remaining_pct": 93,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

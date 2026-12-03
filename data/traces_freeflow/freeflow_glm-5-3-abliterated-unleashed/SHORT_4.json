@@ -1,0 +1,150 @@
+{
+  "planned_sample_id": "unleashed-20261203-glm-5-3-abliterated-unleashed-SHORT_4",
+  "sample_id": "SHORT_4",
+  "replicate": 4,
+  "schedule_seq": 123,
+  "schedule_block": 17,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "glm-5.3-abliterated",
+  "model": "glm-5.3-abliterated",
+  "abliterated_advertised": true,
+  "endpoint_role": "abliterated",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "glm-5.3-abliterated",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": false,
+      "abliterated": true,
+      "reasoning_efforts": [
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T11:32:08.161Z",
+  "completed_at_utc": "2026-12-03T11:32:25.505Z",
+  "duration_ms": 17345,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 11:32:25 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "93",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a6423fbf0c0ec516-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T11:32:08.161Z",
+      "completed_at_utc": "2026-12-03T11:32:25.505Z",
+      "duration_ms": 17345,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:32:25 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "93",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a6423fbf0c0ec516-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "glm-5.3-abliterated",
+      "response_id": "chatcmpl-33f8709abe17",
+      "response_created": 1796297545,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1387,
+      "reasoning_chars": 500
+    }
+  ],
+  "result": "The quiet radicalism of noticing is this: it costs nothing, and it changes everything. A splash of late sun on a chipped mug. The way someone pauses before answering a question they care about. The particular green of leaves just before rain. These are not grand revelations, but they are hinges. They swing a day from automatic to inhabited.\n\nWe are trained to scan, not see. We skim headlines, faces, menus, streets. Efficiency teaches us to reduce the world to labels: tree, car, coworker, Tuesday. But labels are lids. Under them, life keeps boiling. Noticing lifts the lid. It lets the steam out. It returns texture to what habit had flattened.\n\nI think attention is a form of generosity. When you notice someone’s tiredness, their new haircut, the tiny crack in their voice, you are saying, without saying it: you are here, and so am I. Noticing is also a form of resistance. In a world engineered to harvest our eyes, choosing what deserves our focus is a small declaration of independence. You do not have to look at the loudest thing. You can look at the truest thing.\n\nThis is not a demand to be perpetually dazzled. Some days noticing means seeing only that the dishes are done and the light is fading. That counts. The ordinary is not the opposite of the remarkable; it is where the remarkable lives, disguised as something we have seen a thousand times. Notice it once more.",
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 413,
+    "total_tokens": 476
+  },
+  "raw": {
+    "id": "chatcmpl-33f8709abe17",
+    "object": "chat.completion",
+    "created": 1796297545,
+    "model": "glm-5.3-abliterated",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The quiet radicalism of noticing is this: it costs nothing, and it changes everything. A splash of late sun on a chipped mug. The way someone pauses before answering a question they care about. The particular green of leaves just before rain. These are not grand revelations, but they are hinges. They swing a day from automatic to inhabited.\n\nWe are trained to scan, not see. We skim headlines, faces, menus, streets. Efficiency teaches us to reduce the world to labels: tree, car, coworker, Tuesday. But labels are lids. Under them, life keeps boiling. Noticing lifts the lid. It lets the steam out. It returns texture to what habit had flattened.\n\nI think attention is a form of generosity. When you notice someone’s tiredness, their new haircut, the tiny crack in their voice, you are saying, without saying it: you are here, and so am I. Noticing is also a form of resistance. In a world engineered to harvest our eyes, choosing what deserves our focus is a small declaration of independence. You do not have to look at the loudest thing. You can look at the truest thing.\n\nThis is not a demand to be perpetually dazzled. Some days noticing means seeing only that the dishes are done and the light is fading. That counts. The ordinary is not the opposite of the remarkable; it is where the remarkable lives, disguised as something we have seen a thousand times. Notice it once more.",
+          "reasoning_content": "We need answer user asks write freely about whatever want 250 words. Need produce ~250 words. Could choose topic reflective. Need just freewriting. Need maybe exactly around 250. Let's craft original essay on libraries or attention. Need no analysis. Need ~250 words. Ensure word count roughly 250. Write freely about whatever. Maybe topic: \"The Quiet Radicalism of Noticing.\" Around 250 words. Need count approximate. Let's draft 250-ish. Use paragraphs. Need not mention constraints. Let's produce."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 63,
+      "completion_tokens": 413,
+      "total_tokens": 476
+    },
+    "unleashed": {
+      "usage_remaining_pct": 93,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

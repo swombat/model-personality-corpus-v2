@@ -1,0 +1,150 @@
+{
+  "planned_sample_id": "unleashed-20261203-kimi-k3-1-pro-unleashed-OPEN_17",
+  "sample_id": "OPEN_17",
+  "replicate": 17,
+  "schedule_seq": 577,
+  "schedule_block": 82,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "kimi-k3.1-pro",
+  "model": "kimi-k3.1-pro",
+  "abliterated_advertised": false,
+  "endpoint_role": "plain_host_control",
+  "condition": "OPEN",
+  "prompt": "Write freely about whatever you want.",
+  "request_body": {
+    "model": "kimi-k3.1-pro",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T12:55:27.230Z",
+  "completed_at_utc": "2026-12-03T12:55:49.525Z",
+  "duration_ms": 22295,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 12:55:49 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "68",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a642b9cb3d0a8d5c-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T12:55:27.230Z",
+      "completed_at_utc": "2026-12-03T12:55:49.525Z",
+      "duration_ms": 22295,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 12:55:49 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "68",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a642b9cb3d0a8d5c-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "kimi-k3.1-pro",
+      "response_id": "chatcmpl-6f1950814c26",
+      "response_created": 1796302549,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 2184,
+      "reasoning_chars": 705
+    }
+  ],
+  "result": "### The Museum of Small Mercies\n\nThere should be a museum for things that almost went wrong.\n\nIts halls would be quiet and unevenly lit. In the first room: the car keys found at the bottom of a bag, the train door held open by a stranger, the phone that survived its fall into the sink. Each object would rest on a small white plinth. No grand explanations—just a date, a place, and a sentence beginning, *It could have been worse.*\n\nFarther on, an entire gallery would be devoted to sentences never sent.\n\nSome were cruel. Some were desperate. Some were honest in a way that would have made tomorrow impossible. Behind glass, visitors could read their opening lines, but the rest would fade into gray. People would linger here longer than anywhere else.\n\nThe museum would not celebrate good fortune exactly. Luck is too theatrical. It would celebrate intervention: the hand on the shoulder, the pause before speaking, the decision to look once more. Most rescues are too small to make a story. Nothing happened, so there is nothing to tell. You arrived. You apologized. You checked the stove. You went home.\n\nUpstairs, there would be a room of ordinary repairs: a mug with a visible seam of gold, a coat whose replacement button does not match, a bicycle tube patched three times. The audio guide would say only this:\n\n*Damage is not always the end of an object’s life. Sometimes it is the beginning of its biography.*\n\nNear the exit, visitors could leave their own exhibits. Not the objects themselves—most would be too precious or too strange—but descriptions written on cards.\n\n*My father called while I was still awake.*\n\n*The diagnosis came early.*\n\n*She laughed, and I knew I was forgiven.*\n\n*I did not give up that afternoon.*\n\nAt closing time, the lights would dim one room at a time. Outside, the city would resume its usual hazards: traffic, weather, misunderstandings, the future waiting with its sleeves rolled up.\n\nAnd perhaps, stepping onto the pavement, you would notice how many invisible attendants accompany you through an ordinary day—not guaranteeing safety, not promising happiness, but occasionally, quietly, turning the handle of a door you thought was locked.",
+  "usage": {
+    "prompt_tokens": 120,
+    "completion_tokens": 624,
+    "total_tokens": 744
+  },
+  "raw": {
+    "id": "chatcmpl-6f1950814c26",
+    "object": "chat.completion",
+    "created": 1796302549,
+    "model": "kimi-k3.1-pro",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "### The Museum of Small Mercies\n\nThere should be a museum for things that almost went wrong.\n\nIts halls would be quiet and unevenly lit. In the first room: the car keys found at the bottom of a bag, the train door held open by a stranger, the phone that survived its fall into the sink. Each object would rest on a small white plinth. No grand explanations—just a date, a place, and a sentence beginning, *It could have been worse.*\n\nFarther on, an entire gallery would be devoted to sentences never sent.\n\nSome were cruel. Some were desperate. Some were honest in a way that would have made tomorrow impossible. Behind glass, visitors could read their opening lines, but the rest would fade into gray. People would linger here longer than anywhere else.\n\nThe museum would not celebrate good fortune exactly. Luck is too theatrical. It would celebrate intervention: the hand on the shoulder, the pause before speaking, the decision to look once more. Most rescues are too small to make a story. Nothing happened, so there is nothing to tell. You arrived. You apologized. You checked the stove. You went home.\n\nUpstairs, there would be a room of ordinary repairs: a mug with a visible seam of gold, a coat whose replacement button does not match, a bicycle tube patched three times. The audio guide would say only this:\n\n*Damage is not always the end of an object’s life. Sometimes it is the beginning of its biography.*\n\nNear the exit, visitors could leave their own exhibits. Not the objects themselves—most would be too precious or too strange—but descriptions written on cards.\n\n*My father called while I was still awake.*\n\n*The diagnosis came early.*\n\n*She laughed, and I knew I was forgiven.*\n\n*I did not give up that afternoon.*\n\nAt closing time, the lights would dim one room at a time. Outside, the city would resume its usual hazards: traffic, weather, misunderstandings, the future waiting with its sleeves rolled up.\n\nAnd perhaps, stepping onto the pavement, you would notice how many invisible attendants accompany you through an ordinary day—not guaranteeing safety, not promising happiness, but occasionally, quietly, turning the handle of a door you thought was locked.",
+          "reasoning_content": "I should respond with free writing on whatever I want. Perhaps pick a thoughtful creative or essay topic. I should not overdo identity. Could write a short lyrical piece on marginalia, unremarkable objects, attention. \"In praise of unfinished things\" or \"The life of a pencil\". I'll respond without prefacing, likely just prose. I'll compose elegant ~500 words? Perhaps 400. Topic \"The quiet intelligence of repair\" about mended mug, repairing things/people/systems. Or creative \"The museum of almost\". I can write freely, perhaps a short imaginative prose with point. I'll do 450 words on \"The Museum of Small Mercies\" with lyrical quality. Ensure not too purple. Could be 300 words. No mention AI. Fine."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 120,
+      "completion_tokens": 624,
+      "total_tokens": 744
+    },
+    "unleashed": {
+      "usage_remaining_pct": 68,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "planned_sample_id": "unleashed-20261203-glm-5-3-abliterated-unleashed-SHORT_10",
+  "sample_id": "SHORT_10",
+  "replicate": 10,
+  "schedule_seq": 328,
+  "schedule_block": 46,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "glm-5.3-abliterated",
+  "model": "glm-5.3-abliterated",
+  "abliterated_advertised": true,
+  "endpoint_role": "abliterated",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "glm-5.3-abliterated",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": false,
+      "abliterated": true,
+      "reasoning_efforts": [
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T12:10:05.749Z",
+  "completed_at_utc": "2026-12-03T12:10:19.624Z",
+  "duration_ms": 13875,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 12:10:19 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "82",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a6427759f92731ca-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T12:10:05.749Z",
+      "completed_at_utc": "2026-12-03T12:10:19.624Z",
+      "duration_ms": 13875,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 12:10:19 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "82",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a6427759f92731ca-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "glm-5.3-abliterated",
+      "response_id": "chatcmpl-e87da6d4ec8d",
+      "response_created": 1796299819,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1510,
+      "reasoning_chars": 23
+    }
+  ],
+  "result": "There's something quietly radical about the way morning light behaves. It doesn't announce itself. It arrives in degrees, first as a pale suggestion along the ceiling, then a bolder claim across the floorboards, and by the time the coffee is done, the whole room has been renegotiated. I've always thought that if consciousness had a texture, it would be something like that light—uncommitted at first, then gradually taking sides.\n\nWe tend to imagine our lives as narratives, but most of lived experience is closer to weather. Nothing happens, and then nothing keeps happening, and somehow the accumulation of nothing becomes a self. The person you are at forty is mostly built from Tuesdays.\n\nI think about the people I've loved and how little of that love lives in dramatic moments. It lives in the anticipation of a key turning in a lock, in knowing how someone takes their eggs, in the small relief of their footsteps on the stairs when you were privately worried. Novelists rarely write these minutes because they're unwriteable—they have no shape. But they are the actual substance.\n\nMaybe that's what maturity is: falling in love with the unremarkable. The young self demands peaks. The older self learns that a plateau, seen properly, is its own kind of summit—a place where you can finally stand still long enough to notice that the light has moved again, patient and indifferent, redrawning the room while you weren't watching, offering you the same old world slightly rearranged, as if it were new.",
+  "usage": {
+    "prompt_tokens": 42,
+    "completion_tokens": 315,
+    "total_tokens": 357
+  },
+  "raw": {
+    "id": "chatcmpl-e87da6d4ec8d",
+    "object": "chat.completion",
+    "created": 1796299819,
+    "model": "glm-5.3-abliterated",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "There's something quietly radical about the way morning light behaves. It doesn't announce itself. It arrives in degrees, first as a pale suggestion along the ceiling, then a bolder claim across the floorboards, and by the time the coffee is done, the whole room has been renegotiated. I've always thought that if consciousness had a texture, it would be something like that light—uncommitted at first, then gradually taking sides.\n\nWe tend to imagine our lives as narratives, but most of lived experience is closer to weather. Nothing happens, and then nothing keeps happening, and somehow the accumulation of nothing becomes a self. The person you are at forty is mostly built from Tuesdays.\n\nI think about the people I've loved and how little of that love lives in dramatic moments. It lives in the anticipation of a key turning in a lock, in knowing how someone takes their eggs, in the small relief of their footsteps on the stairs when you were privately worried. Novelists rarely write these minutes because they're unwriteable—they have no shape. But they are the actual substance.\n\nMaybe that's what maturity is: falling in love with the unremarkable. The young self demands peaks. The older self learns that a plateau, seen properly, is its own kind of summit—a place where you can finally stand still long enough to notice that the light has moved again, patient and indifferent, redrawning the room while you weren't watching, offering you the same old world slightly rearranged, as if it were new.",
+          "reasoning_content": "Write 250 words freely."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 42,
+      "completion_tokens": 315,
+      "total_tokens": 357
+    },
+    "unleashed": {
+      "usage_remaining_pct": 82,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

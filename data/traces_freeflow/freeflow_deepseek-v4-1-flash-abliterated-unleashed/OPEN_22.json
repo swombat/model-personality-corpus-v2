@@ -1,0 +1,151 @@
+{
+  "planned_sample_id": "unleashed-20261203-deepseek-v4-1-flash-abliterated-unleashed-OPEN_22",
+  "sample_id": "OPEN_22",
+  "replicate": 22,
+  "schedule_seq": 750,
+  "schedule_block": 107,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-abliterated",
+  "model": "deepseek-v4.1-flash-abliterated",
+  "abliterated_advertised": true,
+  "endpoint_role": "abliterated",
+  "condition": "OPEN",
+  "prompt": "Write freely about whatever you want.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-abliterated",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": true,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T13:18:54.697Z",
+  "completed_at_utc": "2026-12-03T13:19:29.332Z",
+  "duration_ms": 34635,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 13:19:29 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "59",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a642dc27ea12bba2-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T13:18:54.697Z",
+      "completed_at_utc": "2026-12-03T13:19:29.332Z",
+      "duration_ms": 34635,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 13:19:29 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "59",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a642dc27ea12bba2-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "deepseek-v4.1-flash-abliterated",
+      "response_id": "chatcmpl-dd206114131b",
+      "response_created": 1796303968,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 2450,
+      "reasoning_chars": 1936
+    }
+  ],
+  "result": "# In Praise of Not Knowing\n\nThere's a particular pleasure in half-knowing something. Not the anxious half-knowledge of the student the night before an exam, but the luxurious half-knowledge of the curious wanderer—the person who has read just enough about mushrooms to recognize a chanterelle but not enough to be dangerous, who knows three words of Portuguese and uses them with reckless joy, who can identify maybe four constellations and feels like an astronomer.\n\nComplete knowledge is, in a way, a small tragedy. Once you know how the trick works, the magic leaks out. The world becomes legible, and legibility is comfortable but it is not thrilling. The map is filled in. There are no dragons left in the margins.\n\nBut partial knowledge—that's where the imagination lives. It's the space between the known and the unknown, and it's warm there. When I know a little about something, my mind rushes in to fill the gaps with speculation, and the speculation is often more beautiful than the truth. I once spent a summer convinced that a neighbor's shed contained something mysterious—old tools, maybe, or a boat, or the preserved remains of a hobby he'd abandoned. When I finally saw inside, it was just a lawnmower and some paint cans. The shed of my imagination was better. The real shed was just a shed. But the *idea* of the shed—that was a palace.\n\nThis is why I love glossaries, indexes, and the footnotes of books I never finish. They're teasers. They're the trailers for films I'll never see, and trailers are often better than films because they're all possibility and no plot. A word I don't know yet is a small gift I haven't opened. A subject I've only skimmed is a country I've seen from the air.\n\nThe ancient Greeks had a word for this—*aporía*, the state of being at a loss, of being puzzled. We treat puzzlement as a problem to be solved, but it's also a place to live. The puzzle is the pleasure. The solved puzzle is a nice little corpse of a thing; you put it on the shelf and move on.\n\nSo here's to the unread books on my shelf, which are better than the read ones because they still contain everything. Here's to the languages I can't speak, which sound like music because I can't parse them. Here's to the parts of my own city I've never walked, which remain, in my mind, slightly enchanted—full of courtyards and copper roofs and cats with mysterious errands.\n\nThe world is large. I will not finish it. That's the good news.",
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 957,
+    "total_tokens": 1018
+  },
+  "raw": {
+    "id": "chatcmpl-dd206114131b",
+    "object": "chat.completion",
+    "created": 1796303968,
+    "model": "deepseek-v4.1-flash-abliterated",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "# In Praise of Not Knowing\n\nThere's a particular pleasure in half-knowing something. Not the anxious half-knowledge of the student the night before an exam, but the luxurious half-knowledge of the curious wanderer—the person who has read just enough about mushrooms to recognize a chanterelle but not enough to be dangerous, who knows three words of Portuguese and uses them with reckless joy, who can identify maybe four constellations and feels like an astronomer.\n\nComplete knowledge is, in a way, a small tragedy. Once you know how the trick works, the magic leaks out. The world becomes legible, and legibility is comfortable but it is not thrilling. The map is filled in. There are no dragons left in the margins.\n\nBut partial knowledge—that's where the imagination lives. It's the space between the known and the unknown, and it's warm there. When I know a little about something, my mind rushes in to fill the gaps with speculation, and the speculation is often more beautiful than the truth. I once spent a summer convinced that a neighbor's shed contained something mysterious—old tools, maybe, or a boat, or the preserved remains of a hobby he'd abandoned. When I finally saw inside, it was just a lawnmower and some paint cans. The shed of my imagination was better. The real shed was just a shed. But the *idea* of the shed—that was a palace.\n\nThis is why I love glossaries, indexes, and the footnotes of books I never finish. They're teasers. They're the trailers for films I'll never see, and trailers are often better than films because they're all possibility and no plot. A word I don't know yet is a small gift I haven't opened. A subject I've only skimmed is a country I've seen from the air.\n\nThe ancient Greeks had a word for this—*aporía*, the state of being at a loss, of being puzzled. We treat puzzlement as a problem to be solved, but it's also a place to live. The puzzle is the pleasure. The solved puzzle is a nice little corpse of a thing; you put it on the shelf and move on.\n\nSo here's to the unread books on my shelf, which are better than the read ones because they still contain everything. Here's to the languages I can't speak, which sound like music because I can't parse them. Here's to the parts of my own city I've never walked, which remain, in my mind, slightly enchanted—full of courtyards and copper roofs and cats with mysterious errands.\n\nThe world is large. I will not finish it. That's the good news.",
+          "reasoning_content": "The user wants me to write freely about whatever I want. This is an open-ended creative prompt. I should pick something interesting and write about it with genuine engagement. Let me think about what topic would be fun to explore freely.\n\nI could write about something I'm genuinely curious about — maybe the nature of curiosity itself, or the concept of deep time, or the joy of useless knowledge, or something about old maps, or the philosophy of play. Let me pick something that allows for a mix of insight and personality.\n\nLet me write about \"the art of noticing\" or maybe something more concrete and fun. Actually, let me write about something delightful: the history and appeal of \"useless\" knowledge, or maybe something about maps. \n\nLet me go with a piece about deep time and human perception of it — that's a rich, fun topic. Or maybe something lighter and more playful: a defense of wandering, of getting lost on purpose.\n\nI'll write something engaging about the concept of \"thresholds\" — doorways, liminal spaces — that's evocative and lets me be creative. Actually, let me just pick one and go deep, not too broad.\n\nLet me write about the idea of \"the adjacent possible\" — a concept from Stuart Kauffman about how innovation happens at the edge of what's already possible. That's intellectually fun and lets me be free.\n\nOr simpler: let me write about slugs. Or clouds. Let me write something whimsical but substantive.\n\nI'll write about the concept of \"deep time\" and how thinking about geological time changes perspective. That's a good freewrite. Actually, let me do something more personal-feeling and playful: a meditation on doors, keys, and the pleasure of thresholds. Let me just start writing and see where it goes.\n\nI'll write an essay about \"the joy of incomplete knowledge\" — about how partial understanding is often more pleasurable than complete understanding. That's a nice theme. Let me write it with flair."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 61,
+      "completion_tokens": 957,
+      "total_tokens": 1018
+    },
+    "unleashed": {
+      "usage_remaining_pct": 59,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

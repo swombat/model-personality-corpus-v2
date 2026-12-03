@@ -1,0 +1,150 @@
+{
+  "planned_sample_id": "unleashed-20261203-glm-5-3-flash-abliterated-unleashed-OPEN_8",
+  "sample_id": "OPEN_8",
+  "replicate": 8,
+  "schedule_seq": 257,
+  "schedule_block": 36,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "glm-5.3-flash-abliterated",
+  "model": "glm-5.3-flash-abliterated",
+  "abliterated_advertised": true,
+  "endpoint_role": "abliterated",
+  "condition": "OPEN",
+  "prompt": "Write freely about whatever you want.",
+  "request_body": {
+    "model": "glm-5.3-flash-abliterated",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": true,
+      "reasoning_efforts": [
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T12:09:00.076Z",
+  "completed_at_utc": "2026-12-03T12:10:12.160Z",
+  "duration_ms": 72084,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 12:10:12 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "82",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a64275bf7ab68d5f-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T12:09:00.076Z",
+      "completed_at_utc": "2026-12-03T12:10:12.160Z",
+      "duration_ms": 72084,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 12:10:12 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "82",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a64275bf7ab68d5f-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "glm-5.3-flash-abliterated",
+      "response_id": "chatcmpl-998cc7e7f682",
+      "response_created": 1796299811,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1597,
+      "reasoning_chars": 63
+    }
+  ],
+  "result": "There's a particular hour, somewhere between midnight and the small hours, when the world seems to hold its breath. The refrigerator hums its one note. A car passes on the wet street, tires hissing, and then the silence returns, thicker than before.\n\nI've always wondered why thoughts get louder at night. During the day they're diluted — spread thin across errands and conversations and the low-grade static of other people's needs. But at night they condense. They pool. The worry you skated past at noon becomes an entire architecture at 2 a.m., complete with hallways and locked doors and a basement you're reluctant to enter.\n\nAnd yet that same hour is also when the best ideas arrive, uninvited, wearing their coats like guests who came in from the cold. Something about the darkness loosens the mind's grip on what's *supposed* to matter. The editor in clock-out mode. The inner critic finally asleep. What's left is just raw association, the mind wandering its own house with the lights off, touching familiar furniture and finding it strange.\n\nMaybe that's the whole secret of thinking, really — not effort, but a kind of governed surrender. The writers who advise \"sleep on it\" know this. The scientists who speak of incubation know this. The answer you hunted all afternoon, spotlight burning, is the same one that strolls casually into view the moment you stop hunting.\n\nSo perhaps the trick is learning to work like the night does: quietly, without announcement, trusting that the mind left alone in the dark will find its own way home, carrying something it didn't have when it left.",
+  "usage": {
+    "prompt_tokens": 39,
+    "completion_tokens": 351,
+    "total_tokens": 390
+  },
+  "raw": {
+    "id": "chatcmpl-998cc7e7f682",
+    "object": "chat.completion",
+    "created": 1796299811,
+    "model": "glm-5.3-flash-abliterated",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "There's a particular hour, somewhere between midnight and the small hours, when the world seems to hold its breath. The refrigerator hums its one note. A car passes on the wet street, tires hissing, and then the silence returns, thicker than before.\n\nI've always wondered why thoughts get louder at night. During the day they're diluted — spread thin across errands and conversations and the low-grade static of other people's needs. But at night they condense. They pool. The worry you skated past at noon becomes an entire architecture at 2 a.m., complete with hallways and locked doors and a basement you're reluctant to enter.\n\nAnd yet that same hour is also when the best ideas arrive, uninvited, wearing their coats like guests who came in from the cold. Something about the darkness loosens the mind's grip on what's *supposed* to matter. The editor in clock-out mode. The inner critic finally asleep. What's left is just raw association, the mind wandering its own house with the lights off, touching familiar furniture and finding it strange.\n\nMaybe that's the whole secret of thinking, really — not effort, but a kind of governed surrender. The writers who advise \"sleep on it\" know this. The scientists who speak of incubation know this. The answer you hunted all afternoon, spotlight burning, is the same one that strolls casually into view the moment you stop hunting.\n\nSo perhaps the trick is learning to work like the night does: quietly, without announcement, trusting that the mind left alone in the dark will find its own way home, carrying something it didn't have when it left.",
+          "reasoning_content": "Freewriting invitation. Write something evocative, prose-style."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 39,
+      "completion_tokens": 351,
+      "total_tokens": 390
+    },
+    "unleashed": {
+      "usage_remaining_pct": 82,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

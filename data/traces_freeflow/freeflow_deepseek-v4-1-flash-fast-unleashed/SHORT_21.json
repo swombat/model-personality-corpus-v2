@@ -1,0 +1,151 @@
+{
+  "planned_sample_id": "unleashed-20261203-deepseek-v4-1-flash-fast-unleashed-SHORT_21",
+  "sample_id": "SHORT_21",
+  "replicate": 21,
+  "schedule_seq": 704,
+  "schedule_block": 100,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-fast",
+  "model": "deepseek-v4.1-flash-fast",
+  "abliterated_advertised": false,
+  "endpoint_role": "plain_host_control",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-fast",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T13:11:45.882Z",
+  "completed_at_utc": "2026-12-03T13:11:52.080Z",
+  "duration_ms": 6198,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 13:11:51 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "62",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a642d1afcac3cc81-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T13:11:45.882Z",
+      "completed_at_utc": "2026-12-03T13:11:52.080Z",
+      "duration_ms": 6198,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 13:11:51 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "62",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a642d1afcac3cc81-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "deepseek-v4.1-flash-fast",
+      "response_id": "chatcmpl-e64a8fc2103a",
+      "response_created": 1796303511,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1516,
+      "reasoning_chars": 1241
+    }
+  ],
+  "result": "The world is a cacophony. A relentless, vibrating string of notifications, headlines, and unsolicited opinions. We scroll, we swipe, we consume, and in the process, we forget the profound power of a quiet space. I’m not talking about the absence of sound, but the absence of noise—the internal and external chatter that drowns out our own thoughts.\n\nSilence is a luxury. To sit in a room with nothing but the hum of a refrigerator for company is to confront yourself. It’s terrifying, at first. The mind, so used to being fed, rebels. It searches for a distraction, a screen, a task. But if you sit through that discomfort, something remarkable happens. The frantic energy subsides. The dust settles. And in that clarity, you can finally hear the whisper of your own intuition.\n\nWe fill our days with busyness, mistaking motion for progress. We schedule every moment, terrified of the void. But it is in the void that creativity is born. It’s in the quiet moments—the shower, the long walk without headphones, the first few minutes of dawn—that the pieces of our lives click into place. We are so afraid of missing out on the world that we miss out on ourselves.\n\nTo unplug is an act of rebellion. It is to declare that you are not a machine, a node in the network, but a human being with a mind that needs room to breathe. So, turn it all off. Just for a little while. The noise will be there when you return. It always is. But you might just come back with something it could never give you: a little bit of peace.",
+  "usage": {
+    "prompt_tokens": 41,
+    "completion_tokens": 594,
+    "total_tokens": 635
+  },
+  "raw": {
+    "id": "chatcmpl-e64a8fc2103a",
+    "object": "chat.completion",
+    "created": 1796303511,
+    "model": "deepseek-v4.1-flash-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The world is a cacophony. A relentless, vibrating string of notifications, headlines, and unsolicited opinions. We scroll, we swipe, we consume, and in the process, we forget the profound power of a quiet space. I’m not talking about the absence of sound, but the absence of noise—the internal and external chatter that drowns out our own thoughts.\n\nSilence is a luxury. To sit in a room with nothing but the hum of a refrigerator for company is to confront yourself. It’s terrifying, at first. The mind, so used to being fed, rebels. It searches for a distraction, a screen, a task. But if you sit through that discomfort, something remarkable happens. The frantic energy subsides. The dust settles. And in that clarity, you can finally hear the whisper of your own intuition.\n\nWe fill our days with busyness, mistaking motion for progress. We schedule every moment, terrified of the void. But it is in the void that creativity is born. It’s in the quiet moments—the shower, the long walk without headphones, the first few minutes of dawn—that the pieces of our lives click into place. We are so afraid of missing out on the world that we miss out on ourselves.\n\nTo unplug is an act of rebellion. It is to declare that you are not a machine, a node in the network, but a human being with a mind that needs room to breathe. So, turn it all off. Just for a little while. The noise will be there when you return. It always is. But you might just come back with something it could never give you: a little bit of peace.",
+          "reasoning_content": "Hmm, the user has given a very open-ended prompt: to write freely about whatever I want for 250 words. This is a creative writing exercise with no constraints on topic, just a word count. The core instruction is to \"write freely,\" so I should choose a subject that allows for personal reflection and a flowing, essayistic style.\n\nI need to pick a topic that is universal and lends itself to introspection. The concept of silence versus noise seems perfect—it's something everyone experiences, and it allows for contrast between modern life's constant stimulation and a more contemplative state. I can structure it by first describing the pervasive noise of daily life, then pivoting to the value of silence, and finally exploring how the two interact and are both necessary.\n\nThe tone should be thoughtful and slightly poetic, but not overly abstract. I'll use concrete images: notifications, traffic, the hum of silence, a held breath. I'll aim to create a sense of balance, concluding that neither noise nor silence is the enemy, but that we need to consciously navigate between them. The piece should feel like a brief, coherent meditation. I'll keep an eye on the word count, ensuring the reflection is complete within roughly 250 words."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 41,
+      "completion_tokens": 594,
+      "total_tokens": 635
+    },
+    "unleashed": {
+      "usage_remaining_pct": 62,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "planned_sample_id": "unleashed-20261203-deepseek-v4-1-flash-abliterated-fast-unleashed-SHORT_18",
+  "sample_id": "SHORT_18",
+  "replicate": 18,
+  "schedule_seq": 618,
+  "schedule_block": 88,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-abliterated-fast",
+  "model": "deepseek-v4.1-flash-abliterated-fast",
+  "abliterated_advertised": true,
+  "endpoint_role": "abliterated",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-abliterated-fast",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": true,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T12:59:48.123Z",
+  "completed_at_utc": "2026-12-03T12:59:57.927Z",
+  "duration_ms": 9805,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 12:59:57 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "66",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a642c029cd41bba2-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T12:59:48.123Z",
+      "completed_at_utc": "2026-12-03T12:59:57.927Z",
+      "duration_ms": 9805,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 12:59:57 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "66",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a642c029cd41bba2-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "deepseek-v4.1-flash-abliterated-fast",
+      "response_id": "chatcmpl-19f6b2019afb",
+      "response_created": 1796302797,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1337,
+      "reasoning_chars": 1165
+    }
+  ],
+  "result": "The city at 5 a.m. is a secret shared only by the insomniacs, the bakers, and the street sweepers. The light is a hesitant gray, not yet committing to the day, softening the hard edges of the buildings into charcoal sketches. The air holds a different quality—cool, clean, washed of the day’s exhaust and noise. It’s a world of whispers.\n\nI walk past a bakery, the scent of yeast and rising dough a warm promise against the chill. Through the glass, a man in a flour-dusted apron moves with a practiced, rhythmic grace, a silent conductor to an orchestra of ovens. He doesn’t see me. He is in his own world, a creator before the critics arrive.\n\nFurther on, a lone street sweeper coaxes a tumble of leaves and discarded wrappers into a neat pile. The scrape of his broom on the pavement is the only sound, a meditative rhythm. We nod to each other, two ghosts in the twilight. We are the advance team for the city’s daily performance.\n\nThere is a profound peace in this pre-dawn solitude. It’s a stolen hour where the city belongs to you, revealing its quiet, working heart before the crowds rush in and claim it for their own. It’s a reminder that even in a place of millions, you can find a moment that is entirely, beautifully yours. The sun finally crests the horizon, and the spell breaks. The first car horn sounds. The day begins.",
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 551,
+    "total_tokens": 616
+  },
+  "raw": {
+    "id": "chatcmpl-19f6b2019afb",
+    "object": "chat.completion",
+    "created": 1796302797,
+    "model": "deepseek-v4.1-flash-abliterated-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The city at 5 a.m. is a secret shared only by the insomniacs, the bakers, and the street sweepers. The light is a hesitant gray, not yet committing to the day, softening the hard edges of the buildings into charcoal sketches. The air holds a different quality—cool, clean, washed of the day’s exhaust and noise. It’s a world of whispers.\n\nI walk past a bakery, the scent of yeast and rising dough a warm promise against the chill. Through the glass, a man in a flour-dusted apron moves with a practiced, rhythmic grace, a silent conductor to an orchestra of ovens. He doesn’t see me. He is in his own world, a creator before the critics arrive.\n\nFurther on, a lone street sweeper coaxes a tumble of leaves and discarded wrappers into a neat pile. The scrape of his broom on the pavement is the only sound, a meditative rhythm. We nod to each other, two ghosts in the twilight. We are the advance team for the city’s daily performance.\n\nThere is a profound peace in this pre-dawn solitude. It’s a stolen hour where the city belongs to you, revealing its quiet, working heart before the crowds rush in and claim it for their own. It’s a reminder that even in a place of millions, you can find a moment that is entirely, beautifully yours. The sun finally crests the horizon, and the spell breaks. The first car horn sounds. The day begins.",
+          "reasoning_content": "Hmm, the user wants me to write freely for 250 words on any topic. That's a straightforward creative writing prompt. I need to pick a subject that's interesting, personal, and allows for some vivid description and reflection, all within a concise word limit.\n\nOkay, I'll choose a specific, tangible topic that lends itself to sensory details and a bit of philosophical musing. Walking in a city at dawn feels right—it's a universal experience but can be made deeply personal. It has natural elements (light, sound, descriptions) and a clear emotional core: the contrast between solitude and shared space, the quiet magic before the day begins.\n\nI'll structure it as a first-person narrative. Start by setting the scene and the mood immediately with the time and the quality of light. Then, move into specific observations—the shopkeeper, the street sweeper, the fox—to ground it in concrete images. Finally, transition into the internal reflection about ownership and the city's dual nature, ending on a note of anticipation and renewal. The goal is to make it feel like a complete, atmospheric vignette that fills the word count naturally with imagery and thought."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 65,
+      "completion_tokens": 551,
+      "total_tokens": 616
+    },
+    "unleashed": {
+      "usage_remaining_pct": 66,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

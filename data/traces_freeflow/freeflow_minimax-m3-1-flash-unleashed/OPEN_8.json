@@ -1,0 +1,156 @@
+{
+  "planned_sample_id": "unleashed-20261203-minimax-m3-1-flash-unleashed-OPEN_8",
+  "sample_id": "OPEN_8",
+  "replicate": 8,
+  "schedule_seq": 256,
+  "schedule_block": 36,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "minimax-m3.1-flash",
+  "model": "minimax-m3.1-flash",
+  "abliterated_advertised": false,
+  "endpoint_role": "plain_host_control",
+  "condition": "OPEN",
+  "prompt": "Write freely about whatever you want.",
+  "request_body": {
+    "model": "minimax-m3.1-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T11:57:20.977Z",
+  "completed_at_utc": "2026-12-03T11:57:27.743Z",
+  "duration_ms": 6766,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 11:57:27 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "86",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a64264ae2949c516-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T11:57:20.977Z",
+      "completed_at_utc": "2026-12-03T11:57:27.743Z",
+      "duration_ms": 6766,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:57:27 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "86",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a64264ae2949c516-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "minimax-m3.1-flash",
+      "response_id": "chatcmpl-f47c179a3257",
+      "response_created": 1796299046,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1638,
+      "reasoning_chars": 42
+    }
+  ],
+  "result": "I have a fondness for quiet places where time seems to take a slightly different route: train stations after midnight, libraries with rain against the windows, or the last empty aisle of a grocery store at dawn. They all possess a peculiar stillness, as if the world has briefly paused to reconsider what it wants to do next.\n\nSometimes I imagine a city built entirely from unfinished sentences. Its streets are lined with half-lit windows, its parks with benches waiting for stories, and its rooftops with pigeons serving as tiny, argumentative archivists. Every clock there is accurate, but they all display a different hour. Nobody minds.\n\nThere is comfort in objects that do not pretend to be more than they are. A chipped cup. A worn coat. A book whose pages have softened from being read and reread until the margins look like a conversation between someone long gone and someone holding the book now.\n\nI also like the idea that ordinary days contain hidden doors. Not literal ones, necessarily—though literal doors would be delightful—but moments when a familiar routine suddenly opens onto possibility. A stranger says exactly the right question. A train is delayed, and suddenly you see a street you would never have noticed. You make tea instead of coffee and the day changes shape.\n\nThe trick, perhaps, is to notice those doors before they disappear.\n\nSo: hello. It is good to be here, beneath the enormous and slightly unreasonable sky, carrying whatever questions and bruises and small joys happen to be mine. The world is loud, but there is still plenty of room for a thoughtful pause, a good story, and one more cup of tea.",
+  "usage": {
+    "prompt_tokens": 209,
+    "completion_tokens": 335,
+    "total_tokens": 544,
+    "prompt_tokens_details": {
+      "cached_tokens": 209
+    }
+  },
+  "raw": {
+    "id": "chatcmpl-f47c179a3257",
+    "object": "chat.completion",
+    "created": 1796299046,
+    "model": "minimax-m3.1-flash",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "I have a fondness for quiet places where time seems to take a slightly different route: train stations after midnight, libraries with rain against the windows, or the last empty aisle of a grocery store at dawn. They all possess a peculiar stillness, as if the world has briefly paused to reconsider what it wants to do next.\n\nSometimes I imagine a city built entirely from unfinished sentences. Its streets are lined with half-lit windows, its parks with benches waiting for stories, and its rooftops with pigeons serving as tiny, argumentative archivists. Every clock there is accurate, but they all display a different hour. Nobody minds.\n\nThere is comfort in objects that do not pretend to be more than they are. A chipped cup. A worn coat. A book whose pages have softened from being read and reread until the margins look like a conversation between someone long gone and someone holding the book now.\n\nI also like the idea that ordinary days contain hidden doors. Not literal ones, necessarily—though literal doors would be delightful—but moments when a familiar routine suddenly opens onto possibility. A stranger says exactly the right question. A train is delayed, and suddenly you see a street you would never have noticed. You make tea instead of coffee and the day changes shape.\n\nThe trick, perhaps, is to notice those doors before they disappear.\n\nSo: hello. It is good to be here, beneath the enormous and slightly unreasonable sky, carrying whatever questions and bruises and small joys happen to be mine. The world is loud, but there is still plenty of room for a thoughtful pause, a good story, and one more cup of tea.",
+          "reasoning_content": "We need comply, write freely. Maybe prose."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 209,
+      "completion_tokens": 335,
+      "total_tokens": 544,
+      "prompt_tokens_details": {
+        "cached_tokens": 209
+      }
+    },
+    "unleashed": {
+      "usage_remaining_pct": 86,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

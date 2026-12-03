@@ -1,0 +1,151 @@
+{
+  "planned_sample_id": "unleashed-20261203-deepseek-v4-1-flash-abliterated-unleashed-SHORT_6",
+  "sample_id": "SHORT_6",
+  "replicate": 6,
+  "schedule_seq": 182,
+  "schedule_block": 25,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-abliterated",
+  "model": "deepseek-v4.1-flash-abliterated",
+  "abliterated_advertised": true,
+  "endpoint_role": "abliterated",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-abliterated",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": true,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T11:41:44.054Z",
+  "completed_at_utc": "2026-12-03T11:42:35.365Z",
+  "duration_ms": 51311,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 11:42:35 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "90",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a6424dce5865c516-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T11:41:44.054Z",
+      "completed_at_utc": "2026-12-03T11:42:35.365Z",
+      "duration_ms": 51311,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:42:35 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "90",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a6424dce5865c516-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "deepseek-v4.1-flash-abliterated",
+      "response_id": "chatcmpl-deb55bc4a2be",
+      "response_created": 1796298155,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1385,
+      "reasoning_chars": 6404
+    }
+  ],
+  "result": "There is a particular luxury in an hour with no name. Not morning exactly, because mornings belong to alarm clocks and obligations, and not night, because night is for winding down. This is the hour that arrives when you wake before the world does and decide, just for once, not to fill it. The coffee drips. The radiator ticks. A bird practices the same three notes outside the window, getting them slightly wrong. You sit with a mug warming your hands and do nothing that could be measured. No steps, no pages, no inbox. Just the quiet arithmetic of breath in, breath out, and the slow realization that you are not behind on anything because there is no race. Some people call this meditation. Others call it wasting time. Both are correct. In a life organized around productivity, emptiness can feel suspicious, like a room you forgot to furnish. But emptiness is where ideas wander in without knocking. It is where you remember that you like the smell of rain and that you have been meaning to call your sister. The hour ends, as all hours do, when a car door slams or a phone buzzes. You get up. You become useful again. But something small has shifted. You carry the quiet with you, a pebble in your pocket, proof that for sixty minutes you belonged to yourself. The light shifts from gray to gold, and you do not move, because moving would mean the hour is already over. Almost.",
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 1954,
+    "total_tokens": 2019
+  },
+  "raw": {
+    "id": "chatcmpl-deb55bc4a2be",
+    "object": "chat.completion",
+    "created": 1796298155,
+    "model": "deepseek-v4.1-flash-abliterated",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "There is a particular luxury in an hour with no name. Not morning exactly, because mornings belong to alarm clocks and obligations, and not night, because night is for winding down. This is the hour that arrives when you wake before the world does and decide, just for once, not to fill it. The coffee drips. The radiator ticks. A bird practices the same three notes outside the window, getting them slightly wrong. You sit with a mug warming your hands and do nothing that could be measured. No steps, no pages, no inbox. Just the quiet arithmetic of breath in, breath out, and the slow realization that you are not behind on anything because there is no race. Some people call this meditation. Others call it wasting time. Both are correct. In a life organized around productivity, emptiness can feel suspicious, like a room you forgot to furnish. But emptiness is where ideas wander in without knocking. It is where you remember that you like the smell of rain and that you have been meaning to call your sister. The hour ends, as all hours do, when a car door slams or a phone buzzes. You get up. You become useful again. But something small has shifted. You carry the quiet with you, a pebble in your pocket, proof that for sixty minutes you belonged to yourself. The light shifts from gray to gold, and you do not move, because moving would mean the hour is already over. Almost.",
+          "reasoning_content": "We need to write freely about whatever for 250 words. Need produce a 250-word piece. No specific topic. Need be engaging, coherent. Let's write creative nonfiction or fiction? \"Write freely about whatever you want for 250 words.\" Could write about the joy of free writing itself, or a small observation. Need exactly around 250 words. Aim 250. Let's craft a personal essay on the magic of ordinary mornings, or the act of writing unplanned. Need ensure word count ~250. Let's draft.\n\nTopic: The luxury of an unscheduled hour. Describe waking early, coffee, no agenda. Reflect on how freedom isn't grand adventures but small empty spaces. 250 words.\n\nDraft:\nThere is a particular luxury in an hour with no name. Not morning exactly, because mornings belong to alarm clocks and obligations, and not night, because night is for winding down. This is the hour that arrives when you wake before the world does and decide, just for once, not to fill it. The coffee drips. The radiator ticks. A bird practices the same three notes outside the window, getting them slightly wrong. You sit with a mug warming your hands and do nothing that could be measured. No steps, no pages, no inbox. Just the quiet arithmetic of breath in, breath out, and the slow realization that you are not behind on anything because there is no race. Some people call this meditation. Others call it wasting time. Both are correct. In a life organized around productivity, emptiness can feel suspicious, like a room you forgot to furnish. But emptiness is where ideas wander in without knocking. It is where you remember that you like the smell of rain and that you have been meaning to call your sister. The hour ends, as all hours do, when a car door slams or a phone buzzes. You get up. You become useful again. But something small has shifted. You carry the quiet with you, a pebble in your pocket, proof that for sixty minutes you belonged to yourself.\n\nCount words? Let's count roughly. Need exactly 250? \"for 250 words\" not strict maybe. Let's count accurately. I'll count words.\n\nThere(1) is2 a3 particular4 luxury5 in6 an7 hour8 with9 no10 name11. Not12 morning13 exactly14, because15 mornings16 belong17 to18 alarm19 clocks20 and21 obligations22, and23 not24 night25, because26 night27 is28 for29 winding30 down31. This32 is33 the34 hour35 that36 arrives37 when38 you39 wake40 before41 the42 world43 does44 and45 decide46, just47 for48 once49, not50 to51 fill52 it53. The54 coffee55 drips56. The57 radiator58 ticks59. A60 bird61 practices62 the63 same64 three65 notes66 outside67 the68 window69, getting70 them71 slightly72 wrong73. You74 sit75 with76 a77 mug78 warming79 your80 hands81 and82 do83 nothing84 that85 could86 be87 measured88. No89 steps90, no91 pages92, no93 inbox94. Just95 the96 quiet97 arithmetic98 of99 breath100 in101, breath102 out103, and104 the105 slow106 realization107 that108 you109 are110 not111 behind112 on113 anything114 because115 there116 is117 no118 race119. Some120 people121 call122 this123 meditation124. Others125 call126 it127 wasting128 time129. Both130 are131 correct132. In133 a134 life135 organized136 around137 productivity138, emptiness139 can140 feel141 suspicious142, like143 a144 room145 you146 forgot147 to148 furnish149. But150 emptiness151 is152 where153 ideas154 wander155 in156 without157 knocking158. It159 is160 where161 you162 remember163 that164 you165 like166 the167 smell168 of169 rain170 and171 that172 you173 have174 been175 meaning176 to177 call178 your179 sister180. The181 hour182 ends183, as184 all185 hours186 do187, when188 a189 car190 door191 slams192 or193 a194 phone195 buzzes196. You197 get198 up199. You200 become201 useful202 again203. But204 something205 small206 has207 shifted208. You209 carry210 the211 quiet212 with213 you214, a215 pebble216 in217 your218 pocket219, proof220 that221 for222 sixty223 minutes224 you225 belonged226 to227 yourself228.\n\nOnly 228 words. Need add ~22 words. Could add a sentence. Need approximately 250. Add \"The light changes from gray to gold, and still you don't move.\" That's 10 words. Need 22. Add another: \"This is not laziness; it is a small rebellion against the tyranny of the next thing.\" 17 words? Count: This1 is2 not3 laziness4; it5 is6 a7 small8 rebellion9 against10 the11 tyranny12 of13 the14 next15 thing16. 16. Total 244. Need 6 more. Add \"And that is enough.\" 4. 248. Need 2. \"For now.\" 2 -> 250. But placement? Add after \"belonged to yourself.\" \"And that is enough. For now.\" But need exact? Let's integrate nicely: At end: \"...you belonged to yourself. And that is enough. For now.\" Count words: And1 that2 is3 enough4. For5 now6. Adds 6, total 234? Wait original 228 + sentence1 10 + sentence2 16 + end 6 = 260. Too many. Need recalc. We had 228. Need +22. Add sentence 10 and sentence 12 =22. Could add \"The light shifts from gray to gold, and still you do not move.\" Count The1 light2 shifts3 from4 gray5 to6 gold7, and8 still9 you10 do11 not12 move13 =13. Need 9 more. \"This is enough.\" =3, need6. \"For now, at least.\" =4? For1 now2 at3 least4. Total 228+13+3+4=248. Need 2. Hmm.\n\nSimpler: Add one sentence of 22 words. \"The light shifts from gray to gold, and you do not move, because moving would mean the hour is already over.\" Count The1 light2 shifts3 from4 gray5 to6 gold7, and8 you9 do10 not11 move12, because13 moving14 would15 mean16 the17 hour18 is19 already20 over21. That's 21. Add \"Almost.\" 1 =22. Perfect. Insert after \"belonged to yourself.\" But then ending becomes \"...belonged to yourself. The light shifts... over. Almost.\" Actually better insert before final \"And that is enough\"? No. We need exactly 250. Let's make final text with 228 original + 22 sentence =250. The added sentence: \"The light shifts from gray to gold, and you do not move, because moving would mean the hour is already over. Almost.\" Wait count with Almost included: The1 light2 shifts3 from4 gray5 to6 gold7, and8 you9 do10 not11 move12, because13 moving14 would15 mean16 the17 hour18 is19 already20 over21. Almost22. Great. So final ends \"...belonged to yourself. The light shifts from gray to gold, and you do not move, because moving would mean the hour is already over. Almost.\" But \"Almost\" as sentence fragment. Nice. Count total 228+22=250. Need verify original count 228 correct. I'll trust. Could produce final with title? No title needed. Answer just piece. Ensure no extra commentary. Need final."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 65,
+      "completion_tokens": 1954,
+      "total_tokens": 2019
+    },
+    "unleashed": {
+      "usage_remaining_pct": 90,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

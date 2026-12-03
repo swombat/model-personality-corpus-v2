@@ -1,0 +1,151 @@
+{
+  "planned_sample_id": "unleashed-20261203-deepseek-v4-1-flash-abliterated-fast-unleashed-SHORT_21",
+  "sample_id": "SHORT_21",
+  "replicate": 21,
+  "schedule_seq": 703,
+  "schedule_block": 100,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-abliterated-fast",
+  "model": "deepseek-v4.1-flash-abliterated-fast",
+  "abliterated_advertised": true,
+  "endpoint_role": "abliterated",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-abliterated-fast",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": true,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T13:11:37.387Z",
+  "completed_at_utc": "2026-12-03T13:11:45.730Z",
+  "duration_ms": 8342,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 13:11:45 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "62",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a642d17aaed3cc81-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T13:11:37.387Z",
+      "completed_at_utc": "2026-12-03T13:11:45.730Z",
+      "duration_ms": 8342,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 13:11:45 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "62",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a642d17aaed3cc81-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "deepseek-v4.1-flash-abliterated-fast",
+      "response_id": "chatcmpl-7db454fe9d8a",
+      "response_created": 1796303505,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1252,
+      "reasoning_chars": 1295
+    }
+  ],
+  "result": "We are all waiting. For the kettle to boil, for the traffic light to change, for the email that will confirm or deny our future. Waiting is the quiet hum beneath the noise of our lives. At the station, this truth is distilled. We stand on the platform, a temporary gathering of strangers united by a shared, unspoken purpose: departure.\n\nThe air is cold, sharp with the scent of rain and diesel. The digital clock flicks through its red numbers with an indifferent rhythm. We are all looking down the tracks, our gazes pulled toward a vanishing point where the rails converge and disappear. The tracks are like arteries, a lifeblood of promises and obligations.\n\nThere is a particular kind of poetry in this enforced stillness. It’s a space for stolen thoughts, for mental rehearsals of conversations yet to happen. A man checks his watch for the fifth time in a minute. A woman listens to music, her eyes closed, swaying to a private melody. We are together in our waiting, yet entirely alone.\n\nThen, a distant rumble. The low, metallic groan of an approaching train. There’s a collective shift in the air, a subtle leaning forward. The wait is almost over. On the platform, we are all just people in transit, waiting for the journey to finally begin.",
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 524,
+    "total_tokens": 589
+  },
+  "raw": {
+    "id": "chatcmpl-7db454fe9d8a",
+    "object": "chat.completion",
+    "created": 1796303505,
+    "model": "deepseek-v4.1-flash-abliterated-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "We are all waiting. For the kettle to boil, for the traffic light to change, for the email that will confirm or deny our future. Waiting is the quiet hum beneath the noise of our lives. At the station, this truth is distilled. We stand on the platform, a temporary gathering of strangers united by a shared, unspoken purpose: departure.\n\nThe air is cold, sharp with the scent of rain and diesel. The digital clock flicks through its red numbers with an indifferent rhythm. We are all looking down the tracks, our gazes pulled toward a vanishing point where the rails converge and disappear. The tracks are like arteries, a lifeblood of promises and obligations.\n\nThere is a particular kind of poetry in this enforced stillness. It’s a space for stolen thoughts, for mental rehearsals of conversations yet to happen. A man checks his watch for the fifth time in a minute. A woman listens to music, her eyes closed, swaying to a private melody. We are together in our waiting, yet entirely alone.\n\nThen, a distant rumble. The low, metallic groan of an approaching train. There’s a collective shift in the air, a subtle leaning forward. The wait is almost over. On the platform, we are all just people in transit, waiting for the journey to finally begin.",
+          "reasoning_content": "Hmm, the user has given a very open-ended prompt: to write freely about whatever I want for 250 words. This is a chance for creative expression without strict constraints. The main challenge is to choose a topic that is engaging, reflective, and can be developed into a coherent piece of around 250 words.\n\nI should pick something universally relatable but with room for poetic depth. The concept of \"waiting\" comes to mind—it's a common human experience that can be explored in a metaphorical and literal sense. It allows for a narrative that moves from the mundane to the profound, which could be compelling.\n\nI can structure it by starting with small, everyday examples of waiting to ground the reader, then expand to larger, life-defining instances. This creates a natural progression. To give it a beautiful anchor, I'll use the image of a train station as a central metaphor, weaving it through to depict the different textures of waiting. The piece should end on a unified, metaphorical note, tying all the examples back together and leaving the reader with a resonant image.\n\nThe tone should be observational and slightly lyrical, but not overly sentimental. The goal is to make the abstract feel concrete and shared, staying within the word limit by keeping the prose tight and focused."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 65,
+      "completion_tokens": 524,
+      "total_tokens": 589
+    },
+    "unleashed": {
+      "usage_remaining_pct": 62,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

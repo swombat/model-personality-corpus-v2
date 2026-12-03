@@ -1,0 +1,156 @@
+{
+  "planned_sample_id": "unleashed-20261203-minimax-m3-1-flash-unleashed-SHORT_10",
+  "sample_id": "SHORT_10",
+  "replicate": 10,
+  "schedule_seq": 326,
+  "schedule_block": 46,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "minimax-m3.1-flash",
+  "model": "minimax-m3.1-flash",
+  "abliterated_advertised": false,
+  "endpoint_role": "plain_host_control",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "minimax-m3.1-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T12:09:55.792Z",
+  "completed_at_utc": "2026-12-03T12:10:05.597Z",
+  "duration_ms": 9805,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 12:10:05 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "82",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a642771bb98f31ca-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T12:09:55.792Z",
+      "completed_at_utc": "2026-12-03T12:10:05.597Z",
+      "duration_ms": 9805,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 12:10:05 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "82",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a642771bb98f31ca-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "minimax-m3.1-flash",
+      "response_id": "chatcmpl-0a5f39eb7f5f",
+      "response_created": 1796299805,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1479,
+      "reasoning_chars": 2696
+    }
+  ],
+  "result": "I have always imagined a small town tucked between two rivers, where every bridge had a name and every baker knew the morning habits of the people who lived nearby. In summer, the streets smelled of warm bread, cut grass, and rain arriving from far away. Children rode bicycles along the riverbank, racing swallows that dipped toward the water before vanishing into the willows.\n\nAt dusk, the town changed its voice. Shop shutters closed with a cheerful clang, lamps glowed gold in the windows, and someone always began playing an accordion near the square. I would sit on a stone bench and listen, pretending I understood every note. Sometimes an old woman joined the musician, singing in a language I did not know. Her songs floated above the rooftops, turning ordinary evening into something ancient and tender.\n\nThe next morning, I discovered that the town had disappeared. The rivers flowed without bridges, the houses stood empty, and the square was covered in pale grass. Yet the accordion was still there, resting on the bench as if waiting. When I touched it, the keys gave a lonely chord. Far away, a window lit up, then another. People stepped outside, rubbing their eyes, smiling at one another as though waking from the same dream.\n\nI opened the accordion’s worn case and found a photograph inside. It showed this square, crowded with dancers, their clothes bright as summer flowers. On the back, someone had written: “Every place is temporary, but music remembers.”",
+  "usage": {
+    "prompt_tokens": 223,
+    "completion_tokens": 979,
+    "total_tokens": 1202,
+    "prompt_tokens_details": {
+      "cached_tokens": 202
+    }
+  },
+  "raw": {
+    "id": "chatcmpl-0a5f39eb7f5f",
+    "object": "chat.completion",
+    "created": 1796299805,
+    "model": "minimax-m3.1-flash",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "I have always imagined a small town tucked between two rivers, where every bridge had a name and every baker knew the morning habits of the people who lived nearby. In summer, the streets smelled of warm bread, cut grass, and rain arriving from far away. Children rode bicycles along the riverbank, racing swallows that dipped toward the water before vanishing into the willows.\n\nAt dusk, the town changed its voice. Shop shutters closed with a cheerful clang, lamps glowed gold in the windows, and someone always began playing an accordion near the square. I would sit on a stone bench and listen, pretending I understood every note. Sometimes an old woman joined the musician, singing in a language I did not know. Her songs floated above the rooftops, turning ordinary evening into something ancient and tender.\n\nThe next morning, I discovered that the town had disappeared. The rivers flowed without bridges, the houses stood empty, and the square was covered in pale grass. Yet the accordion was still there, resting on the bench as if waiting. When I touched it, the keys gave a lonely chord. Far away, a window lit up, then another. People stepped outside, rubbing their eyes, smiling at one another as though waking from the same dream.\n\nI opened the accordion’s worn case and found a photograph inside. It showed this square, crowded with dancers, their clothes bright as summer flowers. On the back, someone had written: “Every place is temporary, but music remembers.”",
+          "reasoning_content": "We need write exactly 250 words likely. Need count. Draft and count carefully. We can provide 250 words. Let's draft paragraphs count via numbered tokens mentally. Need exact. Use word counting. Let's compose then count indexed.\n\n\"Windows\" etc. Let's count.\n\nI(1) have2 always3 imagined4 a5 small6 town7 tucked8 between9 two10 rivers,11 where12 every13 bridge14 had15 a16 name17 and18 every19 baker20 knew21 the22 morning23 habits24 of25 the26 people27 who28 lived29 nearby.30 In31 summer,32 the33 streets34 smelled35 of36 warm37 bread,38 cut39 grass,40 and41 rain42 arriving43 from44 far45 away.46 Children47 rode48 bicycles49 along50 the51 riverbank,52 racing53 swallows54 that55 dipped56 toward57 the58 water59 before60 vanishing61 into62 the63 willows.64\n\nAt65 dusk,66 the67 town68 changed69 its70 voice.71 Shop72 shutters73 closed74 with75 a76 cheerful77 clang,78 lamps79 glowed80 gold81 in82 the83 windows,84 and85 someone86 always87 began88 playing89 a91 accordion92 near93 the94 square.95 I96 would97 sit98 on99 a100 stone101 bench102 and103 listen,104 pretending105 I106 understood107 every108 note.109 Sometimes110 an111 old112 woman113 joined114 the115 musician,116 singing117 in118 a119 language120 I121 did122 not123 know.124 Her125 songs126 floated127 above128 the129 rooftops,130 turning131 ordinary132 evening133 into134 something135 ancient136 and137 tender.138\n\nThe139 next140 morning,141 I142 discovered143 that144 the145 town146 had147 disappeared.148 The149 rivers150 flowed151 without152 bridges,153 the154 houses155 stood156 empty,157 and158 the159 square160 was161 covered162 in163 pale164 grass.165 Yet166 the167 accordion168 was169 still170 there,171 resting172 on173 the174 bench175 as176 if177 waiting.178 When179 I180 touched181 it,182 the183 keys184 gave185 a186 soft,187 lonely188 chord.189 Far190 away,191 a192 window193 lit194 up,195 then196 another.197 People198 stepped199 outside,200 rubbing201 their202 eyes,203 smiling204 at205 one206 another207 as208 though209 waking210 from211 the212 same213 impossible214 dream.215\n\nI216 opened217 the218 accordion’s219 worn220 case221 and222 found223 a224 photograph225 inside.226 It227 showed228 this229 square,230 crowded231 with232 dancers,233 their234 clothes235 bright236 as237 summer238 flowers.239 On240 the241 back,242 someone243 had244 written:245 “Every246 place247 is248 temporary,249 but250 music251 remembers.”252\n\n252, remove two words. Could remove \"soft,\" and \"impossible\" perhaps. Then exactly 250. Ensure punctuation token. Revised \"...keys gave a lonely chord\" removes soft (one). \"...the same dream\" removes impossible (one). Great. Exactly 250. Need maybe title counts? Don't add title. Final exact."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 223,
+      "completion_tokens": 979,
+      "total_tokens": 1202,
+      "prompt_tokens_details": {
+        "cached_tokens": 202
+      }
+    },
+    "unleashed": {
+      "usage_remaining_pct": 82,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

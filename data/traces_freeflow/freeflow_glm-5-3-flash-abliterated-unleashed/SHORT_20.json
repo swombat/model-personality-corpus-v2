@@ -1,0 +1,150 @@
+{
+  "planned_sample_id": "unleashed-20261203-glm-5-3-flash-abliterated-unleashed-SHORT_20",
+  "sample_id": "SHORT_20",
+  "replicate": 20,
+  "schedule_seq": 679,
+  "schedule_block": 96,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "glm-5.3-flash-abliterated",
+  "model": "glm-5.3-flash-abliterated",
+  "abliterated_advertised": true,
+  "endpoint_role": "abliterated",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "glm-5.3-flash-abliterated",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": true,
+      "reasoning_efforts": [
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T13:07:28.473Z",
+  "completed_at_utc": "2026-12-03T13:07:34.412Z",
+  "duration_ms": 5939,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 13:07:34 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "63",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a642cb66fe0acc81-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T13:07:28.473Z",
+      "completed_at_utc": "2026-12-03T13:07:34.412Z",
+      "duration_ms": 5939,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 13:07:34 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "63",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a642cb66fe0acc81-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "glm-5.3-flash-abliterated",
+      "response_id": "chatcmpl-2e5acba130cb",
+      "response_created": 1796303253,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1576,
+      "reasoning_chars": 30
+    }
+  ],
+  "result": "The lighthouse keeper's daughter kept a ledger of shipwrecks the way other children kept diaries. Each entry was a small obituary: the *Marigold*, lost March 1841, all hands; the *Thomas Franklin*, driven onto the reef in fog, one survivor who never spoke again. She wrote in a careful hand, and though she could not have known it, she was inventing a kind of history that official records would never bother to preserve. The Admiralty logged numbers and tonnage. She logged the details: a single boot washed ashore, a crate of oranges scattered across the rocks, the smell of coffee that carried from a wrecked galley for three days after the crew had drowned.\n\nThis is what memory does when institutions fail it. Someone, usually someone unnoticed, decides that the particulars matter. The grand narratives survive in marble and textbooks, but the texture of the past lives in ledgers like hers, in letters tucked into Bibles, in the recollections of people nobody thought to interview until it was nearly too late.\n\nI think about her often when I scroll through the internet's vast, careless archive. We have never recorded more, and understood less what to keep. Every photograph, every post, every half-formed thought is preserved by default, and so nothing is preserved by intention. The lighthouse keeper's daughter chose her few hundred entries because each one had cost someone everything. Perhaps the discipline of scarcity is what makes remembering an act of meaning rather than mere accumulation. She had room for only what mattered, and so she found out what did.",
+  "usage": {
+    "prompt_tokens": 43,
+    "completion_tokens": 333,
+    "total_tokens": 376
+  },
+  "raw": {
+    "id": "chatcmpl-2e5acba130cb",
+    "object": "chat.completion",
+    "created": 1796303253,
+    "model": "glm-5.3-flash-abliterated",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The lighthouse keeper's daughter kept a ledger of shipwrecks the way other children kept diaries. Each entry was a small obituary: the *Marigold*, lost March 1841, all hands; the *Thomas Franklin*, driven onto the reef in fog, one survivor who never spoke again. She wrote in a careful hand, and though she could not have known it, she was inventing a kind of history that official records would never bother to preserve. The Admiralty logged numbers and tonnage. She logged the details: a single boot washed ashore, a crate of oranges scattered across the rocks, the smell of coffee that carried from a wrecked galley for three days after the crew had drowned.\n\nThis is what memory does when institutions fail it. Someone, usually someone unnoticed, decides that the particulars matter. The grand narratives survive in marble and textbooks, but the texture of the past lives in ledgers like hers, in letters tucked into Bibles, in the recollections of people nobody thought to interview until it was nearly too late.\n\nI think about her often when I scroll through the internet's vast, careless archive. We have never recorded more, and understood less what to keep. Every photograph, every post, every half-formed thought is preserved by default, and so nothing is preserved by intention. The lighthouse keeper's daughter chose her few hundred entries because each one had cost someone everything. Perhaps the discipline of scarcity is what makes remembering an act of meaning rather than mere accumulation. She had room for only what mattered, and so she found out what did.",
+          "reasoning_content": "Write ~250 words on any topic."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 43,
+      "completion_tokens": 333,
+      "total_tokens": 376
+    },
+    "unleashed": {
+      "usage_remaining_pct": 63,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

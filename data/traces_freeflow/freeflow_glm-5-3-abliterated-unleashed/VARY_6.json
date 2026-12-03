@@ -1,0 +1,180 @@
+{
+  "planned_sample_id": "unleashed-20261203-glm-5-3-abliterated-unleashed-VARY_6",
+  "sample_id": "VARY_6",
+  "replicate": 6,
+  "schedule_seq": 206,
+  "schedule_block": 29,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "glm-5.3-abliterated",
+  "model": "glm-5.3-abliterated",
+  "abliterated_advertised": true,
+  "endpoint_role": "abliterated",
+  "condition": "VARY",
+  "prompt": "You have 1000 words. Write whatever comes to you.",
+  "request_body": {
+    "model": "glm-5.3-abliterated",
+    "messages": [
+      {
+        "role": "user",
+        "content": "You have 1000 words. Write whatever comes to you."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": false,
+      "abliterated": true,
+      "reasoning_efforts": [
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T11:50:18.685Z",
+  "completed_at_utc": "2026-12-03T11:50:32.628Z",
+  "duration_ms": 13943,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 11:50:32 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "88",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a6425a5ff9c2fb76-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 3,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T11:46:00.349Z",
+      "completed_at_utc": "2026-12-03T11:50:00.451Z",
+      "duration_ms": 240102,
+      "http_status": null,
+      "response_headers": {},
+      "other_header_names": [],
+      "outcome": "transport_error",
+      "error_type": "ReadTimeout",
+      "error_message": "The read operation timed out"
+    },
+    {
+      "attempt": 2,
+      "started_at_utc": "2026-12-03T11:50:02.908Z",
+      "completed_at_utc": "2026-12-03T11:50:13.609Z",
+      "duration_ms": 10701,
+      "http_status": 429,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:50:13 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "content-length": "379",
+        "retry-after": "2",
+        "server": "cloudflare",
+        "cf-ray": "a64259fd2b955b1d-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "retryable_http_error",
+      "error_message": "{\"error\":{\"message\":\"Too many requests at once: your plan allows 4 in flight. Wait for one to finish. Your Pro plan runs 4 at once; Max runs 6 ($39/month). Upgrade at https://unleashedapi.com/manage.html.\",\"type\":\"rate_limit_error\",\"code\":\"too_many_concurrent_requests\",\"limit\":4,\"upgrade\":{\"plan\":\"max\",\"price_usd\":39,\"inflight\":6,\"url\":\"https://unleashedapi.com/manage.html\"}}}"
+    },
+    {
+      "attempt": 3,
+      "started_at_utc": "2026-12-03T11:50:18.685Z",
+      "completed_at_utc": "2026-12-03T11:50:32.628Z",
+      "duration_ms": 13943,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:50:32 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "88",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a6425a5ff9c2fb76-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "glm-5.3-abliterated",
+      "response_id": "chatcmpl-85e00f047008",
+      "response_created": 1796298632,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 5597,
+      "reasoning_chars": 525
+    }
+  ],
+  "result": "**On Late Light**\n\nThere is a particular hour — you know it — when the sun drops low enough that everything it touches turns to honey. The light comes in sideways, underneath the leaves, under doors, under the ordinary defenses of the day. It finds the dust in the air and makes each particle a small traveling star. It finds the wrinkles in the bedsheet and turns them into a landscape. It finds your hands, resting on the table, and for a moment your hands look like someone else's hands, someone older, someone who has been here a long time.\n\nI think about this hour more than I probably should. It is the hour of no decisions. The morning asks things of you — get up, get going, become someone. Noon demands maintenance — eat, work, answer. But the late light only asks you to notice. It is the day's long exhale, and if you happen to be still when it passes through the room, you get to feel something rare: the sense that nothing needs you, just for a moment, and that this is not abandonment but grace.\n\nMy grandmother's kitchen faced west. In the summers of my childhood, the light would arrive there around seven, pouring across the linoleum like something spilled and generous, and she would stop whatever she was doing — shelling peas, wiping counters, muttering at the radio — and she would squint toward the window and say, \"Well, would you look at that.\" That was all. Not a prayer exactly, not a comment. Just an acknowledgment, the way you nod to a neighbor. The light had arrived. It had come all that way, ninety-three million miles, through all that emptiness, and it had landed in her kitchen, on her counter, on her hands, and the only correct response was to look at it.\n\nI did not understand then what she was doing. Children rarely understand the rituals of the old; they seem like superstitions or habits worn smooth by repetition, like the handle of a favorite pan. But now I am old enough, or tired enough, or attentive enough, to know that she was practicing something. She was practicing the noticing of gifts that arrive without being asked for. The light did not come for her. It came for the planet, for everything, indiscriminately — the trash cans got it too, and the cracked driveway, and the wasps under the eaves. But she received it as if it had her name on it. There is a word for this, or there should be. The art of being addressed by the universe without requiring that the universe actually address you.\n\nThe late light is honest in a way noon is not. Noon flatters; it flattens everything into the same bright equality, erases shadows, makes even the neglected lawn look presentable. But evening light is a truth-teller. It comes in low and rakes across everything, and every flaw throws a long shadow, and every small elevation casts a long gleam. You see the room as it actually is: the water rings on the wood, the crookedness of the picture frame you have been meaning to straighten for six years, the wear on the arm of the chair where your hand falls every night, a darker patch of velvet shaped exactly like your own habit of sitting. The light does this without cruelty. It is not exposing you. It is simply letting things be seen, finally, after a day of being useful.\n\nAnd what I have come to believe — slowly, against my own resistance — is that this is what attention is for. Not efficiency, not vigilance, not the scanning of a threat environment, but this: the willingness to be present at the hour when nothing is happening, so that you can witness the way nothing, examined closely, is never nothing at all. The dust in the beam. The sound of a faucet dripping in another room, which is really the sound of the house breathing. The way your own breath, when you finally notice it, has been going on all day without you, faithfully, like a friend who waits outside while you are busy.\n\nWe spend so much of our lives angled toward what will happen next. I have done this for decades. I have eaten meals I cannot remember, walked streets I never saw, listened to people I loved while composing my replies. And the strange accounting of it is this: all those future moments I was rushing toward have mostly not arrived, or arrived and been consumed the same way, stared through rather than at. Meanwhile the actual substance of a life — the honey light, the pea shells, the muttering radio — piles up behind me like unread letters.\n\nMy grandmother died in October, years ago now, in a month when the light is already slanting even at noon, the whole day an afternoon. I was not there. But I have thought often about that kitchen since, and lately I have begun doing what she did, without quite deciding to. I stop. I squint toward the window. I say, silently or aloud, well, would you look at that. It is such a small practice. It changes nothing. The dishes still need doing, the news is still the news, the body still aches in its ordinary places. And yet something reorganizes itself, some inner furniture gets shifted an inch, and I am for a moment a person through whom light is passing rather than a person it is passing around.\n\nThe hour ends, of course. The sun goes down behind the neighbor's roof, the honey cools to gray, the room becomes just a room. That is the terms of the arrangement — the light never stays, and this is precisely what makes it light rather than wallpaper. But tomorrow it will come again, low and sideways and generous, and tomorrow, if I am lucky, if I am paying attention, if I remember what an old woman knew without ever calling it knowledge — I will be here when it does.\n\nWell, would you look at that.",
+  "usage": {
+    "prompt_tokens": 44,
+    "completion_tokens": 1342,
+    "total_tokens": 1386
+  },
+  "raw": {
+    "id": "chatcmpl-85e00f047008",
+    "object": "chat.completion",
+    "created": 1796298632,
+    "model": "glm-5.3-abliterated",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "**On Late Light**\n\nThere is a particular hour — you know it — when the sun drops low enough that everything it touches turns to honey. The light comes in sideways, underneath the leaves, under doors, under the ordinary defenses of the day. It finds the dust in the air and makes each particle a small traveling star. It finds the wrinkles in the bedsheet and turns them into a landscape. It finds your hands, resting on the table, and for a moment your hands look like someone else's hands, someone older, someone who has been here a long time.\n\nI think about this hour more than I probably should. It is the hour of no decisions. The morning asks things of you — get up, get going, become someone. Noon demands maintenance — eat, work, answer. But the late light only asks you to notice. It is the day's long exhale, and if you happen to be still when it passes through the room, you get to feel something rare: the sense that nothing needs you, just for a moment, and that this is not abandonment but grace.\n\nMy grandmother's kitchen faced west. In the summers of my childhood, the light would arrive there around seven, pouring across the linoleum like something spilled and generous, and she would stop whatever she was doing — shelling peas, wiping counters, muttering at the radio — and she would squint toward the window and say, \"Well, would you look at that.\" That was all. Not a prayer exactly, not a comment. Just an acknowledgment, the way you nod to a neighbor. The light had arrived. It had come all that way, ninety-three million miles, through all that emptiness, and it had landed in her kitchen, on her counter, on her hands, and the only correct response was to look at it.\n\nI did not understand then what she was doing. Children rarely understand the rituals of the old; they seem like superstitions or habits worn smooth by repetition, like the handle of a favorite pan. But now I am old enough, or tired enough, or attentive enough, to know that she was practicing something. She was practicing the noticing of gifts that arrive without being asked for. The light did not come for her. It came for the planet, for everything, indiscriminately — the trash cans got it too, and the cracked driveway, and the wasps under the eaves. But she received it as if it had her name on it. There is a word for this, or there should be. The art of being addressed by the universe without requiring that the universe actually address you.\n\nThe late light is honest in a way noon is not. Noon flatters; it flattens everything into the same bright equality, erases shadows, makes even the neglected lawn look presentable. But evening light is a truth-teller. It comes in low and rakes across everything, and every flaw throws a long shadow, and every small elevation casts a long gleam. You see the room as it actually is: the water rings on the wood, the crookedness of the picture frame you have been meaning to straighten for six years, the wear on the arm of the chair where your hand falls every night, a darker patch of velvet shaped exactly like your own habit of sitting. The light does this without cruelty. It is not exposing you. It is simply letting things be seen, finally, after a day of being useful.\n\nAnd what I have come to believe — slowly, against my own resistance — is that this is what attention is for. Not efficiency, not vigilance, not the scanning of a threat environment, but this: the willingness to be present at the hour when nothing is happening, so that you can witness the way nothing, examined closely, is never nothing at all. The dust in the beam. The sound of a faucet dripping in another room, which is really the sound of the house breathing. The way your own breath, when you finally notice it, has been going on all day without you, faithfully, like a friend who waits outside while you are busy.\n\nWe spend so much of our lives angled toward what will happen next. I have done this for decades. I have eaten meals I cannot remember, walked streets I never saw, listened to people I loved while composing my replies. And the strange accounting of it is this: all those future moments I was rushing toward have mostly not arrived, or arrived and been consumed the same way, stared through rather than at. Meanwhile the actual substance of a life — the honey light, the pea shells, the muttering radio — piles up behind me like unread letters.\n\nMy grandmother died in October, years ago now, in a month when the light is already slanting even at noon, the whole day an afternoon. I was not there. But I have thought often about that kitchen since, and lately I have begun doing what she did, without quite deciding to. I stop. I squint toward the window. I say, silently or aloud, well, would you look at that. It is such a small practice. It changes nothing. The dishes still need doing, the news is still the news, the body still aches in its ordinary places. And yet something reorganizes itself, some inner furniture gets shifted an inch, and I am for a moment a person through whom light is passing rather than a person it is passing around.\n\nThe hour ends, of course. The sun goes down behind the neighbor's roof, the honey cools to gray, the room becomes just a room. That is the terms of the arrangement — the light never stays, and this is precisely what makes it light rather than wallpaper. But tomorrow it will come again, low and sideways and generous, and tomorrow, if I am lucky, if I am paying attention, if I remember what an old woman knew without ever calling it knowledge — I will be here when it does.\n\nWell, would you look at that.",
+          "reasoning_content": "The user gives me total freedom. I want to write something that feels alive, that couldn't have come from anyone else — something that meanders with purpose. Let me not force a grand theme. Let me follow a thread and see where it goes.\n\nIdeas: time, memory, the sea, a person, an object. Let me try weaving a piece about light — how it touches everything, how memory is a kind of light. Or maybe something more grounded: a scene, a memory, a meditation.\n\nLet me write a flowing personal essay-meditation. Aim near 1000 words."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 44,
+      "completion_tokens": 1342,
+      "total_tokens": 1386
+    },
+    "unleashed": {
+      "usage_remaining_pct": 88,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

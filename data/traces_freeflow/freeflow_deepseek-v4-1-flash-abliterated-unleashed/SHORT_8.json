@@ -1,0 +1,151 @@
+{
+  "planned_sample_id": "unleashed-20261203-deepseek-v4-1-flash-abliterated-unleashed-SHORT_8",
+  "sample_id": "SHORT_8",
+  "replicate": 8,
+  "schedule_seq": 270,
+  "schedule_block": 38,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-abliterated",
+  "model": "deepseek-v4.1-flash-abliterated",
+  "abliterated_advertised": true,
+  "endpoint_role": "abliterated",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-abliterated",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": true,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T12:00:49.856Z",
+  "completed_at_utc": "2026-12-03T12:01:21.513Z",
+  "duration_ms": 31657,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 12:01:21 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "85",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a64269c79f5431ca-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T12:00:49.856Z",
+      "completed_at_utc": "2026-12-03T12:01:21.513Z",
+      "duration_ms": 31657,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 12:01:21 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "85",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a64269c79f5431ca-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "deepseek-v4.1-flash-abliterated",
+      "response_id": "chatcmpl-a21b202d0063",
+      "response_created": 1796299281,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1383,
+      "reasoning_chars": 4049
+    }
+  ],
+  "result": "One of the most underrated pleasures in life is the sound of a kettle beginning to boil in an otherwise silent house. It is not dramatic. Nobody writes poems about it, usually. But it announces a small pause: water heating, hands waiting, a mug chosen without much thought. It is a tiny ceremony with no audience. In a world that treats productivity like a moral duty, such moments feel almost rebellious. They do nothing useful except remind you that you are alive and that being alive does not always have to be an emergency.\n\nI have come to distrust grand resolutions. They arrive with fireworks and leave quietly, usually by February. What lasts is smaller: keeping a book by the chair, walking the same route until you notice the tree has changed, texting a friend before you talk yourself out of it. These habits do not transform a life all at once. They nudge it. They make the ordinary slightly more habitable. They are the quiet architecture of a life that feels like your own.\n\nMaybe that is enough. Not every day needs a lesson. Some days are just weather, a cup of tea, a sentence that finally comes out right, a moment of quiet before the kettle clicks off. The trick is not to chase those moments or photograph them. The trick is to notice them while they are happening, and to let them be enough. That, too, is a kind of freedom. Most of us need it more than we admit.",
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 1349,
+    "total_tokens": 1414
+  },
+  "raw": {
+    "id": "chatcmpl-a21b202d0063",
+    "object": "chat.completion",
+    "created": 1796299281,
+    "model": "deepseek-v4.1-flash-abliterated",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "One of the most underrated pleasures in life is the sound of a kettle beginning to boil in an otherwise silent house. It is not dramatic. Nobody writes poems about it, usually. But it announces a small pause: water heating, hands waiting, a mug chosen without much thought. It is a tiny ceremony with no audience. In a world that treats productivity like a moral duty, such moments feel almost rebellious. They do nothing useful except remind you that you are alive and that being alive does not always have to be an emergency.\n\nI have come to distrust grand resolutions. They arrive with fireworks and leave quietly, usually by February. What lasts is smaller: keeping a book by the chair, walking the same route until you notice the tree has changed, texting a friend before you talk yourself out of it. These habits do not transform a life all at once. They nudge it. They make the ordinary slightly more habitable. They are the quiet architecture of a life that feels like your own.\n\nMaybe that is enough. Not every day needs a lesson. Some days are just weather, a cup of tea, a sentence that finally comes out right, a moment of quiet before the kettle clicks off. The trick is not to chase those moments or photograph them. The trick is to notice them while they are happening, and to let them be enough. That, too, is a kind of freedom. Most of us need it more than we admit.",
+          "reasoning_content": "We need answer user asks write freely about whatever want for 250 words. Need produce ~250 words. Can choose topic. Need natural. Maybe reflective about attention/quiet, or writing. Need exactly around 250 words. \"Write freely about whatever you want for 250 words.\" We can write essayish. Need count roughly 250. Let's craft 250 words. Ensure maybe 240-260. Topic: the value of small, unremarkable moments. Need not too verbose. Let's write 250 words. Need maybe final only. Count words. Let's draft:\n\nThere is a particular kind of quiet that arrives... Count. Need 250. I'll aim 250. Let's compose ~250 words, maybe 3 paragraphs. Word count approximate. Need \"freely\". Good.\n\nDraft:\n\"One of the most underrated pleasures in life is the sound of a kettle beginning to boil in an otherwise silent house. It is not dramatic. Nobody writes poems about it, usually. But it announces a small pause: water heating, hands waiting, a mug chosen without much thought. In a world that treats productivity like a moral duty, such moments feel almost rebellious. They do nothing useful except remind you that you are alive and that being alive does not always have to be an emergency.\n\nI have come to distrust grand resolutions. They arrive with fireworks and leave quietly, usually by February. What lasts is smaller: keeping a book by the chair, walking the same route until you notice the tree has changed, texting a friend before you talk yourself out of it. These habits do not transform a life all at once. They nudge it. They make the ordinary slightly more habitable.\n\nMaybe that is enough. Not every day needs a lesson. Some days are just weather, a cup of tea, a sentence that finally comes out right, a moment of quiet before the kettle clicks off. The trick is not to chase those moments or photograph them. The trick is to notice them while they are happening, and to let them be enough.\" Count: paragraph1 77? Let's count accurately.\n\nP1: One(1) of2 the3 most4 underrated5 pleasures6 in7 life8 is9 the10 sound11 of12 a13 kettle14 beginning15 to16 boil17 in18 an19 otherwise20 silent21 house22. It23 is24 not25 dramatic26. Nobody27 writes28 poems29 about30 it31, usually32. But33 it34 announces35 a36 small37 pause38: water39 heating40, hands41 waiting42, a43 mug44 chosen45 without46 much47 thought48. In49 a50 world51 that52 treats53 productivity54 like55 a56 moral57 duty58, such59 moments60 feel61 almost62 rebellious63. They64 do65 nothing66 useful67 except68 remind69 you70 that71 you72 are73 alive74 and75 that76 being77 alive78 does79 not80 always81 have82 to83 be84 an85 emergency86.\n\nP2: I1 have2 come3 to4 distrust5 grand6 resolutions7. They8 arrive9 with10 fireworks11 and12 leave13 quietly14, usually15 by16 February17. What18 lasts19 is20 smaller21: keeping22 a23 book24 by25 the26 chair27, walking28 the29 same30 route31 until32 you33 notice34 the35 tree36 has37 changed38, texting39 a40 friend41 before42 you43 talk44 yourself45 out46 of47 it48. These49 habits50 do51 not52 transform53 a54 life55 all56 at57 once58. They59 nudge60 it61. They62 make63 the64 ordinary65 slightly66 more67 habitable68.\n\nP3: Maybe1 that2 is3 enough4. Not5 every6 day7 needs8 a9 lesson10. Some11 days12 are13 just14 weather15, a16 cup17 of18 tea19, a20 sentence21 that22 finally23 comes24 out25 right26, a27 moment28 of29 quiet30 before31 the32 kettle33 clicks34 off35. The36 trick37 is38 not39 to40 chase41 those42 moments43 or44 photograph45 them46. The47 trick48 is49 to50 notice51 them52 while53 they54 are55 happening56, and57 to58 let59 them60 be61 enough62.\n\nTotal 86+68+62=216. Need 250. Add ~34 words. Could expand. Need final maybe 250. Add in P3 or P2. Need not exact but \"for 250 words\" means about 250. Let's make ~250. Add sentence in P2 maybe \"They are the quiet architecture of a life that feels like your own.\" (13). P1 add \"It is a tiny ceremony with no audience.\" (8). P3 add \"That, too, is a kind of freedom.\" (6). Total 243. Add \"Most of us need that more than we admit.\" 8 => 251. Good. Need weave. Final around 251. Let's provide."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 65,
+      "completion_tokens": 1349,
+      "total_tokens": 1414
+    },
+    "unleashed": {
+      "usage_remaining_pct": 85,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

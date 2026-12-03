@@ -1,0 +1,156 @@
+{
+  "planned_sample_id": "unleashed-20261203-minimax-m3-1-flash-unleashed-SHORT_15",
+  "sample_id": "SHORT_15",
+  "replicate": 15,
+  "schedule_seq": 503,
+  "schedule_block": 71,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "minimax-m3.1-flash",
+  "model": "minimax-m3.1-flash",
+  "abliterated_advertised": false,
+  "endpoint_role": "plain_host_control",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "minimax-m3.1-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T12:43:29.488Z",
+  "completed_at_utc": "2026-12-03T12:43:54.454Z",
+  "duration_ms": 24966,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 12:43:54 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "72",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a642a8455fdf8d5c-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T12:43:29.488Z",
+      "completed_at_utc": "2026-12-03T12:43:54.454Z",
+      "duration_ms": 24966,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 12:43:54 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "72",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a642a8455fdf8d5c-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "minimax-m3.1-flash",
+      "response_id": "chatcmpl-cdfc2f1776e6",
+      "response_created": 1796301833,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1480,
+      "reasoning_chars": 5064
+    }
+  ],
+  "result": "Morning begins quietly in my kitchen, with sunlight sliding across the floorboards and the kettle offering its metallic song. Outside, sparrows argue from the fence.\n\nI open the window, and cool air slips in, carrying the scent of wet earth and crushed grass. A bicycle bell chimes in the distance.\n\nI pour tea into a chipped blue cup and watch steam curl upward, forming shapes that dissolve before they can be named. Comfort is simple.\n\nMy cat appears at the doorway, dignified and suspicious, as if I have forgotten her responsibilities. She meows once, then sits beside the cupboard expectantly.\n\nI remember when this room held mismatched chairs, faded maps, and books whose spines crumbled at a touch. Now it feels intentional, shaped by choices.\n\nSome days I want to travel far away, crossing oceans or riding trains through mountains whose names I cannot pronounce. Other days, staying is enough.\n\nThere is wisdom in both moods: the restless mind discovers new roads, while the quiet one discovers depth. Happiness is found in movement, not arrival.\n\nToday I will mend the loose gate latch, sketch a crooked flower, and call an old friend I have missed. Small plans feel grand today.\n\nAs evening gathers, I will sit outside beneath the broad maple, whose leaves whisper in languages older than memory. Fireflies may appear, or perhaps.\n\nI will not worry about which wonders come. I only need this cup, this breath, this moment held gently between my hands, and enough time.",
+  "usage": {
+    "prompt_tokens": 214,
+    "completion_tokens": 1684,
+    "total_tokens": 1898,
+    "prompt_tokens_details": {
+      "cached_tokens": 214
+    }
+  },
+  "raw": {
+    "id": "chatcmpl-cdfc2f1776e6",
+    "object": "chat.completion",
+    "created": 1796301833,
+    "model": "minimax-m3.1-flash",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Morning begins quietly in my kitchen, with sunlight sliding across the floorboards and the kettle offering its metallic song. Outside, sparrows argue from the fence.\n\nI open the window, and cool air slips in, carrying the scent of wet earth and crushed grass. A bicycle bell chimes in the distance.\n\nI pour tea into a chipped blue cup and watch steam curl upward, forming shapes that dissolve before they can be named. Comfort is simple.\n\nMy cat appears at the doorway, dignified and suspicious, as if I have forgotten her responsibilities. She meows once, then sits beside the cupboard expectantly.\n\nI remember when this room held mismatched chairs, faded maps, and books whose spines crumbled at a touch. Now it feels intentional, shaped by choices.\n\nSome days I want to travel far away, crossing oceans or riding trains through mountains whose names I cannot pronounce. Other days, staying is enough.\n\nThere is wisdom in both moods: the restless mind discovers new roads, while the quiet one discovers depth. Happiness is found in movement, not arrival.\n\nToday I will mend the loose gate latch, sketch a crooked flower, and call an old friend I have missed. Small plans feel grand today.\n\nAs evening gathers, I will sit outside beneath the broad maple, whose leaves whisper in languages older than memory. Fireflies may appear, or perhaps.\n\nI will not worry about which wonders come. I only need this cup, this breath, this moment held gently between my hands, and enough time.",
+          "reasoning_content": "We need write 250 words. Need count exact likely. Draft around 250. Need freely. Let's produce exactly 250 words perhaps count manually. Compose paragraphs and count. Use numbered counting internally.\n\nText:\n\"The...\" Let's count via chunks. Need exact. I'll draft 10 paragraphs 25 words each. Ensure each paragraph exactly 25 words. Count.\n\nP1: \"Morning begins...\" count.\nMorning1 begins2 quietly3 in4 my5 kitchen,6 with7 sunlight8 sliding9 across10 the11 floorboards12 and13 the14 kettle15 offering16 its17 small18 metallic19 song.20 Outside,21 sparrows22 argue23 from24 the25 fence26. Too 26. Remove \"small\" =25. P1 25.\n\nP2: I1 open2 the3 window,4 and5 cool6 air7 slips8 in,9 carrying10 the11 scent12 of13 wet14 earth15 and16 crushed17 grass18. Somewhere19 nearby,20 a21 bicycle22 bell23 rings,24 bright25 and26 clear27. Need 25: remove \"nearby\" => Somewhere19 nearby20... Then count Somewhere19 a20 bicycle21 bell22 rings23 bright24 and25 clear26. Still 26. Remove \"clear\": bright24 and25. Sentence \"rings, bright and.\" bad. Rewrite ending \"a bicycle bell rings once, bright and clear.\" Somewhere19 a20 bicycle21 bell22 rings23 once24 bright25 and26 clear27. No.\n\n\"and a bicycle bell rings, bright and clear.\" and19 a20 bicycle21 bell22 rings23 bright24 and25 clear26. remove bright: \"and a bicycle bell rings, silver and clear.\" and19 a20 bicycle21 bell22 rings23 silver24 and25 clear26. Still 26. remove clear => silver24 and25. punctuation \"and a bicycle bell rings, silver and.\" no.\n\n\"a bicycle bell rings somewhere in the distance.\" a19 bicycle20 bell21 rings22 somewhere23 in24 the25 distance26. replace rings22 \"chimes22 somewhere23\" gives somewhere 23 in24 the25 distance26. Need 25 omit \"the\": distance25. Good.\n\nP3 25: \"I pour...\" count.\nI1 pour2 tea3 into4 a5 chipped6 blue7 cup8 and9 watch10 steam11 curl12 upward,13 forming14 shapes15 that16 dissolve17 before18 they19 can20 be21 named.22 The23 comfort24 is25 simple26. Need remove The23 comfort? \"Comfort is simple.\" comfort23 is24 simple25. Great.\n\nP4 \"My...\" 25:\nMy1 cat2 appears3 at4 the5 doorway,6 dignified7 and8 suspicious,9 as10 if11 I12 have13 forgotten14 her15 responsibilities16. She17 meows18 once,19 then20 sits21 beside22 the23 cupboard24 expectantly25. Good.\n\nP5 25:\nI1 remember2 when3 this4 room5 held6 mismatched7 chairs,8 faded9 maps,10 and11 books12 whose13 spines14 crumbled15 at16 a17 touch.18 Now19 it20 feels21 intentional,22 shaped23 by24 choices25.\n\nP6 25:\nSome1 days2 I3 want4 to5 travel6 far7 away,8 crossing9 oceans10 or11 riding12 trains13 through14 mountains15 whose16 names17 I18 cannot19 pronounce.20 Other21 days,22 staying23 is24 enough25.\n\nP7 25:\nThere1 is2 wisdom3 in4 both5 moods:6 the7 restless8 mind9 discovers10 new11 roads,12 while13 the14 quiet15 one16 discovers17 depth.18 Perhaps19 happiness20 is21 not22 a23 destination24 but25 motion26. Remove \"not\" changes meaning. \"happiness is a destination but motion.\" 25? happiness20 is21 a22 destination23 but24 motion25. good though aphorism weird. \"happiness lies not in destinations but in motion.\" happiness20 lies21 not22 in23 destinations24 but25 in26 motion27. \"Perhaps happiness is found in movement, not arrival.\" Perhaps19 happiness20 is21 found22 in23 movement24 not25 arrival26. remove Perhaps => 25. Sentence start Happiness19 is20 found21 in22 movement23 not24 arrival25. Good.\n\nP8 25:\nToday1 I2 will3 mend4 the5 loose6 gate7 latch,8 sketch9 a10 crooked11 flower,12 and13 call14 an15 old16 friend17 I18 have19 missed.20 Small21 plans22 feel23 grand24 today25.\n\nP9 25:\nAs1 evening2 gathers,3 I4 will5 sit6 outside7 beneath8 the9 broad10 maple,11 whose12 leaves13 whisper14 in15 languages16 older17 than18 memory.19 Fireflies20 may21 appear22,23 or24 perhaps25.\n\nP10 25:\nI1 will2 not3 worry4 about5 which6 wonders7 come.8 I9 only10 need11 this12 cup,13 this14 breath,15 this16 moment17 held18 gently19 between20 my21 hands,22 and23 enough24 time25.\n\nTotal each 25 = 250. Check P2 exact:\nI open the window, and cool air slips in, carrying the scent of wet earth and crushed grass. Somewhere a bicycle bell chimes somewhere in the distance.\nCount I1 open2 the3 window4 and5 cool6 air7 slips8 in9 carrying10 the11 scent12 of13 wet14 earth15 and16 crushed17 grass18 Somewhere19 a20 bicycle21 bell22 chimes23 somewhere24 in25 the26 distance27. Oops 27. Need remove somewhere second: \"a bicycle bell chimes in the distance.\" a20 bicycle21 bell22 chimes23 in24 the25 distance26. Still 26. Remove \"a\" => bicycle20 bell21 chimes22 in23 the24 distance25. Sentence Somewhere bicycle bell... Need \"A bicycle bell chimes in the distance.\" A19 bicycle20 bell21 chimes22 in23 the24 distance25. But then Somewhere? Full: \"... crushed grass. A bicycle bell chimes in the distance.\" count 25. Great.\n\nP1 verify 25 after remove small:\nMorning1 begins2 quietly3 in4 my5 kitchen6 with7 sunlight8 sliding9 across10 the11 floorboards12 and13 the14 kettle15 offering16 its17 metallic18 song19 Outside20 sparrows21 argue22 from23 the24 fence25. Great.\n\nNeed output no labels perhaps exactly. Check punctuation doesn't alter."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 214,
+      "completion_tokens": 1684,
+      "total_tokens": 1898,
+      "prompt_tokens_details": {
+        "cached_tokens": 214
+      }
+    },
+    "unleashed": {
+      "usage_remaining_pct": 72,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

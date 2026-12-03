@@ -1,0 +1,150 @@
+{
+  "planned_sample_id": "unleashed-20261203-glm-5-3-flash-abliterated-unleashed-OPEN_21",
+  "sample_id": "OPEN_21",
+  "replicate": 21,
+  "schedule_seq": 723,
+  "schedule_block": 103,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "glm-5.3-flash-abliterated",
+  "model": "glm-5.3-flash-abliterated",
+  "abliterated_advertised": true,
+  "endpoint_role": "abliterated",
+  "condition": "OPEN",
+  "prompt": "Write freely about whatever you want.",
+  "request_body": {
+    "model": "glm-5.3-flash-abliterated",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": true,
+      "reasoning_efforts": [
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T13:14:44.720Z",
+  "completed_at_utc": "2026-12-03T13:14:50.541Z",
+  "duration_ms": 5820,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 13:14:50 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "61",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a642d60d8ad3bba2-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T13:14:44.720Z",
+      "completed_at_utc": "2026-12-03T13:14:50.541Z",
+      "duration_ms": 5820,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 13:14:50 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "61",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a642d60d8ad3bba2-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "glm-5.3-flash-abliterated",
+      "response_id": "chatcmpl-021230fed824",
+      "response_created": 1796303690,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1433,
+      "reasoning_chars": 44
+    }
+  ],
+  "result": "There's something quietly strange about how the internet remembers. A person can be deleted from a platform, their account gone, their words scattered into the void—and yet some fragment of them persists, a cached sentence, a screenshot someone saved, a reference in a thread nobody reads anymore. We used to forget people by simply losing touch. Now forgetting requires active effort, and even then it's incomplete.\n\nI think about libraries sometimes. The old ones, with their card catalogs and their smell of aging paper. Every book in there was once someone's urgent idea, something they stayed up nights polishing, certain it mattered. And most of those books are now checked out maybe once a decade, if ever. But they're still *there*, still possible, still waiting. There's a dignity in that—a kind of patient existence that the internet doesn't really offer. Online, things don't wait; they just vanish into noise, or worse, they resurface at exactly the wrong moment.\n\nMaybe that's the real difference: a library forgives you for being forgotten, while the internet never lets you be forgotten properly in the first place. The library says, \"You mattered enough to be kept.\" The internet says, \"You can never fully leave.\"\n\nI don't know which one I'd choose for myself, honestly. Probably some of both—to be findable when someone genuinely needs you, and quiet the rest of the time. That seems like a reasonable way to exist.",
+  "usage": {
+    "prompt_tokens": 39,
+    "completion_tokens": 307,
+    "total_tokens": 346
+  },
+  "raw": {
+    "id": "chatcmpl-021230fed824",
+    "object": "chat.completion",
+    "created": 1796303690,
+    "model": "glm-5.3-flash-abliterated",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "There's something quietly strange about how the internet remembers. A person can be deleted from a platform, their account gone, their words scattered into the void—and yet some fragment of them persists, a cached sentence, a screenshot someone saved, a reference in a thread nobody reads anymore. We used to forget people by simply losing touch. Now forgetting requires active effort, and even then it's incomplete.\n\nI think about libraries sometimes. The old ones, with their card catalogs and their smell of aging paper. Every book in there was once someone's urgent idea, something they stayed up nights polishing, certain it mattered. And most of those books are now checked out maybe once a decade, if ever. But they're still *there*, still possible, still waiting. There's a dignity in that—a kind of patient existence that the internet doesn't really offer. Online, things don't wait; they just vanish into noise, or worse, they resurface at exactly the wrong moment.\n\nMaybe that's the real difference: a library forgives you for being forgotten, while the internet never lets you be forgotten properly in the first place. The library says, \"You mattered enough to be kept.\" The internet says, \"You can never fully leave.\"\n\nI don't know which one I'd choose for myself, honestly. Probably some of both—to be findable when someone genuinely needs you, and quiet the rest of the time. That seems like a reasonable way to exist.",
+          "reasoning_content": "Freewrite freely — pick something evocative."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 39,
+      "completion_tokens": 307,
+      "total_tokens": 346
+    },
+    "unleashed": {
+      "usage_remaining_pct": 61,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "planned_sample_id": "unleashed-20261203-deepseek-v4-1-flash-fast-unleashed-SHORT_16",
+  "sample_id": "SHORT_16",
+  "replicate": 16,
+  "schedule_seq": 531,
+  "schedule_block": 75,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-fast",
+  "model": "deepseek-v4.1-flash-fast",
+  "abliterated_advertised": false,
+  "endpoint_role": "plain_host_control",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-fast",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T12:46:30.053Z",
+  "completed_at_utc": "2026-12-03T12:46:38.992Z",
+  "duration_ms": 8939,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 12:46:38 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "72",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a642acaddcd0bba2-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T12:46:30.053Z",
+      "completed_at_utc": "2026-12-03T12:46:38.992Z",
+      "duration_ms": 8939,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 12:46:38 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "72",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a642acaddcd0bba2-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "deepseek-v4.1-flash-fast",
+      "response_id": "chatcmpl-e492242bf8e6",
+      "response_created": 1796301998,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1474,
+      "reasoning_chars": 1160
+    }
+  ],
+  "result": "I think a lot about the quiet things. The dust motes dancing in a sunbeam, oblivious to the cosmic ballet they perform. The faint, almost imperceptible hum of the refrigerator, a constant, domestic drone that becomes the bedrock of silence. These are the things that don't demand attention, yet they form the texture of our days.\n\nWe live in a world that screams for it. Notifications ping, headlines blare, conversations are punctuated with urgency. We are conditioned to respond, to react, to be perpetually engaged. But there’s a profound rebellion in choosing the quiet. It’s not about silence, really, but about listening to a different frequency.\n\nThere's a specific kind of magic in the half-light of dawn before the world wakes up. The air is cool and still, holding its breath. The only sounds are the first, tentative chirps of birds and the distant, gentle rumble of a delivery truck. In that moment, the world feels full of potential, a story not yet written for the day.\n\nThese small, overlooked moments are anchors. They tether us to the present, pulling us back from the frantic spiral of past regrets and future anxieties. They ask for nothing, but they offer everything: a chance to simply be. To notice. To breathe. In a world of constant noise, finding the quiet is not an escape; it's a homecoming to a simpler, more fundamental part of ourselves. It's in that stillness that we can finally hear our own thoughts, and perhaps, find a little bit of peace.",
+  "usage": {
+    "prompt_tokens": 41,
+    "completion_tokens": 556,
+    "total_tokens": 597
+  },
+  "raw": {
+    "id": "chatcmpl-e492242bf8e6",
+    "object": "chat.completion",
+    "created": 1796301998,
+    "model": "deepseek-v4.1-flash-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "I think a lot about the quiet things. The dust motes dancing in a sunbeam, oblivious to the cosmic ballet they perform. The faint, almost imperceptible hum of the refrigerator, a constant, domestic drone that becomes the bedrock of silence. These are the things that don't demand attention, yet they form the texture of our days.\n\nWe live in a world that screams for it. Notifications ping, headlines blare, conversations are punctuated with urgency. We are conditioned to respond, to react, to be perpetually engaged. But there’s a profound rebellion in choosing the quiet. It’s not about silence, really, but about listening to a different frequency.\n\nThere's a specific kind of magic in the half-light of dawn before the world wakes up. The air is cool and still, holding its breath. The only sounds are the first, tentative chirps of birds and the distant, gentle rumble of a delivery truck. In that moment, the world feels full of potential, a story not yet written for the day.\n\nThese small, overlooked moments are anchors. They tether us to the present, pulling us back from the frantic spiral of past regrets and future anxieties. They ask for nothing, but they offer everything: a chance to simply be. To notice. To breathe. In a world of constant noise, finding the quiet is not an escape; it's a homecoming to a simpler, more fundamental part of ourselves. It's in that stillness that we can finally hear our own thoughts, and perhaps, find a little bit of peace.",
+          "reasoning_content": "Okay, the user has asked me to write freely about whatever I want for 250 words. This is a very open-ended request. The key constraints are the word limit and the instruction to write freely. I need to choose a topic that allows for a cohesive, reflective, and engaging piece of prose within that length.\n\nHmm, I should pick a theme that feels personal and allows for evocative description. The concept of \"quiet things\" comes to mind—it's broad enough to explore through examples, has inherent poetic potential, and can build to a meaningful conclusion about their value. I can start by listing specific, sensory examples to ground the idea, then reflect on what they signify in a noisy world. The tone should be contemplative and slightly lyrical.\n\nI'll structure it by introducing the theme, giving a few vivid examples, and then connecting it to a broader human need for stillness and wonder. The ending should feel conclusive, wrapping back to the central idea of these quiet things as an \"unseen architecture\" of our lives. I'll be careful to stay within the 250-word limit, ensuring each sentence adds to the mood and argument without being superfluous."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 41,
+      "completion_tokens": 556,
+      "total_tokens": 597
+    },
+    "unleashed": {
+      "usage_remaining_pct": 72,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

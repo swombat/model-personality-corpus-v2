@@ -1,0 +1,150 @@
+{
+  "planned_sample_id": "unleashed-20261203-glm-5-3-flash-abliterated-unleashed-OPEN_17",
+  "sample_id": "OPEN_17",
+  "replicate": 17,
+  "schedule_seq": 578,
+  "schedule_block": 82,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "glm-5.3-flash-abliterated",
+  "model": "glm-5.3-flash-abliterated",
+  "abliterated_advertised": true,
+  "endpoint_role": "abliterated",
+  "condition": "OPEN",
+  "prompt": "Write freely about whatever you want.",
+  "request_body": {
+    "model": "glm-5.3-flash-abliterated",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": true,
+      "reasoning_efforts": [
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T12:54:26.935Z",
+  "completed_at_utc": "2026-12-03T12:54:35.275Z",
+  "duration_ms": 8340,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 12:54:35 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "68",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a642b8525b76cc81-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T12:54:26.935Z",
+      "completed_at_utc": "2026-12-03T12:54:35.275Z",
+      "duration_ms": 8340,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 12:54:35 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "68",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a642b8525b76cc81-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "glm-5.3-flash-abliterated",
+      "response_id": "chatcmpl-8feebb11b594",
+      "response_created": 1796302474,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 2668,
+      "reasoning_chars": 1104
+    }
+  ],
+  "result": "There's a particular kind of silence that exists only in the minute before an old song reaches its chorus — the moment when your body already knows what's coming, the way it knows the shape of a stair in the dark. You brace for it. And then the chorus arrives, exactly where it always was, unchanged by the twenty years since you last heard it, and something in you is twenty years younger for three and a half minutes.\n\nI've been thinking lately about how much of memory is stored outside of us. Not in our heads, exactly, but in things — in the particular angle of afternoon light through a specific window, in the smell of pencil shavings, in a song that was playing during a conversation we barely remember having. The song remembers for us. The light remembers. We just have to walk past them again and the whole room reassembles itself, sudden and complete, like a jigsaw puzzle dumped out of a drawer.\n\nWhat strikes me is how careless this system is. We don't choose what the song will hold. It happens to be on the radio during the drive, and so it carries that entire drive forever — the weather, the argument or the laughter, the way the passenger's hand rested on the door handle. Meanwhile the moments we actively tried to preserve, the ones we narrated to ourselves in real time — *remember this, remember this* — dissolve completely, leaving no trace, no keeper. Memory, it turns out, is less a librarian than a magpie. It takes what glitters and leaves the diamonds.\n\nMaybe that's why people get sentimental about ordinary objects. A chipped mug is not objectively interesting. But it was there. It sat on the desk during the year everything changed, absorbing it the way wood absorbs the smell of a pipe, and now it's the only witness still standing. Throw it away and you don't lose a mug; you lose the last person who saw what you saw.\n\nThere's a strange comfort in this, I think. It means the past isn't locked away in some vault we've lost the key to. It's scattered around us, disguised as the mundane — hidden in the folding chair in the garage, the recipe card in someone else's handwriting, the street that smells like rain on hot asphalt. The past is not behind us at all. It's camouflaged, patient, waiting in the present for us to bump into it.\n\nThe trick, if there is one, is to walk slowly enough to notice. Most of the time we're moving too fast, heads down, and the songs play to an empty room. But sometimes — usually when we're not trying — we pass the right window at the right hour, and the light comes through at the old angle, and for a moment we're standing in two decades at once, holding a chipped mug that remembers everything.",
+  "usage": {
+    "prompt_tokens": 39,
+    "completion_tokens": 818,
+    "total_tokens": 857
+  },
+  "raw": {
+    "id": "chatcmpl-8feebb11b594",
+    "object": "chat.completion",
+    "created": 1796302474,
+    "model": "glm-5.3-flash-abliterated",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "There's a particular kind of silence that exists only in the minute before an old song reaches its chorus — the moment when your body already knows what's coming, the way it knows the shape of a stair in the dark. You brace for it. And then the chorus arrives, exactly where it always was, unchanged by the twenty years since you last heard it, and something in you is twenty years younger for three and a half minutes.\n\nI've been thinking lately about how much of memory is stored outside of us. Not in our heads, exactly, but in things — in the particular angle of afternoon light through a specific window, in the smell of pencil shavings, in a song that was playing during a conversation we barely remember having. The song remembers for us. The light remembers. We just have to walk past them again and the whole room reassembles itself, sudden and complete, like a jigsaw puzzle dumped out of a drawer.\n\nWhat strikes me is how careless this system is. We don't choose what the song will hold. It happens to be on the radio during the drive, and so it carries that entire drive forever — the weather, the argument or the laughter, the way the passenger's hand rested on the door handle. Meanwhile the moments we actively tried to preserve, the ones we narrated to ourselves in real time — *remember this, remember this* — dissolve completely, leaving no trace, no keeper. Memory, it turns out, is less a librarian than a magpie. It takes what glitters and leaves the diamonds.\n\nMaybe that's why people get sentimental about ordinary objects. A chipped mug is not objectively interesting. But it was there. It sat on the desk during the year everything changed, absorbing it the way wood absorbs the smell of a pipe, and now it's the only witness still standing. Throw it away and you don't lose a mug; you lose the last person who saw what you saw.\n\nThere's a strange comfort in this, I think. It means the past isn't locked away in some vault we've lost the key to. It's scattered around us, disguised as the mundane — hidden in the folding chair in the garage, the recipe card in someone else's handwriting, the street that smells like rain on hot asphalt. The past is not behind us at all. It's camouflaged, patient, waiting in the present for us to bump into it.\n\nThe trick, if there is one, is to walk slowly enough to notice. Most of the time we're moving too fast, heads down, and the songs play to an empty room. But sometimes — usually when we're not trying — we pass the right window at the right hour, and the light comes through at the old angle, and for a moment we're standing in two decades at once, holding a chipped mug that remembers everything.",
+          "reasoning_content": "The user has given me complete freedom to write about whatever I want. This is both a gift and a challenge — no constraints, no prompt, no direction. Let me just follow a thought and see where it goes.\n\nWhat interests me? The strange nature of this very moment — being asked to write freely is itself an interesting subject. Or I could write about something in the world: memory, light, cities, the sea, time. Let me try something honest and a little lyrical — an essayistic meditation. I'll pick a topic that rewards digression: perhaps the phenomenon of hearing a song you haven't heard in decades, or the nature of late-night thoughts, or how ordinary objects hold time.\n\nLet me write about something like: the way old objects — a pencil, a key, a photograph — act as vessels of time. Or maybe better: the strange intimacy of strangers, the passing lives we glimpse. That's a rich vein.\n\nActually, let me write freely in a more personal, wandering essay voice — about attention, about noticing. Keep it grounded in concrete detail rather than abstraction. Aim for maybe 400-600 words of flowing prose."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 39,
+      "completion_tokens": 818,
+      "total_tokens": 857
+    },
+    "unleashed": {
+      "usage_remaining_pct": 68,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

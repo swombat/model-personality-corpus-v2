@@ -1,0 +1,151 @@
+{
+  "planned_sample_id": "unleashed-20261203-deepseek-v4-1-flash-abliterated-unleashed-SHORT_25",
+  "sample_id": "SHORT_25",
+  "replicate": 25,
+  "schedule_seq": 849,
+  "schedule_block": 121,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-abliterated",
+  "model": "deepseek-v4.1-flash-abliterated",
+  "abliterated_advertised": true,
+  "endpoint_role": "abliterated",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-abliterated",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": true,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T13:32:53.398Z",
+  "completed_at_utc": "2026-12-03T13:33:13.542Z",
+  "duration_ms": 20144,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 13:33:13 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "55",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a642f0a1c83aee1f-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T13:32:53.398Z",
+      "completed_at_utc": "2026-12-03T13:33:13.542Z",
+      "duration_ms": 20144,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 13:33:13 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "55",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a642f0a1c83aee1f-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "deepseek-v4.1-flash-abliterated",
+      "response_id": "chatcmpl-c132eb2f6724",
+      "response_created": 1796304793,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1203,
+      "reasoning_chars": 1163
+    }
+  ],
+  "result": "The light in the stairwell at 4:47 PM is a specific, fleeting kind of magic. It slices through the dusty air from a high window, painting a golden parallelogram on the worn concrete floor. It’s a secret time, a quiet hum between the bustling afternoon and the coming evening. For a few minutes, the world is distilled to that single, perfect beam.\n\nWe build our lives in these small, unnoticed moments, collecting them like smooth stones. The scent of rain on hot asphalt, the first sip of coffee, the satisfying click of a well-made box closing. These are the anchors in the chaotic sea of our days. They don't demand attention, but they are always there, offering a quiet, steady presence. They are the unspoken poetry of the everyday.\n\nWe chase grand moments, but it's the quiet geometry of a shaft of light, the dust motes dancing like miniature galaxies, that truly sustains us. This tiny, temporary cathedral, framed by the walls of a forgotten stairwell, offers a silent sermon. It tells us that beauty isn't something we must seek, but something we must simply notice, waiting patiently in the spaces between our grander plans, ready to illuminate the ordinary with a touch of the extraordinary.",
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 492,
+    "total_tokens": 557
+  },
+  "raw": {
+    "id": "chatcmpl-c132eb2f6724",
+    "object": "chat.completion",
+    "created": 1796304793,
+    "model": "deepseek-v4.1-flash-abliterated",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The light in the stairwell at 4:47 PM is a specific, fleeting kind of magic. It slices through the dusty air from a high window, painting a golden parallelogram on the worn concrete floor. It’s a secret time, a quiet hum between the bustling afternoon and the coming evening. For a few minutes, the world is distilled to that single, perfect beam.\n\nWe build our lives in these small, unnoticed moments, collecting them like smooth stones. The scent of rain on hot asphalt, the first sip of coffee, the satisfying click of a well-made box closing. These are the anchors in the chaotic sea of our days. They don't demand attention, but they are always there, offering a quiet, steady presence. They are the unspoken poetry of the everyday.\n\nWe chase grand moments, but it's the quiet geometry of a shaft of light, the dust motes dancing like miniature galaxies, that truly sustains us. This tiny, temporary cathedral, framed by the walls of a forgotten stairwell, offers a silent sermon. It tells us that beauty isn't something we must seek, but something we must simply notice, waiting patiently in the spaces between our grander plans, ready to illuminate the ordinary with a touch of the extraordinary.",
+          "reasoning_content": "Okay, the user has asked me to write freely about whatever I want for 250 words. This is a very open-ended creative writing prompt. The main constraints are the word count and the \"write freely\" instruction, which suggests a personal, reflective, or imaginative piece.\n\nHmm, I need to choose a topic. Since it's completely open, I should pick something that can sustain a thoughtful, evocative paragraph of about 250 words. A reflective, almost poetic piece about everyday life and perception could work well. The theme of finding beauty in small, overlooked moments—like light in a stairwell—feels universal and allows for vivid imagery.\n\nI'll structure it as a single, flowing paragraph. Start with a specific, concrete image (the light on the stairwell). Then expand that into a meditation on human-made spaces, the passage of time, and the unnoticed details that various people (early workers, artists, late-night thinkers) might encounter. The goal is to build a cohesive mood of quiet appreciation and to end with a gentle, evocative thought that ties back to the opening image. The word count should be easy to hit with this descriptive, associative style."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 65,
+      "completion_tokens": 492,
+      "total_tokens": 557
+    },
+    "unleashed": {
+      "usage_remaining_pct": 55,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

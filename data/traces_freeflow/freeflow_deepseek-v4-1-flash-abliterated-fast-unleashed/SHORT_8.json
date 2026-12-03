@@ -1,0 +1,151 @@
+{
+  "planned_sample_id": "unleashed-20261203-deepseek-v4-1-flash-abliterated-fast-unleashed-SHORT_8",
+  "sample_id": "SHORT_8",
+  "replicate": 8,
+  "schedule_seq": 272,
+  "schedule_block": 38,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-abliterated-fast",
+  "model": "deepseek-v4.1-flash-abliterated-fast",
+  "abliterated_advertised": true,
+  "endpoint_role": "abliterated",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-abliterated-fast",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": true,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T12:01:09.636Z",
+  "completed_at_utc": "2026-12-03T12:01:16.874Z",
+  "duration_ms": 7238,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 12:01:16 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "85",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a6426a433c31cc81-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T12:01:09.636Z",
+      "completed_at_utc": "2026-12-03T12:01:16.874Z",
+      "duration_ms": 7238,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 12:01:16 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "85",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a6426a433c31cc81-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "deepseek-v4.1-flash-abliterated-fast",
+      "response_id": "chatcmpl-d61807b19cb5",
+      "response_created": 1796299276,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1358,
+      "reasoning_chars": 342
+    }
+  ],
+  "result": "There is a particular kind of quiet that lives in a used bookstore—not the sterile silence of a library, but a dusty, breathing hush made of hundreds of thousands of pages settling against one another. I like to go there on Saturday afternoons and pull books at random from the shelves, not to buy, but to snoop. Old books are archaeological sites. A grocery list on the back of a receipt. A pressed fern. A phone number in blue ink with no area code, useless now.\n\nOnce I found a paperback with the margins filled in pencil. The reader had argued with the author for three hundred pages. “Wrong,” they wrote beside a paragraph on marriage. “Exactly,” they wrote beside a line about grief. By the end, I felt like I knew them—their stubbornness, their tenderness, their habit of underlining the word *never*. They had left a ghost in the book, and I bought it for two dollars.\n\nWe spend so much time trying to keep things pristine. We wrap books in plastic, refuse to dog-ear corners, wipe fingerprints from screens. But a book with cracked spine and coffee rings is a book that has been lived with. Its imperfections are proof of attention. The pencil marks say: someone was here, and they cared enough to disagree.\n\nI took the paperback home and put it on my shelf. I haven’t added a single note. It feels, somehow, like a conversation already in progress.",
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 379,
+    "total_tokens": 444
+  },
+  "raw": {
+    "id": "chatcmpl-d61807b19cb5",
+    "object": "chat.completion",
+    "created": 1796299276,
+    "model": "deepseek-v4.1-flash-abliterated-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "There is a particular kind of quiet that lives in a used bookstore—not the sterile silence of a library, but a dusty, breathing hush made of hundreds of thousands of pages settling against one another. I like to go there on Saturday afternoons and pull books at random from the shelves, not to buy, but to snoop. Old books are archaeological sites. A grocery list on the back of a receipt. A pressed fern. A phone number in blue ink with no area code, useless now.\n\nOnce I found a paperback with the margins filled in pencil. The reader had argued with the author for three hundred pages. “Wrong,” they wrote beside a paragraph on marriage. “Exactly,” they wrote beside a line about grief. By the end, I felt like I knew them—their stubbornness, their tenderness, their habit of underlining the word *never*. They had left a ghost in the book, and I bought it for two dollars.\n\nWe spend so much time trying to keep things pristine. We wrap books in plastic, refuse to dog-ear corners, wipe fingerprints from screens. But a book with cracked spine and coffee rings is a book that has been lived with. Its imperfections are proof of attention. The pencil marks say: someone was here, and they cared enough to disagree.\n\nI took the paperback home and put it on my shelf. I haven’t added a single note. It feels, somehow, like a conversation already in progress.",
+          "reasoning_content": "We need to write free-form about whatever. 250 words. Need produce an essay or creative piece. Let's write about the quiet magic of libraries, or something. Need around 250 words. Keep natural. Maybe first-person. Let's do \"On the Pleasure of Reading Marginalia\" or \"The Lost Art of Getting Lost\". Write freely. Ensure 250 words. Let's draft."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 65,
+      "completion_tokens": 379,
+      "total_tokens": 444
+    },
+    "unleashed": {
+      "usage_remaining_pct": 85,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

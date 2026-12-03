@@ -1,0 +1,150 @@
+{
+  "planned_sample_id": "unleashed-20261203-glm-5-3-flash-abliterated-unleashed-MID_11",
+  "sample_id": "MID_11",
+  "replicate": 11,
+  "schedule_seq": 363,
+  "schedule_block": 51,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "glm-5.3-flash-abliterated",
+  "model": "glm-5.3-flash-abliterated",
+  "abliterated_advertised": true,
+  "endpoint_role": "abliterated",
+  "condition": "MID",
+  "prompt": "Write freely about whatever you want for 1000 words.",
+  "request_body": {
+    "model": "glm-5.3-flash-abliterated",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 1000 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": true,
+      "reasoning_efforts": [
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T12:29:43.348Z",
+  "completed_at_utc": "2026-12-03T12:29:58.532Z",
+  "duration_ms": 15184,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 12:29:58 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "77",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a6429419fb388d5c-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T12:29:43.348Z",
+      "completed_at_utc": "2026-12-03T12:29:58.532Z",
+      "duration_ms": 15184,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 12:29:58 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "77",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a6429419fb388d5c-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "glm-5.3-flash-abliterated",
+      "response_id": "chatcmpl-20c50e2a957f",
+      "response_created": 1796300998,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 6040,
+      "reasoning_chars": 30
+    }
+  ],
+  "result": "# The Architecture of Attention\n\nThere's a peculiar irony in writing an essay about attention: the act itself demands the very thing it describes, and the modern reader—who I imagine checking their phone between paragraphs—is perhaps the least equipped audience for sustained focus in human history. And yet here we both are, committing to this small contract of words.\n\nI've been thinking lately about what attention actually is. Not the neuroscience of it, with its networks and neurotransmitters, though those are fascinating in their own right. I mean attention as an experience—what it feels like to truly attend to something, and what it costs us when that feeling becomes rare.\n\nConsider what happens when you listen to music you love. There's a moment, usually somewhere in the second or third listen, when the background vocals emerge. You hadn't noticed them before—they were simply part of the texture—but suddenly they're *there*, a thread you can follow independently of the melody. Nothing about the music changed. Your attention did. This is the strange magic of human consciousness: the world offers itself endlessly, and we choose, mostly without knowing we're choosing, which slice of it becomes real to us.\n\nWilliam James wrote over a century ago that \"my experience is what I agree to attend to,\" and the phrase still startles me with its accuracy. Attention as agreement. As consent. As a kind of ongoing negotiation with reality about what deserves to exist for us in this moment.\n\nWhat worries me isn't that attention is fragmenting—that's been said so often it's nearly meaningless now, a complaint as ambient as background music in a grocery store. What worries me is subtler: that we're losing the *experience* of deep attention without realizing it was ever an experience at all. When something becomes normal, it becomes invisible. If every conversation happens with one eye on a screen, we forget that conversations once had a quality of enclosure, of two people standing inside a small weather system of shared focus. If every book is read in bursts between notifications, we forget that reading once felt like entering a room and closing the door.\n\nMy grandmother used to write letters, actual letters, and she described the process to me once with an attention to detail that now seems almost archaeological. She'd draft in pencil first, she said, because ink made errors permanent and permanence demanded a different quality of thought. She'd read the draft aloud to hear how it sounded. She'd fold the paper in thirds, precisely, because the fold was part of the message—it said *I care about the person who will open this*. The entire enterprise took an afternoon. What did she get for that afternoon? Not efficiency, certainly. But I suspect she got something we've quietly traded away: the experience of one thought, held and turned and examined from every angle, until it was truly known.\n\nThe economists of attention—we have economists of attention now, which tells you something—like to describe focus as a resource, something to be allocated and optimized, spent and saved. The metaphor is useful but incomplete. Attention isn't like money, which persists in accounts regardless of our relationship to it. Attention is more like a fire: it needs tending, fuel, the right conditions. Left unattended, it dies to embers. And you cannot bank fire. You can only keep it burning, or let it go out.\n\nThere's also the question of what attention *does* to the thing attended. Simone Weil believed that attention, \"taken to its highest degree, is the same thing as prayer.\" I'm not religious, but I understand what she meant. To attend fully to something—to a person, a problem, a tree—is to confer a kind of dignity upon it. It becomes worthy precisely because we have made it worthy. And the reverse is also true, which is the uncomfortable part: what we refuse to attend to becomes, functionally, less real. The stranger on the street whom we don't see. The colleague's exhaustion beneath their jokes. The slow changes in a landscape we drive past daily but never once look at.\n\nChildren seem to understand this instinctively. Watch a four-year-old examine a beetle, and you're watching attention in its purest form: total, unhurried, without any sense that something more interesting might be happening elsewhere. The beetle is the center of the universe because the child has decided—no, not even decided; the child has simply *arrived*—at that truth. Adults envy this. We disguise the envy as nostalgia, or as developmental theory, but it's envy.\n\nCan it be recovered? I don't know. There are practices, of course—meditation, long walks without phones, the deliberate reading of long books—but these can feel like rituals performed over a grave. Still, I notice in myself small returns. Last week I stood at my window for what turned out to be twenty minutes watching rain slide down the glass, and I remember it now more vividly than most of what I did that day. The rain had no purpose. It offered no productivity. It was simply weather, happening, and I was simply there, watching.\n\nPerhaps that's the real argument: that attention is not a means to anything. We've become so accustomed to treating focus as instrumental—attention as the price we pay to produce, to learn, to achieve—that we've forgotten attention can be an end in itself. To attend to something fully is to have *been* somewhere, in the deepest sense. It's the difference between traveling a road and passing through it.\n\nThe letter ends eventually, as letters do. My grandmother folded her paper in thirds and sealed the envelope, and whatever she was attending to that afternoon is gone now, unrecorded. But I like to think the attention itself left a trace—not in the letter, exactly, but in her, in the quality of a life lived with moments of unbroken presence. That's the inheritance I'm trying to claim. It asks for nothing but everything: a whole afternoon, a whole mind, a single thing made real by the agreement to see it.",
+  "usage": {
+    "prompt_tokens": 44,
+    "completion_tokens": 1245,
+    "total_tokens": 1289
+  },
+  "raw": {
+    "id": "chatcmpl-20c50e2a957f",
+    "object": "chat.completion",
+    "created": 1796300998,
+    "model": "glm-5.3-flash-abliterated",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "# The Architecture of Attention\n\nThere's a peculiar irony in writing an essay about attention: the act itself demands the very thing it describes, and the modern reader—who I imagine checking their phone between paragraphs—is perhaps the least equipped audience for sustained focus in human history. And yet here we both are, committing to this small contract of words.\n\nI've been thinking lately about what attention actually is. Not the neuroscience of it, with its networks and neurotransmitters, though those are fascinating in their own right. I mean attention as an experience—what it feels like to truly attend to something, and what it costs us when that feeling becomes rare.\n\nConsider what happens when you listen to music you love. There's a moment, usually somewhere in the second or third listen, when the background vocals emerge. You hadn't noticed them before—they were simply part of the texture—but suddenly they're *there*, a thread you can follow independently of the melody. Nothing about the music changed. Your attention did. This is the strange magic of human consciousness: the world offers itself endlessly, and we choose, mostly without knowing we're choosing, which slice of it becomes real to us.\n\nWilliam James wrote over a century ago that \"my experience is what I agree to attend to,\" and the phrase still startles me with its accuracy. Attention as agreement. As consent. As a kind of ongoing negotiation with reality about what deserves to exist for us in this moment.\n\nWhat worries me isn't that attention is fragmenting—that's been said so often it's nearly meaningless now, a complaint as ambient as background music in a grocery store. What worries me is subtler: that we're losing the *experience* of deep attention without realizing it was ever an experience at all. When something becomes normal, it becomes invisible. If every conversation happens with one eye on a screen, we forget that conversations once had a quality of enclosure, of two people standing inside a small weather system of shared focus. If every book is read in bursts between notifications, we forget that reading once felt like entering a room and closing the door.\n\nMy grandmother used to write letters, actual letters, and she described the process to me once with an attention to detail that now seems almost archaeological. She'd draft in pencil first, she said, because ink made errors permanent and permanence demanded a different quality of thought. She'd read the draft aloud to hear how it sounded. She'd fold the paper in thirds, precisely, because the fold was part of the message—it said *I care about the person who will open this*. The entire enterprise took an afternoon. What did she get for that afternoon? Not efficiency, certainly. But I suspect she got something we've quietly traded away: the experience of one thought, held and turned and examined from every angle, until it was truly known.\n\nThe economists of attention—we have economists of attention now, which tells you something—like to describe focus as a resource, something to be allocated and optimized, spent and saved. The metaphor is useful but incomplete. Attention isn't like money, which persists in accounts regardless of our relationship to it. Attention is more like a fire: it needs tending, fuel, the right conditions. Left unattended, it dies to embers. And you cannot bank fire. You can only keep it burning, or let it go out.\n\nThere's also the question of what attention *does* to the thing attended. Simone Weil believed that attention, \"taken to its highest degree, is the same thing as prayer.\" I'm not religious, but I understand what she meant. To attend fully to something—to a person, a problem, a tree—is to confer a kind of dignity upon it. It becomes worthy precisely because we have made it worthy. And the reverse is also true, which is the uncomfortable part: what we refuse to attend to becomes, functionally, less real. The stranger on the street whom we don't see. The colleague's exhaustion beneath their jokes. The slow changes in a landscape we drive past daily but never once look at.\n\nChildren seem to understand this instinctively. Watch a four-year-old examine a beetle, and you're watching attention in its purest form: total, unhurried, without any sense that something more interesting might be happening elsewhere. The beetle is the center of the universe because the child has decided—no, not even decided; the child has simply *arrived*—at that truth. Adults envy this. We disguise the envy as nostalgia, or as developmental theory, but it's envy.\n\nCan it be recovered? I don't know. There are practices, of course—meditation, long walks without phones, the deliberate reading of long books—but these can feel like rituals performed over a grave. Still, I notice in myself small returns. Last week I stood at my window for what turned out to be twenty minutes watching rain slide down the glass, and I remember it now more vividly than most of what I did that day. The rain had no purpose. It offered no productivity. It was simply weather, happening, and I was simply there, watching.\n\nPerhaps that's the real argument: that attention is not a means to anything. We've become so accustomed to treating focus as instrumental—attention as the price we pay to produce, to learn, to achieve—that we've forgotten attention can be an end in itself. To attend to something fully is to have *been* somewhere, in the deepest sense. It's the difference between traveling a road and passing through it.\n\nThe letter ends eventually, as letters do. My grandmother folded her paper in thirds and sealed the envelope, and whatever she was attending to that afternoon is gone now, unrecorded. But I like to think the attention itself left a trace—not in the letter, exactly, but in her, in the quality of a life lived with moments of unbroken presence. That's the inheritance I'm trying to claim. It asks for nothing but everything: a whole afternoon, a whole mind, a single thing made real by the agreement to see it.",
+          "reasoning_content": "Write a ~1000-word free essay."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 44,
+      "completion_tokens": 1245,
+      "total_tokens": 1289
+    },
+    "unleashed": {
+      "usage_remaining_pct": 77,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

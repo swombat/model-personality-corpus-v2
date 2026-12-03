@@ -1,0 +1,150 @@
+{
+  "planned_sample_id": "unleashed-20261203-glm-5-3-flash-abliterated-unleashed-SHORT_3",
+  "sample_id": "SHORT_3",
+  "replicate": 3,
+  "schedule_seq": 95,
+  "schedule_block": 13,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "glm-5.3-flash-abliterated",
+  "model": "glm-5.3-flash-abliterated",
+  "abliterated_advertised": true,
+  "endpoint_role": "abliterated",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "glm-5.3-flash-abliterated",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": true,
+      "reasoning_efforts": [
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T11:26:08.162Z",
+  "completed_at_utc": "2026-12-03T11:26:46.618Z",
+  "duration_ms": 38455,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 11:26:46 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "95",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a64236f50fe6c516-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T11:26:08.162Z",
+      "completed_at_utc": "2026-12-03T11:26:46.618Z",
+      "duration_ms": 38455,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:26:46 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "95",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a64236f50fe6c516-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "glm-5.3-flash-abliterated",
+      "response_id": "chatcmpl-9f802ee4dac2",
+      "response_created": 1796297206,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1425,
+      "reasoning_chars": 42
+    }
+  ],
+  "result": "The lighthouse keeper's diary was found sealed in a tin box beneath the floorboards, its pages swollen with salt air but the handwriting still sharp. His name was Elias Grey, and he tended the light at Wrangle Point for thirty-one years, a stretch of coast so grim that supply boats came only twice a year.\n\nWhat makes the diary remarkable isn't loneliness—there's plenty of that, expected and almost tender in its repetition. It's what he noticed. Grey documented, with the patience of a man who had nothing but time, the exact intervals at which certain ships passed. He came to know their schedules better than their own captains, he suspected. Then, in the autumn of 1912, one ship broke the pattern.\n\nThe *Corvid*, a coastal freighter, appeared at 3:17 in the morning instead of its usual dusk passage. It ran dark—no lamps, no signal—and passed the point at full speed. Grey logged it, noted the anomaly, and thought little of it until the *Corvid* never arrived at its destination. Wreckage was found fifty miles north, and the official record blamed a sudden squall.\n\nBut Grey's next entry is what haunts: *\"The squall came at 3:00. I watched it build for an hour. Any captain worth his salt would have seen it from ten miles out. The Corvid was running from something, or toward it, and chose the storm because a storm explains things.\"*\n\nHe never learned what. Neither have we. Some questions prefer the dark water.",
+  "usage": {
+    "prompt_tokens": 43,
+    "completion_tokens": 329,
+    "total_tokens": 372
+  },
+  "raw": {
+    "id": "chatcmpl-9f802ee4dac2",
+    "object": "chat.completion",
+    "created": 1796297206,
+    "model": "glm-5.3-flash-abliterated",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The lighthouse keeper's diary was found sealed in a tin box beneath the floorboards, its pages swollen with salt air but the handwriting still sharp. His name was Elias Grey, and he tended the light at Wrangle Point for thirty-one years, a stretch of coast so grim that supply boats came only twice a year.\n\nWhat makes the diary remarkable isn't loneliness—there's plenty of that, expected and almost tender in its repetition. It's what he noticed. Grey documented, with the patience of a man who had nothing but time, the exact intervals at which certain ships passed. He came to know their schedules better than their own captains, he suspected. Then, in the autumn of 1912, one ship broke the pattern.\n\nThe *Corvid*, a coastal freighter, appeared at 3:17 in the morning instead of its usual dusk passage. It ran dark—no lamps, no signal—and passed the point at full speed. Grey logged it, noted the anomaly, and thought little of it until the *Corvid* never arrived at its destination. Wreckage was found fifty miles north, and the official record blamed a sudden squall.\n\nBut Grey's next entry is what haunts: *\"The squall came at 3:00. I watched it build for an hour. Any captain worth his salt would have seen it from ten miles out. The Corvid was running from something, or toward it, and chose the storm because a storm explains things.\"*\n\nHe never learned what. Neither have we. Some questions prefer the dark water.",
+          "reasoning_content": "Write ~250 words on something interesting."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 43,
+      "completion_tokens": 329,
+      "total_tokens": 372
+    },
+    "unleashed": {
+      "usage_remaining_pct": 95,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

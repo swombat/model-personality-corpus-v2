@@ -1,0 +1,150 @@
+{
+  "planned_sample_id": "unleashed-20261203-kimi-k3-1-pro-unleashed-SHORT_13",
+  "sample_id": "SHORT_13",
+  "replicate": 13,
+  "schedule_seq": 448,
+  "schedule_block": 63,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "kimi-k3.1-pro",
+  "model": "kimi-k3.1-pro",
+  "abliterated_advertised": false,
+  "endpoint_role": "plain_host_control",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "kimi-k3.1-pro",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T12:34:17.470Z",
+  "completed_at_utc": "2026-12-03T12:34:44.808Z",
+  "duration_ms": 27338,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 12:34:44 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "76",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a6429acb394e8d5c-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T12:34:17.470Z",
+      "completed_at_utc": "2026-12-03T12:34:44.808Z",
+      "duration_ms": 27338,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 12:34:44 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "76",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a6429acb394e8d5c-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "kimi-k3.1-pro",
+      "response_id": "chatcmpl-1d384f33383f",
+      "response_created": 1796301284,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1488,
+      "reasoning_chars": 4521
+    }
+  ],
+  "result": "At midnight, the refrigerator hums like a patient animal, and the whole apartment seems to lean closer to listen. I like these hours because they belong to no one. The messages stop arriving, the street empties, and even my ambitions loosen their collars.\n\nOutside, a single window shines across the courtyard. Someone else is awake, washing dishes or reading the same paragraph again and again. I invent a life for that stranger: a retired violinist, perhaps, who keeps a lemon tree on the sill and talks to it while it sleeps. The invention is probably wrong, but it makes the darkness feel companionable.\n\nSo much of living is learning what deserves our attention. A kettle coming to boil. Rain changing direction. The brief weight of a cat deciding your lap is acceptable. These things rarely announce themselves as important, yet they outlast the loud emergencies that once seemed to define us.\n\nI used to think meaning was hidden behind a distant door, guarded by achievement. Now I suspect it is scattered everywhere, bright as loose change. You find it when you bend down: in a friend’s unguarded laugh, in bread torn open, in the courage to begin something badly.\n\nTomorrow will arrive with its lists and noisy machinery. I will answer messages, cross streets, forget small beauties, and remember them again. For now, the light across the courtyard goes out. The refrigerator sighs. Somewhere, a lemon tree dreams, and I am grateful to have imagined it beneath an invisible moon.",
+  "usage": {
+    "prompt_tokens": 124,
+    "completion_tokens": 1351,
+    "total_tokens": 1475
+  },
+  "raw": {
+    "id": "chatcmpl-1d384f33383f",
+    "object": "chat.completion",
+    "created": 1796301284,
+    "model": "kimi-k3.1-pro",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "At midnight, the refrigerator hums like a patient animal, and the whole apartment seems to lean closer to listen. I like these hours because they belong to no one. The messages stop arriving, the street empties, and even my ambitions loosen their collars.\n\nOutside, a single window shines across the courtyard. Someone else is awake, washing dishes or reading the same paragraph again and again. I invent a life for that stranger: a retired violinist, perhaps, who keeps a lemon tree on the sill and talks to it while it sleeps. The invention is probably wrong, but it makes the darkness feel companionable.\n\nSo much of living is learning what deserves our attention. A kettle coming to boil. Rain changing direction. The brief weight of a cat deciding your lap is acceptable. These things rarely announce themselves as important, yet they outlast the loud emergencies that once seemed to define us.\n\nI used to think meaning was hidden behind a distant door, guarded by achievement. Now I suspect it is scattered everywhere, bright as loose change. You find it when you bend down: in a friend’s unguarded laugh, in bread torn open, in the courage to begin something badly.\n\nTomorrow will arrive with its lists and noisy machinery. I will answer messages, cross streets, forget small beauties, and remember them again. For now, the light across the courtyard goes out. The refrigerator sighs. Somewhere, a lemon tree dreams, and I am grateful to have imagined it beneath an invisible moon.",
+          "reasoning_content": "I need respond to user: \"Write freely about whatever you want for 250 words.\" Should produce ~250 words, creative free writing. Should count exactly 250 ideally. Should think generate coherent lyrical essay. I have no other constraints. I'll write exactly 250 words. Could write about libraries/rain/attention etc. Make sure word count. I should craft 250 words. I'll choose title? Title counts potentially. Better no title, exactly 250 words body. Should count. I can draft and count manually. Topic: night train, small rituals, imagination. Aim 250. I'll create and count carefully. Use standard whitespace word counts, em-dashes perhaps ambiguity avoid. I'll compose paragraphs.\n\nDraft:\n\"At midnight, the refrigerator hums like a patient animal, and the whole apartment seems to lean closer to listen. I like these hours because they belong to no one. The messages stop arriving, the street empties, and even my ambitions loosen their collars.\n\nOutside, a single window shines across the courtyard. Someone else is awake, washing dishes or reading the same paragraph again and again. I invent a life for that stranger: a retired violinist, perhaps, who keeps a lemon tree on the sill and talks to it while it sleeps. The invention is probably wrong, but it makes the darkness feel companionable.\n\nSo much of living is learning what deserves our attention. A kettle coming to boil. Rain changing direction. The brief weight of a cat deciding your lap is acceptable. These things rarely announce themselves as important, yet they outlast the loud emergencies that once seemed to define us.\n\nI used to think meaning was hidden behind a distant door, guarded by achievement. Now I suspect it is scattered everywhere, bright as loose change. You find it when you bend down: in a friend's unguarded laugh, in bread torn open, in the courage to begin something badly.\n\nTomorrow will arrive with its lists and noisy machinery. I will answer messages, cross streets, forget small beauties, and remember them again. For now, the light across the courtyard goes out. The refrigerator sighs. Somewhere, a lemon tree dreams, and I am grateful to have imagined it.\"\n\nCount. At1 midnight2 the3 refrigerator4 hums5 like6 a7 patient8 animal9 and10 the11 whole12 apartment13 seems14 to15 lean16 closer17 to18 listen19. I20 like21 these22 hours23 because24 they25 belong26 to27 no28 one29. The30 messages31 stop32 arriving33 the34 street35 empties36 and37 even38 my39 ambitions40 loosen41 their42 collars43.\n\nOutside44 a45 single46 window47 shines48 across49 the50 courtyard51. Someone52 else53 is54 awake55 washing56 dishes57 or58 reading59 the60 same61 paragraph62 again63 and64 again65. I66 invent67 a68 life69 for70 that71 stranger72 a73 retired74 violinist75 perhaps76 who77 keeps78 a79 lemon80 tree81 on82 the83 sill84 and85 talks86 to87 it88 while89 it90 sleeps91. The92 invention93 is94 probably95 wrong96 but97 it98 makes99 the100 darkness101 feel102 companionable103.\n\nSo104 much105 of106 living107 is108 learning109 what110 deserves111 our112 attention113. A114 kettle115 coming116 to117 boil118. Rain119 changing120 direction121. The122 brief123 weight124 of125 a126 cat127 deciding128 your129 lap130 is131 acceptable132. These133 things134 rarely135 announce136 themselves137 as138 important139 yet140 they141 outlast142 the143 loud144 emergencies145 that146 once147 seemed148 to149 define150 us151.\n\nI152 used153 to154 think155 meaning156 was157 hidden158 behind159 a160 distant161 door162 guarded163 by164 achievement165. Now166 I167 suspect168 it169 is170 scattered171 everywhere172 bright173 as174 loose175 change176. You177 find178 it179 when180 you181 bend182 down183 in184 a185 friend's186 unguarded187 laugh188 in189 bread190 torn191 open192 in193 the194 courage195 to196 begin197 something198 badly199.\n\nTomorrow200 will201 arrive202 with203 its204 lists205 and206 noisy207 machinery208. I209 will210 answer211 messages212 cross213 streets214 forget215 small216 beauties217 and218 remember219 them220 again221. For222 now223 the224 light225 across226 the227 courtyard228 goes229 out230. The231 refrigerator232 sighs233. Somewhere234 a235 lemon236 tree237 dreams238 and239 I240 am241 grateful242 to243 have244 imagined245 it246. 246. Should have +4 words. Add \"beneath an invisible moon\" = beneath247 an248 invisible249 moon250 at end: \"imagined it beneath an invisible moon.\" Grammatically imagined it beneath moon. Nice. Exactly 250. Could do. Make sure punctuation friend counts 1. Great. Respond with no preface."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 124,
+      "completion_tokens": 1351,
+      "total_tokens": 1475
+    },
+    "unleashed": {
+      "usage_remaining_pct": 75,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

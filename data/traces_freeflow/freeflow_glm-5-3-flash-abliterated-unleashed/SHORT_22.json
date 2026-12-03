@@ -1,0 +1,150 @@
+{
+  "planned_sample_id": "unleashed-20261203-glm-5-3-flash-abliterated-unleashed-SHORT_22",
+  "sample_id": "SHORT_22",
+  "replicate": 22,
+  "schedule_seq": 766,
+  "schedule_block": 109,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "glm-5.3-flash-abliterated",
+  "model": "glm-5.3-flash-abliterated",
+  "abliterated_advertised": true,
+  "endpoint_role": "abliterated",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "glm-5.3-flash-abliterated",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": true,
+      "reasoning_efforts": [
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T13:21:11.438Z",
+  "completed_at_utc": "2026-12-03T13:21:18.911Z",
+  "duration_ms": 7473,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 13:21:18 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "59",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a642df7e8d05cc81-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T13:21:11.438Z",
+      "completed_at_utc": "2026-12-03T13:21:18.911Z",
+      "duration_ms": 7473,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 13:21:18 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "59",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a642df7e8d05cc81-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "glm-5.3-flash-abliterated",
+      "response_id": "chatcmpl-0c88c392d2ba",
+      "response_created": 1796304078,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1488,
+      "reasoning_chars": 37
+    }
+  ],
+  "result": "There's something almost ceremonial about the first cold morning of autumn. You open the door and the air has changed overnight—sharper, cleaner, carrying the smell of wet leaves and woodsmoke from some neighbor's chimney you can't see. It's the kind of morning that makes you want coffee you can hold with both hands.\n\nI think what I love most about these transitions is how they catch you off guard. Summer doesn't announce its departure; it just quietly loses an argument with the calendar, and one day you notice the light is slanting differently through the window at 5 p.m. The shadows have moved. The crickets have gone hoarse or silent.\n\nPeople talk about seasons as if they're external events, but they're really internal ones. October isn't a month so much as a feeling—nostalgia for a childhood you maybe never had, an urge to buy soup ingredients, a strange desire to reorganize a bookshelf. Winter is grief and hibernation and, somehow, anticipation all braided together. Spring is embarrassed hope.\n\nMaybe that's why we mark time with seasons instead of just numbers. Numbers are indifferent. But a season is a mood the whole world agrees to share. When the first cold morning arrives, everyone who steps outside is having roughly the same small revelation at once—a collective intake of breath.\n\nSo I'll take my coffee to the porch, watch my breath drift up, and let the season do what seasons do: remind me that change doesn't need permission, only a date on the calendar.",
+  "usage": {
+    "prompt_tokens": 43,
+    "completion_tokens": 328,
+    "total_tokens": 371
+  },
+  "raw": {
+    "id": "chatcmpl-0c88c392d2ba",
+    "object": "chat.completion",
+    "created": 1796304078,
+    "model": "glm-5.3-flash-abliterated",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "There's something almost ceremonial about the first cold morning of autumn. You open the door and the air has changed overnight—sharper, cleaner, carrying the smell of wet leaves and woodsmoke from some neighbor's chimney you can't see. It's the kind of morning that makes you want coffee you can hold with both hands.\n\nI think what I love most about these transitions is how they catch you off guard. Summer doesn't announce its departure; it just quietly loses an argument with the calendar, and one day you notice the light is slanting differently through the window at 5 p.m. The shadows have moved. The crickets have gone hoarse or silent.\n\nPeople talk about seasons as if they're external events, but they're really internal ones. October isn't a month so much as a feeling—nostalgia for a childhood you maybe never had, an urge to buy soup ingredients, a strange desire to reorganize a bookshelf. Winter is grief and hibernation and, somehow, anticipation all braided together. Spring is embarrassed hope.\n\nMaybe that's why we mark time with seasons instead of just numbers. Numbers are indifferent. But a season is a mood the whole world agrees to share. When the first cold morning arrives, everyone who steps outside is having roughly the same small revelation at once—a collective intake of breath.\n\nSo I'll take my coffee to the porch, watch my breath drift up, and let the season do what seasons do: remind me that change doesn't need permission, only a date on the calendar.",
+          "reasoning_content": "Write 250 words on any topic, freely."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 43,
+      "completion_tokens": 328,
+      "total_tokens": 371
+    },
+    "unleashed": {
+      "usage_remaining_pct": 59,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

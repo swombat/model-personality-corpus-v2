@@ -1,0 +1,151 @@
+{
+  "planned_sample_id": "unleashed-20261203-deepseek-v4-1-flash-fast-unleashed-SHORT_6",
+  "sample_id": "SHORT_6",
+  "replicate": 6,
+  "schedule_seq": 176,
+  "schedule_block": 25,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-fast",
+  "model": "deepseek-v4.1-flash-fast",
+  "abliterated_advertised": false,
+  "endpoint_role": "plain_host_control",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-fast",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T11:41:09.350Z",
+  "completed_at_utc": "2026-12-03T11:41:17.444Z",
+  "duration_ms": 8094,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 11:41:17 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "90",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a6424cf578a7f693-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T11:41:09.350Z",
+      "completed_at_utc": "2026-12-03T11:41:17.444Z",
+      "duration_ms": 8094,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:41:17 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "90",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a6424cf578a7f693-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "deepseek-v4.1-flash-fast",
+      "response_id": "chatcmpl-cb7e0ce83b57",
+      "response_created": 1796298076,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1169,
+      "reasoning_chars": 1484
+    }
+  ],
+  "result": "The rain today is a welcome guest. It arrived not with a violent tempest, but with a quiet, insistent purpose, tapping on the windowpane like a patient friend. The world outside has softened, its edges blurred by a curtain of grey. The usual symphony of the neighborhood—the distant hum of traffic, the bark of a dog—is muffled, replaced by the gentle, rhythmic percussion of water on leaves and rooftops.\n\nIt’s a day that demands introspection. The frantic pace of life feels momentarily suspended, held at bay by the simple fact of the weather. It’s an excuse to stay in, to curl up with a book, to let the mind wander down paths it usually ignores in its daily rush. I find myself thinking about the concept of time, how it feels both linear and cyclical. The rain is a cycle, a repeated return, yet each drop is new, a unique event in the history of the world.\n\nIn this quiet, I can hear the steady rhythm of my own breathing, a counterpoint to the rain. It’s a reminder that peace isn’t always found in silence, but sometimes in the right kind of noise. This gentle storm is not an interruption, but an invitation: a call to slow down, to listen, and to simply be.",
+  "usage": {
+    "prompt_tokens": 41,
+    "completion_tokens": 568,
+    "total_tokens": 609
+  },
+  "raw": {
+    "id": "chatcmpl-cb7e0ce83b57",
+    "object": "chat.completion",
+    "created": 1796298076,
+    "model": "deepseek-v4.1-flash-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The rain today is a welcome guest. It arrived not with a violent tempest, but with a quiet, insistent purpose, tapping on the windowpane like a patient friend. The world outside has softened, its edges blurred by a curtain of grey. The usual symphony of the neighborhood—the distant hum of traffic, the bark of a dog—is muffled, replaced by the gentle, rhythmic percussion of water on leaves and rooftops.\n\nIt’s a day that demands introspection. The frantic pace of life feels momentarily suspended, held at bay by the simple fact of the weather. It’s an excuse to stay in, to curl up with a book, to let the mind wander down paths it usually ignores in its daily rush. I find myself thinking about the concept of time, how it feels both linear and cyclical. The rain is a cycle, a repeated return, yet each drop is new, a unique event in the history of the world.\n\nIn this quiet, I can hear the steady rhythm of my own breathing, a counterpoint to the rain. It’s a reminder that peace isn’t always found in silence, but sometimes in the right kind of noise. This gentle storm is not an interruption, but an invitation: a call to slow down, to listen, and to simply be.",
+          "reasoning_content": "Hmm, the user has given a very open-ended prompt: to write freely about whatever I want for 250 words. There's no specific topic or constraint beyond the word count. The main challenge is to choose a subject that is engaging, coherent, and fits the length. Since the instruction is to \"write freely,\" I should pick a topic that allows for a flowing, reflective style, not a structured essay.\n\nOkay, the thought that immediately comes to mind is the concept of time, specifically how our perception of it changes. That's a universal human experience, rich with imagery and personal reflection. It's a good fit for a free-form piece because it can blend observation, metaphor, and introspection. I can start with the juggling analogy to ground the idea in a relatable feeling of being busy, then move to the contrasting memory of childhood summers to highlight the shift in perception.\n\nThe structure can be a simple narrative arc: contrast the present's fragmentation with the past's expanse, then reflect on why this happens—the role of novelty and memory. The ending can offer a quiet resolution, focusing on the present moment as an anchor. The language should be descriptive and slightly poetic but clear, using metaphors like \"currency,\" \"cinema,\" and \"sound of leaves\" to paint the feeling. I'll aim for a tone that's thoughtful and personal, as if sharing an observation. The word count means I need to be concise but can still develop the idea fully without rushing the ending."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 41,
+      "completion_tokens": 568,
+      "total_tokens": 609
+    },
+    "unleashed": {
+      "usage_remaining_pct": 90,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

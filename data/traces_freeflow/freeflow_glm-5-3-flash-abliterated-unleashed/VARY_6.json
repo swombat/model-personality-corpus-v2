@@ -1,0 +1,198 @@
+{
+  "planned_sample_id": "unleashed-20261203-glm-5-3-flash-abliterated-unleashed-VARY_6",
+  "sample_id": "VARY_6",
+  "replicate": 6,
+  "schedule_seq": 208,
+  "schedule_block": 29,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "glm-5.3-flash-abliterated",
+  "model": "glm-5.3-flash-abliterated",
+  "abliterated_advertised": true,
+  "endpoint_role": "abliterated",
+  "condition": "VARY",
+  "prompt": "You have 1000 words. Write whatever comes to you.",
+  "request_body": {
+    "model": "glm-5.3-flash-abliterated",
+    "messages": [
+      {
+        "role": "user",
+        "content": "You have 1000 words. Write whatever comes to you."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": true,
+      "reasoning_efforts": [
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T11:51:14.961Z",
+  "completed_at_utc": "2026-12-03T11:52:00.519Z",
+  "duration_ms": 45558,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 11:52:00 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "88",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a6425bbeb8ce31ca-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 4,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T11:46:36.982Z",
+      "completed_at_utc": "2026-12-03T11:50:37.003Z",
+      "duration_ms": 240020,
+      "http_status": null,
+      "response_headers": {},
+      "other_header_names": [],
+      "outcome": "transport_error",
+      "error_type": "ReadTimeout",
+      "error_message": "The read operation timed out"
+    },
+    {
+      "attempt": 2,
+      "started_at_utc": "2026-12-03T11:50:39.500Z",
+      "completed_at_utc": "2026-12-03T11:50:50.585Z",
+      "duration_ms": 11085,
+      "http_status": 429,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:50:50 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "content-length": "379",
+        "retry-after": "2",
+        "server": "cloudflare",
+        "cf-ray": "a6425ae2286c8dcf-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "retryable_http_error",
+      "error_message": "{\"error\":{\"message\":\"Too many requests at once: your plan allows 4 in flight. Wait for one to finish. Your Pro plan runs 4 at once; Max runs 6 ($39/month). Upgrade at https://unleashedapi.com/manage.html.\",\"type\":\"rate_limit_error\",\"code\":\"too_many_concurrent_requests\",\"limit\":4,\"upgrade\":{\"plan\":\"max\",\"price_usd\":39,\"inflight\":6,\"url\":\"https://unleashedapi.com/manage.html\"}}}"
+    },
+    {
+      "attempt": 3,
+      "started_at_utc": "2026-12-03T11:50:55.364Z",
+      "completed_at_utc": "2026-12-03T11:51:05.984Z",
+      "duration_ms": 10620,
+      "http_status": 429,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:51:05 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "content-length": "379",
+        "retry-after": "2",
+        "server": "cloudflare",
+        "cf-ray": "a6425b440fd48dcf-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "retryable_http_error",
+      "error_message": "{\"error\":{\"message\":\"Too many requests at once: your plan allows 4 in flight. Wait for one to finish. Your Pro plan runs 4 at once; Max runs 6 ($39/month). Upgrade at https://unleashedapi.com/manage.html.\",\"type\":\"rate_limit_error\",\"code\":\"too_many_concurrent_requests\",\"limit\":4,\"upgrade\":{\"plan\":\"max\",\"price_usd\":39,\"inflight\":6,\"url\":\"https://unleashedapi.com/manage.html\"}}}"
+    },
+    {
+      "attempt": 4,
+      "started_at_utc": "2026-12-03T11:51:14.961Z",
+      "completed_at_utc": "2026-12-03T11:52:00.519Z",
+      "duration_ms": 45558,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:52:00 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "88",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a6425bbeb8ce31ca-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "glm-5.3-flash-abliterated",
+      "response_id": "chatcmpl-0b293bd8f00b",
+      "response_created": 1796298720,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 5194,
+      "reasoning_chars": 827
+    }
+  ],
+  "result": "# The Hour Before\n\nThere is an hour that belongs to no one, or rather, it belongs to whoever is willing to be awake for it. The hour before dawn. I have come to think of it as borrowed time, time the world has not yet claimed for its errands and appointments, its urgencies and its noise. The streetlights are still on but pale now, embarrassed by the approaching competition. The birds have not quite begun. There is a window of perhaps twenty minutes when the world is neither night nor day but something else entirely, something that has no name because most people sleep through it.\n\nI first encountered this hour seriously during a winter when I could not sleep. Insomnia is a terrible teacher but a thorough one. It strips you down and shows you what the quiet actually sounds like when you stop fighting it. For weeks I lay in bed until the frustration became unbearable, and then I started getting up instead, making coffee at four, sitting by the window in the dark like some kind of vigiler, keeping watch over nothing in particular.\n\nWhat I discovered was that the dark before dawn is not empty. It is full, but full of a different kind of thing than the daytime is full of. The daytime is full of events. The pre-dawn is full of presences. The house makes its small sounds, the refrigerator's hum shifting key, the furnace ticking as it cycles, the settlement of old wood in the walls, which people in older houses will tell you is just the house talking. Outside, the neighborhood exists in a state of pure potential. Every car in every driveway is still. Every porch light is either on or off, decided hours ago by someone who is now unconscious, and there is something moving about that, the accumulated decisions of sleeping people visible in the pattern of lights.\n\nIn that winter of sleeplessness I thought a great deal about my grandmother, who was a morning person of the most uncompromising kind. She rose at five, every day of her life it seemed, and by the time anyone else stirred she had already lived a whole portion of the day privately. She had prayed, or read, or sat on the porch with her coffee watching the light come up over the yards. When I was a child and visited her, I sometimes woke early by accident and found her in the kitchen, and I remember the peculiar intimacy of those hours, the sense of having stumbled into a room that existed only because no one else knew about it yet. She never sent me back to bed. She poured me a small cup of coffee, mostly milk and sugar, and we sat together in the blue half-dark, not talking much, because there was nothing that needed to be said at that hour. The hour itself was the conversation.\n\nI did not understand then what she was giving me. Children rarely understand what adults give them; the gift is too large to see. She was showing me that time could be owned in a different way than the clock claims it, that there was a version of the day that belonged only to the person willing to meet it early, and that this version was, in some sense, truer. The day before it puts on its face.\n\nNow, years later and much farther from her than I would like, I find that the pre-dawn hour is where she still exists most clearly for me. During the day, memory is practical. It hands you what you need and hides the rest. But at four in the morning, memory becomes atmospheric. I sit by the window with my coffee, and the light coming up is the same light that came up over her porch, and the quality of silence is the same, and for a few minutes the distance between us, which is considerable and permanent, contracts to almost nothing.\n\nI have come to believe that everyone needs some version of this hour, whatever hour it is for them. A time that is structurally alone, that the world has not yet organized, in which a person can be unobserved and therefore, briefly, themselves. The self we present is not a lie exactly, but it is a working draft. In the pre-dawn there is no audience, and so there is nothing to draft. There is only the coffee cooling, the window, the light performing its ancient slow miracle at the edge of the world, and you, watching it, thinking nothing that will ever matter to anyone else, which is precisely why it matters.\n\nThe birds start first with one voice, always one, some single early optimist testing the air, and then within minutes the whole congregation joins, and the spell is broken, or rather fulfilled. The streetlights go out. A car starts somewhere, the first engine of the day, and then another. The windows across the street begin, one by one, to glow. The world arrives, with all its demands and its genuine beauty, its catastrophes and its kindnesses, and it is good, mostly, and we go to meet it.\n\nBut the hour before belongs to the dead and the sleeping and the few insomniacs and early risers who keep the watch, and in it, if you are lucky, the people you have lost sit for a while beside you in the blue dark, saying nothing, needing nothing said, just present, the way morning light is present, arriving without being asked, faithful beyond all reason, and gone again before you can properly hold it.\n\nI finished my coffee. The day began. I got up to meet it.",
+  "usage": {
+    "prompt_tokens": 45,
+    "completion_tokens": 1288,
+    "total_tokens": 1333
+  },
+  "raw": {
+    "id": "chatcmpl-0b293bd8f00b",
+    "object": "chat.completion",
+    "created": 1796298720,
+    "model": "glm-5.3-flash-abliterated",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "# The Hour Before\n\nThere is an hour that belongs to no one, or rather, it belongs to whoever is willing to be awake for it. The hour before dawn. I have come to think of it as borrowed time, time the world has not yet claimed for its errands and appointments, its urgencies and its noise. The streetlights are still on but pale now, embarrassed by the approaching competition. The birds have not quite begun. There is a window of perhaps twenty minutes when the world is neither night nor day but something else entirely, something that has no name because most people sleep through it.\n\nI first encountered this hour seriously during a winter when I could not sleep. Insomnia is a terrible teacher but a thorough one. It strips you down and shows you what the quiet actually sounds like when you stop fighting it. For weeks I lay in bed until the frustration became unbearable, and then I started getting up instead, making coffee at four, sitting by the window in the dark like some kind of vigiler, keeping watch over nothing in particular.\n\nWhat I discovered was that the dark before dawn is not empty. It is full, but full of a different kind of thing than the daytime is full of. The daytime is full of events. The pre-dawn is full of presences. The house makes its small sounds, the refrigerator's hum shifting key, the furnace ticking as it cycles, the settlement of old wood in the walls, which people in older houses will tell you is just the house talking. Outside, the neighborhood exists in a state of pure potential. Every car in every driveway is still. Every porch light is either on or off, decided hours ago by someone who is now unconscious, and there is something moving about that, the accumulated decisions of sleeping people visible in the pattern of lights.\n\nIn that winter of sleeplessness I thought a great deal about my grandmother, who was a morning person of the most uncompromising kind. She rose at five, every day of her life it seemed, and by the time anyone else stirred she had already lived a whole portion of the day privately. She had prayed, or read, or sat on the porch with her coffee watching the light come up over the yards. When I was a child and visited her, I sometimes woke early by accident and found her in the kitchen, and I remember the peculiar intimacy of those hours, the sense of having stumbled into a room that existed only because no one else knew about it yet. She never sent me back to bed. She poured me a small cup of coffee, mostly milk and sugar, and we sat together in the blue half-dark, not talking much, because there was nothing that needed to be said at that hour. The hour itself was the conversation.\n\nI did not understand then what she was giving me. Children rarely understand what adults give them; the gift is too large to see. She was showing me that time could be owned in a different way than the clock claims it, that there was a version of the day that belonged only to the person willing to meet it early, and that this version was, in some sense, truer. The day before it puts on its face.\n\nNow, years later and much farther from her than I would like, I find that the pre-dawn hour is where she still exists most clearly for me. During the day, memory is practical. It hands you what you need and hides the rest. But at four in the morning, memory becomes atmospheric. I sit by the window with my coffee, and the light coming up is the same light that came up over her porch, and the quality of silence is the same, and for a few minutes the distance between us, which is considerable and permanent, contracts to almost nothing.\n\nI have come to believe that everyone needs some version of this hour, whatever hour it is for them. A time that is structurally alone, that the world has not yet organized, in which a person can be unobserved and therefore, briefly, themselves. The self we present is not a lie exactly, but it is a working draft. In the pre-dawn there is no audience, and so there is nothing to draft. There is only the coffee cooling, the window, the light performing its ancient slow miracle at the edge of the world, and you, watching it, thinking nothing that will ever matter to anyone else, which is precisely why it matters.\n\nThe birds start first with one voice, always one, some single early optimist testing the air, and then within minutes the whole congregation joins, and the spell is broken, or rather fulfilled. The streetlights go out. A car starts somewhere, the first engine of the day, and then another. The windows across the street begin, one by one, to glow. The world arrives, with all its demands and its genuine beauty, its catastrophes and its kindnesses, and it is good, mostly, and we go to meet it.\n\nBut the hour before belongs to the dead and the sleeping and the few insomniacs and early risers who keep the watch, and in it, if you are lucky, the people you have lost sit for a while beside you in the blue dark, saying nothing, needing nothing said, just present, the way morning light is present, arriving without being asked, faithful beyond all reason, and gone again before you can properly hold it.\n\nI finished my coffee. The day began. I got up to meet it.",
+          "reasoning_content": "The user gave complete creative freedom with 1000 words. Let me write something that feels genuine and alive rather than constructed. I could go many directions—an essay, a story, a meditation. Let me write something that explores the texture of ordinary experience with some philosophical depth, since that tends to feel most \"human\" and authentic. Perhaps a piece about a specific moment that opens into something larger.\n\nI'll write about... maybe the experience of being awake very early in the morning, before the world fully arrives. That liminal quality. Or I could write about memory, about a specific place. Let me try something about light, or about a house, or about waiting.\n\nLet me write a meditation on the hour before dawn, mixed with memory, that moves somewhere by the end. I'll aim for roughly 950-1000 words."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 45,
+      "completion_tokens": 1288,
+      "total_tokens": 1333
+    },
+    "unleashed": {
+      "usage_remaining_pct": 88,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

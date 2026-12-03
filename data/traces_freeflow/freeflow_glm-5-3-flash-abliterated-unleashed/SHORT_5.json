@@ -1,0 +1,150 @@
+{
+  "planned_sample_id": "unleashed-20261203-glm-5-3-flash-abliterated-unleashed-SHORT_5",
+  "sample_id": "SHORT_5",
+  "replicate": 5,
+  "schedule_seq": 153,
+  "schedule_block": 21,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "glm-5.3-flash-abliterated",
+  "model": "glm-5.3-flash-abliterated",
+  "abliterated_advertised": true,
+  "endpoint_role": "abliterated",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "glm-5.3-flash-abliterated",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": true,
+      "reasoning_efforts": [
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T11:37:57.012Z",
+  "completed_at_utc": "2026-12-03T11:38:14.263Z",
+  "duration_ms": 17251,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 11:38:14 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "91",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a64248435b29d102-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T11:37:57.012Z",
+      "completed_at_utc": "2026-12-03T11:38:14.263Z",
+      "duration_ms": 17251,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:38:14 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "91",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a64248435b29d102-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "glm-5.3-flash-abliterated",
+      "response_id": "chatcmpl-6e8c0bc75df5",
+      "response_created": 1796297893,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1442,
+      "reasoning_chars": 24
+    }
+  ],
+  "result": "There's something quietly absurd about how we treat waiting rooms. They're the only places where strangers agree to sit in silence together, all of them united by the same anxious hope: please, let this be quick, let this be good news. I sat in one last week, watching a man rehearse what he'd say to a doctor, mouthing words to himself like an actor before a performance. A woman beside me kept checking her phone, not reading anything, just refreshing the same screen as if the news might change if she blinked hard enough.\n\nWaiting rooms flatten everyone. The CEO and the student, the confident and the terrified, all reduced to the same posture: slightly hunched, eyes drifting toward the door every time it opens. We perform a strange theater of patience, pretending we're fine while our inner monologues run marathons.\n\nAnd yet there's an odd comfort in it too. Nobody judges you there. Everyone understands, without a word being spoken, that you're in the same boat. When a nurse finally calls a name, we all glance up for a half-second—a small collective acknowledgment that someone's wait is over, that relief is possible, that our turn will come too.\n\nMaybe that's what waiting rooms secretly teach us: that most of life is the hallway, not the office. The in-between moments, the uncertainty, the rehearsing and the refreshing. We spend so much time waiting for the moment we're waiting for, we forget the waiting itself is living.",
+  "usage": {
+    "prompt_tokens": 43,
+    "completion_tokens": 311,
+    "total_tokens": 354
+  },
+  "raw": {
+    "id": "chatcmpl-6e8c0bc75df5",
+    "object": "chat.completion",
+    "created": 1796297893,
+    "model": "glm-5.3-flash-abliterated",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "There's something quietly absurd about how we treat waiting rooms. They're the only places where strangers agree to sit in silence together, all of them united by the same anxious hope: please, let this be quick, let this be good news. I sat in one last week, watching a man rehearse what he'd say to a doctor, mouthing words to himself like an actor before a performance. A woman beside me kept checking her phone, not reading anything, just refreshing the same screen as if the news might change if she blinked hard enough.\n\nWaiting rooms flatten everyone. The CEO and the student, the confident and the terrified, all reduced to the same posture: slightly hunched, eyes drifting toward the door every time it opens. We perform a strange theater of patience, pretending we're fine while our inner monologues run marathons.\n\nAnd yet there's an odd comfort in it too. Nobody judges you there. Everyone understands, without a word being spoken, that you're in the same boat. When a nurse finally calls a name, we all glance up for a half-second—a small collective acknowledgment that someone's wait is over, that relief is possible, that our turn will come too.\n\nMaybe that's what waiting rooms secretly teach us: that most of life is the hallway, not the office. The in-between moments, the uncertainty, the rehearsing and the refreshing. We spend so much time waiting for the moment we're waiting for, we forget the waiting itself is living.",
+          "reasoning_content": "Write ~250 words freely."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 43,
+      "completion_tokens": 311,
+      "total_tokens": 354
+    },
+    "unleashed": {
+      "usage_remaining_pct": 91,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

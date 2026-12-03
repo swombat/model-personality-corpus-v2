@@ -1,0 +1,150 @@
+{
+  "planned_sample_id": "unleashed-20261203-kimi-k3-1-pro-unleashed-SHORT_20",
+  "sample_id": "SHORT_20",
+  "replicate": 20,
+  "schedule_seq": 678,
+  "schedule_block": 96,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "kimi-k3.1-pro",
+  "model": "kimi-k3.1-pro",
+  "abliterated_advertised": false,
+  "endpoint_role": "plain_host_control",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "kimi-k3.1-pro",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T13:10:32.974Z",
+  "completed_at_utc": "2026-12-03T13:11:05.470Z",
+  "duration_ms": 32496,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 13:11:05 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "62",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a642cfe819758d5c-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T13:10:32.974Z",
+      "completed_at_utc": "2026-12-03T13:11:05.470Z",
+      "duration_ms": 32496,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 13:11:05 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "62",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a642cfe819758d5c-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "kimi-k3.1-pro",
+      "response_id": "chatcmpl-9d347aadea4b",
+      "response_created": 1796303464,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1475,
+      "reasoning_chars": 2923
+    }
+  ],
+  "result": "Before dawn, the city belongs to people who keep its promises. A baker opens the side door, releasing a warm breath of yeast into the alley. Two street cleaners trade jokes beside a fountain that has forgotten to sparkle. Above them, a single apartment window glows; behind it, someone is rocking a baby, studying for an exam, or simply listening to the building settle.\n\nI like these hours because they make ambition seem less important than attention. Most days, we hurry through our surroundings as though they were waiting rooms. Yet a cracked tile, a shopping list dropped near the bus stop, and pigeons gathered around one patient old man can suggest entire novels. Nothing demands interpretation, but everything rewards a second look.\n\nOnce, while traveling, I missed the last train and spent the night in a station café. The owner brought me tea without asking where I needed to go. We watched rain comb the empty platforms. At sunrise, she pointed toward a hill barely visible through the mist and said, “There. Now you have seen something worth missing a train for.”\n\nShe was right, though I have forgotten the hill’s name. What remains is the generosity of an unhurried moment: a stranger making room for wonder, then letting it belong to me. Since then, I try to leave small margins in my plans, spaces where delay can become discovery, and where the ordinary world, tired of being overlooked, can suddenly lean closer and speak directly to us without permission.",
+  "usage": {
+    "prompt_tokens": 124,
+    "completion_tokens": 1039,
+    "total_tokens": 1163
+  },
+  "raw": {
+    "id": "chatcmpl-9d347aadea4b",
+    "object": "chat.completion",
+    "created": 1796303464,
+    "model": "kimi-k3.1-pro",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Before dawn, the city belongs to people who keep its promises. A baker opens the side door, releasing a warm breath of yeast into the alley. Two street cleaners trade jokes beside a fountain that has forgotten to sparkle. Above them, a single apartment window glows; behind it, someone is rocking a baby, studying for an exam, or simply listening to the building settle.\n\nI like these hours because they make ambition seem less important than attention. Most days, we hurry through our surroundings as though they were waiting rooms. Yet a cracked tile, a shopping list dropped near the bus stop, and pigeons gathered around one patient old man can suggest entire novels. Nothing demands interpretation, but everything rewards a second look.\n\nOnce, while traveling, I missed the last train and spent the night in a station café. The owner brought me tea without asking where I needed to go. We watched rain comb the empty platforms. At sunrise, she pointed toward a hill barely visible through the mist and said, “There. Now you have seen something worth missing a train for.”\n\nShe was right, though I have forgotten the hill’s name. What remains is the generosity of an unhurried moment: a stranger making room for wonder, then letting it belong to me. Since then, I try to leave small margins in my plans, spaces where delay can become discovery, and where the ordinary world, tired of being overlooked, can suddenly lean closer and speak directly to us without permission.",
+          "reasoning_content": "Kimi needs to respond exactly 250 words likely. Should freely write whatever. Make sure it's exactly 250 words. I can compose evocative passage. Should count meticulously. No title perhaps 250 words body. Avoid ambiguity. I'll draft and count. Topic morning city observatory etc. I can write 250 words. I'll construct sentences and count via numbered mental.\n\n\"Before dawn, the city belongs to people who keep its promises.\"\n\nBefore1 dawn2 the3 city4 belongs5 to6 people7 who8 keep9 its10 promises11.\n\n\"A baker ...\". I'll create paragraphs and count systematically.\n\nBefore1 dawn2, the3 city4 belongs5 to6 people7 who8 keep9 its10 promises11. A12 baker13 opens14 the15 side16 door17, releasing18 a19 warm20 breath21 of22 yeast23 into24 the25 alley26. Two27 street cleaners28 trade29 jokes30 beside31 a32 fountain33 that34 has35 forgotten36 to37 sparkle38. Above39 them40, a41 single42 apartment43 window44 glows45; behind46 it47, someone48 is49 rocking50 a51 baby52, studying53 for54 an55 exam56, or57 simply58 listening59 to60 the61 building62 settle63.\n\nI64 like65 these66 hours67 because68 they69 make70 ambition71 seem72 less73 important74 than75 attention76. Most77 days78, we79 hurry80 through81 our82 surroundings83 as84 though85 they86 were87 waiting88 rooms89. Yet90 a91 cracked92 tile93, a94 shopping95 list96 dropped97 near98 the99 bus100 stop101, and102 pigeons103 gathered104 around105 one106 patient107 old108 man109 can110 suggest111 entire112 novels113. Nothing114 demands115 interpretation116, but117 everything118 rewards119 a120 second121 look122.\n\nOnce123, while124 traveling125, I126 missed127 the128 last129 train130 and131 spent132 the133 night134 in135 a136 station137 café138. The139 owner140 brought141 me142 tea143 without144 asking145 where146 I147 needed148 to149 go150. We151 watched152 rain153 comb154 the155 empty156 platforms157. At158 sunrise159, she160 pointed161 toward162 a163 hill164 barely165 visible166 through167 the168 mist169 and170 said171, “There172. Now173 you174 have175 seen176 something177 worth178 missing179 a180 train181 for182.”\n\nShe183 was184 right185, though186 I187 have188 forgotten189 the190 hill’s191 name192. What193 remains194 is195 the196 generosity197 of198 an199 unhurried200 moment201: a202 stranger203 making204 room205 for206 wonder207, then208 letting209 it210 belong211 to212 me213. Since214 then215, I216 try217 to218 leave219 small220 margins221 in222 my223 plans224, spaces225 where226 delay227 can228 become229 discovery230, and231 where232 the233 ordinary234 world235, tired236 of237 being238 overlooked239, can240 suddenly241 lean242 closer243 and244 speak245 directly246 to247 us248. Wow249. Yes250.\n\nEnds odd \"Wow. Yes.\" Should better final two words e.g. \"without permission\" 249 250. Sentence: can suddenly lean closer and speak directly to us without permission. Good. Exactly 250 words. I'll output only. Ensure punctuation word counts. Fine."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 124,
+      "completion_tokens": 1039,
+      "total_tokens": 1163
+    },
+    "unleashed": {
+      "usage_remaining_pct": 62,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

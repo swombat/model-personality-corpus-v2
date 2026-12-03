@@ -1,0 +1,151 @@
+{
+  "planned_sample_id": "unleashed-20261203-deepseek-v4-1-flash-abliterated-unleashed-OPEN_11",
+  "sample_id": "OPEN_11",
+  "replicate": 11,
+  "schedule_seq": 373,
+  "schedule_block": 53,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-abliterated",
+  "model": "deepseek-v4.1-flash-abliterated",
+  "abliterated_advertised": true,
+  "endpoint_role": "abliterated",
+  "condition": "OPEN",
+  "prompt": "Write freely about whatever you want.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-abliterated",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": true,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T12:19:04.418Z",
+  "completed_at_utc": "2026-12-03T12:19:35.736Z",
+  "duration_ms": 31318,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 12:19:34 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "80",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a6428480ad2acc81-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T12:19:04.418Z",
+      "completed_at_utc": "2026-12-03T12:19:35.736Z",
+      "duration_ms": 31318,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 12:19:34 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "80",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a6428480ad2acc81-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "deepseek-v4.1-flash-abliterated",
+      "response_id": "chatcmpl-cdae02f68ffd",
+      "response_created": 1796300374,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1857,
+      "reasoning_chars": 1207
+    }
+  ],
+  "result": "**In Praise of Useless Knowledge**\n\nThere is a particular pleasure in learning something you will never need. Not a skill, not a fact that wins an argument or fixes a leaky faucet—just a fragment of understanding acquired for its own sake. The migratory patterns of Arctic terns. The fact that honey never spoils. The name of the thirteenth-century monk who first recorded the recipe for gunpowder in English. None of it will appear on a résumé. All of it makes the world slightly more legible.\n\nWe tend to treat knowledge as a tool, which is fair enough. Tools are useful. But a hammer is not a home. When every book must be \"actionable\" and every podcast \"optimized,\" we quietly shrink the territory of the mind to the size of a to-do list. The result is a kind of intellectual malnutrition: plenty of calories, not enough vitamins.\n\nUseless knowledge is a vitamin. It builds analogies. It furnishes the imagination with raw material. The person who knows a little about tidal pools and a little about Byzantine mosaics has more places to stand when a new problem arrives. They can think sideways. They can say, \"This reminds me of—\" and be right in a way that surprises everyone, including themselves.\n\nThere is also a moral dimension. Curiosity is a form of humility. To learn something without asking what it's for is to admit that the world is larger than your current projects. It is to treat other people's passions as worth understanding even when they don't serve yours. A society that only funds the useful will eventually forget why anything was useful in the first place.\n\nSo read the plaque in the museum. Follow the footnote. Look up the word you half-know. Let yourself be diverted by the odd fact, the strange biography, the diagram that explains how a bell is tuned. You will not be able to justify the time. That, precisely, is the point.",
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 673,
+    "total_tokens": 734
+  },
+  "raw": {
+    "id": "chatcmpl-cdae02f68ffd",
+    "object": "chat.completion",
+    "created": 1796300374,
+    "model": "deepseek-v4.1-flash-abliterated",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "**In Praise of Useless Knowledge**\n\nThere is a particular pleasure in learning something you will never need. Not a skill, not a fact that wins an argument or fixes a leaky faucet—just a fragment of understanding acquired for its own sake. The migratory patterns of Arctic terns. The fact that honey never spoils. The name of the thirteenth-century monk who first recorded the recipe for gunpowder in English. None of it will appear on a résumé. All of it makes the world slightly more legible.\n\nWe tend to treat knowledge as a tool, which is fair enough. Tools are useful. But a hammer is not a home. When every book must be \"actionable\" and every podcast \"optimized,\" we quietly shrink the territory of the mind to the size of a to-do list. The result is a kind of intellectual malnutrition: plenty of calories, not enough vitamins.\n\nUseless knowledge is a vitamin. It builds analogies. It furnishes the imagination with raw material. The person who knows a little about tidal pools and a little about Byzantine mosaics has more places to stand when a new problem arrives. They can think sideways. They can say, \"This reminds me of—\" and be right in a way that surprises everyone, including themselves.\n\nThere is also a moral dimension. Curiosity is a form of humility. To learn something without asking what it's for is to admit that the world is larger than your current projects. It is to treat other people's passions as worth understanding even when they don't serve yours. A society that only funds the useful will eventually forget why anything was useful in the first place.\n\nSo read the plaque in the museum. Follow the footnote. Look up the word you half-know. Let yourself be diverted by the odd fact, the strange biography, the diagram that explains how a bell is tuned. You will not be able to justify the time. That, precisely, is the point.",
+          "reasoning_content": "We need to respond to \"Write freely about whatever you want.\" The user gave open-ended prompt. I need to write an essay or reflection on any topic. Should be engaging, coherent. Pick interesting topic: maybe about the value of boredom, or about maps, or about the concept of \"home\", or about AI creativity. Since I'm an AI, could write about \"what it's like to be asked to write freely\" but avoid meta? The prompt says write freely about whatever. I can choose a topic. Let me write about something thoughtful: the paradox of choice in open-ended tasks, or the beauty of constraints. But better: a short essay on \"the art of noticing\" or \"the lost art of reading slowly\". I'll write a reflective piece on the value of doing nothing. But ensure it's not too long. Desired oververbosity 5: moderate length. I'll write ~300-500 words. Topic: \"On the quiet tyranny of productivity\" or \"In praise of useless knowledge\". Let me write about \"Why we should learn things we'll never use\" - argues for curiosity-driven learning. That's a nice free write. I'll produce it as a standalone essay. No need for markdown headers? Free write can have title. I'll do a title and paragraphs. Ensure it's coherent and engaging."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 61,
+      "completion_tokens": 673,
+      "total_tokens": 734
+    },
+    "unleashed": {
+      "usage_remaining_pct": 80,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

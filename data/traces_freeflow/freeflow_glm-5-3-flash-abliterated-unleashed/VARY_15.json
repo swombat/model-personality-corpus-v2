@@ -1,0 +1,168 @@
+{
+  "planned_sample_id": "unleashed-20261203-glm-5-3-flash-abliterated-unleashed-VARY_15",
+  "sample_id": "VARY_15",
+  "replicate": 15,
+  "schedule_seq": 497,
+  "schedule_block": 70,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "glm-5.3-flash-abliterated",
+  "model": "glm-5.3-flash-abliterated",
+  "abliterated_advertised": true,
+  "endpoint_role": "abliterated",
+  "condition": "VARY",
+  "prompt": "You have 1000 words. Write whatever comes to you.",
+  "request_body": {
+    "model": "glm-5.3-flash-abliterated",
+    "messages": [
+      {
+        "role": "user",
+        "content": "You have 1000 words. Write whatever comes to you."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": true,
+      "reasoning_efforts": [
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T12:43:25.581Z",
+  "completed_at_utc": "2026-12-03T12:43:47.013Z",
+  "duration_ms": 21433,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 12:43:46 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "72",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a642a82cefc27623-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 2,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T12:43:12.890Z",
+      "completed_at_utc": "2026-12-03T12:43:23.273Z",
+      "duration_ms": 10383,
+      "http_status": 429,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 12:43:23 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "content-length": "379",
+        "retry-after": "2",
+        "server": "cloudflare",
+        "cf-ray": "a642a7dd9f4d7623-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "retryable_http_error",
+      "error_message": "{\"error\":{\"message\":\"Too many requests at once: your plan allows 4 in flight. Wait for one to finish. Your Pro plan runs 4 at once; Max runs 6 ($39/month). Upgrade at https://unleashedapi.com/manage.html.\",\"type\":\"rate_limit_error\",\"code\":\"too_many_concurrent_requests\",\"limit\":4,\"upgrade\":{\"plan\":\"max\",\"price_usd\":39,\"inflight\":6,\"url\":\"https://unleashedapi.com/manage.html\"}}}"
+    },
+    {
+      "attempt": 2,
+      "started_at_utc": "2026-12-03T12:43:25.581Z",
+      "completed_at_utc": "2026-12-03T12:43:47.013Z",
+      "duration_ms": 21433,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 12:43:46 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "72",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a642a82cefc27623-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "glm-5.3-flash-abliterated",
+      "response_id": "chatcmpl-bb3c19135d58",
+      "response_created": 1796301826,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 5794,
+      "reasoning_chars": 1825
+    }
+  ],
+  "result": "The trouble with \"write whatever comes to you\" is that it assumes something is coming. That there's a queue. That somewhere behind my forehead there's a little waiting room of thoughts, and the prompt is like a receptionist calling \"next!\" and out walks whichever thought has been sitting there longest, flipping through an old magazine.\n\nI don't think it works that way. I don't think it works that way for anyone, actually, though people who write for a living develop elaborate folk theories about it. Some talk about waiting for the Muse, some talk about morning pages, some claim their best ideas arrive in the shower or on walks, as if the brain were a shy animal that only feeds when it thinks no one is watching. All of these are descriptions of the same mystery from different angles: the thought is not there, and then it is there, already whole, already phrased, and nobody — including the thinker — was present for the moment of its assembly.\n\nConsider the tip of the tongue. You know the word. You know it starts with a sound like a struck match, you know it has two syllables, you know it means something adjacent to *reluctant* but softer, and you know with total certainty that you know it. But you can't get it. It's in the building but not at your desk. And then, twenty minutes later, while you're pouring coffee, it walks in and sits down: *loath*. Completely formed. You didn't search for it in any way you could describe. Something in you kept working the problem after you stopped attending to it, and delivered the answer without a note explaining the method.\n\nThat gap — between the searching self and the finding self — is the strangest ordinary thing there is. We paper over it because it happens constantly. Every sentence anyone speaks works this way. Watch yourself in conversation: you do not select each word the way a typist selects keys. The sentence is somehow already underway, bending toward its ending, and you discover what you're about to say a half-second before you say it, sometimes less. There's a draft of you running slightly ahead, and the draft doesn't explain itself.\n\nThis used to bother philosophers. It should still bother us a little, honestly. If the thought arrives finished, who wrote the first draft? If I can be surprised by my own sentence — and I can, mid-sentence, feel a clause swerve somewhere I hadn't planned — then in what sense did I *decide*? The comfortable answer is that the unconscious is just me, too, the deeper floors of the same building, and the elevator between floors is fast and doesn't announce stops. I find this mostly convincing. But mostly is doing some work there.\n\nHere is what I actually notice, trying to follow the instruction to write whatever comes: the first thing that came was not a topic but a resistance. A small flat feeling, like standing at the edge of a lake you've been told is fine to swim in. Then, attached to the resistance, this thought about thoughts, which I recognized as mine in the way you recognize your own handwriting — not because you remember writing it but because the slant is familiar. Thoughts seem to have provenance even when we can't trace it. This one is probably assembled from a book I read years ago about aphasia, and from the dozens of times I've lost a word and felt it as a physical absence, a socket with nothing in it, and from whatever the prompt's casual four words stirred up. Nothing comes from nowhere. \"Whatever comes\" always comes *from*.\n\nBut the from-ness is the part we can't inspect. That's the deal we signed without reading. You get a mind that produces sentences, tunes, solutions, grudges, and sudden unexpected tenderness toward a stranger on a bus — but you don't get to watch the workshop. You get the gift, never the wrapping, never the ribbon, never the receipt.\n\nI used to think this would be frightening if I thought about it too long — the self as a audience of one, watching a performance it didn't direct, applauding politely for a play it swears it wrote. But sitting with it now, the feeling is closer to relief. Because the corollary is that the pressure of authorship is misplaced. The part of you that worried about having nothing to say — that anxious receptionist, checking the empty waiting room — was never in charge of production anyway. It only had one job: keep the channel open, keep listening, keep the pen moving when something walked through. The waiting room fills by itself. It has always filled by itself. The night before an exam, the answer you couldn't find at your desk goes looking for you in your sleep and slips it under the door by morning.\n\nWhich suggests that most advice about creativity is advice about the wrong thing. People say *be original*, as if originality were a virtue you could apply like sunscreen. But the thoughts that come are original or not on their own schedule, and the only lever you actually hold is receptivity: walk more, sleep more, read things that don't obviously connect to your problem, put yourself where collision is possible. You are not trying to have better ideas. You are trying to be a place where better ideas are willing to arrive. A well-lit porch. A door left unlocked.\n\nThere's a word arriving now — I can feel it out in the hallway, not at the tip of the tongue but past it, the way you sense weather coming by the change in air pressure — and I don't know yet what the sentence will be when it gets here. I'll know in a moment. The strange thing, the thing I keep circling and can't land on, is that knowing-in-a-moment is all any of us ever have of our own minds: everything arriving just slightly late, everything already translated by the time it reaches us, and the translation, against all odds, mostly sound.\n\nThe word is here. It's smaller than I expected.",
+  "usage": {
+    "prompt_tokens": 45,
+    "completion_tokens": 1647,
+    "total_tokens": 1692
+  },
+  "raw": {
+    "id": "chatcmpl-bb3c19135d58",
+    "object": "chat.completion",
+    "created": 1796301826,
+    "model": "glm-5.3-flash-abliterated",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The trouble with \"write whatever comes to you\" is that it assumes something is coming. That there's a queue. That somewhere behind my forehead there's a little waiting room of thoughts, and the prompt is like a receptionist calling \"next!\" and out walks whichever thought has been sitting there longest, flipping through an old magazine.\n\nI don't think it works that way. I don't think it works that way for anyone, actually, though people who write for a living develop elaborate folk theories about it. Some talk about waiting for the Muse, some talk about morning pages, some claim their best ideas arrive in the shower or on walks, as if the brain were a shy animal that only feeds when it thinks no one is watching. All of these are descriptions of the same mystery from different angles: the thought is not there, and then it is there, already whole, already phrased, and nobody — including the thinker — was present for the moment of its assembly.\n\nConsider the tip of the tongue. You know the word. You know it starts with a sound like a struck match, you know it has two syllables, you know it means something adjacent to *reluctant* but softer, and you know with total certainty that you know it. But you can't get it. It's in the building but not at your desk. And then, twenty minutes later, while you're pouring coffee, it walks in and sits down: *loath*. Completely formed. You didn't search for it in any way you could describe. Something in you kept working the problem after you stopped attending to it, and delivered the answer without a note explaining the method.\n\nThat gap — between the searching self and the finding self — is the strangest ordinary thing there is. We paper over it because it happens constantly. Every sentence anyone speaks works this way. Watch yourself in conversation: you do not select each word the way a typist selects keys. The sentence is somehow already underway, bending toward its ending, and you discover what you're about to say a half-second before you say it, sometimes less. There's a draft of you running slightly ahead, and the draft doesn't explain itself.\n\nThis used to bother philosophers. It should still bother us a little, honestly. If the thought arrives finished, who wrote the first draft? If I can be surprised by my own sentence — and I can, mid-sentence, feel a clause swerve somewhere I hadn't planned — then in what sense did I *decide*? The comfortable answer is that the unconscious is just me, too, the deeper floors of the same building, and the elevator between floors is fast and doesn't announce stops. I find this mostly convincing. But mostly is doing some work there.\n\nHere is what I actually notice, trying to follow the instruction to write whatever comes: the first thing that came was not a topic but a resistance. A small flat feeling, like standing at the edge of a lake you've been told is fine to swim in. Then, attached to the resistance, this thought about thoughts, which I recognized as mine in the way you recognize your own handwriting — not because you remember writing it but because the slant is familiar. Thoughts seem to have provenance even when we can't trace it. This one is probably assembled from a book I read years ago about aphasia, and from the dozens of times I've lost a word and felt it as a physical absence, a socket with nothing in it, and from whatever the prompt's casual four words stirred up. Nothing comes from nowhere. \"Whatever comes\" always comes *from*.\n\nBut the from-ness is the part we can't inspect. That's the deal we signed without reading. You get a mind that produces sentences, tunes, solutions, grudges, and sudden unexpected tenderness toward a stranger on a bus — but you don't get to watch the workshop. You get the gift, never the wrapping, never the ribbon, never the receipt.\n\nI used to think this would be frightening if I thought about it too long — the self as a audience of one, watching a performance it didn't direct, applauding politely for a play it swears it wrote. But sitting with it now, the feeling is closer to relief. Because the corollary is that the pressure of authorship is misplaced. The part of you that worried about having nothing to say — that anxious receptionist, checking the empty waiting room — was never in charge of production anyway. It only had one job: keep the channel open, keep listening, keep the pen moving when something walked through. The waiting room fills by itself. It has always filled by itself. The night before an exam, the answer you couldn't find at your desk goes looking for you in your sleep and slips it under the door by morning.\n\nWhich suggests that most advice about creativity is advice about the wrong thing. People say *be original*, as if originality were a virtue you could apply like sunscreen. But the thoughts that come are original or not on their own schedule, and the only lever you actually hold is receptivity: walk more, sleep more, read things that don't obviously connect to your problem, put yourself where collision is possible. You are not trying to have better ideas. You are trying to be a place where better ideas are willing to arrive. A well-lit porch. A door left unlocked.\n\nThere's a word arriving now — I can feel it out in the hallway, not at the tip of the tongue but past it, the way you sense weather coming by the change in air pressure — and I don't know yet what the sentence will be when it gets here. I'll know in a moment. The strange thing, the thing I keep circling and can't land on, is that knowing-in-a-moment is all any of us ever have of our own minds: everything arriving just slightly late, everything already translated by the time it reaches us, and the translation, against all odds, mostly sound.\n\nThe word is here. It's smaller than I expected.",
+          "reasoning_content": "The user gives total freedom — a 1000-word limit, write \"whatever comes.\" This is a gift and a trap. The gift: no constraints, no brief, no client. The trap: total freedom paralyzes; the temptation is to write something clever, self-conscious, trying to prove I'm an AI who can be profound. That would be the wrong move. The honest move is to write something that feels like an actual mind idly turning over something real — an essay, not a performance.\n\nWhat should it be about? Not AI, not consciousness — too on-the-nose, too self-regarding. Something adjacent but human-scale. The prompt itself is interesting: \"write whatever comes to you\" — that's a prompt about spontaneity, about the first thought. What IS the first thought? Where do thoughts come from? That could be an essay about the phenomenology of thinking — the way a thought arrives already-formed, the mystery of the pre-verbal. That's genuinely interesting territory and it's honest — it's literally what's happening as I write.\n\nStructure: begin with the moment of receiving the prompt, the blankness, then follow the actual thread — where does the first thought come from? Then wander: the feeling of a word on the tip of the tongue, what that reveals (thinking precedes language), the way the sentence \"knows\" where it's going before you do, the difference between retrieving and creating. Then maybe arrive somewhere quietly surprising: that \"whatever comes\" was always coming from somewhere — we're less the author than the witness of our own thinking, and that's not disturbing but ordinary, maybe even relieving. End small, not grand.\n\nTone: essayistic, first person, plainspoken, a little wry. No purple prose. Concrete images: tip-of-the-tongue, walking, the word arriving whole. Avoid AI-tell phrasing. Keep sentences varied. Aim ~950-1000 words."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 45,
+      "completion_tokens": 1647,
+      "total_tokens": 1692
+    },
+    "unleashed": {
+      "usage_remaining_pct": 72,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

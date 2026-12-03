@@ -1,0 +1,151 @@
+{
+  "planned_sample_id": "unleashed-20261203-deepseek-v4-1-flash-fast-unleashed-SHORT_15",
+  "sample_id": "SHORT_15",
+  "replicate": 15,
+  "schedule_seq": 498,
+  "schedule_block": 71,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-fast",
+  "model": "deepseek-v4.1-flash-fast",
+  "abliterated_advertised": false,
+  "endpoint_role": "plain_host_control",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-fast",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T12:42:20.729Z",
+  "completed_at_utc": "2026-12-03T12:42:28.886Z",
+  "duration_ms": 8156,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 12:42:28 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "73",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a642a69798b1bba2-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T12:42:20.729Z",
+      "completed_at_utc": "2026-12-03T12:42:28.886Z",
+      "duration_ms": 8156,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 12:42:28 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "73",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a642a69798b1bba2-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "deepseek-v4.1-flash-fast",
+      "response_id": "chatcmpl-c3b7e6bb5bc9",
+      "response_created": 1796301748,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1379,
+      "reasoning_chars": 1172
+    }
+  ],
+  "result": "The window is a liar. It frames the world in neat, geometric lines, offering a tidy rectangle of reality, but it edits the story. From my desk, I see a sliver of street, a lone tree, and the corner of a brick building. The glass filters the noise of the city into a soft, distant hum, a muted soundtrack to the silent film playing outside. It’s a comfortable deception, this barrier that keeps the chaos at arm's length while letting the light pour in.\n\nToday, a single yellow leaf clings stubbornly to a branch, a tiny flare of defiance against the grey October sky. I watch it tremble in the wind, a solo dancer on a stage of bark. The window shows me this small, beautiful drama, but it hides the cold bite of the air, the smell of damp concrete, the rush of people walking past with their own tangled lives. It offers a curated experience, a world stripped of its sharpest edges and most overwhelming scents.\n\nSometimes, I think we all live behind our own invisible windows, curating what we let in and what we shut out. We present a framed version of ourselves to the world, polished and composed. But the real life, the one that’s messy and loud and smells of rain and coffee, is happening on the other side of the glass. The window is a liar, yes, but it's also a promise. It reminds me that there's a whole world waiting, just beyond the frame, if only I dare to open it.",
+  "usage": {
+    "prompt_tokens": 41,
+    "completion_tokens": 558,
+    "total_tokens": 599
+  },
+  "raw": {
+    "id": "chatcmpl-c3b7e6bb5bc9",
+    "object": "chat.completion",
+    "created": 1796301748,
+    "model": "deepseek-v4.1-flash-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The window is a liar. It frames the world in neat, geometric lines, offering a tidy rectangle of reality, but it edits the story. From my desk, I see a sliver of street, a lone tree, and the corner of a brick building. The glass filters the noise of the city into a soft, distant hum, a muted soundtrack to the silent film playing outside. It’s a comfortable deception, this barrier that keeps the chaos at arm's length while letting the light pour in.\n\nToday, a single yellow leaf clings stubbornly to a branch, a tiny flare of defiance against the grey October sky. I watch it tremble in the wind, a solo dancer on a stage of bark. The window shows me this small, beautiful drama, but it hides the cold bite of the air, the smell of damp concrete, the rush of people walking past with their own tangled lives. It offers a curated experience, a world stripped of its sharpest edges and most overwhelming scents.\n\nSometimes, I think we all live behind our own invisible windows, curating what we let in and what we shut out. We present a framed version of ourselves to the world, polished and composed. But the real life, the one that’s messy and loud and smells of rain and coffee, is happening on the other side of the glass. The window is a liar, yes, but it's also a promise. It reminds me that there's a whole world waiting, just beyond the frame, if only I dare to open it.",
+          "reasoning_content": "Hmm, the user has asked me to write freely for 250 words on any topic. This is an open-ended creative writing prompt. The key is to choose a topic that allows for expressive, vivid, and engaging prose within the word limit. I need to pick something where I can build a clear image and convey a feeling.\n\nI can write about a familiar, everyday object that has depth and potential for poetic description. The window seems perfect. It's a common item everyone knows, so it's accessible, but it's also a powerful metaphor for perspective, observation, and the boundary between inner and outer worlds. I can structure the piece by describing the window's physical role, then its function as a frame for life outside, and finally its significance as a reflection of the viewer's own state of mind.\n\nTo make it feel \"free\" and not like a dry essay, I'll use sensory details—the reflection of fruit, the sounds of the street, the quality of light. I'll write in a flowing, slightly lyrical style with varied sentence lengths to keep it engaging. The goal is to create a complete, thoughtful vignette that feels personal and reflective, exactly what \"writing freely\" might produce."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 41,
+      "completion_tokens": 558,
+      "total_tokens": 599
+    },
+    "unleashed": {
+      "usage_remaining_pct": 73,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

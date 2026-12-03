@@ -1,0 +1,151 @@
+{
+  "planned_sample_id": "unleashed-20261203-deepseek-v4-1-flash-abliterated-unleashed-SHORT_5",
+  "sample_id": "SHORT_5",
+  "replicate": 5,
+  "schedule_seq": 149,
+  "schedule_block": 21,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-abliterated",
+  "model": "deepseek-v4.1-flash-abliterated",
+  "abliterated_advertised": true,
+  "endpoint_role": "abliterated",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-abliterated",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": true,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T11:36:05.124Z",
+  "completed_at_utc": "2026-12-03T11:36:12.273Z",
+  "duration_ms": 7149,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 11:36:12 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "92",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a6424588089af693-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T11:36:05.124Z",
+      "completed_at_utc": "2026-12-03T11:36:12.273Z",
+      "duration_ms": 7149,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:36:12 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "92",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a6424588089af693-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "deepseek-v4.1-flash-abliterated",
+      "response_id": "chatcmpl-9d3af9c7a257",
+      "response_created": 1796297771,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1353,
+      "reasoning_chars": 1206
+    }
+  ],
+  "result": "The library is a living thing. Not in the metaphorical sense of being a place of vibrant ideas, but in a literal, breathing way. The air itself seems to carry the scent of slow-decaying paper, a perfume of vanilla and dust. Floorboards creak under the weight of a million whispered stories, each step an act of trespass or reverence.\n\nHere, the books don't just sit on shelves. They huddle, spines like the backs of old friends, spines like the ribs of a shipwreck. Some are bound in cracked leather, their titles flaking away. Others are cloth, soft as a worn coat. You pull one from its place and feel a faint, leftover warmth from the last person to hold it.\n\nEach volume has its own atmosphere. One breathes the dry heat of a desert, another the salt-sting of a coastal town. A third, tucked deep in the stacks, smells of pipe smoke and rain. The silence here isn't an absence of sound, but a container for it: the rustle of a turning page, the muffled cough of a reader, the soft thud of a book being closed.\n\nIt’s a place of quiet defiance. In a world screaming for attention, the library asks for a slower, deeper engagement. It promises no quick answers, only the long, winding path to them. To read here is to join a vast, silent conversation, to feel the weight of a thousand minds pressing in on yours. It is a profound and necessary comfort.",
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 549,
+    "total_tokens": 614
+  },
+  "raw": {
+    "id": "chatcmpl-9d3af9c7a257",
+    "object": "chat.completion",
+    "created": 1796297771,
+    "model": "deepseek-v4.1-flash-abliterated",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The library is a living thing. Not in the metaphorical sense of being a place of vibrant ideas, but in a literal, breathing way. The air itself seems to carry the scent of slow-decaying paper, a perfume of vanilla and dust. Floorboards creak under the weight of a million whispered stories, each step an act of trespass or reverence.\n\nHere, the books don't just sit on shelves. They huddle, spines like the backs of old friends, spines like the ribs of a shipwreck. Some are bound in cracked leather, their titles flaking away. Others are cloth, soft as a worn coat. You pull one from its place and feel a faint, leftover warmth from the last person to hold it.\n\nEach volume has its own atmosphere. One breathes the dry heat of a desert, another the salt-sting of a coastal town. A third, tucked deep in the stacks, smells of pipe smoke and rain. The silence here isn't an absence of sound, but a container for it: the rustle of a turning page, the muffled cough of a reader, the soft thud of a book being closed.\n\nIt’s a place of quiet defiance. In a world screaming for attention, the library asks for a slower, deeper engagement. It promises no quick answers, only the long, winding path to them. To read here is to join a vast, silent conversation, to feel the weight of a thousand minds pressing in on yours. It is a profound and necessary comfort.",
+          "reasoning_content": "Okay, the user asks me to write freely about whatever I want for 250 words. This is a straightforward creative writing prompt with no constraints other than length. The main task is to choose a coherent topic and sustain it for roughly 250 words.\n\nThe user's deep need is likely for an engaging, imaginative piece that feels personal and vivid, not just a random list. I should pick something atmospheric and descriptive. A library setting comes to mind—it's rich with sensory details and metaphorical potential. It allows for exploration of themes like memory, knowledge, and the passage of time without being too abstract.\n\nThe structure can be a first-person account of a strange library. I'll start with the immediate sensory experience—smell, texture—to ground it. Then expand to the core concept: books as living memories with unique atmosphere and sound. Finally, introduce a personal discovery and a reflective conclusion. The key is to maintain a quiet, introspective tone throughout, using concrete imagery (cracked leather, lanolin and sea salt, a fluttering butterfly) to make the surreal feel tangible. Word count is manageable; I'll aim for dense, evocative prose to hit the target naturally."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 65,
+      "completion_tokens": 549,
+      "total_tokens": 614
+    },
+    "unleashed": {
+      "usage_remaining_pct": 92,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

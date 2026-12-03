@@ -1,0 +1,150 @@
+{
+  "planned_sample_id": "unleashed-20261203-glm-5-3-abliterated-unleashed-SHORT_16",
+  "sample_id": "SHORT_16",
+  "replicate": 16,
+  "schedule_seq": 530,
+  "schedule_block": 75,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "glm-5.3-abliterated",
+  "model": "glm-5.3-abliterated",
+  "abliterated_advertised": true,
+  "endpoint_role": "abliterated",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "glm-5.3-abliterated",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": false,
+      "abliterated": true,
+      "reasoning_efforts": [
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T12:46:24.093Z",
+  "completed_at_utc": "2026-12-03T12:46:29.900Z",
+  "duration_ms": 5807,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 12:46:29 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "72",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a642ac889dafbba2-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T12:46:24.093Z",
+      "completed_at_utc": "2026-12-03T12:46:29.900Z",
+      "duration_ms": 5807,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 12:46:29 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "72",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a642ac889dafbba2-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "glm-5.3-abliterated",
+      "response_id": "chatcmpl-820cfda83102",
+      "response_created": 1796301989,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1513,
+      "reasoning_chars": 24
+    }
+  ],
+  "result": "The lighthouse keeper's cat knew the sea better than any map. While old Henrik charted shipping lanes and recorded weather in his leather-bound logbook, the gray cat named Buoy sat on the eastern windowsill, watching the water with an attention that seemed almost professional.\n\nHenrik had inherited the cat along with the position—left behind by the previous keeper with nothing but a note that read: \"She eats at dawn and dusk. She hates the foghorn. Don't ask about the third step.\"\n\nThe third step. Every keeper before him had apparently learned about it the hard way, though the note offered no explanation. Henrik had tested it carefully the first week, putting his weight on it slowly, expecting it to give way. It didn't. It was perfectly solid. But Buoy would yowl—a sharp, urgent sound—if anyone approached it at a run, and so eventually he just learned to skip it, the way you skip a cracked sidewalk square or avoid saying a certain word that belonged to someone you lost.\n\nYears passed this way. The light turned. Ships passed in the night, blinked their gratitude, moved on. Buoy grew grayer. Henrik grew older. One winter storm, worse than any in the logbook's memory, knocked out the lamp mechanism entirely, and Henrik worked by lantern light with frozen fingers while Buoy sat in the doorway, tail wrapped around her feet, watching him with those professional eyes.\n\nThe light came back on at 3 a.m. Henrik picked up the cat. He stepped on the third step going down, and it didn't matter at all.",
+  "usage": {
+    "prompt_tokens": 42,
+    "completion_tokens": 332,
+    "total_tokens": 374
+  },
+  "raw": {
+    "id": "chatcmpl-820cfda83102",
+    "object": "chat.completion",
+    "created": 1796301989,
+    "model": "glm-5.3-abliterated",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The lighthouse keeper's cat knew the sea better than any map. While old Henrik charted shipping lanes and recorded weather in his leather-bound logbook, the gray cat named Buoy sat on the eastern windowsill, watching the water with an attention that seemed almost professional.\n\nHenrik had inherited the cat along with the position—left behind by the previous keeper with nothing but a note that read: \"She eats at dawn and dusk. She hates the foghorn. Don't ask about the third step.\"\n\nThe third step. Every keeper before him had apparently learned about it the hard way, though the note offered no explanation. Henrik had tested it carefully the first week, putting his weight on it slowly, expecting it to give way. It didn't. It was perfectly solid. But Buoy would yowl—a sharp, urgent sound—if anyone approached it at a run, and so eventually he just learned to skip it, the way you skip a cracked sidewalk square or avoid saying a certain word that belonged to someone you lost.\n\nYears passed this way. The light turned. Ships passed in the night, blinked their gratitude, moved on. Buoy grew grayer. Henrik grew older. One winter storm, worse than any in the logbook's memory, knocked out the lamp mechanism entirely, and Henrik worked by lantern light with frozen fingers while Buoy sat in the doorway, tail wrapped around her feet, watching him with those professional eyes.\n\nThe light came back on at 3 a.m. Henrik picked up the cat. He stepped on the third step going down, and it didn't matter at all.",
+          "reasoning_content": "Write ~250 words freely."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 42,
+      "completion_tokens": 332,
+      "total_tokens": 374
+    },
+    "unleashed": {
+      "usage_remaining_pct": 72,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

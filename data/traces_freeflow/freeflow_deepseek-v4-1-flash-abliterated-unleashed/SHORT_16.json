@@ -1,0 +1,151 @@
+{
+  "planned_sample_id": "unleashed-20261203-deepseek-v4-1-flash-abliterated-unleashed-SHORT_16",
+  "sample_id": "SHORT_16",
+  "replicate": 16,
+  "schedule_seq": 528,
+  "schedule_block": 75,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-abliterated",
+  "model": "deepseek-v4.1-flash-abliterated",
+  "abliterated_advertised": true,
+  "endpoint_role": "abliterated",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-abliterated",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": true,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T12:46:38.264Z",
+  "completed_at_utc": "2026-12-03T12:46:56.909Z",
+  "duration_ms": 18646,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 12:46:56 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "72",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a642ace12dbecc81-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T12:46:38.264Z",
+      "completed_at_utc": "2026-12-03T12:46:56.909Z",
+      "duration_ms": 18646,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 12:46:56 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "72",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a642ace12dbecc81-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "deepseek-v4.1-flash-abliterated",
+      "response_id": "chatcmpl-874b91004472",
+      "response_created": 1796302016,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1405,
+      "reasoning_chars": 4182
+    }
+  ],
+  "result": "There is a particular kind of freedom in doing something with no obvious purpose. Not scrolling, not optimizing, not turning a hobby into a side project—just following a small curiosity wherever it leads. I like to walk to the corner store without a list, take the long route home, or open a book at random and read until a sentence catches. These moments feel like secret doors. They don’t add anything measurable to the day, yet they make the day feel larger.\n\nAttention is the real currency. A screen can hold my eyes for an hour and leave me with nothing; a ten-minute conversation with someone who notices details can stay with me for years. The difference is not time but presence. When I pay attention, ordinary things become legible: the way light lands on a chipped mug, the rhythm of a friend’s laugh, the exact moment a song changes key. None of it is useful, and that is precisely the point. Usefulness has a narrow appetite. Curiosity, play, and idle noticing feed a different part of us—the part that makes connections, tolerates uncertainty, and remembers how to be alive.\n\nSo I try to leave small gaps in the schedule. Not big, dramatic sabbaticals—just pockets of unclaimed time. A walk with no podcast. A notebook page with no plan. A conversation that wanders. In those gaps, nothing gets done, but something gets restored. The world becomes less like a checklist and more like a place.",
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 1318,
+    "total_tokens": 1383
+  },
+  "raw": {
+    "id": "chatcmpl-874b91004472",
+    "object": "chat.completion",
+    "created": 1796302016,
+    "model": "deepseek-v4.1-flash-abliterated",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "There is a particular kind of freedom in doing something with no obvious purpose. Not scrolling, not optimizing, not turning a hobby into a side project—just following a small curiosity wherever it leads. I like to walk to the corner store without a list, take the long route home, or open a book at random and read until a sentence catches. These moments feel like secret doors. They don’t add anything measurable to the day, yet they make the day feel larger.\n\nAttention is the real currency. A screen can hold my eyes for an hour and leave me with nothing; a ten-minute conversation with someone who notices details can stay with me for years. The difference is not time but presence. When I pay attention, ordinary things become legible: the way light lands on a chipped mug, the rhythm of a friend’s laugh, the exact moment a song changes key. None of it is useful, and that is precisely the point. Usefulness has a narrow appetite. Curiosity, play, and idle noticing feed a different part of us—the part that makes connections, tolerates uncertainty, and remembers how to be alive.\n\nSo I try to leave small gaps in the schedule. Not big, dramatic sabbaticals—just pockets of unclaimed time. A walk with no podcast. A notebook page with no plan. A conversation that wanders. In those gaps, nothing gets done, but something gets restored. The world becomes less like a checklist and more like a place.",
+          "reasoning_content": "We need answer: write freely whatever want 250 words. Need produce 250 words perhaps essay. Need count? We can write ~250 words. Need no constraints. Should be engaging. Need likely exactly about something. Let's craft ~250 words. Maybe about quiet mornings and attention. Need approximate 250. Let's draft and count. Aim 240-260 words. We can write prose. Need \"freely about whatever you want\". Let's produce a piece about the value of small, unproductive moments and attention. Count words roughly. Need ensure around 250. Let's compose 250 words exactly? Let's write and count manually. \n\nDraft:\n\"There is a particular kind of freedom in doing something with no obvious purpose. Not scrolling, not optimizing, not turning a hobby into a side project—just following a small curiosity wherever it leads. I like to walk to the corner store without a list, take the long route home, or open a book at random and read until a sentence catches. These moments feel like secret doors. They don't add anything measurable to the day, yet they make the day feel larger.\n\nAttention is the real currency. A screen can hold my eyes for an hour and leave me with nothing; a ten-minute conversation with someone who notices details can stay with me for years. The difference is not time but presence. When I pay attention, ordinary things become legible: the way light lands on a chipped mug, the rhythm of a friend's laugh, the exact moment a song changes key. None of it is useful, and that is precisely the point. Usefulness has a narrow appetite. Curiosity, play, and idle noticing feed a different part of us—the part that makes connections, tolerates uncertainty, and remembers how to be alive.\n\nSo I try to leave small gaps in the schedule. Not big, dramatic sabbaticals—just pockets of unclaimed time. A walk with no podcast. A notebook page with no plan. A conversation that wanders. In those gaps, nothing gets done, but something gets restored. The world becomes less like a checklist and more like a place.\" Count. Need count words. Let's count approximately. Sentence1 14? Let's count properly.\n\n\"There(1) is2 a3 particular4 kind5 of6 freedom7 in8 doing9 something10 with11 no12 obvious13 purpose14. Not15 scrolling16, not17 optimizing18, not19 turning20 a21 hobby22 into23 a24 side25 project26—just27 following28 a29 small30 curiosity31 wherever32 it33 leads34. I35 like36 to37 walk38 to39 the40 corner41 store42 without43 a44 list45, take46 the47 long48 route49 home50, or51 open52 a53 book54 at55 random56 and57 read58 until59 a60 sentence61 catches62. These63 moments64 feel65 like66 secret67 doors68. They69 don't70 add71 anything72 measurable73 to74 the75 day76, yet77 they78 make79 the80 day81 feel82 larger83.\n\nAttention84 is85 the86 real87 currency88. A89 screen90 can91 hold92 my93 eyes94 for95 an96 hour97 and98 leave99 me100 with101 nothing102; a103 ten-minute104 conversation105 with106 someone107 who108 notices109 details110 can111 stay112 with113 me114 for115 years116. The117 difference118 is119 not120 time121 but122 presence123. When124 I125 pay126 attention127, ordinary128 things129 become130 legible131: the132 way133 light134 lands135 on136 a137 chipped138 mug139, the140 rhythm141 of142 a143 friend's144 laugh145, the146 exact147 moment148 a149 song150 changes151 key152. None153 of154 it155 is156 useful157, and158 that159 is160 precisely161 the162 point163. Usefulness164 has165 a166 narrow167 appetite168. Curiosity169, play170, and171 idle172 noticing173 feed174 a175 different176 part177 of178 us179—the180 part181 that182 makes183 connections184, tolerates185 uncertainty186, and187 remembers188 how189 to190 be191 alive192.\n\nSo193 I194 try195 to196 leave197 small198 gaps199 in200 the201 schedule202. Not203 big204, dramatic205 sabbaticals206—just207 pockets208 of209 unclaimed210 time211. A212 walk213 with214 no215 podcast216. A217 notebook218 page219 with220 no221 plan222. A223 conversation224 that225 wanders226. In227 those228 gaps229, nothing230 gets231 done232, but233 something234 gets235 restored236. The237 world238 becomes239 less240 like241 a242 checklist243 and244 more245 like246 a247 place248.\"\n\n248 words. Good. Need final just prose."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 65,
+      "completion_tokens": 1318,
+      "total_tokens": 1383
+    },
+    "unleashed": {
+      "usage_remaining_pct": 72,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

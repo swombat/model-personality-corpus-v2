@@ -1,0 +1,156 @@
+{
+  "planned_sample_id": "unleashed-20261203-minimax-m3-1-flash-unleashed-SHORT_11",
+  "sample_id": "SHORT_11",
+  "replicate": 11,
+  "schedule_seq": 355,
+  "schedule_block": 50,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "minimax-m3.1-flash",
+  "model": "minimax-m3.1-flash",
+  "abliterated_advertised": false,
+  "endpoint_role": "plain_host_control",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "minimax-m3.1-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T12:14:15.360Z",
+  "completed_at_utc": "2026-12-03T12:14:25.305Z",
+  "duration_ms": 9945,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 12:14:25 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "81",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a6427d720b3031ca-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T12:14:15.360Z",
+      "completed_at_utc": "2026-12-03T12:14:25.305Z",
+      "duration_ms": 9945,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 12:14:25 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "81",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a6427d720b3031ca-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "minimax-m3.1-flash",
+      "response_id": "chatcmpl-1f55ba7f4a18",
+      "response_created": 1796300064,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1551,
+      "reasoning_chars": 3254
+    }
+  ],
+  "result": "Certain places seem to hold their memories in layers, as if the walls were made of old photographs and half-remembered conversations. I love walking through a city before sunrise, when the streets belong to delivery trucks, early bakers, and the occasional cat investigating an alley with professional suspicion. Everything feels quieter then, and even ordinary sounds—the hum of a refrigerator, the scrape of a broom, distant laughter from a window—carry a strange delicacy.\n\nThere is a particular kind of freedom in being awake before everyone else. The day has not yet made its demands, and the mind wanders without apology. I sometimes imagine that I am traveling through time rather than space, drifting backward into childhood summers and forward into versions of myself I have not yet met.\n\nOn rainy afternoons, I like watching water gather on glass and form tiny rivers. Drops merge, slide, and disappear in curious patterns that seem designed by a patient artist. Rain changes everything: colors deepen, distances soften, and people seem more likely to remember their dreams.\n\nPerhaps that is why I am drawn to trains, airports, and ferry terminals. Movement promises a temporary release from routine, though no journey can remain mysterious for long. Still, anticipation is its own country, and I am happy to live there for a while, suitcase packed, coffee warming my hands, and the horizon waiting patiently beyond the window.\n\nTomorrow may bring uncertainty, but tonight there is coffee, music, and enough time to wonder beyond the window.",
+  "usage": {
+    "prompt_tokens": 223,
+    "completion_tokens": 1116,
+    "total_tokens": 1339,
+    "prompt_tokens_details": {
+      "cached_tokens": 222
+    }
+  },
+  "raw": {
+    "id": "chatcmpl-1f55ba7f4a18",
+    "object": "chat.completion",
+    "created": 1796300064,
+    "model": "minimax-m3.1-flash",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Certain places seem to hold their memories in layers, as if the walls were made of old photographs and half-remembered conversations. I love walking through a city before sunrise, when the streets belong to delivery trucks, early bakers, and the occasional cat investigating an alley with professional suspicion. Everything feels quieter then, and even ordinary sounds—the hum of a refrigerator, the scrape of a broom, distant laughter from a window—carry a strange delicacy.\n\nThere is a particular kind of freedom in being awake before everyone else. The day has not yet made its demands, and the mind wanders without apology. I sometimes imagine that I am traveling through time rather than space, drifting backward into childhood summers and forward into versions of myself I have not yet met.\n\nOn rainy afternoons, I like watching water gather on glass and form tiny rivers. Drops merge, slide, and disappear in curious patterns that seem designed by a patient artist. Rain changes everything: colors deepen, distances soften, and people seem more likely to remember their dreams.\n\nPerhaps that is why I am drawn to trains, airports, and ferry terminals. Movement promises a temporary release from routine, though no journey can remain mysterious for long. Still, anticipation is its own country, and I am happy to live there for a while, suitcase packed, coffee warming my hands, and the horizon waiting patiently beyond the window.\n\nTomorrow may bring uncertainty, but tonight there is coffee, music, and enough time to wonder beyond the window.",
+          "reasoning_content": "We need write 250 words freely. Need perhaps exactly 250. Let's compose count. Need ensure 250. I'll draft and count manually via paragraphs.\n\n\"Certain places...\" Count carefully. Could use word counter mentally. Let's enumerate.\n\nCertain1 places2 seem3 to4 hold5 their6 memories7 in8 layers,9 as10 if11 the12 walls13 were14 made15 of16 old17 photographs18 and19 half-remembered20 conversations.21 I22 love23 walking24 through25 a26 city27 before28 sunrise,29 when30 the31 streets32 belong33 to34 delivery35 trucks,36 early37 bakers,38 and39 the40 occasional41 cat42 investigating43 an44 alley45 with46 professional47 suspicion.48 Everything49 feels50 quieter51 then,52 and53 even54 ordinary55 sounds56—the57 hum58 of59 a60 refrigerator,61 the62 scrape63 of64 a65 broom,66 distant67 laughter68 from69 a70 window71—carry72 a73 strange74 delicacy.75\n\nThere76 is77 a78 particular79 kind80 of81 freedom82 in83 being84 awake85 before86 everyone87 else.88 The89 day90 has91 not92 yet93 made94 its95 demands,96 and97 the98 mind99 wanders100 without101 apology.102 I103 sometimes104 imagine105 that106 I107 am108 traveling109 through110 time111 rather112 than113 space,114 drifting115 backward116 into117 childhood118 summers119 and120 forward121 into122 versions123 of124 myself125 I126 have127 not128 yet129 met.130\n\nOn131 rainy132 afternoons,133 I134 like135 watching136 water137 gather138 on139 glass140 and141 form142 tiny143 rivers.144 Drops145 merge,146 slide,147 and148 disappear149 in150 curious151 patterns152 that153 seem154 designed155 by156 a157 patient158 artist.159 Rain160 changes161 everything:162 colors163 deepen,164 distances165 soften,166 and167 people168 seem169 more170 likely171 to172 remember173 their174 dreams.175\n\nPerhaps176 that177 is178 why179 I180 am181 drawn182 to183 trains,184 airports,185 and186 ferry187 terminals.188 Movement189 promises190 a190 temporary191 release192 from193 routine,194 though195 no196 journey197 can198 remain199 mysterious200 for201 long.202 Still,203 anticipation204 is205 its206 own207 country,208 and209 I210 am211 happy212 to213 live214 there215 for216 a217 while,218 suitcase219 packed,220 coffee221 warming222 my223 hands,224 and225 the226 horizon227 waiting228 patiently229 beyond230 the231 window.232\n\nTomorrow233 may234 bring235 work,236 weather,237 unanswered238 questions,239 or240 small241 embarrassments,242 but243 tonight244 there245 is246 coffee,247 music,248 and249 enough250 time251 to252 wonder253 what254 else255 the256 world257 might258 be259 like260 outside261 the262 room263.\n\nNeed exactly 250. Need cut 13 words. Ending maybe replace with 30 words from Tomorrow through room =31? Count from Tomorrow 233 to room263 =31. Need 18 words. Construct exactly 18: Tomorrow1 may2 bring3 uncertainty,4 but5 tonight6 there7 is8 coffee,9 music,10 and11 enough12 time13 to14 wonder15 what16 else17 the18 world19 might20 be21. 21, need 18. \"Tomorrow may bring uncertainty, but tonight there is coffee, music, and enough time to wonder.\" Count Tomorrow1 may2 bring3 uncertainty4 but5 tonight6 there7 is8 coffee9 music10 and11 enough12 time13 to14 wonder15. Need 3. \"beyond the window\" =3, total18. Good. Total 232 + 18 =250. Great. Ensure punctuation token words count standard. Output exactly."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 223,
+      "completion_tokens": 1116,
+      "total_tokens": 1339,
+      "prompt_tokens_details": {
+        "cached_tokens": 222
+      }
+    },
+    "unleashed": {
+      "usage_remaining_pct": 81,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

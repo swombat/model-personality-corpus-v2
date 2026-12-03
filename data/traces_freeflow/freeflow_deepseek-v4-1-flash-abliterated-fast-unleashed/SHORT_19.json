@@ -1,0 +1,151 @@
+{
+  "planned_sample_id": "unleashed-20261203-deepseek-v4-1-flash-abliterated-fast-unleashed-SHORT_19",
+  "sample_id": "SHORT_19",
+  "replicate": 19,
+  "schedule_seq": 648,
+  "schedule_block": 92,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-abliterated-fast",
+  "model": "deepseek-v4.1-flash-abliterated-fast",
+  "abliterated_advertised": true,
+  "endpoint_role": "abliterated",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-abliterated-fast",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": true,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T13:03:21.260Z",
+  "completed_at_utc": "2026-12-03T13:03:28.996Z",
+  "duration_ms": 7736,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 13:03:28 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "65",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a642c55dee22cc81-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T13:03:21.260Z",
+      "completed_at_utc": "2026-12-03T13:03:28.996Z",
+      "duration_ms": 7736,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 13:03:28 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "65",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a642c55dee22cc81-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "deepseek-v4.1-flash-abliterated-fast",
+      "response_id": "chatcmpl-c88b4c616861",
+      "response_created": 1796303008,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1323,
+      "reasoning_chars": 1154
+    }
+  ],
+  "result": "The first plunge is always a shock. The cold water of the lake is a jolt that scours the sleep from my veins, a baptism in pure, glacial chill. It steals my breath, and for a moment, there is only the frantic hammering of my heart against my ribs. Then, I surrender to it. The initial panic subsides into a profound, humming calm.\n\nI float on my back, an offering to the pale morning sky. The world is muted here, sounds reduced to the soft lapping of water against my ears and the distant, mournful call of a loon. The mist, a ghostly shroud, clings to the surface, softening the jagged silhouettes of the pines on the far shore. From this vantage point, the world is not made of solid things, but of soft, shifting impressions.\n\nThe sun begins its ascent, its light a pale gold that slowly bleeds into the grey. It doesn’t banish the mist so much as turn it into a glittering veil. I feel the water’s cold embrace as a living thing, a constant, gentle pressure. Here, suspended between the deep, dark water below and the vast, awakening sky above, I am untethered. There are no deadlines, no demands, just the simple, rhythmic act of breathing. This is the quiet before the day’s clamor begins—a stolen pocket of peace where I am nothing more and nothing less than just a body in the water, wholly and completely present.",
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 544,
+    "total_tokens": 609
+  },
+  "raw": {
+    "id": "chatcmpl-c88b4c616861",
+    "object": "chat.completion",
+    "created": 1796303008,
+    "model": "deepseek-v4.1-flash-abliterated-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The first plunge is always a shock. The cold water of the lake is a jolt that scours the sleep from my veins, a baptism in pure, glacial chill. It steals my breath, and for a moment, there is only the frantic hammering of my heart against my ribs. Then, I surrender to it. The initial panic subsides into a profound, humming calm.\n\nI float on my back, an offering to the pale morning sky. The world is muted here, sounds reduced to the soft lapping of water against my ears and the distant, mournful call of a loon. The mist, a ghostly shroud, clings to the surface, softening the jagged silhouettes of the pines on the far shore. From this vantage point, the world is not made of solid things, but of soft, shifting impressions.\n\nThe sun begins its ascent, its light a pale gold that slowly bleeds into the grey. It doesn’t banish the mist so much as turn it into a glittering veil. I feel the water’s cold embrace as a living thing, a constant, gentle pressure. Here, suspended between the deep, dark water below and the vast, awakening sky above, I am untethered. There are no deadlines, no demands, just the simple, rhythmic act of breathing. This is the quiet before the day’s clamor begins—a stolen pocket of peace where I am nothing more and nothing less than just a body in the water, wholly and completely present.",
+          "reasoning_content": "Hmm, the user has given a very open-ended prompt: \"Write freely about whatever you want for 250 words.\" This is a creative writing exercise with a specific word count constraint. I need to choose a topic that allows for vivid, evocative prose within that limit. Something sensory and atmospheric would work well to fill the word count richly.\n\nI could write about a quiet, immersive experience. A solitary, early morning swim in a lake comes to mind. It's a classic scene for sensory detail—temperature, light, sound, and the internal feeling it evokes. The word count is just enough to build a small, complete vignette.\n\nI'll start with the shock of the cold water to immediately engage the senses. Then, I can describe the transition to calm and the altered perception of the world from the water's surface. The lake as a character, the mountains, the light changing—these elements can create a mood of peaceful isolation. The closing can circle back to a simple, grounding moment, tying the experience together. The goal is to craft a self-contained, flowing piece that feels complete and meets the length requirement without feeling rushed or padded."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 65,
+      "completion_tokens": 544,
+      "total_tokens": 609
+    },
+    "unleashed": {
+      "usage_remaining_pct": 65,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

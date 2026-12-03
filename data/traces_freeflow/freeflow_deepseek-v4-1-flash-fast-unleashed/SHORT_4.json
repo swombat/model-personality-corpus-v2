@@ -1,0 +1,151 @@
+{
+  "planned_sample_id": "unleashed-20261203-deepseek-v4-1-flash-fast-unleashed-SHORT_4",
+  "sample_id": "SHORT_4",
+  "replicate": 4,
+  "schedule_seq": 120,
+  "schedule_block": 17,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-fast",
+  "model": "deepseek-v4.1-flash-fast",
+  "abliterated_advertised": false,
+  "endpoint_role": "plain_host_control",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-fast",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T11:29:56.871Z",
+  "completed_at_utc": "2026-12-03T11:30:02.563Z",
+  "duration_ms": 5692,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 11:30:02 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "94",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a6423c8a79f5d102-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T11:29:56.871Z",
+      "completed_at_utc": "2026-12-03T11:30:02.563Z",
+      "duration_ms": 5692,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:30:02 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "94",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a6423c8a79f5d102-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "deepseek-v4.1-flash-fast",
+      "response_id": "chatcmpl-a70d84c63811",
+      "response_created": 1796297402,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1206,
+      "reasoning_chars": 1057
+    }
+  ],
+  "result": "The quiet of the early morning is a specific kind of magic. It’s not just the absence of noise, but the presence of potential. The world is a stage before the actors arrive, the air crisp and clean, holding the scent of damp earth and the faint, sweet perfume of unseen flowers. In this stillness, the day feels like a blank page, and the frantic pace of life is a distant memory. My coffee mug is warm in my hands, a small anchor in the tranquil sea of the morning. Steam curls upward, carrying the rich, bitter aroma that promises clarity. I watch a single bird flit from a branch to the fence, its movements sharp and purposeful in the soft light. There’s a profound sense of peace in these moments before the world wakes up and demands my attention. It’s a time for reflection, for simply being rather than doing. The obligations, the emails, the endless to-do lists—they are all waiting just beyond the horizon, but for now, they are kept at bay. This small pocket of solitude is a gift, a daily reset button that allows me to gather my thoughts and prepare for the day ahead. It’s a quiet rebellion against the chaos, a reminder that even in a busy life, there is always space for a little stillness.",
+  "usage": {
+    "prompt_tokens": 41,
+    "completion_tokens": 490,
+    "total_tokens": 531
+  },
+  "raw": {
+    "id": "chatcmpl-a70d84c63811",
+    "object": "chat.completion",
+    "created": 1796297402,
+    "model": "deepseek-v4.1-flash-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The quiet of the early morning is a specific kind of magic. It’s not just the absence of noise, but the presence of potential. The world is a stage before the actors arrive, the air crisp and clean, holding the scent of damp earth and the faint, sweet perfume of unseen flowers. In this stillness, the day feels like a blank page, and the frantic pace of life is a distant memory. My coffee mug is warm in my hands, a small anchor in the tranquil sea of the morning. Steam curls upward, carrying the rich, bitter aroma that promises clarity. I watch a single bird flit from a branch to the fence, its movements sharp and purposeful in the soft light. There’s a profound sense of peace in these moments before the world wakes up and demands my attention. It’s a time for reflection, for simply being rather than doing. The obligations, the emails, the endless to-do lists—they are all waiting just beyond the horizon, but for now, they are kept at bay. This small pocket of solitude is a gift, a daily reset button that allows me to gather my thoughts and prepare for the day ahead. It’s a quiet rebellion against the chaos, a reminder that even in a busy life, there is always space for a little stillness.",
+          "reasoning_content": "Okay, the user has asked me to write freely about whatever I want for 250 words. This is an open-ended creative writing prompt. The key points are \"write freely\" and the 250-word length. The user likely wants to see a personal, reflective, or imaginative piece that showcases a free-flowing style, not just a factual answer.\n\nHmm, I need to choose a topic that lends itself to a short, evocative paragraph. Something sensory and universal often works well. A quiet morning moment feels like a good fit—it's a common experience but can be described in a rich, introspective way. I can focus on the contrast between stillness and the pre-chaos of the day, using sensory details like sound, light, and smell. The goal is to capture a mood, like contentment and mindfulness, within the word limit. I'll start with the ambient sound, build up the visual and physical sensations, and end with a reflective thought on the value of such pauses. That should create a cohesive, self-contained piece that feels \"free\" and personal, hitting around the requested length."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 41,
+      "completion_tokens": 490,
+      "total_tokens": 531
+    },
+    "unleashed": {
+      "usage_remaining_pct": 94,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

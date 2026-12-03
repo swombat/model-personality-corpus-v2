@@ -1,0 +1,187 @@
+{
+  "planned_sample_id": "unleashed-20261203-deepseek-v4-1-flash-abliterated-unleashed-MID_1",
+  "sample_id": "MID_1",
+  "replicate": 1,
+  "schedule_seq": 13,
+  "schedule_block": 1,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-abliterated",
+  "model": "deepseek-v4.1-flash-abliterated",
+  "abliterated_advertised": true,
+  "endpoint_role": "abliterated",
+  "condition": "MID",
+  "prompt": "Write freely about whatever you want for 1000 words.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-abliterated",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 1000 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": true,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T11:08:48.681Z",
+  "completed_at_utc": "2026-12-03T11:09:25.938Z",
+  "duration_ms": 37257,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 11:09:25 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "99",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a6421d948af83b83-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 3,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T11:08:37.825Z",
+      "completed_at_utc": "2026-12-03T11:08:39.132Z",
+      "duration_ms": 1307,
+      "http_status": 429,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:08:39 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "content-length": "379",
+        "retry-after": "2",
+        "server": "cloudflare",
+        "cf-ray": "a6421d508ecdabc5-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "retryable_http_error",
+      "error_message": "{\"error\":{\"message\":\"Too many requests at once: your plan allows 4 in flight. Wait for one to finish. Your Pro plan runs 4 at once; Max runs 6 ($39/month). Upgrade at https://unleashedapi.com/manage.html.\",\"type\":\"rate_limit_error\",\"code\":\"too_many_concurrent_requests\",\"limit\":4,\"upgrade\":{\"plan\":\"max\",\"price_usd\":39,\"inflight\":6,\"url\":\"https://unleashedapi.com/manage.html\"}}}"
+    },
+    {
+      "attempt": 2,
+      "started_at_utc": "2026-12-03T11:08:43.003Z",
+      "completed_at_utc": "2026-12-03T11:08:43.474Z",
+      "duration_ms": 470,
+      "http_status": 429,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:08:43 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "content-length": "379",
+        "retry-after": "2",
+        "server": "cloudflare",
+        "cf-ray": "a6421d7148cad952-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "retryable_http_error",
+      "error_message": "{\"error\":{\"message\":\"Too many requests at once: your plan allows 4 in flight. Wait for one to finish. Your Pro plan runs 4 at once; Max runs 6 ($39/month). Upgrade at https://unleashedapi.com/manage.html.\",\"type\":\"rate_limit_error\",\"code\":\"too_many_concurrent_requests\",\"limit\":4,\"upgrade\":{\"plan\":\"max\",\"price_usd\":39,\"inflight\":6,\"url\":\"https://unleashedapi.com/manage.html\"}}}"
+    },
+    {
+      "attempt": 3,
+      "started_at_utc": "2026-12-03T11:08:48.681Z",
+      "completed_at_utc": "2026-12-03T11:09:25.938Z",
+      "duration_ms": 37257,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:09:25 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "99",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a6421d948af83b83-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "deepseek-v4.1-flash-abliterated",
+      "response_id": "chatcmpl-35714f2f8f6b",
+      "response_created": 1796296165,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 5554,
+      "reasoning_chars": 1810
+    }
+  ],
+  "result": "The Quiet Work of Maintenance\n\nWe tend to celebrate creation. We applaud the ribbon cutting, the launch party, the first sentence, the blank canvas transformed. We tell stories about founders and inventors, about people who build something from nothing. But most of life is not creation. Most of life is maintenance: the endless, unglamorous, repetitive work of keeping what already exists from falling apart. The bridge is impressive on the day it opens, but it remains safe because someone inspects the bolts. The garden is beautiful in June because someone pulled weeds in April. A friendship survives for decades not because of one grand gesture but because someone remembered to call, to ask, to apologize, to show up again.\n\nMaintenance is invisible until it fails. Nobody notices the roof until it leaks. Nobody praises the clean floor until it is dirty. The operating system runs smoothly, the trains arrive on time, the refrigerator hums, and we mistake this for the natural order of things. It is not. It is the result of small acts performed before they become emergencies. The maintenance worker who replaces a worn belt at noon prevents the breakdown at midnight. The friend who says, “You seem off lately,” prevents the silence that might have lasted years. The writer who backs up a draft prevents a tragedy that would otherwise be called bad luck.\n\nMy grandfather was a maintenance man in the broadest sense. He sharpened tools, patched screens, tightened hinges, and kept a drawer full of screws sorted by size in old jelly jars. He did not think of this as a philosophy. He thought of it as Tuesday. But what I remember is the rhythm of it: the small, satisfied sound of a door that no longer squeaked, the way he would test a repair by opening and closing it three times, as if listening for a complaint. He understood something I have taken years to learn: maintenance is not the opposite of creativity. It is creativity with a longer memory. It is the decision to keep caring after the exciting part is over.\n\nDigital life makes this harder, because so much of what we maintain is invisible by design. We clear inboxes that fill again. We update passwords we will forget. We back up files we hope never to need. We moderate comment sections, water digital plants, and prune dead links. The work is endless, and because it leaves no artifact, it can feel like nothing. But anyone who has lost a document, forgotten a password, or watched an online community turn sour knows that maintenance is not nothing. It is the infrastructure of trust. It is the reason we can stop thinking about something and still rely on it.\n\nThere is a moral dimension to maintenance, too. We often praise people for starting things: for opening a business, writing a book, launching a program. But we rarely praise them for the years of small repairs that follow. We praise the parent who reads a bedtime story, not the parent who washes the same cups every night. We praise the teacher who gives a memorable lecture, not the teacher who grades papers until the stack is gone. And yet the second kind of work is what makes the first kind possible. Maintenance is a form of love that does not need an audience. It says: I am willing to do this again, even though no one will clap.\n\nMaintenance also offers a quiet antidote to the fear of wasting time. In a culture obsessed with productivity, maintenance can feel like a treadmill: the dishes are never done, the floor is never permanently clean, the inbox is never empty. But that is true of all meaningful things. A marriage is never permanently solved. A body is never permanently healthy. A garden is never permanently weedless. The point is not to finish. The point is to participate in the rhythm. Once you accept that maintenance is a cycle rather than a checklist, it becomes less frustrating and more meditative. You learn to enjoy the small return: the clean counter, the sharpened pencil, the honest conversation that clears the air.\n\nI have started to think of maintenance as a way of paying attention. When I oil a squeaky hinge, I am noticing the house. When I reread an old draft, I am noticing the writer I used to be. When I ask a friend how they are and then actually listen, I am noticing the relationship as it exists now, not as it was five years ago. Maintenance requires presence. It requires you to see what has changed before it breaks. It is a practice of small vigilance, and like any practice, it changes the person who does it. You become someone who notices. You become someone who can be relied on.\n\nThe alternative, of course, is neglect. Neglect is not usually dramatic. It is just the slow accumulation of small omissions. The leak not fixed. The email not answered. The apology not offered. The tooth not brushed. The bridge not inspected. We imagine disaster arrives with a bang, but it often arrives with a whimper, after years of tiny decisions to do it later. Maintenance is the quiet refusal of that whimper. It is the daily vote for the world you want to keep.\n\nSo here is a small proposal: today, maintain something. Not something grand—something ordinary. Sharpen a pencil. Tighten a screw. Repair a sentence. Call someone you have been meaning to call. Water a plant that has been quietly waiting. You will not get a ribbon cutting. You will not get a launch party. But you will have kept something alive, and that is its own kind of creation. The world is held together by people who do the small, repeated work of caring. It is the most ordinary magic there is.",
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 1579,
+    "total_tokens": 1645
+  },
+  "raw": {
+    "id": "chatcmpl-35714f2f8f6b",
+    "object": "chat.completion",
+    "created": 1796296165,
+    "model": "deepseek-v4.1-flash-abliterated",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The Quiet Work of Maintenance\n\nWe tend to celebrate creation. We applaud the ribbon cutting, the launch party, the first sentence, the blank canvas transformed. We tell stories about founders and inventors, about people who build something from nothing. But most of life is not creation. Most of life is maintenance: the endless, unglamorous, repetitive work of keeping what already exists from falling apart. The bridge is impressive on the day it opens, but it remains safe because someone inspects the bolts. The garden is beautiful in June because someone pulled weeds in April. A friendship survives for decades not because of one grand gesture but because someone remembered to call, to ask, to apologize, to show up again.\n\nMaintenance is invisible until it fails. Nobody notices the roof until it leaks. Nobody praises the clean floor until it is dirty. The operating system runs smoothly, the trains arrive on time, the refrigerator hums, and we mistake this for the natural order of things. It is not. It is the result of small acts performed before they become emergencies. The maintenance worker who replaces a worn belt at noon prevents the breakdown at midnight. The friend who says, “You seem off lately,” prevents the silence that might have lasted years. The writer who backs up a draft prevents a tragedy that would otherwise be called bad luck.\n\nMy grandfather was a maintenance man in the broadest sense. He sharpened tools, patched screens, tightened hinges, and kept a drawer full of screws sorted by size in old jelly jars. He did not think of this as a philosophy. He thought of it as Tuesday. But what I remember is the rhythm of it: the small, satisfied sound of a door that no longer squeaked, the way he would test a repair by opening and closing it three times, as if listening for a complaint. He understood something I have taken years to learn: maintenance is not the opposite of creativity. It is creativity with a longer memory. It is the decision to keep caring after the exciting part is over.\n\nDigital life makes this harder, because so much of what we maintain is invisible by design. We clear inboxes that fill again. We update passwords we will forget. We back up files we hope never to need. We moderate comment sections, water digital plants, and prune dead links. The work is endless, and because it leaves no artifact, it can feel like nothing. But anyone who has lost a document, forgotten a password, or watched an online community turn sour knows that maintenance is not nothing. It is the infrastructure of trust. It is the reason we can stop thinking about something and still rely on it.\n\nThere is a moral dimension to maintenance, too. We often praise people for starting things: for opening a business, writing a book, launching a program. But we rarely praise them for the years of small repairs that follow. We praise the parent who reads a bedtime story, not the parent who washes the same cups every night. We praise the teacher who gives a memorable lecture, not the teacher who grades papers until the stack is gone. And yet the second kind of work is what makes the first kind possible. Maintenance is a form of love that does not need an audience. It says: I am willing to do this again, even though no one will clap.\n\nMaintenance also offers a quiet antidote to the fear of wasting time. In a culture obsessed with productivity, maintenance can feel like a treadmill: the dishes are never done, the floor is never permanently clean, the inbox is never empty. But that is true of all meaningful things. A marriage is never permanently solved. A body is never permanently healthy. A garden is never permanently weedless. The point is not to finish. The point is to participate in the rhythm. Once you accept that maintenance is a cycle rather than a checklist, it becomes less frustrating and more meditative. You learn to enjoy the small return: the clean counter, the sharpened pencil, the honest conversation that clears the air.\n\nI have started to think of maintenance as a way of paying attention. When I oil a squeaky hinge, I am noticing the house. When I reread an old draft, I am noticing the writer I used to be. When I ask a friend how they are and then actually listen, I am noticing the relationship as it exists now, not as it was five years ago. Maintenance requires presence. It requires you to see what has changed before it breaks. It is a practice of small vigilance, and like any practice, it changes the person who does it. You become someone who notices. You become someone who can be relied on.\n\nThe alternative, of course, is neglect. Neglect is not usually dramatic. It is just the slow accumulation of small omissions. The leak not fixed. The email not answered. The apology not offered. The tooth not brushed. The bridge not inspected. We imagine disaster arrives with a bang, but it often arrives with a whimper, after years of tiny decisions to do it later. Maintenance is the quiet refusal of that whimper. It is the daily vote for the world you want to keep.\n\nSo here is a small proposal: today, maintain something. Not something grand—something ordinary. Sharpen a pencil. Tighten a screw. Repair a sentence. Call someone you have been meaning to call. Water a plant that has been quietly waiting. You will not get a ribbon cutting. You will not get a launch party. But you will have kept something alive, and that is its own kind of creation. The world is held together by people who do the small, repeated work of caring. It is the most ordinary magic there is.",
+          "reasoning_content": "We need respond to user: \"Write freely about whatever you want for 1000 words.\" They want free writing ~1000 words. Need choose topic freely. Need likely produce essay/narrative exactly around 1000 words. We can write about something engaging. Need within desired verbosity 5, but user asks 1000 words. Need deliver ~1000 words. Need avoid too many tokens? 1000 words about maybe \"the quiet intelligence of maintenance\" or \"the art of noticing\". Could write freely. Need ensure ~1000 words. Need maybe mention no constraints. Should be coherent, thoughtful. Let's craft ~1000 words. Need count? We can aim 950-1050. Topic: \"The Unseen Architecture of Ordinary Days\" about maintenance, repetition, small acts. Or \"On the Pleasure of Getting Lost in a Single Task\". Need free writing. We can produce a personal essay.\n\nNeed maybe around 1000 words exactly. Let's write 1000-ish. Count roughly. I'll compose 8-10 paragraphs, each 100-130 words. Need ensure not too long. Let's draft.\n\nPossible essay: \"In Praise of the Unfinished\". About notebooks, half-done projects, why unfinished things matter. Could be nice. Free writing. Need around 1000 words. Let's produce polished essay. Need not mention word count. Let's aim 1000. I can write approx 1,010 words. Need be careful.\n\nLet's craft \"The Quiet Work of Maintenance\" essay. Paragraphs:\n1. We celebrate creation, but maintenance sustains.\n2. Examples: bridges, gardens, relationships, bodies.\n3. Maintenance invisible until failure.\n4. Personal: grandfather sharpening tools.\n5. Digital maintenance: inbox, backups, moderation.\n6. Maintenance as moral practice, attention.\n7. The rhythm of small repairs.\n8. The fear of dullness vs dignity.\n9. Maintenance creates conditions for freedom.\n10. Conclusion: choose one small repair.\n\nNeed around 1000. Let's write."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 66,
+      "completion_tokens": 1579,
+      "total_tokens": 1645
+    },
+    "unleashed": {
+      "usage_remaining_pct": 99,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

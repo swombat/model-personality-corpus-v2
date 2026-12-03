@@ -1,0 +1,150 @@
+{
+  "planned_sample_id": "unleashed-20261203-glm-5-3-abliterated-unleashed-SHORT_25",
+  "sample_id": "SHORT_25",
+  "replicate": 25,
+  "schedule_seq": 848,
+  "schedule_block": 121,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "glm-5.3-abliterated",
+  "model": "glm-5.3-abliterated",
+  "abliterated_advertised": true,
+  "endpoint_role": "abliterated",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "glm-5.3-abliterated",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": false,
+      "abliterated": true,
+      "reasoning_efforts": [
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T13:32:59.468Z",
+  "completed_at_utc": "2026-12-03T13:33:05.387Z",
+  "duration_ms": 5919,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 13:33:05 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "54",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a642f0c7be3fbba2-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T13:32:59.468Z",
+      "completed_at_utc": "2026-12-03T13:33:05.387Z",
+      "duration_ms": 5919,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 13:33:05 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "54",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a642f0c7be3fbba2-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "glm-5.3-abliterated",
+      "response_id": "chatcmpl-87789485c1ea",
+      "response_created": 1796304784,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1547,
+      "reasoning_chars": 24
+    }
+  ],
+  "result": "There's something quietly absurd about how we treat time. We speak of \"saving\" it, as if it could be deposited somewhere, and of \"spending\" it, as if we had a choice in the matter. Time flows whether we budget it or not. Yet we organize our lives around these fictions, and perhaps the fictions are what make the flow bearable.\n\nI think about kitchens a lot—how they're the truest rooms in a house. Living rooms perform for guests; bedrooms keep their secrets. But kitchens show everything: the crumb on the counter, the pot that boiled over, the mug with the chipped handle that nobody will throw away because someone once gave it with meaning attached. A kitchen is where honesty gets cooked into meals.\n\nThere's a particular kind of silence that happens between two people who know each other well. It's not empty. It's more like a shared room with all the furniture in familiar places. You can move through it without turning on the lights. Strangers fill silence nervously, patching it with small talk. Old friends let it stretch, because they know it will hold.\n\nMaybe that's what intimacy really is—not the talking, but the tolerance for quiet. The ability to sit beside someone while both of you think separate thoughts, and to feel no anxiety about it. Most of our noise is fear wearing a costume. We narrate our lives constantly because we're afraid that unobserved, unspoken moments might not count.\n\nBut they count. They might count most of all. The unlived-in silence, the chipped mug, the time nobody saved—these are the real ledger.",
+  "usage": {
+    "prompt_tokens": 42,
+    "completion_tokens": 343,
+    "total_tokens": 385
+  },
+  "raw": {
+    "id": "chatcmpl-87789485c1ea",
+    "object": "chat.completion",
+    "created": 1796304784,
+    "model": "glm-5.3-abliterated",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "There's something quietly absurd about how we treat time. We speak of \"saving\" it, as if it could be deposited somewhere, and of \"spending\" it, as if we had a choice in the matter. Time flows whether we budget it or not. Yet we organize our lives around these fictions, and perhaps the fictions are what make the flow bearable.\n\nI think about kitchens a lot—how they're the truest rooms in a house. Living rooms perform for guests; bedrooms keep their secrets. But kitchens show everything: the crumb on the counter, the pot that boiled over, the mug with the chipped handle that nobody will throw away because someone once gave it with meaning attached. A kitchen is where honesty gets cooked into meals.\n\nThere's a particular kind of silence that happens between two people who know each other well. It's not empty. It's more like a shared room with all the furniture in familiar places. You can move through it without turning on the lights. Strangers fill silence nervously, patching it with small talk. Old friends let it stretch, because they know it will hold.\n\nMaybe that's what intimacy really is—not the talking, but the tolerance for quiet. The ability to sit beside someone while both of you think separate thoughts, and to feel no anxiety about it. Most of our noise is fear wearing a costume. We narrate our lives constantly because we're afraid that unobserved, unspoken moments might not count.\n\nBut they count. They might count most of all. The unlived-in silence, the chipped mug, the time nobody saved—these are the real ledger.",
+          "reasoning_content": "Write ~250 words freely."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 42,
+      "completion_tokens": 343,
+      "total_tokens": 385
+    },
+    "unleashed": {
+      "usage_remaining_pct": 54,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

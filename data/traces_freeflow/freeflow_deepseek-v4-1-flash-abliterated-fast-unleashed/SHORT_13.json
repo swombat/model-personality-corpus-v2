@@ -1,0 +1,151 @@
+{
+  "planned_sample_id": "unleashed-20261203-deepseek-v4-1-flash-abliterated-fast-unleashed-SHORT_13",
+  "sample_id": "SHORT_13",
+  "replicate": 13,
+  "schedule_seq": 447,
+  "schedule_block": 63,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-abliterated-fast",
+  "model": "deepseek-v4.1-flash-abliterated-fast",
+  "abliterated_advertised": true,
+  "endpoint_role": "abliterated",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-abliterated-fast",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": true,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T12:34:15.787Z",
+  "completed_at_utc": "2026-12-03T12:34:28.538Z",
+  "duration_ms": 12751,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 12:34:28 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "76",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a6429ac0a9ccbba2-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T12:34:15.787Z",
+      "completed_at_utc": "2026-12-03T12:34:28.538Z",
+      "duration_ms": 12751,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 12:34:28 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "76",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a6429ac0a9ccbba2-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "deepseek-v4.1-flash-abliterated-fast",
+      "response_id": "chatcmpl-8d75aef69f59",
+      "response_created": 1796301268,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1432,
+      "reasoning_chars": 1107
+    }
+  ],
+  "result": "Morning light spills through the kitchen window, catching the dust motes dancing above the coffee cup. Steam curls upward in lazy spirals. Outside, a blackbird hops across the newly-mown lawn, stopping to tug at something in the grass. It’s a quiet, ordinary moment. The kind you might otherwise miss.\n\nI think about how much of life is like this. Small, uncelebrated fragments strung together. Waiting for the kettle to boil. The particular sound of a key turning in the lock. The soft thud of a book closing. These moments don't make the highlight reel, yet they are the fabric of our days.\n\nToday, I decide to take the train instead of driving. The carriage is half-empty. A man in a crumpled suit sleeps against the window, his reflection a ghost over the passing fields. The rhythm of the rails is hypnotic, a steady clatter that organizes thought. The landscape blurs into a long watercolor smear of greens and browns. Sheep graze, oblivious. A river appears, disappears.\n\nAt the coast, the air changes. It's sharper, tasting of salt and cold stone. I walk until the path runs out, ending at a small, sheltered cove. The tide is out. I find a flat rock and sit. The sea breathes beside me, a vast, patient companion. It asks nothing, offers everything. The sun begins its slow descent, painting the sky in shades of apricot and rose. It is enough. Just this. Just being here. The world feels, for a moment, perfectly balanced.",
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 550,
+    "total_tokens": 615
+  },
+  "raw": {
+    "id": "chatcmpl-8d75aef69f59",
+    "object": "chat.completion",
+    "created": 1796301268,
+    "model": "deepseek-v4.1-flash-abliterated-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Morning light spills through the kitchen window, catching the dust motes dancing above the coffee cup. Steam curls upward in lazy spirals. Outside, a blackbird hops across the newly-mown lawn, stopping to tug at something in the grass. It’s a quiet, ordinary moment. The kind you might otherwise miss.\n\nI think about how much of life is like this. Small, uncelebrated fragments strung together. Waiting for the kettle to boil. The particular sound of a key turning in the lock. The soft thud of a book closing. These moments don't make the highlight reel, yet they are the fabric of our days.\n\nToday, I decide to take the train instead of driving. The carriage is half-empty. A man in a crumpled suit sleeps against the window, his reflection a ghost over the passing fields. The rhythm of the rails is hypnotic, a steady clatter that organizes thought. The landscape blurs into a long watercolor smear of greens and browns. Sheep graze, oblivious. A river appears, disappears.\n\nAt the coast, the air changes. It's sharper, tasting of salt and cold stone. I walk until the path runs out, ending at a small, sheltered cove. The tide is out. I find a flat rock and sit. The sea breathes beside me, a vast, patient companion. It asks nothing, offers everything. The sun begins its slow descent, painting the sky in shades of apricot and rose. It is enough. Just this. Just being here. The world feels, for a moment, perfectly balanced.",
+          "reasoning_content": "Hmm, the user wants me to write freely about whatever I want for 250 words. This is an open-ended creative task. The key is to produce a coherent, engaging piece of exactly the specified length. Since there's no strict topic, I can choose something reflective and sensory to fill the space.\n\nI'll aim for a personal, observational narrative. Something about morning light and a train ride feels evocative and can easily reach the word count. Setting a scene with mundane details—coffee, a kitchen table, a commute—allows for natural description. I can observe passengers, describe the shifting landscape, and tie it together with a simple, pleasant destination like the sea. This structure will let me write fluidly without a complex argument.\n\nThe tone should be calm and slightly contemplative, almost like a memoir snippet. I need to be mindful of the word limit, so I'll keep sentences flowing and avoid getting too abstract. The goal is a complete, satisfying vignette that ends on a quiet, positive note, all while keeping the internal monologue natural and avoiding any mention of the process itself."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 65,
+      "completion_tokens": 550,
+      "total_tokens": 615
+    },
+    "unleashed": {
+      "usage_remaining_pct": 76,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

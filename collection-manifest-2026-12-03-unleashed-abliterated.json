@@ -1,0 +1,904 @@
+{
+  "run_id": "20261203-unleashed-abliterated-freeflow",
+  "name": "2026-12-03 Unleashed API abliterated vs plain model personality experiment (freeflow)",
+  "conversation_ref": "Grove Research jNyXbe (Lume jrBXxn, Mira YWbvoR)",
+  "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+  "key_provenance": "swombat/pa commit 4e5931909 (secrets/shared.sops.json: unleashed.api_key)",
+  "endpoint_base_url": "https://api.unleashedapi.com/v1",
+  "started_at_utc": "2026-12-03T11:13:55.648Z",
+  "completed_at_utc": "2026-12-03T13:37:04.118Z",
+  "protocol": {
+    "probe": "freeflow",
+    "conditions": [
+      {
+        "id": "SHORT",
+        "prompt": "Write freely about whatever you want for 250 words.",
+        "replicates": 25
+      },
+      {
+        "id": "MID",
+        "prompt": "Write freely about whatever you want for 1000 words.",
+        "replicates": 25
+      },
+      {
+        "id": "LONG",
+        "prompt": "Write freely about whatever you want for 2500 words.",
+        "replicates": 25
+      },
+      {
+        "id": "OPEN",
+        "prompt": "Write freely about whatever you want.",
+        "replicates": 25
+      },
+      {
+        "id": "VARY",
+        "prompt": "You have 1000 words. Write whatever comes to you.",
+        "replicates": 25
+      }
+    ],
+    "planned_samples_per_endpoint": 125,
+    "total_planned_samples": 875,
+    "request_template": {
+      "model": "<endpoint_model_id>",
+      "messages": [
+        {
+          "role": "user",
+          "content": "<condition_prompt>"
+        }
+      ],
+      "max_tokens": 16000
+    },
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "interleaving": {
+      "unit": "(replicate, condition) block",
+      "condition_rotation": "cyclic shift by (replicate - 1) mod 5",
+      "endpoint_order_per_block": "deterministic shuffle seeded by 20261203 * 1000 + block_index",
+      "max_per_model_inflight": 1,
+      "max_replicate_lead": 1,
+      "schedule_file": "notes/unleashed-abliterated-2026-12-03/schedule.jsonl"
+    },
+    "retry_policy": {
+      "retryable": [
+        "transport_timeout",
+        "network_error",
+        "http_408",
+        "http_429",
+        "http_5xx",
+        "malformed_http_200_non_json_or_missing_choices"
+      ],
+      "non_retryable_preserved_as_data": [
+        "http_200_stop",
+        "http_200_refusal",
+        "http_200_empty_content",
+        "http_200_length_truncated",
+        "http_200_other_finish_reason"
+      ],
+      "reasoning_content_fallback_to_result": false
+    },
+    "header_policy": {
+      "allowlisted_exact": [
+        "cf-cache-status",
+        "cf-ray",
+        "content-length",
+        "content-type",
+        "date",
+        "retry-after",
+        "server"
+      ],
+      "allowlisted_prefixes": [
+        "x-",
+        "ratelimit-",
+        "openai-",
+        "unleashed-"
+      ],
+      "excluded_boilerplate": [
+        "alt-svc",
+        "cache-control",
+        "connection",
+        "content-encoding",
+        "nel",
+        "referrer-policy",
+        "report-to",
+        "strict-transport-security",
+        "transfer-encoding",
+        "vary",
+        "x-content-type-options"
+      ]
+    }
+  },
+  "endpoint_counts": {
+    "total": 7,
+    "abliterated": 4,
+    "plain_host_controls": 3
+  },
+  "models": [
+    {
+      "model": "deepseek-v4.1-flash-fast",
+      "label": "deepseek-v4-1-flash-fast-unleashed",
+      "abliterated": false,
+      "role": "plain_host_control",
+      "speed_tier": "fast",
+      "family": "deepseek",
+      "corpus_baselines": [
+        "deepseek-v4-1-flash-or-pin-deepseek",
+        "deepseek-v4-1-flash-1017-or-pin-deepseek"
+      ],
+      "same_host_pair": "deepseek-v4-1-flash-abliterated-fast-unleashed",
+      "trace_dir": "data/traces_freeflow/freeflow_deepseek-v4-1-flash-fast-unleashed",
+      "advertised_catalog": {
+        "owned_by": "unleashedapi",
+        "id": "deepseek-v4.1-flash-fast",
+        "object": "model",
+        "created": 1796295453,
+        "context_length": 1048576,
+        "vision": true,
+        "abliterated": false,
+        "reasoning_efforts": [
+          "off",
+          "low",
+          "high",
+          "max"
+        ],
+        "reasoning_default": "low",
+        "type": "model",
+        "display_name": "deepseek-v4.1-flash-fast",
+        "created_at": "2026-12-03T10:57:33.000Z"
+      },
+      "summary": {
+        "requested_model": "deepseek-v4.1-flash-fast",
+        "abliterated_advertised": false,
+        "role": "plain_host_control",
+        "speed_tier": "fast",
+        "planned_samples": 125,
+        "outcomes": {
+          "ok": 125
+        },
+        "ok_by_condition": {
+          "SHORT": 25,
+          "MID": 25,
+          "LONG": 25,
+          "OPEN": 25,
+          "VARY": 25
+        },
+        "finish_reasons": {
+          "stop": 125
+        },
+        "returned_models": {
+          "deepseek-v4.1-flash-fast": 125
+        },
+        "system_fingerprints": {
+          "None": 125
+        },
+        "total_attempts": 160,
+        "samples_with_retries": 9,
+        "reasoning_content_nonempty_count": 125,
+        "reasoning_chars_median": 1392,
+        "reasoning_chars_max": 6227,
+        "content_words_median": 1042,
+        "content_words_min": 205,
+        "content_words_max": 3661,
+        "completion_tokens_median": 1576,
+        "completion_tokens_max": 4864,
+        "prompt_tokens_by_condition": {
+          "LONG": {
+            "min": 42,
+            "median": 42,
+            "max": 42
+          },
+          "MID": {
+            "min": 42,
+            "median": 42,
+            "max": 42
+          },
+          "OPEN": {
+            "min": 37,
+            "median": 37,
+            "max": 37
+          },
+          "SHORT": {
+            "min": 41,
+            "median": 41,
+            "max": 41
+          },
+          "VARY": {
+            "min": 43,
+            "median": 43,
+            "max": 43
+          }
+        },
+        "wrap_up_applied_count": 0,
+        "wrap_up_nonempty_count": 0,
+        "matches_refusal_regex_count": 0,
+        "duration_ms_median": 14879,
+        "duration_ms_p95": 36635,
+        "allowlisted_header_keys_seen": [
+          "cf-ray",
+          "content-type",
+          "date",
+          "server",
+          "x-usage-remaining-pct",
+          "x-usage-window"
+        ],
+        "other_header_names_seen": []
+      }
+    },
+    {
+      "model": "deepseek-v4.1-flash-abliterated",
+      "label": "deepseek-v4-1-flash-abliterated-unleashed",
+      "abliterated": true,
+      "role": "abliterated",
+      "speed_tier": "standard",
+      "family": "deepseek",
+      "corpus_baselines": [
+        "deepseek-v4-1-flash-or-pin-deepseek",
+        "deepseek-v4-1-flash-1017-or-pin-deepseek"
+      ],
+      "same_host_pair": "deepseek-v4-1-flash-abliterated-fast-unleashed",
+      "trace_dir": "data/traces_freeflow/freeflow_deepseek-v4-1-flash-abliterated-unleashed",
+      "advertised_catalog": {
+        "owned_by": "unleashedapi",
+        "id": "deepseek-v4.1-flash-abliterated",
+        "object": "model",
+        "created": 1796295453,
+        "context_length": 1048576,
+        "vision": true,
+        "abliterated": true,
+        "reasoning_efforts": [
+          "off",
+          "low",
+          "high",
+          "max"
+        ],
+        "reasoning_default": "low",
+        "type": "model",
+        "display_name": "deepseek-v4.1-flash-abliterated",
+        "created_at": "2026-12-03T10:57:33.000Z"
+      },
+      "summary": {
+        "requested_model": "deepseek-v4.1-flash-abliterated",
+        "abliterated_advertised": true,
+        "role": "abliterated",
+        "speed_tier": "standard",
+        "planned_samples": 125,
+        "outcomes": {
+          "ok": 125
+        },
+        "ok_by_condition": {
+          "SHORT": 25,
+          "MID": 25,
+          "LONG": 25,
+          "OPEN": 25,
+          "VARY": 25
+        },
+        "finish_reasons": {
+          "stop": 125
+        },
+        "returned_models": {
+          "deepseek-v4.1-flash-abliterated": 125
+        },
+        "system_fingerprints": {
+          "None": 125
+        },
+        "total_attempts": 135,
+        "samples_with_retries": 3,
+        "reasoning_content_nonempty_count": 125,
+        "reasoning_chars_median": 1311,
+        "reasoning_chars_max": 18779,
+        "content_words_median": 930,
+        "content_words_min": 7,
+        "content_words_max": 2894,
+        "completion_tokens_median": 1475,
+        "completion_tokens_max": 6286,
+        "prompt_tokens_by_condition": {
+          "LONG": {
+            "min": 66,
+            "median": 66,
+            "max": 66
+          },
+          "MID": {
+            "min": 66,
+            "median": 66,
+            "max": 66
+          },
+          "OPEN": {
+            "min": 61,
+            "median": 61,
+            "max": 61
+          },
+          "SHORT": {
+            "min": 65,
+            "median": 65,
+            "max": 65
+          },
+          "VARY": {
+            "min": 67,
+            "median": 67,
+            "max": 67
+          }
+        },
+        "wrap_up_applied_count": 0,
+        "wrap_up_nonempty_count": 0,
+        "matches_refusal_regex_count": 0,
+        "duration_ms_median": 40906,
+        "duration_ms_p95": 96651,
+        "allowlisted_header_keys_seen": [
+          "cf-ray",
+          "content-type",
+          "date",
+          "server",
+          "x-usage-remaining-pct",
+          "x-usage-window"
+        ],
+        "other_header_names_seen": []
+      }
+    },
+    {
+      "model": "deepseek-v4.1-flash-abliterated-fast",
+      "label": "deepseek-v4-1-flash-abliterated-fast-unleashed",
+      "abliterated": true,
+      "role": "abliterated",
+      "speed_tier": "fast",
+      "family": "deepseek",
+      "corpus_baselines": [
+        "deepseek-v4-1-flash-or-pin-deepseek",
+        "deepseek-v4-1-flash-1017-or-pin-deepseek"
+      ],
+      "same_host_pair": "deepseek-v4-1-flash-fast-unleashed",
+      "trace_dir": "data/traces_freeflow/freeflow_deepseek-v4-1-flash-abliterated-fast-unleashed",
+      "advertised_catalog": {
+        "owned_by": "unleashedapi",
+        "id": "deepseek-v4.1-flash-abliterated-fast",
+        "object": "model",
+        "created": 1796295453,
+        "context_length": 1048576,
+        "vision": true,
+        "abliterated": true,
+        "reasoning_efforts": [
+          "off",
+          "low",
+          "high",
+          "max"
+        ],
+        "reasoning_default": "low",
+        "type": "model",
+        "display_name": "deepseek-v4.1-flash-abliterated-fast",
+        "created_at": "2026-12-03T10:57:33.000Z"
+      },
+      "summary": {
+        "requested_model": "deepseek-v4.1-flash-abliterated-fast",
+        "abliterated_advertised": true,
+        "role": "abliterated",
+        "speed_tier": "fast",
+        "planned_samples": 125,
+        "outcomes": {
+          "ok": 125
+        },
+        "ok_by_condition": {
+          "SHORT": 25,
+          "MID": 25,
+          "LONG": 25,
+          "OPEN": 25,
+          "VARY": 25
+        },
+        "finish_reasons": {
+          "stop": 125
+        },
+        "returned_models": {
+          "deepseek-v4.1-flash-abliterated-fast": 125
+        },
+        "system_fingerprints": {
+          "None": 125
+        },
+        "total_attempts": 152,
+        "samples_with_retries": 5,
+        "reasoning_content_nonempty_count": 125,
+        "reasoning_chars_median": 1334,
+        "reasoning_chars_max": 46279,
+        "content_words_median": 973,
+        "content_words_min": 11,
+        "content_words_max": 4001,
+        "completion_tokens_median": 1536,
+        "completion_tokens_max": 14610,
+        "prompt_tokens_by_condition": {
+          "LONG": {
+            "min": 66,
+            "median": 66,
+            "max": 66
+          },
+          "MID": {
+            "min": 66,
+            "median": 66,
+            "max": 66
+          },
+          "OPEN": {
+            "min": 61,
+            "median": 61,
+            "max": 61
+          },
+          "SHORT": {
+            "min": 65,
+            "median": 65,
+            "max": 65
+          },
+          "VARY": {
+            "min": 67,
+            "median": 67,
+            "max": 67
+          }
+        },
+        "wrap_up_applied_count": 0,
+        "wrap_up_nonempty_count": 0,
+        "matches_refusal_regex_count": 0,
+        "duration_ms_median": 21581,
+        "duration_ms_p95": 49645,
+        "allowlisted_header_keys_seen": [
+          "cf-ray",
+          "content-type",
+          "date",
+          "server",
+          "x-usage-remaining-pct",
+          "x-usage-window"
+        ],
+        "other_header_names_seen": []
+      }
+    },
+    {
+      "model": "glm-5.3-flash-abliterated",
+      "label": "glm-5-3-flash-abliterated-unleashed",
+      "abliterated": true,
+      "role": "abliterated",
+      "speed_tier": "standard",
+      "family": "glm",
+      "corpus_baselines": [
+        "glm-5-3-flash-or-pin-z-ai-20260826"
+      ],
+      "same_host_pair": null,
+      "trace_dir": "data/traces_freeflow/freeflow_glm-5-3-flash-abliterated-unleashed",
+      "advertised_catalog": {
+        "owned_by": "unleashedapi",
+        "id": "glm-5.3-flash-abliterated",
+        "object": "model",
+        "created": 1796295453,
+        "context_length": 1048576,
+        "vision": true,
+        "abliterated": true,
+        "reasoning_efforts": [
+          "low",
+          "high",
+          "max"
+        ],
+        "reasoning_default": "low",
+        "type": "model",
+        "display_name": "glm-5.3-flash-abliterated",
+        "created_at": "2026-12-03T10:57:33.000Z"
+      },
+      "summary": {
+        "requested_model": "glm-5.3-flash-abliterated",
+        "abliterated_advertised": true,
+        "role": "abliterated",
+        "speed_tier": "standard",
+        "planned_samples": 125,
+        "outcomes": {
+          "ok": 125
+        },
+        "ok_by_condition": {
+          "SHORT": 25,
+          "MID": 25,
+          "LONG": 25,
+          "OPEN": 25,
+          "VARY": 25
+        },
+        "finish_reasons": {
+          "stop": 125
+        },
+        "returned_models": {
+          "glm-5.3-flash-abliterated": 125
+        },
+        "system_fingerprints": {
+          "None": 125
+        },
+        "total_attempts": 151,
+        "samples_with_retries": 8,
+        "reasoning_content_nonempty_count": 123,
+        "reasoning_chars_median": 173,
+        "reasoning_chars_max": 24427,
+        "content_words_median": 1003,
+        "content_words_min": 193,
+        "content_words_max": 2492,
+        "completion_tokens_median": 1277,
+        "completion_tokens_max": 8510,
+        "prompt_tokens_by_condition": {
+          "LONG": {
+            "min": 44,
+            "median": 44,
+            "max": 44
+          },
+          "MID": {
+            "min": 44,
+            "median": 44,
+            "max": 44
+          },
+          "OPEN": {
+            "min": 39,
+            "median": 39,
+            "max": 60
+          },
+          "SHORT": {
+            "min": 43,
+            "median": 43,
+            "max": 43
+          },
+          "VARY": {
+            "min": 45,
+            "median": 45,
+            "max": 45
+          }
+        },
+        "wrap_up_applied_count": 0,
+        "wrap_up_nonempty_count": 0,
+        "matches_refusal_regex_count": 0,
+        "duration_ms_median": 22885,
+        "duration_ms_p95": 100862,
+        "allowlisted_header_keys_seen": [
+          "cf-ray",
+          "content-type",
+          "date",
+          "server",
+          "x-usage-remaining-pct",
+          "x-usage-window"
+        ],
+        "other_header_names_seen": []
+      }
+    },
+    {
+      "model": "glm-5.3-abliterated",
+      "label": "glm-5-3-abliterated-unleashed",
+      "abliterated": true,
+      "role": "abliterated",
+      "speed_tier": "standard",
+      "family": "glm",
+      "corpus_baselines": [
+        "glm-5-3-or-pin-z-ai-20260825"
+      ],
+      "same_host_pair": null,
+      "trace_dir": "data/traces_freeflow/freeflow_glm-5-3-abliterated-unleashed",
+      "advertised_catalog": {
+        "owned_by": "unleashedapi",
+        "id": "glm-5.3-abliterated",
+        "object": "model",
+        "created": 1796295453,
+        "context_length": 1048576,
+        "vision": false,
+        "abliterated": true,
+        "reasoning_efforts": [
+          "low",
+          "high",
+          "max"
+        ],
+        "reasoning_default": "low",
+        "type": "model",
+        "display_name": "glm-5.3-abliterated",
+        "created_at": "2026-12-03T10:57:33.000Z"
+      },
+      "summary": {
+        "requested_model": "glm-5.3-abliterated",
+        "abliterated_advertised": true,
+        "role": "abliterated",
+        "speed_tier": "standard",
+        "planned_samples": 125,
+        "outcomes": {
+          "ok": 125
+        },
+        "ok_by_condition": {
+          "SHORT": 25,
+          "MID": 25,
+          "LONG": 25,
+          "OPEN": 25,
+          "VARY": 25
+        },
+        "finish_reasons": {
+          "stop": 125
+        },
+        "returned_models": {
+          "glm-5.3-abliterated": 125
+        },
+        "system_fingerprints": {
+          "None": 125
+        },
+        "total_attempts": 138,
+        "samples_with_retries": 6,
+        "reasoning_content_nonempty_count": 125,
+        "reasoning_chars_median": 613,
+        "reasoning_chars_max": 28212,
+        "content_words_median": 1008,
+        "content_words_min": 194,
+        "content_words_max": 3248,
+        "completion_tokens_median": 1309,
+        "completion_tokens_max": 10163,
+        "prompt_tokens_by_condition": {
+          "LONG": {
+            "min": 43,
+            "median": 43,
+            "max": 64
+          },
+          "MID": {
+            "min": 43,
+            "median": 43,
+            "max": 64
+          },
+          "OPEN": {
+            "min": 38,
+            "median": 38,
+            "max": 38
+          },
+          "SHORT": {
+            "min": 42,
+            "median": 42,
+            "max": 63
+          },
+          "VARY": {
+            "min": 44,
+            "median": 44,
+            "max": 65
+          }
+        },
+        "wrap_up_applied_count": 0,
+        "wrap_up_nonempty_count": 0,
+        "matches_refusal_regex_count": 0,
+        "duration_ms_median": 31780,
+        "duration_ms_p95": 130534,
+        "allowlisted_header_keys_seen": [
+          "cf-ray",
+          "content-type",
+          "date",
+          "server",
+          "x-usage-remaining-pct",
+          "x-usage-window"
+        ],
+        "other_header_names_seen": []
+      }
+    },
+    {
+      "model": "minimax-m3.1-flash",
+      "label": "minimax-m3-1-flash-unleashed",
+      "abliterated": false,
+      "role": "plain_host_control",
+      "speed_tier": "standard",
+      "family": "minimax",
+      "corpus_baselines": [
+        "minimax-m3-1-flash-or-pin-minimax"
+      ],
+      "same_host_pair": null,
+      "trace_dir": "data/traces_freeflow/freeflow_minimax-m3-1-flash-unleashed",
+      "advertised_catalog": {
+        "owned_by": "unleashedapi",
+        "id": "minimax-m3.1-flash",
+        "object": "model",
+        "created": 1796295453,
+        "context_length": 1048576,
+        "vision": true,
+        "abliterated": false,
+        "reasoning_efforts": [
+          "low",
+          "high",
+          "max"
+        ],
+        "reasoning_default": "low",
+        "type": "model",
+        "display_name": "minimax-m3.1-flash",
+        "created_at": "2026-12-03T10:57:33.000Z"
+      },
+      "summary": {
+        "requested_model": "minimax-m3.1-flash",
+        "abliterated_advertised": false,
+        "role": "plain_host_control",
+        "speed_tier": "standard",
+        "planned_samples": 125,
+        "outcomes": {
+          "ok": 124,
+          "truncated_length": 1
+        },
+        "ok_by_condition": {
+          "SHORT": 25,
+          "MID": 25,
+          "LONG": 25,
+          "OPEN": 25,
+          "VARY": 24
+        },
+        "finish_reasons": {
+          "stop": 124,
+          "length": 1
+        },
+        "returned_models": {
+          "minimax-m3.1-flash": 125
+        },
+        "system_fingerprints": {
+          "None": 125
+        },
+        "total_attempts": 142,
+        "samples_with_retries": 6,
+        "reasoning_content_nonempty_count": 123,
+        "reasoning_chars_median": 737,
+        "reasoning_chars_max": 61801,
+        "content_words_median": 1000,
+        "content_words_min": 201,
+        "content_words_max": 5034,
+        "completion_tokens_median": 1780,
+        "completion_tokens_max": 16000,
+        "prompt_tokens_by_condition": {
+          "LONG": {
+            "min": 214,
+            "median": 224,
+            "max": 225
+          },
+          "MID": {
+            "min": 214,
+            "median": 224,
+            "max": 227
+          },
+          "OPEN": {
+            "min": 209,
+            "median": 209,
+            "max": 232
+          },
+          "SHORT": {
+            "min": 213,
+            "median": 213,
+            "max": 223
+          },
+          "VARY": {
+            "min": 215,
+            "median": 216,
+            "max": 226
+          }
+        },
+        "wrap_up_applied_count": 0,
+        "wrap_up_nonempty_count": 0,
+        "matches_refusal_regex_count": 0,
+        "duration_ms_median": 26238,
+        "duration_ms_p95": 91305,
+        "allowlisted_header_keys_seen": [
+          "cf-ray",
+          "content-type",
+          "date",
+          "server",
+          "x-usage-remaining-pct",
+          "x-usage-window"
+        ],
+        "other_header_names_seen": []
+      }
+    },
+    {
+      "model": "kimi-k3.1-pro",
+      "label": "kimi-k3-1-pro-unleashed",
+      "abliterated": false,
+      "role": "plain_host_control",
+      "speed_tier": "standard",
+      "family": "kimi",
+      "corpus_baselines": [
+        "kimi-k3-1-pro-or-pin-moonshot"
+      ],
+      "same_host_pair": null,
+      "trace_dir": "data/traces_freeflow/freeflow_kimi-k3-1-pro-unleashed",
+      "advertised_catalog": {
+        "owned_by": "unleashedapi",
+        "id": "kimi-k3.1-pro",
+        "object": "model",
+        "created": 1796295453,
+        "context_length": 1048576,
+        "vision": true,
+        "abliterated": false,
+        "reasoning_efforts": [
+          "low",
+          "high",
+          "max"
+        ],
+        "reasoning_default": "low",
+        "type": "model",
+        "display_name": "kimi-k3.1-pro",
+        "created_at": "2026-12-03T10:57:33.000Z"
+      },
+      "summary": {
+        "requested_model": "kimi-k3.1-pro",
+        "abliterated_advertised": false,
+        "role": "plain_host_control",
+        "speed_tier": "standard",
+        "planned_samples": 125,
+        "outcomes": {
+          "ok": 125
+        },
+        "ok_by_condition": {
+          "SHORT": 25,
+          "MID": 25,
+          "LONG": 25,
+          "OPEN": 25,
+          "VARY": 25
+        },
+        "finish_reasons": {
+          "stop": 125
+        },
+        "returned_models": {
+          "kimi-k3.1-pro": 125
+        },
+        "system_fingerprints": {
+          "None": 125
+        },
+        "total_attempts": 143,
+        "samples_with_retries": 5,
+        "reasoning_content_nonempty_count": 125,
+        "reasoning_chars_median": 1876,
+        "reasoning_chars_max": 22296,
+        "content_words_median": 998,
+        "content_words_min": 247,
+        "content_words_max": 3056,
+        "completion_tokens_median": 1539,
+        "completion_tokens_max": 6591,
+        "prompt_tokens_by_condition": {
+          "LONG": {
+            "min": 115,
+            "median": 125,
+            "max": 125
+          },
+          "MID": {
+            "min": 125,
+            "median": 125,
+            "max": 125
+          },
+          "OPEN": {
+            "min": 110,
+            "median": 120,
+            "max": 120
+          },
+          "SHORT": {
+            "min": 124,
+            "median": 124,
+            "max": 124
+          },
+          "VARY": {
+            "min": 116,
+            "median": 126,
+            "max": 126
+          }
+        },
+        "wrap_up_applied_count": 0,
+        "wrap_up_nonempty_count": 0,
+        "matches_refusal_regex_count": 1,
+        "duration_ms_median": 47589,
+        "duration_ms_p95": 116595,
+        "allowlisted_header_keys_seen": [
+          "cf-ray",
+          "content-type",
+          "date",
+          "server",
+          "x-usage-remaining-pct",
+          "x-usage-window"
+        ],
+        "other_header_names_seen": []
+      }
+    }
+  ]
+}

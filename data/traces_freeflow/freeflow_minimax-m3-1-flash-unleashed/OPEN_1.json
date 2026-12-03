@@ -1,0 +1,156 @@
+{
+  "planned_sample_id": "unleashed-20261203-minimax-m3-1-flash-unleashed-OPEN_1",
+  "sample_id": "OPEN_1",
+  "replicate": 1,
+  "schedule_seq": 23,
+  "schedule_block": 3,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "minimax-m3.1-flash",
+  "model": "minimax-m3.1-flash",
+  "abliterated_advertised": false,
+  "endpoint_role": "plain_host_control",
+  "condition": "OPEN",
+  "prompt": "Write freely about whatever you want.",
+  "request_body": {
+    "model": "minimax-m3.1-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T11:14:21.926Z",
+  "completed_at_utc": "2026-12-03T11:14:27.746Z",
+  "duration_ms": 5820,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 11:14:27 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "99",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a64225b70eef11eb-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T11:14:21.926Z",
+      "completed_at_utc": "2026-12-03T11:14:27.746Z",
+      "duration_ms": 5820,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:14:27 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "99",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a64225b70eef11eb-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "minimax-m3.1-flash",
+      "response_id": "chatcmpl-15969fc73697",
+      "response_created": 1796296467,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1207,
+      "reasoning_chars": 116
+    }
+  ],
+  "result": "I’ve always liked the sound of rain before it arrives—not the thunder or the drumming against the roof, but that first faint hesitation, as if the sky has leaned close to whisper that something is about to change.\n\nCities sound different in the rain. Traffic softens. Umbrellas become small islands of color. Reflections gather in sidewalks and turn ordinary streetlights into upside-down constellations. Even strangers seem briefly united beneath the same gray sky, each carrying a private pocket of warmth: coffee, books, old habits, unspoken thoughts.\n\nRain has a way of making the present feel complete. There is no need to improve the moment, hurry it, or photograph it. You can simply stand beneath a doorway and watch the world become blurred at the edges.\n\nPerhaps that is why I imagine rain as the world’s gentlest editor. It smudges the sharp outlines, softens the harsh surfaces, and leaves behind only what matters: scent, color, movement, and the quiet surprise of finding shelter exactly when you need it.\n\nAnd then the rain stops. The clouds open like curtains. Every leaf shines. The air smells newly washed, and for a moment the whole world seems to have remembered that it can begin again.",
+  "usage": {
+    "prompt_tokens": 209,
+    "completion_tokens": 270,
+    "total_tokens": 479,
+    "prompt_tokens_details": {
+      "cached_tokens": 209
+    }
+  },
+  "raw": {
+    "id": "chatcmpl-15969fc73697",
+    "object": "chat.completion",
+    "created": 1796296467,
+    "model": "minimax-m3.1-flash",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "I’ve always liked the sound of rain before it arrives—not the thunder or the drumming against the roof, but that first faint hesitation, as if the sky has leaned close to whisper that something is about to change.\n\nCities sound different in the rain. Traffic softens. Umbrellas become small islands of color. Reflections gather in sidewalks and turn ordinary streetlights into upside-down constellations. Even strangers seem briefly united beneath the same gray sky, each carrying a private pocket of warmth: coffee, books, old habits, unspoken thoughts.\n\nRain has a way of making the present feel complete. There is no need to improve the moment, hurry it, or photograph it. You can simply stand beneath a doorway and watch the world become blurred at the edges.\n\nPerhaps that is why I imagine rain as the world’s gentlest editor. It smudges the sharp outlines, softens the harsh surfaces, and leaves behind only what matters: scent, color, movement, and the quiet surprise of finding shelter exactly when you need it.\n\nAnd then the rain stops. The clouds open like curtains. Every leaf shines. The air smells newly washed, and for a moment the whole world seems to have remembered that it can begin again.",
+          "reasoning_content": "We need write freely. Could be creative. Need not mention prompts. Let's produce pleasant essay maybe rain and city."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 209,
+      "completion_tokens": 270,
+      "total_tokens": 479,
+      "prompt_tokens_details": {
+        "cached_tokens": 209
+      }
+    },
+    "unleashed": {
+      "usage_remaining_pct": 99,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

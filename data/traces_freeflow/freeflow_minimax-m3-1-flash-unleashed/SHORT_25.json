@@ -1,0 +1,156 @@
+{
+  "planned_sample_id": "unleashed-20261203-minimax-m3-1-flash-unleashed-SHORT_25",
+  "sample_id": "SHORT_25",
+  "replicate": 25,
+  "schedule_seq": 853,
+  "schedule_block": 121,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "minimax-m3.1-flash",
+  "model": "minimax-m3.1-flash",
+  "abliterated_advertised": false,
+  "endpoint_role": "plain_host_control",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "minimax-m3.1-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T13:33:13.695Z",
+  "completed_at_utc": "2026-12-03T13:33:32.306Z",
+  "duration_ms": 18611,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 13:33:32 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "54",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a642f1209ad2ee1f-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T13:33:13.695Z",
+      "completed_at_utc": "2026-12-03T13:33:32.306Z",
+      "duration_ms": 18611,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 13:33:32 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "54",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a642f1209ad2ee1f-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "minimax-m3.1-flash",
+      "response_id": "chatcmpl-7597e5d32853",
+      "response_created": 1796304811,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1464,
+      "reasoning_chars": 5617
+    }
+  ],
+  "result": "At six-thirty in the morning, the harbor looked like a sheet of crumpled silver. Mist clung to the water, and fishing boats rocked gently beside wooden piers, their lanterns still glowing. I stood at the end of Pier Nine with a paper cup of coffee, watching a gull steal half a pastry from an open bakery window.\n\nThe town was waking in layers. A baker swept flour from his steps. Two fishermen argued cheerfully about whose rope was tangled. Somewhere behind me, bicycle bells rang, and a church bell struck the hour with a deep, lingering note. None of it seemed urgent. The sea breathed in and out, indifferent to schedules.\n\nI had arrived without a plan. My suitcase, considerably less optimistic than its owner, waited in a rented room above a souvenir shop. On the map, this place was marked by a tiny blue dot and a name I had repeatedly mispronounced. I had come because I needed distance—from notifications, from crowded trains, from the voice in my head that constantly reviewed yesterday’s conversations.\n\nBy noon, sunlight had burned away the mist. The harbor turned bright and busy. Tourists photographed painted fish while gulls performed aerial dives for scraps. The fishermen returned with silver nets and quiet smiles.\n\nThat evening, I walked until streetlights flickered on. At the harbor, the boats became silhouettes against an amber sky. I finished my coffee, folded the empty cup, and dropped it into a bin.\n\nAt last, I listened to the water.",
+  "usage": {
+    "prompt_tokens": 213,
+    "completion_tokens": 1692,
+    "total_tokens": 1905,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    }
+  },
+  "raw": {
+    "id": "chatcmpl-7597e5d32853",
+    "object": "chat.completion",
+    "created": 1796304811,
+    "model": "minimax-m3.1-flash",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "At six-thirty in the morning, the harbor looked like a sheet of crumpled silver. Mist clung to the water, and fishing boats rocked gently beside wooden piers, their lanterns still glowing. I stood at the end of Pier Nine with a paper cup of coffee, watching a gull steal half a pastry from an open bakery window.\n\nThe town was waking in layers. A baker swept flour from his steps. Two fishermen argued cheerfully about whose rope was tangled. Somewhere behind me, bicycle bells rang, and a church bell struck the hour with a deep, lingering note. None of it seemed urgent. The sea breathed in and out, indifferent to schedules.\n\nI had arrived without a plan. My suitcase, considerably less optimistic than its owner, waited in a rented room above a souvenir shop. On the map, this place was marked by a tiny blue dot and a name I had repeatedly mispronounced. I had come because I needed distance—from notifications, from crowded trains, from the voice in my head that constantly reviewed yesterday’s conversations.\n\nBy noon, sunlight had burned away the mist. The harbor turned bright and busy. Tourists photographed painted fish while gulls performed aerial dives for scraps. The fishermen returned with silver nets and quiet smiles.\n\nThat evening, I walked until streetlights flickered on. At the harbor, the boats became silhouettes against an amber sky. I finished my coffee, folded the empty cup, and dropped it into a bin.\n\nAt last, I listened to the water.",
+          "reasoning_content": "We need produce 250 words likely exactly. Free writing. Need count. Let's draft exactly 250. Count carefully. I'll use paragraphs then count tokens words manually. Compose and count numbered mentally.\n\nDraft:\nAt 6:12... Need exact 250. I'll count via numbered list perhaps easier.\n\nAt1 six2... Let's create 250 words and count indexed in analysis then output stripped.\n\nText 1:\nAt six-thirty in the morning, the harbor looked like a sheet of crumpled silver. Mist clung to the water, and fishing boats rocked gently beside wooden piers, their lanterns still glowing. I stood at the end of Pier Nine with a paper cup of coffee, watching a gull steal half a pastry from an open bakery window.\n\nThe town was waking in layers. A baker swept flour from his steps. Two fishermen argued cheerfully about whose rope was tangled. Somewhere behind me, bicycle bells rang, and a church bell struck the hour with a deep, lingering note. None of it seemed urgent. The sea breathed in and out, indifferent to schedules.\n\nI had arrived without a plan. My suitcase, considerably less optimistic than its owner, waited in a rented room above a souvenir shop. On the map, this place was marked by a tiny blue dot and a name I had repeatedly mispronounced. I had come because I needed distance—from notifications, from crowded trains, from the voice in my head that constantly reviewed yesterday’s conversations.\n\nBy noon, sunlight had burned away the mist. The harbor turned bright and busy. Tourists photographed painted fish while gulls performed aerial dives for scraps. The fishermen returned with silver nets and quiet smiles.\n\nThat evening, I walked until streetlights flickered on. At the harbor, the boats became silhouettes against an amber sky. I finished my coffee, folded the empty cup, and dropped it into a bin.\n\nFor the first time in months, I did not need to know what came next. I simply listened to the water.\n\nCount likely 249? Need exact. Let's count with tool mentally indexing. I'll enumerate paragraph words.\n\nP1:\nAt1 six-thirty2 in3 the4 morning5, the6 harbor7 looked8 like9 a10 sheet11 of12 crumpled13 silver14. Mist15 clung16 to17 the18 water19, and20 fishing21 boats22 rocked23 gently24 beside25 wooden26 piers27, their28 lanterns29 still30 glowing31. I32 stood33 at34 the35 end36 of37 Pier38 Nine39 with40 a41 paper42 cup43 of44 coffee45, watching46 a47 gull48 steal49 half50 a51 pastry52 from53 an54 open55 bakery56 window57.\n\nP2:\nThe58 town59 was60 waking61 in62 layers63. A64 baker65 swept66 flour67 from68 his69 steps70. Two71 fishermen72 argued73 cheerfully74 about75 whose76 rope77 was78 tangled79. Somewhere80 behind81 me82, bicycle83 bells84 rang85, and86 a87 church88 bell89 struck90 the91 hour92 with93 a94 deep95, lingering96 note97. None98 of99 it100 seemed101 urgent102. The103 sea104 breathed105 in106 and107 out108, indifferent109 to110 schedules111.\n\nP3:\nI112 had113 arrived114 without115 a116 plan117. My118 suitcase119, considerably120 less121 optimistic122 than123 its124 owner125, waited126 in127 a128 rented129 room130 above131 a132 souvenir133 shop134. On135 the136 map137, this138 place139 was140 marked141 by142 a143 tiny144 blue145 dot146 and147 a148 name149 I150 had151 repeatedly152 mispronounced153. I154 had155 come156 because157 I158 needed159 distance160—from161 notifications162, from163 crowded164 trains165, from166 the167 voice168 in169 my170 head171 that172 constantly173 reviewed174 yesterday’s175 conversations176.\n\nP4:\nBy177 noon178, sunlight179 had180 burned181 away182 the183 mist184. The185 harbor186 turned187 bright188 and189 busy190. Tourists191 photographed192 painted193 fish194 while195 gulls196 performed197 aerial198 dives199 for200 scraps201. The202 fishermen203 returned204 with205 silver206 nets207 and208 quiet209 smiles210.\n\nP5:\nThat211 evening212, I213 walked214 until215 streetlights216 flickered217 on218. At219 the220 harbor221, the222 boats223 became224 silhouettes225 against226 an227 amber228 sky229. I230 finished231 my232 coffee233, folded234 the235 empty236 cup237, and238 dropped239 it240 into241 a242 bin243.\n\nP6:\nFor244 the245 first246 time247 in248 months249, I250 did251 not252 need253 to254 know255 what256 came257 next258. I259 simply260 listened261 to262 the263 water264.\n\n264. Need 250. Remove 14 words. Last paragraph could be \"For the first time in months, I did not need to know what came next. I simply listened to the water.\" 21? P6 21 words (244-264). Need reduce total 14 means ending P6 7 words. \"I simply listened to the water.\" 7, but loses earlier idea. Could remove sentence? Need modify to 7 words. \"For months, I simply listened to the water.\" 8? For1 months2 I3 simply4 listened5 to6 the7 water8. Need remove one word from elsewhere too. Better final \"I only listened to the water.\" 6, then remove 8 elsewhere. We can keep \"For the first time in months, I listened to the water.\" Count For1 the2 first3 time4 in5 months6 I7 listened8 to9 the10 water11. Need total final 14 words to get 250, so retain 11? Starting 264, remove 14 = final P6 7 words. \"For months, I simply listened quietly.\" For1 months2 I3 simply4 listened5 quietly6. Hmm.\n\n\"I simply listened to the water.\" = 7 exactly. Could remove \"For the first time in months, I did not need to know what came next.\" and P6 becomes 7. But emotional point gone, though okay. Or rewrite p6 7 words: \"I finally stopped, and listened.\" 5. \"At last, I simply listened to the water.\" 8. \"At last, I listened to the water.\" 7. Great. Replace P6 exactly 7. Total 250. Output exact. Ensure hyphenated count likely standard one word. Six-thirty one. distance—from one. Fine."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 213,
+      "completion_tokens": 1692,
+      "total_tokens": 1905,
+      "prompt_tokens_details": {
+        "cached_tokens": 128
+      }
+    },
+    "unleashed": {
+      "usage_remaining_pct": 54,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

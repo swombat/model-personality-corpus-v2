@@ -1,0 +1,151 @@
+{
+  "planned_sample_id": "unleashed-20261203-deepseek-v4-1-flash-abliterated-unleashed-SHORT_23",
+  "sample_id": "SHORT_23",
+  "replicate": 23,
+  "schedule_seq": 793,
+  "schedule_block": 113,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-abliterated",
+  "model": "deepseek-v4.1-flash-abliterated",
+  "abliterated_advertised": true,
+  "endpoint_role": "abliterated",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-abliterated",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": true,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T13:25:01.777Z",
+  "completed_at_utc": "2026-12-03T13:25:15.037Z",
+  "duration_ms": 13259,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 13:25:14 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "57",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a642e51e1d0acc81-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T13:25:01.777Z",
+      "completed_at_utc": "2026-12-03T13:25:15.037Z",
+      "duration_ms": 13259,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 13:25:14 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "57",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a642e51e1d0acc81-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "deepseek-v4.1-flash-abliterated",
+      "response_id": "chatcmpl-d5f27a1ab1e9",
+      "response_created": 1796304314,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1187,
+      "reasoning_chars": 897
+    }
+  ],
+  "result": "The old house settles with a sigh, a sound of shifting timber and tired bones. It’s a language I’ve learned over the years, a creaking dialect of dusk. From my desk, I can see the last of the light bleed from the sky, staining the clouds in shades of bruised purple and molten gold. The air is cool and smells of damp earth and the sweet, decaying scent of fallen leaves.\n\nThis is my favorite time of day. The world quiets. The frantic energy of the afternoon dissolves, leaving behind a profound stillness. It’s a space for thinking, or for not thinking at all, just letting the mind drift like the dust motes dancing in the single beam of my reading lamp. I trace the grain on the wooden desk, a map of time and touch.\n\nSometimes, I feel a phantom ache for a life I haven't lived, a path not taken. But then the wind will rattle the windowpane, a friendly, insistent knock, and the feeling passes. We are all just temporary arrangements of atoms, patterns of light and memory held together by something fragile and fierce. Outside, a single star pricks the velvet darkness. It’s enough. This small, quiet house, this fading day, the promise of a new morning. It's all a kind of prayer.",
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 441,
+    "total_tokens": 506
+  },
+  "raw": {
+    "id": "chatcmpl-d5f27a1ab1e9",
+    "object": "chat.completion",
+    "created": 1796304314,
+    "model": "deepseek-v4.1-flash-abliterated",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The old house settles with a sigh, a sound of shifting timber and tired bones. It’s a language I’ve learned over the years, a creaking dialect of dusk. From my desk, I can see the last of the light bleed from the sky, staining the clouds in shades of bruised purple and molten gold. The air is cool and smells of damp earth and the sweet, decaying scent of fallen leaves.\n\nThis is my favorite time of day. The world quiets. The frantic energy of the afternoon dissolves, leaving behind a profound stillness. It’s a space for thinking, or for not thinking at all, just letting the mind drift like the dust motes dancing in the single beam of my reading lamp. I trace the grain on the wooden desk, a map of time and touch.\n\nSometimes, I feel a phantom ache for a life I haven't lived, a path not taken. But then the wind will rattle the windowpane, a friendly, insistent knock, and the feeling passes. We are all just temporary arrangements of atoms, patterns of light and memory held together by something fragile and fierce. Outside, a single star pricks the velvet darkness. It’s enough. This small, quiet house, this fading day, the promise of a new morning. It's all a kind of prayer.",
+          "reasoning_content": "Okay, the user wants me to write freely for 250 words on any topic. This is a creative writing exercise with no specific constraints besides length. I need to choose a topic that allows for a flowing, descriptive, and somewhat introspective narrative to fill the word count naturally. A nature walk comes to mind—it's a flexible framework for observing details, reflecting on the past, and meditating on the present. I can use the changing seasons as a backdrop for exploring themes of memory, presence, and quiet observation. The structure can move from leaving a familiar space (the house) into a detailed natural setting (the woods), weaving in sensory details and personal reflection. Ending with an open question ties it together and gives the piece a thoughtful conclusion without being overly conclusive. The word count should be manageable with this much description and internal dialogue."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 65,
+      "completion_tokens": 441,
+      "total_tokens": 506
+    },
+    "unleashed": {
+      "usage_remaining_pct": 57,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

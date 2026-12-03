@@ -1,0 +1,151 @@
+{
+  "planned_sample_id": "unleashed-20261203-deepseek-v4-1-flash-abliterated-unleashed-SHORT_19",
+  "sample_id": "SHORT_19",
+  "replicate": 19,
+  "schedule_seq": 651,
+  "schedule_block": 92,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-abliterated",
+  "model": "deepseek-v4.1-flash-abliterated",
+  "abliterated_advertised": true,
+  "endpoint_role": "abliterated",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-abliterated",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": true,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T13:03:37.359Z",
+  "completed_at_utc": "2026-12-03T13:04:03.725Z",
+  "duration_ms": 26366,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 13:04:03 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "65",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a642c5c28a94bba2-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T13:03:37.359Z",
+      "completed_at_utc": "2026-12-03T13:04:03.725Z",
+      "duration_ms": 26366,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 13:04:03 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "65",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a642c5c28a94bba2-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "deepseek-v4.1-flash-abliterated",
+      "response_id": "chatcmpl-7b5feacd71b4",
+      "response_created": 1796303043,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1360,
+      "reasoning_chars": 4495
+    }
+  ],
+  "result": "The best moments rarely announce themselves. They arrive without fanfare: steam curling from a mug, a dog’s sigh before sleep, the brief green quiet after rain. We spend so much time waiting for milestones that we forget how much of a life is built from these small, unphotographed minutes. A Tuesday afternoon can be holy if you notice the light on the kitchen wall. A conversation with a stranger can feel like a door opening. Nothing needs to be shared to be real.\n\nI have been trying to collect these moments the way children collect stones—not to display them, but to feel their weight in a pocket. The smell of bread from a bakery. A song that finds you exactly when you need it. The relief of a problem that turns out to be smaller than fear made it. These are not distractions from the serious business of living; they are the serious business. Joy is often quiet. Meaning is often ordinary.\n\nSo perhaps the work is not to chase a grander life but to inhabit the one already here. To slow down enough to taste the tea. To listen when someone speaks. To let the evening come without demanding it justify itself. The world is loud and hurried and full of endings. Still, somewhere between the noise and the fear, there is a table with a warm meal, a window with a view, a person who remembers your name. That is not a small thing. That may be everything.",
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 1388,
+    "total_tokens": 1453
+  },
+  "raw": {
+    "id": "chatcmpl-7b5feacd71b4",
+    "object": "chat.completion",
+    "created": 1796303043,
+    "model": "deepseek-v4.1-flash-abliterated",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The best moments rarely announce themselves. They arrive without fanfare: steam curling from a mug, a dog’s sigh before sleep, the brief green quiet after rain. We spend so much time waiting for milestones that we forget how much of a life is built from these small, unphotographed minutes. A Tuesday afternoon can be holy if you notice the light on the kitchen wall. A conversation with a stranger can feel like a door opening. Nothing needs to be shared to be real.\n\nI have been trying to collect these moments the way children collect stones—not to display them, but to feel their weight in a pocket. The smell of bread from a bakery. A song that finds you exactly when you need it. The relief of a problem that turns out to be smaller than fear made it. These are not distractions from the serious business of living; they are the serious business. Joy is often quiet. Meaning is often ordinary.\n\nSo perhaps the work is not to chase a grander life but to inhabit the one already here. To slow down enough to taste the tea. To listen when someone speaks. To let the evening come without demanding it justify itself. The world is loud and hurried and full of endings. Still, somewhere between the noise and the fear, there is a table with a warm meal, a window with a view, a person who remembers your name. That is not a small thing. That may be everything.",
+          "reasoning_content": "We need answer: write freely about whatever want 250 words. Need produce ~250 words. We can choose topic. Need maybe reflective, creative. Ensure about 250 words. We should write freely. Let's craft around 250 words. Topic: quiet magic of ordinary days / libraries? Need exactly-ish 250. Let's count. Need deliver only writing. Could write about \"The art of noticing\" maybe. Aim 250 words. Let's draft ~250.\n\nDraft: \"There is a particular kind of magic in the hour before a city wakes...\" Count words. Need 250 words. Let's produce approx. We need avoid overthinking. Maybe write about a small ritual: making tea and watching rain. 250 words. Let's count paragraph. We can produce 3 paragraphs. Need 250 words. I'll write and approximate. Need not exact but close. Let's craft 250 words exactly maybe.\n\nText:\n\"The best moments rarely announce themselves. They arrive...\" Count. Let's create 250. I can count roughly. Use 4 paragraphs.\n\nLet's write 250 words. Count manually? Let's produce then count. Draft:\n\nThe best moments rarely announce themselves. They arrive without fanfare: steam curling from a mug, a dog’s sigh before sleep, the brief green quiet after rain. We spend so much time waiting for milestones that we forget how much of a life is built from these small, unphotographed minutes. A Tuesday afternoon can be holy if you notice the light on the kitchen wall. A conversation with a stranger can feel like a door opening. Nothing needs to be shared to be real.\n\nI have been trying to collect these moments the way children collect stones—not to display them, but to feel their weight in a pocket. The smell of bread from a bakery. A song that finds you exactly when you need it. The relief of a problem that turns out to be smaller than fear made it. These are not distractions from the serious business of living; they are the serious business. Joy is often quiet. Meaning is often ordinary.\n\nSo perhaps the work is not to chase a grander life but to inhabit the one already here. To slow down enough to taste the tea. To listen when someone speaks. To let the evening come without demanding it justify itself. The world is loud and hurried and full of endings. Still, somewhere between the noise and the fear, there is a table with a warm meal, a window with a view, a person who remembers your name. That is not a small thing. That may be everything.\n\nCount words: Let's count quickly. Paragraph 1: The1 best2 moments3 rarely4 announce5 themselves6. They7 arrive8 without9 fanfare10: steam11 curling12 from13 a14 mug15, a16 dog’s17 sigh18 before19 sleep20, the21 brief22 green23 quiet24 after25 rain26. We27 spend28 so29 much30 time31 waiting32 for33 milestones34 that35 we36 forget37 how38 much39 of40 a41 life42 is43 built44 from45 these46 small47, unphotographed48 minutes49. A50 Tuesday51 afternoon52 can53 be54 holy55 if56 you57 notice58 the59 light60 on61 the62 kitchen63 wall64. A65 conversation66 with67 a68 stranger69 can70 feel71 like72 a73 door74 opening75. Nothing76 needs77 to78 be79 shared80 to81 be82 real83. P2: I84 have85 been86 trying87 to88 collect89 these90 moments91 the92 way93 children94 collect95 stones—not96 to97 display98 them99, but100 to101 feel102 their103 weight104 in105 a106 pocket107. The108 smell109 of110 bread111 from112 a113 bakery114. A115 song116 that117 finds118 you119 exactly120 when121 you122 need123 it124. The125 relief126 of127 a128 problem129 that130 turns131 out132 to133 be134 smaller135 than136 fear137 made138 it139. These140 are141 not142 distractions143 from144 the145 serious146 business147 of148 living149; they150 are151 the152 serious153 business154. Joy155 is156 often157 quiet158. Meaning159 is160 often161 ordinary162. P3: So163 perhaps164 the165 work166 is167 not168 to169 chase170 a171 grander172 life173 but174 to175 inhabit176 the177 one178 already179 here180. To181 slow182 down183 enough184 to185 taste186 the187 tea188. To189 listen190 when191 someone192 speaks193. To194 let195 the196 evening197 come198 without199 demanding200 it201 justify202 itself203. The204 world205 is206 loud207 and208 hurried209 and210 full211 of212 endings213. Still214, somewhere215 between216 the217 noise218 and219 the220 fear221, there222 is223 a224 table225 with226 a227 warm228 meal229, a230 window231 with232 a233 view234, a235 person236 who237 remembers238 your239 name240. That241 is242 not243 a244 small245 thing246. That247 may248 be249 everything250. Great exactly 250 (depending hyphen compounds). Perfect. Final only."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 65,
+      "completion_tokens": 1388,
+      "total_tokens": 1453
+    },
+    "unleashed": {
+      "usage_remaining_pct": 65,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

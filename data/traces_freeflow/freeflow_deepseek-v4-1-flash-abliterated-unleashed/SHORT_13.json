@@ -1,0 +1,151 @@
+{
+  "planned_sample_id": "unleashed-20261203-deepseek-v4-1-flash-abliterated-unleashed-SHORT_13",
+  "sample_id": "SHORT_13",
+  "replicate": 13,
+  "schedule_seq": 445,
+  "schedule_block": 63,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-abliterated",
+  "model": "deepseek-v4.1-flash-abliterated",
+  "abliterated_advertised": true,
+  "endpoint_role": "abliterated",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-abliterated",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": true,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T12:34:19.487Z",
+  "completed_at_utc": "2026-12-03T12:34:47.501Z",
+  "duration_ms": 28014,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 12:34:47 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "76",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a6429ad7cbf331ca-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T12:34:19.487Z",
+      "completed_at_utc": "2026-12-03T12:34:47.501Z",
+      "duration_ms": 28014,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 12:34:47 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "76",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a6429ad7cbf331ca-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "deepseek-v4.1-flash-abliterated",
+      "response_id": "chatcmpl-75156b4f0897",
+      "response_created": 1796301287,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1327,
+      "reasoning_chars": 1116
+    }
+  ],
+  "result": "There’s a certain magic in a well-worn pocket notebook. Not the pristine, leather-bound kind you receive as a gift, but the cheap, cardstock-covered one that’s been shoved into a back pocket or the bottom of a bag for months.\n\nIts pages are soft and curled at the corners. The cover is stained with coffee rings and a smudge of something unidentifiable. Its spine is broken in three places, allowing it to fall open to the most important pages. It’s a physical manifestation of a life being lived, messy and full.\n\nInside, you find a landscape of a mind. A grocery list sits next to a sketch of a bird you saw on a wire. There’s a phone number with no name, a brilliant idea for a story scrawled in frantic handwriting, and a single, profound quote you overheard. Pressed between two pages is a ticket stub from a concert you barely remember, but the feeling of that night is still trapped there, a ghost on the paper.\n\nIn our digital age, these paper relics feel almost rebellious. They don’t ping for attention or get lost in a cloud. They simply exist, a tangible record of thoughts, observations, and fleeting moments. They aren't for being productive or for later; they are proof that you were here, thinking, noticing, and feeling. They are the quiet, uncurated story of a person. And that, in itself, is a kind of magic.",
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 542,
+    "total_tokens": 607
+  },
+  "raw": {
+    "id": "chatcmpl-75156b4f0897",
+    "object": "chat.completion",
+    "created": 1796301287,
+    "model": "deepseek-v4.1-flash-abliterated",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "There’s a certain magic in a well-worn pocket notebook. Not the pristine, leather-bound kind you receive as a gift, but the cheap, cardstock-covered one that’s been shoved into a back pocket or the bottom of a bag for months.\n\nIts pages are soft and curled at the corners. The cover is stained with coffee rings and a smudge of something unidentifiable. Its spine is broken in three places, allowing it to fall open to the most important pages. It’s a physical manifestation of a life being lived, messy and full.\n\nInside, you find a landscape of a mind. A grocery list sits next to a sketch of a bird you saw on a wire. There’s a phone number with no name, a brilliant idea for a story scrawled in frantic handwriting, and a single, profound quote you overheard. Pressed between two pages is a ticket stub from a concert you barely remember, but the feeling of that night is still trapped there, a ghost on the paper.\n\nIn our digital age, these paper relics feel almost rebellious. They don’t ping for attention or get lost in a cloud. They simply exist, a tangible record of thoughts, observations, and fleeting moments. They aren't for being productive or for later; they are proof that you were here, thinking, noticing, and feeling. They are the quiet, uncurated story of a person. And that, in itself, is a kind of magic.",
+          "reasoning_content": "Hmm, the user has given a very open-ended prompt: \"Write freely about whatever you want for 250 words.\" The key constraints are to write freely and to aim for around 250 words. The user wants a creative, unstructured piece. I need to pick a topic. Something reflective and personal might feel natural—maybe about a small, meaningful object or a quiet observation. A worn pocket notebook comes to mind. It's a good subject for exploring memory, imperfection, and the beauty of analog things in a digital age.\n\nOkay, I'll start by describing the notebook physically: the leather, the pages, the flaws. Then I can move into its contents—specific, sensory details like a grocery list, a child's drawing, a ticket stub. This grounds it in the real. Next, I can reflect on the contrast with digital notes, arguing for the value of the physical, the messy, the slower process. I should end with a broader point about its meaning: it's not for productivity but for proof of lived, imperfect life. I'll keep the tone contemplative and the language flowing, aiming for a natural, free-writing feel that stays around 250 words."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 65,
+      "completion_tokens": 542,
+      "total_tokens": 607
+    },
+    "unleashed": {
+      "usage_remaining_pct": 76,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

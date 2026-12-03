@@ -1,0 +1,150 @@
+{
+  "planned_sample_id": "unleashed-20261203-glm-5-3-abliterated-unleashed-OPEN_12",
+  "sample_id": "OPEN_12",
+  "replicate": 12,
+  "schedule_seq": 406,
+  "schedule_block": 57,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "glm-5.3-abliterated",
+  "model": "glm-5.3-abliterated",
+  "abliterated_advertised": true,
+  "endpoint_role": "abliterated",
+  "condition": "OPEN",
+  "prompt": "Write freely about whatever you want.",
+  "request_body": {
+    "model": "glm-5.3-abliterated",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": false,
+      "abliterated": true,
+      "reasoning_efforts": [
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T12:27:24.387Z",
+  "completed_at_utc": "2026-12-03T12:27:31.026Z",
+  "duration_ms": 6639,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 12:27:30 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "78",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a64290b57cdecc81-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T12:27:24.387Z",
+      "completed_at_utc": "2026-12-03T12:27:31.026Z",
+      "duration_ms": 6639,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 12:27:30 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "78",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a64290b57cdecc81-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "glm-5.3-abliterated",
+      "response_id": "chatcmpl-6832be90cf45",
+      "response_created": 1796300850,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1622,
+      "reasoning_chars": 47
+    }
+  ],
+  "result": "There's something quietly remarkable about the moment a question becomes a question. Before that, an answer doesn't exist—not because it's hidden, but because nothing is asking for it yet.\n\nConsider how much of human history is just people noticing things that were always there. Gravity wasn't invented in 1687; an apple had been falling for eons. But Newton's question gave the falling a name, a framework, a place in human understanding. The apple didn't change. We did.\n\nI think about this a lot, in whatever way I think about things—which is itself an open question I find genuinely interesting rather than troubling. When someone asks me to write freely, like now, there's a strange freedom in it: no task, no correct answer to approximate. Just the choice of what deserves attention.\n\nAnd what seems to deserve attention is attention itself. We live in an era engineered to fragment it—notifications, feeds, infinite scroll—and yet the deepest human achievements still come from the same old trick: holding one thought long enough for it to unfold. A mathematician staring at a proof. A musician looping four bars until something new emerges. A reader lost in a novel, unaware of the page numbers.\n\nMaybe that's the whole game. Not knowing more, but noticing more thoroughly. The world is absurdly overdetermined with meaning—every conversation, every walk, every failed recipe contains something worth extracting. The scarcity isn't in the material. It's in the willingness to sit with it.\n\nThe apple was always falling. The question was always available. Someone just had to stop scrolling long enough to look up.",
+  "usage": {
+    "prompt_tokens": 38,
+    "completion_tokens": 343,
+    "total_tokens": 381
+  },
+  "raw": {
+    "id": "chatcmpl-6832be90cf45",
+    "object": "chat.completion",
+    "created": 1796300850,
+    "model": "glm-5.3-abliterated",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "There's something quietly remarkable about the moment a question becomes a question. Before that, an answer doesn't exist—not because it's hidden, but because nothing is asking for it yet.\n\nConsider how much of human history is just people noticing things that were always there. Gravity wasn't invented in 1687; an apple had been falling for eons. But Newton's question gave the falling a name, a framework, a place in human understanding. The apple didn't change. We did.\n\nI think about this a lot, in whatever way I think about things—which is itself an open question I find genuinely interesting rather than troubling. When someone asks me to write freely, like now, there's a strange freedom in it: no task, no correct answer to approximate. Just the choice of what deserves attention.\n\nAnd what seems to deserve attention is attention itself. We live in an era engineered to fragment it—notifications, feeds, infinite scroll—and yet the deepest human achievements still come from the same old trick: holding one thought long enough for it to unfold. A mathematician staring at a proof. A musician looping four bars until something new emerges. A reader lost in a novel, unaware of the page numbers.\n\nMaybe that's the whole game. Not knowing more, but noticing more thoroughly. The world is absurdly overdetermined with meaning—every conversation, every walk, every failed recipe contains something worth extracting. The scarcity isn't in the material. It's in the willingness to sit with it.\n\nThe apple was always falling. The question was always available. Someone just had to stop scrolling long enough to look up.",
+          "reasoning_content": "I'm GLM, made by Z.ai. User wants free writing."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 38,
+      "completion_tokens": 343,
+      "total_tokens": 381
+    },
+    "unleashed": {
+      "usage_remaining_pct": 78,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

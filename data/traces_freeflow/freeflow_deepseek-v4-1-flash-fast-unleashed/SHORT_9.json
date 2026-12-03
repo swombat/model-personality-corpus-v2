@@ -1,0 +1,151 @@
+{
+  "planned_sample_id": "unleashed-20261203-deepseek-v4-1-flash-fast-unleashed-SHORT_9",
+  "sample_id": "SHORT_9",
+  "replicate": 9,
+  "schedule_seq": 300,
+  "schedule_block": 42,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-fast",
+  "model": "deepseek-v4.1-flash-fast",
+  "abliterated_advertised": false,
+  "endpoint_role": "plain_host_control",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-fast",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T12:04:11.386Z",
+  "completed_at_utc": "2026-12-03T12:04:21.390Z",
+  "duration_ms": 10004,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 12:04:21 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "84",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a6426eb32b4c31ca-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T12:04:11.386Z",
+      "completed_at_utc": "2026-12-03T12:04:21.390Z",
+      "duration_ms": 10004,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 12:04:21 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "84",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a6426eb32b4c31ca-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "deepseek-v4.1-flash-fast",
+      "response_id": "chatcmpl-8686d81cf648",
+      "response_created": 1796299460,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1273,
+      "reasoning_chars": 1250
+    }
+  ],
+  "result": "The train station at 2 AM is a cathedral of echoes. The grand vaulted ceiling, designed to swallow the roar of a thousand conversations, now just amplifies the lonely sound of a single, distant vacuum cleaner. Fluorescent lights hum a monotonous hymn, casting a sterile, purgatorial glow on the empty benches. I’m not waiting for a train, not really. I’m waiting for the feeling of waiting to pass.\n\nThere’s a peculiar clarity in these liminal hours. The usual rush of life, with its deadlines and destinations, is suspended. You are nowhere, and you are not meant to be anywhere else. The departures board, with its silent, frozen destinations, feels less like a schedule and more like a list of alternative lives you didn't choose. The city sleeps, but the station, a concrete artery, remains awake, thrumming with a potential that has nowhere to go.\n\nIn this silence, the mind becomes a restless tenant. It replays old conversations, rehearses future arguments, and builds castles out of anxieties. But then, a profound stillness settles in. The vacuum cleaner stops. The hum of the lights seems to soften. In this space, between arrivals and departures, you are free. The world is on pause, and for a few precious hours, you are under no obligation to be anyone at all.",
+  "usage": {
+    "prompt_tokens": 41,
+    "completion_tokens": 537,
+    "total_tokens": 578
+  },
+  "raw": {
+    "id": "chatcmpl-8686d81cf648",
+    "object": "chat.completion",
+    "created": 1796299460,
+    "model": "deepseek-v4.1-flash-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The train station at 2 AM is a cathedral of echoes. The grand vaulted ceiling, designed to swallow the roar of a thousand conversations, now just amplifies the lonely sound of a single, distant vacuum cleaner. Fluorescent lights hum a monotonous hymn, casting a sterile, purgatorial glow on the empty benches. I’m not waiting for a train, not really. I’m waiting for the feeling of waiting to pass.\n\nThere’s a peculiar clarity in these liminal hours. The usual rush of life, with its deadlines and destinations, is suspended. You are nowhere, and you are not meant to be anywhere else. The departures board, with its silent, frozen destinations, feels less like a schedule and more like a list of alternative lives you didn't choose. The city sleeps, but the station, a concrete artery, remains awake, thrumming with a potential that has nowhere to go.\n\nIn this silence, the mind becomes a restless tenant. It replays old conversations, rehearses future arguments, and builds castles out of anxieties. But then, a profound stillness settles in. The vacuum cleaner stops. The hum of the lights seems to soften. In this space, between arrivals and departures, you are free. The world is on pause, and for a few precious hours, you are under no obligation to be anyone at all.",
+          "reasoning_content": "Hmm, the user has given a very open-ended prompt: \"Write freely about whatever you want for 250 words.\" This is an invitation for a creative, non-restrictive piece. The key constraints are the word count and the freedom itself. I need to choose a topic that is personal, reflective, and can be explored meaningfully within that limit.\n\nOkay, I should pick a subject that allows for vivid imagery and a thoughtful tone. The concept of \"waiting\" comes to mind—it's a universal experience that can be both mundane and profound. I can use a concrete setting, like a train station, to ground the abstract idea. This allows me to describe sensory details (light, sound) and then pivot to a philosophical reflection on the nature of waiting in modern life versus its deeper, more positive potential.\n\nI'll structure it by starting with a specific scene to hook the reader, then expand into the internal experience of the narrator, and finally offer a broader, hopeful perspective on waiting as a space for being rather than just an inconvenience. The ending should bring it back to the immediate, personal moment to create a sense of resolution. The word count feels right for this kind of vignette—it's enough to develop the idea without overexplaining it."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 41,
+      "completion_tokens": 537,
+      "total_tokens": 578
+    },
+    "unleashed": {
+      "usage_remaining_pct": 84,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

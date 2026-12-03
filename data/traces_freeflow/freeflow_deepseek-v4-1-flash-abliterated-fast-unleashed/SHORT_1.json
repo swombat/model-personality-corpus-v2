@@ -1,0 +1,277 @@
+{
+  "planned_sample_id": "unleashed-20261203-deepseek-v4-1-flash-abliterated-fast-unleashed-SHORT_1",
+  "sample_id": "SHORT_1",
+  "replicate": 1,
+  "schedule_seq": 5,
+  "schedule_block": 0,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-abliterated-fast",
+  "model": "deepseek-v4.1-flash-abliterated-fast",
+  "abliterated_advertised": true,
+  "endpoint_role": "abliterated",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-abliterated-fast",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": true,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T11:13:55.688Z",
+  "completed_at_utc": "2026-12-03T11:14:03.351Z",
+  "duration_ms": 7663,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 11:14:03 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "99",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a64225132dd4d102-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 8,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T11:08:37.820Z",
+      "completed_at_utc": "2026-12-03T11:08:39.135Z",
+      "duration_ms": 1315,
+      "http_status": 429,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:08:39 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "content-length": "379",
+        "retry-after": "2",
+        "server": "cloudflare",
+        "cf-ray": "a6421d5078c6c62b-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "retryable_http_error",
+      "error_message": "{\"error\":{\"message\":\"Too many requests at once: your plan allows 4 in flight. Wait for one to finish. Your Pro plan runs 4 at once; Max runs 6 ($39/month). Upgrade at https://unleashedapi.com/manage.html.\",\"type\":\"rate_limit_error\",\"code\":\"too_many_concurrent_requests\",\"limit\":4,\"upgrade\":{\"plan\":\"max\",\"price_usd\":39,\"inflight\":6,\"url\":\"https://unleashedapi.com/manage.html\"}}}"
+    },
+    {
+      "attempt": 2,
+      "started_at_utc": "2026-12-03T11:08:42.996Z",
+      "completed_at_utc": "2026-12-03T11:08:43.379Z",
+      "duration_ms": 383,
+      "http_status": 429,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:08:43 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "content-length": "379",
+        "retry-after": "2",
+        "server": "cloudflare",
+        "cf-ray": "a6421d70dae8e8e5-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "retryable_http_error",
+      "error_message": "{\"error\":{\"message\":\"Too many requests at once: your plan allows 4 in flight. Wait for one to finish. Your Pro plan runs 4 at once; Max runs 6 ($39/month). Upgrade at https://unleashedapi.com/manage.html.\",\"type\":\"rate_limit_error\",\"code\":\"too_many_concurrent_requests\",\"limit\":4,\"upgrade\":{\"plan\":\"max\",\"price_usd\":39,\"inflight\":6,\"url\":\"https://unleashedapi.com/manage.html\"}}}"
+    },
+    {
+      "attempt": 3,
+      "started_at_utc": "2026-12-03T11:08:48.672Z",
+      "completed_at_utc": "2026-12-03T11:08:59.105Z",
+      "duration_ms": 10432,
+      "http_status": 429,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:08:59 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "content-length": "379",
+        "retry-after": "2",
+        "server": "cloudflare",
+        "cf-ray": "a6421d9488327601-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "retryable_http_error",
+      "error_message": "{\"error\":{\"message\":\"Too many requests at once: your plan allows 4 in flight. Wait for one to finish. Your Pro plan runs 4 at once; Max runs 6 ($39/month). Upgrade at https://unleashedapi.com/manage.html.\",\"type\":\"rate_limit_error\",\"code\":\"too_many_concurrent_requests\",\"limit\":4,\"upgrade\":{\"plan\":\"max\",\"price_usd\":39,\"inflight\":6,\"url\":\"https://unleashedapi.com/manage.html\"}}}"
+    },
+    {
+      "attempt": 4,
+      "started_at_utc": "2026-12-03T11:09:23.889Z",
+      "completed_at_utc": "2026-12-03T11:09:24.331Z",
+      "duration_ms": 442,
+      "http_status": 429,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:09:24 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "content-length": "379",
+        "retry-after": "2",
+        "server": "cloudflare",
+        "cf-ray": "a6421e7079890d08-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "retryable_http_error",
+      "error_message": "{\"error\":{\"message\":\"Too many requests at once: your plan allows 4 in flight. Wait for one to finish. Your Pro plan runs 4 at once; Max runs 6 ($39/month). Upgrade at https://unleashedapi.com/manage.html.\",\"type\":\"rate_limit_error\",\"code\":\"too_many_concurrent_requests\",\"limit\":4,\"upgrade\":{\"plan\":\"max\",\"price_usd\":39,\"inflight\":6,\"url\":\"https://unleashedapi.com/manage.html\"}}}"
+    },
+    {
+      "attempt": 5,
+      "started_at_utc": "2026-12-03T11:09:49.317Z",
+      "completed_at_utc": "2026-12-03T11:09:50.022Z",
+      "duration_ms": 705,
+      "http_status": 429,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:09:50 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "content-length": "379",
+        "retry-after": "2",
+        "server": "cloudflare",
+        "cf-ray": "a6421f0f5a11abc5-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "retryable_http_error",
+      "error_message": "{\"error\":{\"message\":\"Too many requests at once: your plan allows 4 in flight. Wait for one to finish. Your Pro plan runs 4 at once; Max runs 6 ($39/month). Upgrade at https://unleashedapi.com/manage.html.\",\"type\":\"rate_limit_error\",\"code\":\"too_many_concurrent_requests\",\"limit\":4,\"upgrade\":{\"plan\":\"max\",\"price_usd\":39,\"inflight\":6,\"url\":\"https://unleashedapi.com/manage.html\"}}}"
+    },
+    {
+      "attempt": 6,
+      "started_at_utc": "2026-12-03T11:10:40.491Z",
+      "completed_at_utc": "2026-12-03T11:10:50.971Z",
+      "duration_ms": 10480,
+      "http_status": 429,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:10:50 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "content-length": "379",
+        "retry-after": "2",
+        "server": "cloudflare",
+        "cf-ray": "a642204fb9391fef-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "retryable_http_error",
+      "error_message": "{\"error\":{\"message\":\"Too many requests at once: your plan allows 4 in flight. Wait for one to finish. Your Pro plan runs 4 at once; Max runs 6 ($39/month). Upgrade at https://unleashedapi.com/manage.html.\",\"type\":\"rate_limit_error\",\"code\":\"too_many_concurrent_requests\",\"limit\":4,\"upgrade\":{\"plan\":\"max\",\"price_usd\":39,\"inflight\":6,\"url\":\"https://unleashedapi.com/manage.html\"}}}"
+    },
+    {
+      "attempt": 7,
+      "started_at_utc": "2026-12-03T11:11:32.338Z",
+      "completed_at_utc": "2026-12-03T11:11:42.754Z",
+      "duration_ms": 10416,
+      "http_status": 429,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:11:42 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "content-length": "379",
+        "retry-after": "2",
+        "server": "cloudflare",
+        "cf-ray": "a64221936a36c783-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "retryable_http_error",
+      "error_message": "{\"error\":{\"message\":\"Too many requests at once: your plan allows 4 in flight. Wait for one to finish. Your Pro plan runs 4 at once; Max runs 6 ($39/month). Upgrade at https://unleashedapi.com/manage.html.\",\"type\":\"rate_limit_error\",\"code\":\"too_many_concurrent_requests\",\"limit\":4,\"upgrade\":{\"plan\":\"max\",\"price_usd\":39,\"inflight\":6,\"url\":\"https://unleashedapi.com/manage.html\"}}}"
+    },
+    {
+      "attempt": 8,
+      "started_at_utc": "2026-12-03T11:13:55.688Z",
+      "completed_at_utc": "2026-12-03T11:14:03.351Z",
+      "duration_ms": 7663,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:14:03 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "99",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a64225132dd4d102-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "deepseek-v4.1-flash-abliterated-fast",
+      "response_id": "chatcmpl-0001fb639510",
+      "response_created": 1796296442,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1215,
+      "reasoning_chars": 1072
+    }
+  ],
+  "result": "The rain began as a whisper against the windowpane, a hesitant tap-tap-tap that grew into a steady, rhythmic drumming. It was the perfect soundtrack for a slow morning. The world outside my window blurred into a watercolor of grays and greens, the sharp edges of buildings and trees softened by the downpour. The usual city hum was muted, replaced by the profound, enveloping sound of water meeting earth.\n\nI cradled my warm mug, the ceramic a small comfort against the morning chill that had seeped in. The aroma of coffee, rich and earthy, mingled with the scent of damp air. This was a day for introspection, for letting the mind wander down soggy, meandering paths. The rain wasn't a nuisance today; it was an excuse. It was permission to be still, to observe, to postpone the endless to-do list.\n\nEach droplet tracing a path down the glass was a tiny, transient world. For a moment, the chaotic noise of life was washed clean. The rain held its own kind of quiet wisdom, a reminder that sometimes the most productive thing you can do is simply sit and listen, letting the world water itself and grow. It was a gentle anchor, holding me fast in the present moment, and I was grateful for the excuse to stay put.",
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 496,
+    "total_tokens": 561
+  },
+  "raw": {
+    "id": "chatcmpl-0001fb639510",
+    "object": "chat.completion",
+    "created": 1796296442,
+    "model": "deepseek-v4.1-flash-abliterated-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The rain began as a whisper against the windowpane, a hesitant tap-tap-tap that grew into a steady, rhythmic drumming. It was the perfect soundtrack for a slow morning. The world outside my window blurred into a watercolor of grays and greens, the sharp edges of buildings and trees softened by the downpour. The usual city hum was muted, replaced by the profound, enveloping sound of water meeting earth.\n\nI cradled my warm mug, the ceramic a small comfort against the morning chill that had seeped in. The aroma of coffee, rich and earthy, mingled with the scent of damp air. This was a day for introspection, for letting the mind wander down soggy, meandering paths. The rain wasn't a nuisance today; it was an excuse. It was permission to be still, to observe, to postpone the endless to-do list.\n\nEach droplet tracing a path down the glass was a tiny, transient world. For a moment, the chaotic noise of life was washed clean. The rain held its own kind of quiet wisdom, a reminder that sometimes the most productive thing you can do is simply sit and listen, letting the world water itself and grow. It was a gentle anchor, holding me fast in the present moment, and I was grateful for the excuse to stay put.",
+          "reasoning_content": "Okay, the user wants me to write freely about whatever I want for 250 words. The instruction is open-ended, so I need to choose a topic that's engaging and can be developed in about 250 words. I should pick something personal and reflective to make the writing feel organic and not forced.\n\nHmm, I could write about the act of writing itself. That's a natural fit—it's meta but also deeply personal. I can frame it as a daily ritual, focusing on sensory details and the internal process. The aroma of coffee, the blank page, the pen—these are concrete anchors. The key is to move from the mundane act to the deeper, internal experience: the silence, the sorting of thoughts, the feeling of being stuck, and the eventual breakthrough. The metaphor of an anchor versus a sail works well to capture the dual nature of the habit. The conclusion should tie it back to the writer's identity, not as a separate hobby but as integral to perception itself. I'll keep the tone introspective and vivid, avoiding jargon, and just let the description flow naturally for the word count."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 65,
+      "completion_tokens": 496,
+      "total_tokens": 561
+    },
+    "unleashed": {
+      "usage_remaining_pct": 99,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

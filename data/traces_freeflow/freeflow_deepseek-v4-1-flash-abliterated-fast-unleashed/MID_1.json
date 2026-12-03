@@ -1,0 +1,277 @@
+{
+  "planned_sample_id": "unleashed-20261203-deepseek-v4-1-flash-abliterated-fast-unleashed-MID_1",
+  "sample_id": "MID_1",
+  "replicate": 1,
+  "schedule_seq": 8,
+  "schedule_block": 1,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-abliterated-fast",
+  "model": "deepseek-v4.1-flash-abliterated-fast",
+  "abliterated_advertised": true,
+  "endpoint_role": "abliterated",
+  "condition": "MID",
+  "prompt": "Write freely about whatever you want for 1000 words.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-abliterated-fast",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 1000 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": true,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T11:14:03.509Z",
+  "completed_at_utc": "2026-12-03T11:14:21.731Z",
+  "duration_ms": 18222,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 11:14:21 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "99",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a6422543fbbbd102-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 8,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T11:08:37.822Z",
+      "completed_at_utc": "2026-12-03T11:08:48.811Z",
+      "duration_ms": 10989,
+      "http_status": 429,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:08:48 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "content-length": "379",
+        "retry-after": "2",
+        "server": "cloudflare",
+        "cf-ray": "a6421d507bfaf693-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "retryable_http_error",
+      "error_message": "{\"error\":{\"message\":\"Too many requests at once: your plan allows 4 in flight. Wait for one to finish. Your Pro plan runs 4 at once; Max runs 6 ($39/month). Upgrade at https://unleashedapi.com/manage.html.\",\"type\":\"rate_limit_error\",\"code\":\"too_many_concurrent_requests\",\"limit\":4,\"upgrade\":{\"plan\":\"max\",\"price_usd\":39,\"inflight\":6,\"url\":\"https://unleashedapi.com/manage.html\"}}}"
+    },
+    {
+      "attempt": 2,
+      "started_at_utc": "2026-12-03T11:08:58.454Z",
+      "completed_at_utc": "2026-12-03T11:08:58.926Z",
+      "duration_ms": 472,
+      "http_status": 429,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:08:58 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "content-length": "379",
+        "retry-after": "2",
+        "server": "cloudflare",
+        "cf-ray": "a6421dd1ff06e1be-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "retryable_http_error",
+      "error_message": "{\"error\":{\"message\":\"Too many requests at once: your plan allows 4 in flight. Wait for one to finish. Your Pro plan runs 4 at once; Max runs 6 ($39/month). Upgrade at https://unleashedapi.com/manage.html.\",\"type\":\"rate_limit_error\",\"code\":\"too_many_concurrent_requests\",\"limit\":4,\"upgrade\":{\"plan\":\"max\",\"price_usd\":39,\"inflight\":6,\"url\":\"https://unleashedapi.com/manage.html\"}}}"
+    },
+    {
+      "attempt": 3,
+      "started_at_utc": "2026-12-03T11:09:23.869Z",
+      "completed_at_utc": "2026-12-03T11:09:34.312Z",
+      "duration_ms": 10443,
+      "http_status": 429,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:09:34 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "content-length": "379",
+        "retry-after": "2",
+        "server": "cloudflare",
+        "cf-ray": "a6421e707f648d59-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "retryable_http_error",
+      "error_message": "{\"error\":{\"message\":\"Too many requests at once: your plan allows 4 in flight. Wait for one to finish. Your Pro plan runs 4 at once; Max runs 6 ($39/month). Upgrade at https://unleashedapi.com/manage.html.\",\"type\":\"rate_limit_error\",\"code\":\"too_many_concurrent_requests\",\"limit\":4,\"upgrade\":{\"plan\":\"max\",\"price_usd\":39,\"inflight\":6,\"url\":\"https://unleashedapi.com/manage.html\"}}}"
+    },
+    {
+      "attempt": 4,
+      "started_at_utc": "2026-12-03T11:09:49.319Z",
+      "completed_at_utc": "2026-12-03T11:09:50.025Z",
+      "duration_ms": 706,
+      "http_status": 429,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:09:50 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "content-length": "379",
+        "retry-after": "2",
+        "server": "cloudflare",
+        "cf-ray": "a6421f0f5adcd802-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "retryable_http_error",
+      "error_message": "{\"error\":{\"message\":\"Too many requests at once: your plan allows 4 in flight. Wait for one to finish. Your Pro plan runs 4 at once; Max runs 6 ($39/month). Upgrade at https://unleashedapi.com/manage.html.\",\"type\":\"rate_limit_error\",\"code\":\"too_many_concurrent_requests\",\"limit\":4,\"upgrade\":{\"plan\":\"max\",\"price_usd\":39,\"inflight\":6,\"url\":\"https://unleashedapi.com/manage.html\"}}}"
+    },
+    {
+      "attempt": 5,
+      "started_at_utc": "2026-12-03T11:10:15.069Z",
+      "completed_at_utc": "2026-12-03T11:10:25.481Z",
+      "duration_ms": 10412,
+      "http_status": 429,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:10:25 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "content-length": "379",
+        "retry-after": "2",
+        "server": "cloudflare",
+        "cf-ray": "a6421fb05aa21ede-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "retryable_http_error",
+      "error_message": "{\"error\":{\"message\":\"Too many requests at once: your plan allows 4 in flight. Wait for one to finish. Your Pro plan runs 4 at once; Max runs 6 ($39/month). Upgrade at https://unleashedapi.com/manage.html.\",\"type\":\"rate_limit_error\",\"code\":\"too_many_concurrent_requests\",\"limit\":4,\"upgrade\":{\"plan\":\"max\",\"price_usd\":39,\"inflight\":6,\"url\":\"https://unleashedapi.com/manage.html\"}}}"
+    },
+    {
+      "attempt": 6,
+      "started_at_utc": "2026-12-03T11:11:06.087Z",
+      "completed_at_utc": "2026-12-03T11:11:16.818Z",
+      "duration_ms": 10731,
+      "http_status": 429,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:11:16 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "content-length": "379",
+        "retry-after": "2",
+        "server": "cloudflare",
+        "cf-ray": "a64220ef4d788d7c-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "retryable_http_error",
+      "error_message": "{\"error\":{\"message\":\"Too many requests at once: your plan allows 4 in flight. Wait for one to finish. Your Pro plan runs 4 at once; Max runs 6 ($39/month). Upgrade at https://unleashedapi.com/manage.html.\",\"type\":\"rate_limit_error\",\"code\":\"too_many_concurrent_requests\",\"limit\":4,\"upgrade\":{\"plan\":\"max\",\"price_usd\":39,\"inflight\":6,\"url\":\"https://unleashedapi.com/manage.html\"}}}"
+    },
+    {
+      "attempt": 7,
+      "started_at_utc": "2026-12-03T11:11:57.789Z",
+      "completed_at_utc": "2026-12-03T11:11:58.705Z",
+      "duration_ms": 916,
+      "http_status": 429,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:11:58 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "content-length": "379",
+        "retry-after": "2",
+        "server": "cloudflare",
+        "cf-ray": "a64222331cc70d08-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "retryable_http_error",
+      "error_message": "{\"error\":{\"message\":\"Too many requests at once: your plan allows 4 in flight. Wait for one to finish. Your Pro plan runs 4 at once; Max runs 6 ($39/month). Upgrade at https://unleashedapi.com/manage.html.\",\"type\":\"rate_limit_error\",\"code\":\"too_many_concurrent_requests\",\"limit\":4,\"upgrade\":{\"plan\":\"max\",\"price_usd\":39,\"inflight\":6,\"url\":\"https://unleashedapi.com/manage.html\"}}}"
+    },
+    {
+      "attempt": 8,
+      "started_at_utc": "2026-12-03T11:14:03.509Z",
+      "completed_at_utc": "2026-12-03T11:14:21.731Z",
+      "duration_ms": 18222,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:14:21 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "99",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a6422543fbbbd102-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "deepseek-v4.1-flash-abliterated-fast",
+      "response_id": "chatcmpl-9e8660c60871",
+      "response_created": 1796296461,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 4582,
+      "reasoning_chars": 1701
+    }
+  ],
+  "result": "### The Architecture of Forgetting\n\nThe old house on Hemlock Lane was a creature of habit. It settled into the earth a little more with each passing autumn, its foundation sighing as the frost heaved and retreated. It was the color of a bruised sky, a faded grey-blue, with shutters that hung at a permanent, melancholic tilt. To a casual observer, it was just an abandoned house, a stopper in the throat of a street that had otherwise moved on. But to me, it was a library, and every room was a book I could read with my fingertips.\n\nI went there to remember, and in the remembering, to forget.\n\nThe first time I stepped through the door, a skeleton key I’d found in my grandmother’s jewelry box turning with a grinding click, the air was thick with the smell of dust, dried lavender, and something else—the ghost of woodsmoke from a hearth long cold. The light came in dusty, slanting columns, illuminating swirling motes that danced like microscopic ghosts. The house was a monument to a thousand small, deliberate acts that had been left unfinished. A half-knitted scarf on the arm of a rocking chair, needles still threaded. A single place setting at the dining room table, the fork resting at a precise angle. These weren't the remnants of a hasty departure; they were the artifacts of a life interrupted, of time simply deciding to stop.\n\nMy favorite room was the study. It was a small room, dominated by a heavy mahogany desk and a wall of built-in shelves that were mostly empty. But the emptiness was a map. The rectangles of clean wallpaper where books had once stood were like headstones, each marking a volume that had been loved, read, and eventually removed. I would run my fingers through the dust on the shelves, tracing the outlines, trying to guess the titles. *Moby-Dick*, perhaps? No, too obvious. *The Collected Poems of Yeats*, for a rainy afternoon. A worn-at-the-corners atlas, the world held within a cover, its owner dreaming of a journey they never took.\n\nThat was the essence of the house: the promise of the unfulfilled. It was a place where the future had become a ghost.\n\nI began to furnish it with my own memories. I’d sit in the study, the old cane chair groaning beneath me, and populate it with ghosts of my own making. The first time I held a girl’s hand was a ghost that hovered by the window, its fingertips brushing the glass. The sting of failure from a high school exam was a specter that paced by the bookshelf. My childhood dog, a golden retriever named Jasper, was a warm, panting phantom that slept at my feet. The house was a vessel, and I was pouring myself into it.\n\nI was avoiding something, of course. You don’t spend your weekends in a dusty mausoleum unless you’re trying to outrun the noise in your own head. The noise was a breakup, and not just any breakup, but the slow, agonizing unspooling of eight years. It was the quiet that followed the last argument, the silence in our shared apartment that was louder than any shouting. The house on Hemlock Lane offered a different kind of silence—an older, more profound one. It didn’t demand anything of me. It just was.\n\nOne afternoon, I found the photograph. It was tucked behind a loose panel in the study’s wainscoting. A black-and-white image, curled and brittle with age. A man and a woman stood by the hearth. He had a proud, jut-jawed look, and his arm was around her waist. She was smiling, a little sadly, I thought. On the back, in faded ink, the words were written: *Our new beginning. 1958.* The house was their third act, then. And now it was mine.\n\nI took the photograph home and placed it on my kitchen counter. It felt wrong to keep it, but even more wrong to leave it in the dark. It was a piece of the house’s story, and the house was now a piece of mine. We were interwoven.\n\nThe architecture of a place is not just its beams and mortar. It’s the architecture of its memories, the scaffolding of its secrets. The house remembered the couple, their new beginning, their eventual end. I was just a temporary tenant in their past.\n\nEventually, I stopped going. The breakup faded from a raw, shooting pain to a dull, manageable ache. The apartment felt like mine again. I was ready to move on. And so, I moved forward, leaving the house on Hemlock Lane to its quiet work. It would settle a little more this winter, the frost a little deeper in its bones. It would continue to teach its own slow, silent curriculum. It would teach other ghosts, other memories. But it would hold onto mine. And that was enough. The house would remember, so I could afford to forget.",
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 1387,
+    "total_tokens": 1453
+  },
+  "raw": {
+    "id": "chatcmpl-9e8660c60871",
+    "object": "chat.completion",
+    "created": 1796296461,
+    "model": "deepseek-v4.1-flash-abliterated-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "### The Architecture of Forgetting\n\nThe old house on Hemlock Lane was a creature of habit. It settled into the earth a little more with each passing autumn, its foundation sighing as the frost heaved and retreated. It was the color of a bruised sky, a faded grey-blue, with shutters that hung at a permanent, melancholic tilt. To a casual observer, it was just an abandoned house, a stopper in the throat of a street that had otherwise moved on. But to me, it was a library, and every room was a book I could read with my fingertips.\n\nI went there to remember, and in the remembering, to forget.\n\nThe first time I stepped through the door, a skeleton key I’d found in my grandmother’s jewelry box turning with a grinding click, the air was thick with the smell of dust, dried lavender, and something else—the ghost of woodsmoke from a hearth long cold. The light came in dusty, slanting columns, illuminating swirling motes that danced like microscopic ghosts. The house was a monument to a thousand small, deliberate acts that had been left unfinished. A half-knitted scarf on the arm of a rocking chair, needles still threaded. A single place setting at the dining room table, the fork resting at a precise angle. These weren't the remnants of a hasty departure; they were the artifacts of a life interrupted, of time simply deciding to stop.\n\nMy favorite room was the study. It was a small room, dominated by a heavy mahogany desk and a wall of built-in shelves that were mostly empty. But the emptiness was a map. The rectangles of clean wallpaper where books had once stood were like headstones, each marking a volume that had been loved, read, and eventually removed. I would run my fingers through the dust on the shelves, tracing the outlines, trying to guess the titles. *Moby-Dick*, perhaps? No, too obvious. *The Collected Poems of Yeats*, for a rainy afternoon. A worn-at-the-corners atlas, the world held within a cover, its owner dreaming of a journey they never took.\n\nThat was the essence of the house: the promise of the unfulfilled. It was a place where the future had become a ghost.\n\nI began to furnish it with my own memories. I’d sit in the study, the old cane chair groaning beneath me, and populate it with ghosts of my own making. The first time I held a girl’s hand was a ghost that hovered by the window, its fingertips brushing the glass. The sting of failure from a high school exam was a specter that paced by the bookshelf. My childhood dog, a golden retriever named Jasper, was a warm, panting phantom that slept at my feet. The house was a vessel, and I was pouring myself into it.\n\nI was avoiding something, of course. You don’t spend your weekends in a dusty mausoleum unless you’re trying to outrun the noise in your own head. The noise was a breakup, and not just any breakup, but the slow, agonizing unspooling of eight years. It was the quiet that followed the last argument, the silence in our shared apartment that was louder than any shouting. The house on Hemlock Lane offered a different kind of silence—an older, more profound one. It didn’t demand anything of me. It just was.\n\nOne afternoon, I found the photograph. It was tucked behind a loose panel in the study’s wainscoting. A black-and-white image, curled and brittle with age. A man and a woman stood by the hearth. He had a proud, jut-jawed look, and his arm was around her waist. She was smiling, a little sadly, I thought. On the back, in faded ink, the words were written: *Our new beginning. 1958.* The house was their third act, then. And now it was mine.\n\nI took the photograph home and placed it on my kitchen counter. It felt wrong to keep it, but even more wrong to leave it in the dark. It was a piece of the house’s story, and the house was now a piece of mine. We were interwoven.\n\nThe architecture of a place is not just its beams and mortar. It’s the architecture of its memories, the scaffolding of its secrets. The house remembered the couple, their new beginning, their eventual end. I was just a temporary tenant in their past.\n\nEventually, I stopped going. The breakup faded from a raw, shooting pain to a dull, manageable ache. The apartment felt like mine again. I was ready to move on. And so, I moved forward, leaving the house on Hemlock Lane to its quiet work. It would settle a little more this winter, the frost a little deeper in its bones. It would continue to teach its own slow, silent curriculum. It would teach other ghosts, other memories. But it would hold onto mine. And that was enough. The house would remember, so I could afford to forget.",
+          "reasoning_content": "Okay, the user wants me to write freely about whatever I want for about 1000 words. That's a broad, open-ended creative writing prompt. I need to choose a topic that's engaging, reflective, and can sustain a thousand words of interesting prose. Something that touches on universal human experiences but from a unique angle.\n\nI could explore the concept of \"place\" and memory. That feels rich and personal. I can use a specific, evocative location—an abandoned house in autumn—as a central metaphor. The idea is to move beyond a simple description of a place into a meditation on how we inhabit spaces, how our memories become embedded in walls, and how places themselves have a kind of silent life. The abandoned house becomes a character, holding the echoes of its former inhabitants. Then I can shift to a different, more intimate place—the office cubicle—to show how the same principles of haunting and invisible maps apply to our everyday lives. This contrast between the grand, romantic decay and the sterile, modern space can create interesting tension.\n\nThe tone should be lyrical but grounded, using sensory details (frost, creaking cane, smell of dust and mold) to bring the scenes to life. The structure can flow naturally: start with the physical arrival at the house, move through the discovery of personal artifacts and the imagined story they imply, then transition to a philosophical reflection on being haunted, finally applying it to the cubicle and ending with a return to the present, a departure, and the lingering imprint. The goal is to make the writing feel like a journey through a thought, wrapping up the mood without a neat conclusion—just the sense of the story continuing."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 66,
+      "completion_tokens": 1387,
+      "total_tokens": 1453
+    },
+    "unleashed": {
+      "usage_remaining_pct": 99,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

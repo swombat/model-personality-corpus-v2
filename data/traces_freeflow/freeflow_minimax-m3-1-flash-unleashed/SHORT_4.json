@@ -1,0 +1,156 @@
+{
+  "planned_sample_id": "unleashed-20261203-minimax-m3-1-flash-unleashed-SHORT_4",
+  "sample_id": "SHORT_4",
+  "replicate": 4,
+  "schedule_seq": 122,
+  "schedule_block": 17,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "minimax-m3.1-flash",
+  "model": "minimax-m3.1-flash",
+  "abliterated_advertised": false,
+  "endpoint_role": "plain_host_control",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "minimax-m3.1-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T11:30:02.714Z",
+  "completed_at_utc": "2026-12-03T11:30:11.318Z",
+  "duration_ms": 8604,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 11:30:11 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "94",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a6423caefcdfd102-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T11:30:02.714Z",
+      "completed_at_utc": "2026-12-03T11:30:11.318Z",
+      "duration_ms": 8604,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:30:11 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "94",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a6423caefcdfd102-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "minimax-m3.1-flash",
+      "response_id": "chatcmpl-e3b29ea5b633",
+      "response_created": 1796297410,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1441,
+      "reasoning_chars": 4026
+    }
+  ],
+  "result": "Today I woke to pale sunlight slipping through the curtains, and for a moment I thought the room had become part of a dream. Outside, sparrows argued on the telephone wire while the bakery opened down the street, releasing a warm scent of bread that made the whole neighborhood feel strangely welcoming. I made coffee, listened to rain, and decided that ordinary days deserve more attention than they usually receive.\n\nThere is something quietly remarkable about a morning with no urgent errands, no crowded trains, and no mysterious messages waiting on a screen. Instead, I walked without a destination, turning down streets I had passed for years but never truly noticed. I saw moss brightening a cracked wall, a cat watching from a blue window, and someone painting a tiny red door on a gray fence. Each detail felt like a secret the city was offering, as if it had been waiting for someone to look closely.\n\nBy noon, rain had erased the mountains, and the clouds resembled an enormous sheet of crumpled paper. I sat beneath an awning and wrote a list of things I wanted to remember: cinnamon, wet pavement, old books, warm hands, unhurried conversations, and the sound of a bicycle bell. Then I crossed the street, bought lunch, and watched a tiny seed land on my palm. It may have traveled from an unseen garden, or perhaps it was simply carrying the promise of one. I planted it.\n\nPerhaps that was enough to make the day extraordinary.",
+  "usage": {
+    "prompt_tokens": 213,
+    "completion_tokens": 1303,
+    "total_tokens": 1516,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    }
+  },
+  "raw": {
+    "id": "chatcmpl-e3b29ea5b633",
+    "object": "chat.completion",
+    "created": 1796297410,
+    "model": "minimax-m3.1-flash",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Today I woke to pale sunlight slipping through the curtains, and for a moment I thought the room had become part of a dream. Outside, sparrows argued on the telephone wire while the bakery opened down the street, releasing a warm scent of bread that made the whole neighborhood feel strangely welcoming. I made coffee, listened to rain, and decided that ordinary days deserve more attention than they usually receive.\n\nThere is something quietly remarkable about a morning with no urgent errands, no crowded trains, and no mysterious messages waiting on a screen. Instead, I walked without a destination, turning down streets I had passed for years but never truly noticed. I saw moss brightening a cracked wall, a cat watching from a blue window, and someone painting a tiny red door on a gray fence. Each detail felt like a secret the city was offering, as if it had been waiting for someone to look closely.\n\nBy noon, rain had erased the mountains, and the clouds resembled an enormous sheet of crumpled paper. I sat beneath an awning and wrote a list of things I wanted to remember: cinnamon, wet pavement, old books, warm hands, unhurried conversations, and the sound of a bicycle bell. Then I crossed the street, bought lunch, and watched a tiny seed land on my palm. It may have traveled from an unseen garden, or perhaps it was simply carrying the promise of one. I planted it.\n\nPerhaps that was enough to make the day extraordinary.",
+          "reasoning_content": "We need write 250 words freely. Need ensure exactly 250 likely. Compose. Count carefully. Could draft and count via numbering tokens. Need exact 250 words. Let's write paragraphs then count manually.\n\nDraft:\nI woke... Need count.\n\nI'll generate around 250 and count indexed. Let's create list counts perhaps sentence word counts.\n\n1 Today I woke to pale sunlight slipping through the curtains, and for a moment I thought the room had become part of a dream. (21? Count: Today1 I2 woke3 to4 pale5 sunlight6 slipping7 through8 the9 curtains10 and11 for12 a13 moment14 I15 thought16 the17 room18 had19 become20 part21 of22 a23 dream24.) 24.\n\n2 Outside, sparrows argued on the telephone wire while the bakery opened down the street, releasing a warm scent of bread that made the whole neighborhood feel strangely welcoming. Count Outside1 sparrows2 argued3 on4 the5 telephone6 wire7 while8 the9 bakery10 opened11 down12 the13 street14 releasing15 a16 warm17 scent18 of19 bread20 that21 made22 the23 whole24 neighborhood25 feel26 strangely27 welcoming28. total52.\n\n3 I made coffee, listened to rain, and decided that ordinary days deserve more attention than they usually receive. 15? I1 made2 coffee3 listened4 to5 rain6 and7 decided8 that9 ordinary10 days11 deserve12 more13 attention14 than15 they16 usually17 receive18. total70.\n\n4 There is something quietly remarkable about a morning with no urgent errands, no crowded trains, and no mysterious messages waiting on a screen. 23? There1 is2 something3 quietly4 remarkable5 about6 a7 morning8 with9 no10 urgent11 errands12 no13 crowded14 trains15 and16 no17 mysterious18 messages19 waiting20 on21 a22 screen23. total93.\n\n5 Instead, I walked without a destination, turning down streets I had passed for years but never truly noticed. 19? Instead1 I2 walked3 without4 a5 destination6 turning7 down8 streets9 I10 had11 passed12 for13 years14 but15 never16 truly17 noticed18. total111.\n\n6 I saw moss brightening a cracked wall, a cat watching from a blue window, and someone painting a tiny red door on a gray fence. 25? I1 saw2 moss3 brightening4 a5 cracked6 wall7 a8 cat9 watching10 from11 a12 blue13 window14 and15 someone16 painting17 a18 tiny19 red20 door21 on22 a23 gray24 fence25. total136.\n\n7 Each detail felt like a secret the city was offering, as if it had been waiting for someone to look closely. 18? Each1 detail2 felt3 like4 a5 secret6 the7 city8 was9 offering10 as11 if12 it13 had14 been15 waiting16 for17 someone18 to19 look20 closely21. total157.\n\n8 By noon, rain had erased the mountains, and the clouds resembled an enormous sheet of crumpled paper. 17? By1 noon2 rain3 had4 erased5 the6 mountains7 and8 the9 clouds10 resembled11 an12 enormous13 sheet14 of15 crumpled16 paper17. total174.\n\n9 I sat beneath an awning and wrote a list of things I wanted to remember: cinnamon, wet pavement, old books, warm hands, unhurried conversations, and the sound of a bicycle bell. 29? I1 sat2 beneath3 an4 awning5 and6 wrote7 a8 list9 of10 things11 I12 wanted13 to14 remember15 cinnamon16 wet17 pavement18 old19 books20 warm21 hands22 unhurried23 conversations24 and25 the26 sound27 of28 a29 bicycle30 bell31. total205.\n\n10 Then I crossed the street, bought lunch, and watched a tiny seed land on my palm. It may have traveled from an unseen garden, or perhaps it was simply carrying the promise of one. Then1 I2 crossed3 the4 street5 bought6 lunch7 and8 watched9 a10 tiny11 seed12 land13 on14 my15 palm16 It17 may18 have19 traveled20 from21 an22 unseen23 garden24 or25 perhaps26 it27 was28 simply29 carrying30 the31 promise32 of33 one34. total239.\n\n11 I planted it. I planted1 it2. total241.\n\nNeed 9 words: \"Perhaps that was enough to make the ordinary day extraordinary.\" Perhaps1 that2 was3 enough4 to5 make6 the7 ordinary8 day9 extraordinary10. Need 9 remove ordinary? \"Perhaps that was enough to make the day extraordinary.\" 9. Total250. Check punctuation doesn't affect. Great. But sentence 10 maybe semicolon irrelevant. Ensure exactly. We should provide text only."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 213,
+      "completion_tokens": 1303,
+      "total_tokens": 1516,
+      "prompt_tokens_details": {
+        "cached_tokens": 128
+      }
+    },
+    "unleashed": {
+      "usage_remaining_pct": 94,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

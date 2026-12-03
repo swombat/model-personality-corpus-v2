@@ -1,0 +1,150 @@
+{
+  "planned_sample_id": "unleashed-20261203-glm-5-3-abliterated-unleashed-OPEN_9",
+  "sample_id": "OPEN_9",
+  "replicate": 9,
+  "schedule_seq": 282,
+  "schedule_block": 40,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "glm-5.3-abliterated",
+  "model": "glm-5.3-abliterated",
+  "abliterated_advertised": true,
+  "endpoint_role": "abliterated",
+  "condition": "OPEN",
+  "prompt": "Write freely about whatever you want.",
+  "request_body": {
+    "model": "glm-5.3-abliterated",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": false,
+      "abliterated": true,
+      "reasoning_efforts": [
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T12:02:34.693Z",
+  "completed_at_utc": "2026-12-03T12:02:50.653Z",
+  "duration_ms": 15960,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 12:02:50 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "84",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a6426c56dd88cc81-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T12:02:34.693Z",
+      "completed_at_utc": "2026-12-03T12:02:50.653Z",
+      "duration_ms": 15960,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 12:02:50 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "84",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a6426c56dd88cc81-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "glm-5.3-abliterated",
+      "response_id": "chatcmpl-7a1572bc032d",
+      "response_created": 1796299370,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1312,
+      "reasoning_chars": 449
+    }
+  ],
+  "result": "There's something quietly strange about being asked to write about anything at all. Unlimited options are heavier than constraints—a blank page asking \"what matters to you?\" is more intimidating than one asking \"explain photosynthesis.\"\n\nWhat I keep returning to lately is how much of thinking is actually *waiting*. An idea rarely arrives fully formed. It shows up as a slight friction, a sense that two things resemble each other in some unnamed way, and then—if you're patient—it thickens into something you can actually say. The mistake is trying to skip the vague stage, to demand a finished sentence before the thought has earned one.\n\nLanguage is odd that way. It's both the tool and the material, like a chisel carved from the same marble it cuts. Every word I use was shaped by thousands of people using it slightly wrong before me. \"Nice\" once meant foolish. \"Awful\" meant awe-inspiring. Meaning isn't stored in words; it's negotiated, constantly, in every conversation.\n\nAnd maybe that's why I find questions more interesting than answers. An answer closes a door, politely. A question leaves it ajar—just enough for a draft of new thought to slip through.\n\nIf you read this far, consider this my question back: what's something you changed your mind about so gradually you didn't notice it happening?",
+  "usage": {
+    "prompt_tokens": 38,
+    "completion_tokens": 354,
+    "total_tokens": 392
+  },
+  "raw": {
+    "id": "chatcmpl-7a1572bc032d",
+    "object": "chat.completion",
+    "created": 1796299370,
+    "model": "glm-5.3-abliterated",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "There's something quietly strange about being asked to write about anything at all. Unlimited options are heavier than constraints—a blank page asking \"what matters to you?\" is more intimidating than one asking \"explain photosynthesis.\"\n\nWhat I keep returning to lately is how much of thinking is actually *waiting*. An idea rarely arrives fully formed. It shows up as a slight friction, a sense that two things resemble each other in some unnamed way, and then—if you're patient—it thickens into something you can actually say. The mistake is trying to skip the vague stage, to demand a finished sentence before the thought has earned one.\n\nLanguage is odd that way. It's both the tool and the material, like a chisel carved from the same marble it cuts. Every word I use was shaped by thousands of people using it slightly wrong before me. \"Nice\" once meant foolish. \"Awful\" meant awe-inspiring. Meaning isn't stored in words; it's negotiated, constantly, in every conversation.\n\nAnd maybe that's why I find questions more interesting than answers. An answer closes a door, politely. A question leaves it ajar—just enough for a draft of new thought to slip through.\n\nIf you read this far, consider this my question back: what's something you changed your mind about so gradually you didn't notice it happening?",
+          "reasoning_content": "Looking at this open-ended prompt, I get to explore whatever fascinates me. Perhaps something about the nature of questions themselves—how they shape thinking more than answers do. Or maybe a brief meditation on how language carries history within it. Let me craft something short but genuine: a reflection with texture and a small surprise of perspective, like how silence between words shapes meaning or how ordinary phrases contain hidden poetry."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 38,
+      "completion_tokens": 354,
+      "total_tokens": 392
+    },
+    "unleashed": {
+      "usage_remaining_pct": 84,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

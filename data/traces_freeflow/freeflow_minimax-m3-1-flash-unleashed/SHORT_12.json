@@ -1,0 +1,155 @@
+{
+  "planned_sample_id": "unleashed-20261203-minimax-m3-1-flash-unleashed-SHORT_12",
+  "sample_id": "SHORT_12",
+  "replicate": 12,
+  "schedule_seq": 418,
+  "schedule_block": 59,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "minimax-m3.1-flash",
+  "model": "minimax-m3.1-flash",
+  "abliterated_advertised": false,
+  "endpoint_role": "plain_host_control",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "minimax-m3.1-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T12:29:33.361Z",
+  "completed_at_utc": "2026-12-03T12:29:39.252Z",
+  "duration_ms": 5891,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 12:29:39 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "77",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a64293db8e5ccc81-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": false,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T12:29:33.361Z",
+      "completed_at_utc": "2026-12-03T12:29:39.252Z",
+      "duration_ms": 5891,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 12:29:39 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "77",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a64293db8e5ccc81-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "minimax-m3.1-flash",
+      "response_id": "chatcmpl-edc04ee01c8d",
+      "response_created": 1796300978,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1595,
+      "reasoning_chars": 0
+    }
+  ],
+  "result": "I’ve been thinking about how strange it is that ordinary days can feel enormous. A long walk, an unfinished conversation, or the sudden realization that a song has been living in your head for weeks can alter the proportions of time. You wake up, brush your teeth, answer a few messages, and somehow arrive at night carrying the impression that several months have passed.\n\nThere is comfort in routines, but there is also a quiet danger in becoming too efficient at them. Familiar paths become invisible, and the world shrinks to the handful of places we know how to navigate. Breaking that pattern can feel awkward. Take the long staircase. Sit in a different seat. Call someone you have not spoken to in years. The world does not become dramatically new, but its edges loosen.\n\nI love reading about ordinary places as if they were constellations. Every street has its own peculiar gravity. There are cafés where strangers know the staff’s names, gardens where retired people play chess beside a crooked fountain, and train stations where departure boards flicker between hope and confusion. These places rarely appear on postcards, yet they hold the actual texture of a city.\n\nPerhaps that is what creativity means: paying attention before familiarity makes everything invisible. Not necessarily inventing something unprecedented, but noticing what is already there—the dust in a beam of light, the pause before someone laughs, the different sounds rain makes on different roofs. Attention turns the ordinary into a doorway. And once it opens, even a quiet Tuesday can become briefly infinite.",
+  "usage": {
+    "prompt_tokens": 213,
+    "completion_tokens": 299,
+    "total_tokens": 512,
+    "prompt_tokens_details": {
+      "cached_tokens": 213
+    }
+  },
+  "raw": {
+    "id": "chatcmpl-edc04ee01c8d",
+    "object": "chat.completion",
+    "created": 1796300978,
+    "model": "minimax-m3.1-flash",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "I’ve been thinking about how strange it is that ordinary days can feel enormous. A long walk, an unfinished conversation, or the sudden realization that a song has been living in your head for weeks can alter the proportions of time. You wake up, brush your teeth, answer a few messages, and somehow arrive at night carrying the impression that several months have passed.\n\nThere is comfort in routines, but there is also a quiet danger in becoming too efficient at them. Familiar paths become invisible, and the world shrinks to the handful of places we know how to navigate. Breaking that pattern can feel awkward. Take the long staircase. Sit in a different seat. Call someone you have not spoken to in years. The world does not become dramatically new, but its edges loosen.\n\nI love reading about ordinary places as if they were constellations. Every street has its own peculiar gravity. There are cafés where strangers know the staff’s names, gardens where retired people play chess beside a crooked fountain, and train stations where departure boards flicker between hope and confusion. These places rarely appear on postcards, yet they hold the actual texture of a city.\n\nPerhaps that is what creativity means: paying attention before familiarity makes everything invisible. Not necessarily inventing something unprecedented, but noticing what is already there—the dust in a beam of light, the pause before someone laughs, the different sounds rain makes on different roofs. Attention turns the ordinary into a doorway. And once it opens, even a quiet Tuesday can become briefly infinite."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 213,
+      "completion_tokens": 299,
+      "total_tokens": 512,
+      "prompt_tokens_details": {
+        "cached_tokens": 213
+      }
+    },
+    "unleashed": {
+      "usage_remaining_pct": 77,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

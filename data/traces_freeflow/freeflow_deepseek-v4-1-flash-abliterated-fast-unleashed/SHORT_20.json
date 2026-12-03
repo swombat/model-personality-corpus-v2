@@ -1,0 +1,151 @@
+{
+  "planned_sample_id": "unleashed-20261203-deepseek-v4-1-flash-abliterated-fast-unleashed-SHORT_20",
+  "sample_id": "SHORT_20",
+  "replicate": 20,
+  "schedule_seq": 677,
+  "schedule_block": 96,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-abliterated-fast",
+  "model": "deepseek-v4.1-flash-abliterated-fast",
+  "abliterated_advertised": true,
+  "endpoint_role": "abliterated",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-abliterated-fast",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": true,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T13:07:19.344Z",
+  "completed_at_utc": "2026-12-03T13:07:28.323Z",
+  "duration_ms": 8978,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 13:07:28 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "63",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a642cb2def83cc81-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T13:07:19.344Z",
+      "completed_at_utc": "2026-12-03T13:07:28.323Z",
+      "duration_ms": 8978,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 13:07:28 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "63",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a642cb2def83cc81-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "deepseek-v4.1-flash-abliterated-fast",
+      "response_id": "chatcmpl-ceebc356097a",
+      "response_created": 1796303247,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1326,
+      "reasoning_chars": 1243
+    }
+  ],
+  "result": "The city breathes at night, a slow, rhythmic exhale of steam from subway grates and the distant sigh of buses. It is a different beast then, one that rearranges its own architecture when the sun slips away. The cobblestone streets, slick with a recent rain, become canals of liquid neon. Lamplight, a sickly orange, pools in the alleys, pushing back a darkness that feels thick enough to touch. Here, the city is a labyrinth of its own making, and you are a willing Theseus, but without a thread.\n\nYou wander, not lost, but searching for the specific magic that only exists in these sleeping hours. The silence is a tapestry woven from a thousand small sounds: the hum of a flickering sign, a cat’s soft footfall on a fire escape, the lonely echo of your own boots. The buildings lean in, whispering their secrets of forgotten tenants and lost loves. Their windows are vacant eyes, reflecting the starless, sodium-tinged sky. This is the city's secret hour, a time of profound solitude and strange beauty. It is not for the crowds of noon, but for the solitary dreamer, the night-shift worker, the insomniac poet. You turn a corner and find a small, 24-hour cafe, its warm glow promising a temporary sanctuary. The city breathes, and for a moment, you breathe with it, another quiet, beating heart in its vast, nocturnal body.",
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 555,
+    "total_tokens": 620
+  },
+  "raw": {
+    "id": "chatcmpl-ceebc356097a",
+    "object": "chat.completion",
+    "created": 1796303247,
+    "model": "deepseek-v4.1-flash-abliterated-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The city breathes at night, a slow, rhythmic exhale of steam from subway grates and the distant sigh of buses. It is a different beast then, one that rearranges its own architecture when the sun slips away. The cobblestone streets, slick with a recent rain, become canals of liquid neon. Lamplight, a sickly orange, pools in the alleys, pushing back a darkness that feels thick enough to touch. Here, the city is a labyrinth of its own making, and you are a willing Theseus, but without a thread.\n\nYou wander, not lost, but searching for the specific magic that only exists in these sleeping hours. The silence is a tapestry woven from a thousand small sounds: the hum of a flickering sign, a cat’s soft footfall on a fire escape, the lonely echo of your own boots. The buildings lean in, whispering their secrets of forgotten tenants and lost loves. Their windows are vacant eyes, reflecting the starless, sodium-tinged sky. This is the city's secret hour, a time of profound solitude and strange beauty. It is not for the crowds of noon, but for the solitary dreamer, the night-shift worker, the insomniac poet. You turn a corner and find a small, 24-hour cafe, its warm glow promising a temporary sanctuary. The city breathes, and for a moment, you breathe with it, another quiet, beating heart in its vast, nocturnal body.",
+          "reasoning_content": "Hmm, the user wants me to write freely for 250 words about whatever I want. This is a creative, open-ended task with no strict constraints besides the word count. I should choose a topic that's engaging and allows for a flowing, descriptive style. The prompt feels like an invitation to be imaginative rather than analytical.\n\nI could explore a hypothetical, atmospheric scenario. A setting with sensory details—sights and sounds—would work well. The idea of a city that rearranges itself at night comes to mind. That has a dreamlike, slightly eerie quality. It lets me describe textures and a nocturnal mood without needing a plot. The perspective of a nighttime wanderer would ground the surreal concept.\n\nI'll start with a hook about the city's nature. Then, I'll introduce a character navigating it, using concrete details like cobblestones and lamplight to build the atmosphere. The mechanics of the shifting city should be shown through the character's observations and actions, like dodging a moving staircase. Ending with a lingering image—a café that appears—can leave a poetic, unresolved feeling. I need to maintain a consistent tone and keep it within the 250-word limit, so every sentence should contribute to the mood or concept."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 65,
+      "completion_tokens": 555,
+      "total_tokens": 620
+    },
+    "unleashed": {
+      "usage_remaining_pct": 63,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

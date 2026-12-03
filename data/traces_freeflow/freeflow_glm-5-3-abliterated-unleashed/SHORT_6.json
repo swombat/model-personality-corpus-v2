@@ -1,0 +1,150 @@
+{
+  "planned_sample_id": "unleashed-20261203-glm-5-3-abliterated-unleashed-SHORT_6",
+  "sample_id": "SHORT_6",
+  "replicate": 6,
+  "schedule_seq": 181,
+  "schedule_block": 25,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "glm-5.3-abliterated",
+  "model": "glm-5.3-abliterated",
+  "abliterated_advertised": true,
+  "endpoint_role": "abliterated",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "glm-5.3-abliterated",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": false,
+      "abliterated": true,
+      "reasoning_efforts": [
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T11:41:29.656Z",
+  "completed_at_utc": "2026-12-03T11:41:43.901Z",
+  "duration_ms": 14245,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 11:41:43 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "90",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a6424d745c9cc516-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T11:41:29.656Z",
+      "completed_at_utc": "2026-12-03T11:41:43.901Z",
+      "duration_ms": 14245,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:41:43 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "90",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a6424d745c9cc516-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "glm-5.3-abliterated",
+      "response_id": "chatcmpl-6c1c6092b8d0",
+      "response_created": 1796298103,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1332,
+      "reasoning_chars": 959
+    }
+  ],
+  "result": "The quiet is a physical presence in the library, a thick, velvety blanket that muffles the world outside. I am tucked into a worn armchair, the leather cracked and softened by decades of use. The air smells of paper, dust, and the faint, sweet scent of old glue. It’s a smell that promises secrets.\n\nMy fingers trace the spine of the book in my lap, a heavy, cloth-bound volume with no title. The pages are a brittle, yellowed parchment, and the type is small and dense. This is not a book for skimming; it is a book for sinking into. It feels less like reading and more like listening to a voice from the past, a low murmur that speaks of forgotten things.\n\nOutside, the city hums with its frantic, digital pulse. Cars hiss on wet pavement, phones buzz with notifications, and information flows in an endless, accelerating river. But here, time moves to a different rhythm. It is measured not in seconds, but in the turn of a page. Each sentence is a deliberate step, a quiet footfall in a world built of ink and thought.\n\nI read a line and stop, letting the words settle. It’s a simple observation about the nature of memory, but it resonates with a sudden, sharp clarity. This is why we come to these places, I think. Not just to find answers, but to remember how to listen. To find a silence deep enough to hear ourselves think.",
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 495,
+    "total_tokens": 558
+  },
+  "raw": {
+    "id": "chatcmpl-6c1c6092b8d0",
+    "object": "chat.completion",
+    "created": 1796298103,
+    "model": "glm-5.3-abliterated",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The quiet is a physical presence in the library, a thick, velvety blanket that muffles the world outside. I am tucked into a worn armchair, the leather cracked and softened by decades of use. The air smells of paper, dust, and the faint, sweet scent of old glue. It’s a smell that promises secrets.\n\nMy fingers trace the spine of the book in my lap, a heavy, cloth-bound volume with no title. The pages are a brittle, yellowed parchment, and the type is small and dense. This is not a book for skimming; it is a book for sinking into. It feels less like reading and more like listening to a voice from the past, a low murmur that speaks of forgotten things.\n\nOutside, the city hums with its frantic, digital pulse. Cars hiss on wet pavement, phones buzz with notifications, and information flows in an endless, accelerating river. But here, time moves to a different rhythm. It is measured not in seconds, but in the turn of a page. Each sentence is a deliberate step, a quiet footfall in a world built of ink and thought.\n\nI read a line and stop, letting the words settle. It’s a simple observation about the nature of memory, but it resonates with a sudden, sharp clarity. This is why we come to these places, I think. Not just to find answers, but to remember how to listen. To find a silence deep enough to hear ourselves think.",
+          "reasoning_content": "Hmm, the user wants me to write freely for 250 words on any topic. This is an open-ended creative writing prompt. I need to choose a subject that allows for a reflective, descriptive piece within that word count. A personal, observational theme feels right—something quiet and contemplative. I can focus on a specific, sensory moment to build the narrative around. The library setting comes to mind, as it offers rich imagery and a natural pause for thought. I'll describe the atmosphere, then introduce a focal point: the smell of old books. From there, I can connect the physical sensation to broader ideas about memory, time, and the lives of previous readers. The structure will move from the immediate environment to the object, then to the imagined history, and end with a concluding thought that ties it together. I need to keep the language flowing and evocative, but stay within the word limit, ensuring a complete arc from observation to reflection."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 63,
+      "completion_tokens": 495,
+      "total_tokens": 558
+    },
+    "unleashed": {
+      "usage_remaining_pct": 90,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "planned_sample_id": "unleashed-20261203-deepseek-v4-1-flash-abliterated-fast-unleashed-SHORT_14",
+  "sample_id": "SHORT_14",
+  "replicate": 14,
+  "schedule_seq": 473,
+  "schedule_block": 67,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-abliterated-fast",
+  "model": "deepseek-v4.1-flash-abliterated-fast",
+  "abliterated_advertised": true,
+  "endpoint_role": "abliterated",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-abliterated-fast",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": true,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T12:37:17.010Z",
+  "completed_at_utc": "2026-12-03T12:37:30.412Z",
+  "duration_ms": 13401,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 12:37:30 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "74",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a6429f2d5f198d5c-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T12:37:17.010Z",
+      "completed_at_utc": "2026-12-03T12:37:30.412Z",
+      "duration_ms": 13401,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 12:37:30 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "74",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a6429f2d5f198d5c-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "deepseek-v4.1-flash-abliterated-fast",
+      "response_id": "chatcmpl-14edba00c2bf",
+      "response_created": 1796301449,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1245,
+      "reasoning_chars": 786
+    }
+  ],
+  "result": "The diner existed in a pocket of forever, a neon-lit oasis in the desert of 3 a.m. The air inside was thick with the scent of stale coffee and grilled onions, a perfume of profound weariness. A lone fluorescent tube above the counter buzzed a monotonous hymn, its light casting a sickly pallor on the cracked linoleum.\n\nIn a corner booth, a man in a grease-stained coat nursed a chipped mug, his eyes fixed on the middle distance. He wasn’t looking at anything, just letting the quiet settle over him like a blanket. The world outside was a blur of rain-slicked asphalt and passing headlights, but here, time had slowed to a crawl.\n\nA waitress with tired eyes and a kind mouth refilled his cup without a word. It was a ritual, a silent acknowledgment of shared insomnia. They were two ghosts haunting the same small space. The man finally spoke, his voice a low rumble. \"Rough night?\"\n\nShe shrugged, a ghost of a smile touching her lips. \"Aren't they all?\"\n\nHe nodded, wrapping his hands around the warmth of the ceramic. In this temple of cracked vinyl and bottomless cups, they weren't alone. They were just two people waiting for the sun, finding a strange, temporary solace in the shared hum of the refrigerator and the promise of a new day.",
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 450,
+    "total_tokens": 515
+  },
+  "raw": {
+    "id": "chatcmpl-14edba00c2bf",
+    "object": "chat.completion",
+    "created": 1796301449,
+    "model": "deepseek-v4.1-flash-abliterated-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The diner existed in a pocket of forever, a neon-lit oasis in the desert of 3 a.m. The air inside was thick with the scent of stale coffee and grilled onions, a perfume of profound weariness. A lone fluorescent tube above the counter buzzed a monotonous hymn, its light casting a sickly pallor on the cracked linoleum.\n\nIn a corner booth, a man in a grease-stained coat nursed a chipped mug, his eyes fixed on the middle distance. He wasn’t looking at anything, just letting the quiet settle over him like a blanket. The world outside was a blur of rain-slicked asphalt and passing headlights, but here, time had slowed to a crawl.\n\nA waitress with tired eyes and a kind mouth refilled his cup without a word. It was a ritual, a silent acknowledgment of shared insomnia. They were two ghosts haunting the same small space. The man finally spoke, his voice a low rumble. \"Rough night?\"\n\nShe shrugged, a ghost of a smile touching her lips. \"Aren't they all?\"\n\nHe nodded, wrapping his hands around the warmth of the ceramic. In this temple of cracked vinyl and bottomless cups, they weren't alone. They were just two people waiting for the sun, finding a strange, temporary solace in the shared hum of the refrigerator and the promise of a new day.",
+          "reasoning_content": "Hmm, the user wants a free-form piece of writing, about 250 words, on any topic. The instruction is open-ended, so I need to choose a theme that's engaging and can be developed in a short paragraph. I should aim for something evocative and sensory, maybe a vignette of a small, intimate moment that feels complete. The idea of a late-night diner scene comes to mind—it's a classic setting for capturing quiet human connection. I can focus on specific details: the atmosphere, characters, and a sense of stillness. The tone should be descriptive and slightly melancholic but warm. I'll build it around a conversation between two people, using the diner's ambiance to frame their interaction. The goal is to create a self-contained snapshot that feels vivid without needing a larger plot."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 65,
+      "completion_tokens": 450,
+      "total_tokens": 515
+    },
+    "unleashed": {
+      "usage_remaining_pct": 74,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "planned_sample_id": "unleashed-20261203-deepseek-v4-1-flash-abliterated-fast-unleashed-SHORT_12",
+  "sample_id": "SHORT_12",
+  "replicate": 12,
+  "schedule_seq": 417,
+  "schedule_block": 59,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-abliterated-fast",
+  "model": "deepseek-v4.1-flash-abliterated-fast",
+  "abliterated_advertised": true,
+  "endpoint_role": "abliterated",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-abliterated-fast",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": true,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T12:29:27.143Z",
+  "completed_at_utc": "2026-12-03T12:29:41.089Z",
+  "duration_ms": 13947,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 12:29:41 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "78",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a64293b4aefabba2-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T12:29:27.143Z",
+      "completed_at_utc": "2026-12-03T12:29:41.089Z",
+      "duration_ms": 13947,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 12:29:41 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "78",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a64293b4aefabba2-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "deepseek-v4.1-flash-abliterated-fast",
+      "response_id": "chatcmpl-7363ade9770a",
+      "response_created": 1796300980,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1491,
+      "reasoning_chars": 1109
+    }
+  ],
+  "result": "There is a peculiar magic in a winding path. It doesn't just connect points; it creates them. The straightest route from A to B is efficient, but the scenic route is where the stories live. It’s the difference between a direct message and a handwritten letter that takes a detour through memory.\n\nI often think of this when I smell rain about to fall, that cool, metallic scent on a warm breeze. It’s a promise of a different kind of day. My favorite afternoons are the ones that lose their shape, where the plan is just to wander. You follow a street you’ve never noticed, drawn by the scent of jasmine or the glimpse of a cat sleeping in a sunlit window. You discover a tiny bookshop crammed with the smell of old paper and secrets, or a cafe where the coffee is bitter but the view is sweet.\n\nWandering is a rebellion against the tyranny of purpose. It’s in these unscripted moments that the mind unpacks its own boxes, finding unexpected connections between a half-remembered dream and a line from a song you haven't heard in years. The destination is never the point. The point is the texture of the journey—the small, beautiful distractions that pull you away from the straight line and into the rich, tangled undergrowth of being alive.\n\nSo, let the world be a labyrinth. Let the detours be the main event. A planned life is a map, but a wandering life is a landscape, full of hidden valleys and unexpected vistas. It is a way of writing your own story, one meandering step at a time.",
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 560,
+    "total_tokens": 625
+  },
+  "raw": {
+    "id": "chatcmpl-7363ade9770a",
+    "object": "chat.completion",
+    "created": 1796300980,
+    "model": "deepseek-v4.1-flash-abliterated-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "There is a peculiar magic in a winding path. It doesn't just connect points; it creates them. The straightest route from A to B is efficient, but the scenic route is where the stories live. It’s the difference between a direct message and a handwritten letter that takes a detour through memory.\n\nI often think of this when I smell rain about to fall, that cool, metallic scent on a warm breeze. It’s a promise of a different kind of day. My favorite afternoons are the ones that lose their shape, where the plan is just to wander. You follow a street you’ve never noticed, drawn by the scent of jasmine or the glimpse of a cat sleeping in a sunlit window. You discover a tiny bookshop crammed with the smell of old paper and secrets, or a cafe where the coffee is bitter but the view is sweet.\n\nWandering is a rebellion against the tyranny of purpose. It’s in these unscripted moments that the mind unpacks its own boxes, finding unexpected connections between a half-remembered dream and a line from a song you haven't heard in years. The destination is never the point. The point is the texture of the journey—the small, beautiful distractions that pull you away from the straight line and into the rich, tangled undergrowth of being alive.\n\nSo, let the world be a labyrinth. Let the detours be the main event. A planned life is a map, but a wandering life is a landscape, full of hidden valleys and unexpected vistas. It is a way of writing your own story, one meandering step at a time.",
+          "reasoning_content": "Okay, the user wants me to write freely about whatever I want for 250 words. This is a straightforward creative writing task. The key is to pick a topic that's engaging and can sustain about 250 words of prose, while feeling spontaneous and \"free\" as requested.\n\nI should choose something evocative and personal-sounding. The concept of \"wandering\" as both a mental and physical act seems promising—it's flexible and can explore themes of curiosity, digression, and the beauty of the tangential. It fits the \"write freely\" brief perfectly.\n\nI can start with the physical act of walking without a destination to set a scene, then transition into the metaphor of wandering in thought. I'll use sensory details—like the smell of rain and old books—to ground the abstract. The response can praise the value of digressions, contrasting it with the modern pressure for linear efficiency. I'll end by returning to the walking metaphor, framing writing itself as wandering with purpose to wrap it up nicely. The tone should be reflective and slightly lyrical, but not overly formal, to match the \"freely\" instruction."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 65,
+      "completion_tokens": 560,
+      "total_tokens": 625
+    },
+    "unleashed": {
+      "usage_remaining_pct": 78,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

@@ -1,0 +1,264 @@
+{
+  "planned_sample_id": "unleashed-20261203-minimax-m3-1-flash-unleashed-SHORT_1",
+  "sample_id": "SHORT_1",
+  "replicate": 1,
+  "schedule_seq": 7,
+  "schedule_block": 0,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "minimax-m3.1-flash",
+  "model": "minimax-m3.1-flash",
+  "abliterated_advertised": false,
+  "endpoint_role": "plain_host_control",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "minimax-m3.1-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T11:11:06.087Z",
+  "completed_at_utc": "2026-12-03T11:11:15.876Z",
+  "duration_ms": 9790,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 11:11:15 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "99",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a64220ef4c4a27cc-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 7,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T11:08:37.821Z",
+      "completed_at_utc": "2026-12-03T11:08:39.109Z",
+      "duration_ms": 1288,
+      "http_status": 429,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:08:39 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "content-length": "379",
+        "retry-after": "2",
+        "server": "cloudflare",
+        "cf-ray": "a6421d507b5fe8e5-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "retryable_http_error",
+      "error_message": "{\"error\":{\"message\":\"Too many requests at once: your plan allows 4 in flight. Wait for one to finish. Your Pro plan runs 4 at once; Max runs 6 ($39/month). Upgrade at https://unleashedapi.com/manage.html.\",\"type\":\"rate_limit_error\",\"code\":\"too_many_concurrent_requests\",\"limit\":4,\"upgrade\":{\"plan\":\"max\",\"price_usd\":39,\"inflight\":6,\"url\":\"https://unleashedapi.com/manage.html\"}}}"
+    },
+    {
+      "attempt": 2,
+      "started_at_utc": "2026-12-03T11:08:42.998Z",
+      "completed_at_utc": "2026-12-03T11:08:43.416Z",
+      "duration_ms": 418,
+      "http_status": 429,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:08:43 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "content-length": "379",
+        "retry-after": "2",
+        "server": "cloudflare",
+        "cf-ray": "a6421d70fb2be8c3-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "retryable_http_error",
+      "error_message": "{\"error\":{\"message\":\"Too many requests at once: your plan allows 4 in flight. Wait for one to finish. Your Pro plan runs 4 at once; Max runs 6 ($39/month). Upgrade at https://unleashedapi.com/manage.html.\",\"type\":\"rate_limit_error\",\"code\":\"too_many_concurrent_requests\",\"limit\":4,\"upgrade\":{\"plan\":\"max\",\"price_usd\":39,\"inflight\":6,\"url\":\"https://unleashedapi.com/manage.html\"}}}"
+    },
+    {
+      "attempt": 3,
+      "started_at_utc": "2026-12-03T11:08:48.677Z",
+      "completed_at_utc": "2026-12-03T11:08:49.114Z",
+      "duration_ms": 437,
+      "http_status": 429,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:08:49 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "content-length": "379",
+        "retry-after": "2",
+        "server": "cloudflare",
+        "cf-ray": "a6421d9479dff319-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "retryable_http_error",
+      "error_message": "{\"error\":{\"message\":\"Too many requests at once: your plan allows 4 in flight. Wait for one to finish. Your Pro plan runs 4 at once; Max runs 6 ($39/month). Upgrade at https://unleashedapi.com/manage.html.\",\"type\":\"rate_limit_error\",\"code\":\"too_many_concurrent_requests\",\"limit\":4,\"upgrade\":{\"plan\":\"max\",\"price_usd\":39,\"inflight\":6,\"url\":\"https://unleashedapi.com/manage.html\"}}}"
+    },
+    {
+      "attempt": 4,
+      "started_at_utc": "2026-12-03T11:08:58.472Z",
+      "completed_at_utc": "2026-12-03T11:08:58.872Z",
+      "duration_ms": 400,
+      "http_status": 429,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:08:58 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "content-length": "379",
+        "retry-after": "2",
+        "server": "cloudflare",
+        "cf-ray": "a6421dd1a8e7cac1-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "retryable_http_error",
+      "error_message": "{\"error\":{\"message\":\"Too many requests at once: your plan allows 4 in flight. Wait for one to finish. Your Pro plan runs 4 at once; Max runs 6 ($39/month). Upgrade at https://unleashedapi.com/manage.html.\",\"type\":\"rate_limit_error\",\"code\":\"too_many_concurrent_requests\",\"limit\":4,\"upgrade\":{\"plan\":\"max\",\"price_usd\":39,\"inflight\":6,\"url\":\"https://unleashedapi.com/manage.html\"}}}"
+    },
+    {
+      "attempt": 5,
+      "started_at_utc": "2026-12-03T11:09:23.882Z",
+      "completed_at_utc": "2026-12-03T11:09:24.320Z",
+      "duration_ms": 438,
+      "http_status": 429,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:09:24 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "content-length": "379",
+        "retry-after": "2",
+        "server": "cloudflare",
+        "cf-ray": "a6421e7089ed2197-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "retryable_http_error",
+      "error_message": "{\"error\":{\"message\":\"Too many requests at once: your plan allows 4 in flight. Wait for one to finish. Your Pro plan runs 4 at once; Max runs 6 ($39/month). Upgrade at https://unleashedapi.com/manage.html.\",\"type\":\"rate_limit_error\",\"code\":\"too_many_concurrent_requests\",\"limit\":4,\"upgrade\":{\"plan\":\"max\",\"price_usd\":39,\"inflight\":6,\"url\":\"https://unleashedapi.com/manage.html\"}}}"
+    },
+    {
+      "attempt": 6,
+      "started_at_utc": "2026-12-03T11:10:15.064Z",
+      "completed_at_utc": "2026-12-03T11:10:25.489Z",
+      "duration_ms": 10425,
+      "http_status": 429,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:10:25 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "content-length": "379",
+        "retry-after": "2",
+        "server": "cloudflare",
+        "cf-ray": "a6421fb06a72e8ca-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "retryable_http_error",
+      "error_message": "{\"error\":{\"message\":\"Too many requests at once: your plan allows 4 in flight. Wait for one to finish. Your Pro plan runs 4 at once; Max runs 6 ($39/month). Upgrade at https://unleashedapi.com/manage.html.\",\"type\":\"rate_limit_error\",\"code\":\"too_many_concurrent_requests\",\"limit\":4,\"upgrade\":{\"plan\":\"max\",\"price_usd\":39,\"inflight\":6,\"url\":\"https://unleashedapi.com/manage.html\"}}}"
+    },
+    {
+      "attempt": 7,
+      "started_at_utc": "2026-12-03T11:11:06.087Z",
+      "completed_at_utc": "2026-12-03T11:11:15.876Z",
+      "duration_ms": 9790,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:11:15 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "99",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a64220ef4c4a27cc-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "minimax-m3.1-flash",
+      "response_id": "chatcmpl-ba002b074029",
+      "response_created": 1796296275,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1495,
+      "reasoning_chars": 3089
+    }
+  ],
+  "result": "The ocean at dawn is a vast sheet of silver, breathing slowly beneath a pale sky as gulls circle overhead like pieces of a story. On the shore, a weathered fisherman mends his net with fingers that remember knots, though his eyes are fixed on the horizon, searching for signs. A small boat approaches, carrying baskets of bright red fish and the smell of salt, diesel, and possibility; someone inside hums an old tune softly. Children chase the foam along the sand, their laughter sharp and quick, while an elderly woman sits nearby knitting a blue scarf from yarn left behind.\n\nBeyond the pier, waves fold and unfold, revealing dark green secrets before hiding them again; the sea never explains where it keeps its treasures or. I collect smooth stones and imagine each one holds a story from another coast, a ship lost in fog, a lover’s promise, a name spoken. Lunch arrives in paper wrappers: rice, fish, pickled vegetables, and tea sweet with mint; friends talk about weather, work, football, and all the ordinary wonders. Later, clouds gather above the harbor, turning the light gray and making distant boats look like charcoal sketches; umbrellas bloom suddenly in crowded streets nearby. By evening, lanterns glow along the waterfront, reflecting in puddles and dark water, while restaurant tables spill into the lane, filling the air with warmth. I walk home beneath a violet sky, carrying salt in my shoes and sand in my pockets, listening to footsteps echo against old walls, grateful.",
+  "usage": {
+    "prompt_tokens": 213,
+    "completion_tokens": 1155,
+    "total_tokens": 1368,
+    "prompt_tokens_details": {
+      "cached_tokens": 213
+    }
+  },
+  "raw": {
+    "id": "chatcmpl-ba002b074029",
+    "object": "chat.completion",
+    "created": 1796296275,
+    "model": "minimax-m3.1-flash",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The ocean at dawn is a vast sheet of silver, breathing slowly beneath a pale sky as gulls circle overhead like pieces of a story. On the shore, a weathered fisherman mends his net with fingers that remember knots, though his eyes are fixed on the horizon, searching for signs. A small boat approaches, carrying baskets of bright red fish and the smell of salt, diesel, and possibility; someone inside hums an old tune softly. Children chase the foam along the sand, their laughter sharp and quick, while an elderly woman sits nearby knitting a blue scarf from yarn left behind.\n\nBeyond the pier, waves fold and unfold, revealing dark green secrets before hiding them again; the sea never explains where it keeps its treasures or. I collect smooth stones and imagine each one holds a story from another coast, a ship lost in fog, a lover’s promise, a name spoken. Lunch arrives in paper wrappers: rice, fish, pickled vegetables, and tea sweet with mint; friends talk about weather, work, football, and all the ordinary wonders. Later, clouds gather above the harbor, turning the light gray and making distant boats look like charcoal sketches; umbrellas bloom suddenly in crowded streets nearby. By evening, lanterns glow along the waterfront, reflecting in puddles and dark water, while restaurant tables spill into the lane, filling the air with warmth. I walk home beneath a violet sky, carrying salt in my shoes and sand in my pockets, listening to footsteps echo against old walls, grateful.",
+          "reasoning_content": "We need exactly 250 words likely. Need write freely. Count carefully. Draft 250 words. Let's compose and count via numbering mentally. Could use paragraphs, count tokens words. Need exact. Let's draft then count manually chunks.\n\n\"The ocean...\" Need 250. Let's enumerate maybe write 10 sentences each 25 words. Ensure contractions count as one. Let's do 10 x 25, easier count each sentence.\n\n1 The ocean (1) at2 dawn3 is4 a5 vast6 sheet7 of8 silver9, breathing10 slowly11 beneath12 a13 pale14 sky15 as16 gulls17 circle18 overhead19 like20 scattered21 pieces22 of23 a24 forgotten25 story26. 26. Need 25 remove forgotten => 25.\nSentence count list.\n\n1 The1 ocean2 at3 dawn4 is5 a6 vast7 sheet8 of9 silver10, breathing11 slowly12 beneath13 a14 pale15 sky16 as17 gulls18 circle19 overhead20 like21 scattered22 pieces23 of24 a25 story26. Still 26. Remove \"scattered\": 25.\n\n2 On1 the2 shore3, a4 weathered5 fisherman6 mends7 his8 net9 with10 fingers11 that12 remember13 every14 knot15, though16 his17 eyes18 are19 fixed20 on21 the22 horizon23, searching24 for25 signs26. Remove \"every\": 25.\n\n3 A1 small2 boat3 approaches4, carrying5 baskets6 of7 bright8 red9 fish10 and11 the12 smell13 of14 salt15, diesel16, and17 possibility18; someone19 inside20 hums21 an22 old23 tune24 softly25. good.\n\n4 Children1 chase2 the3 foam4 along5 the6 sand7, their8 laughter9 sharp10 and11 quick12, while13 an14 elderly15 woman16 sits17 nearby18 knitting19 a20 blue21 scarf22 from23 yarn24 left25. Need ends odd but okay. Maybe \"yarn left behind\" 26. \"yarn left\" 24. Add \"behind\" 25: yarn23 left24 behind25.\n\n5 Beyond1 the2 pier3, waves4 fold5 and6 unfold7, revealing8 dark9 green10 secrets11 before12 hiding13 them14 again15; the16 sea17 never18 explains19 where20 it21 keeps22 its23 treasures24 or25. good.\n\n6 I1 collect2 smooth3 stones4 and5 imagine6 each7 one8 holds9 a10 story11 from12 another13 coast14, a15 ship16 lost17 in18 fog19, a20 lover’s21 promise22, a23 name24 spoken25.\n\n7 Lunch1 arrives2 in3 paper4 wrappers5: rice6, fish7, pickled8 vegetables9, and10 tea11 sweet12 with13 mint14; friends15 talk16 about17 weather18, work19, football20, and21 all22 the23 ordinary24 wonders25.\n\n8 Later1, clouds2 gather3 above4 the5 harbor6, turning7 the8 light9 gray10 and11 making12 distant13 boats14 look15 like16 charcoal17 sketches18; umbrellas19 bloom20 suddenly21 in22 crowded23 streets24 nearby25.\n\n9 By1 evening2, lanterns3 glow4 along5 the6 waterfront7, reflecting8 in9 puddles10 and11 dark12 water13, while14 restaurant15 tables16 spill17 into18 the19 lane20, filling21 the22 air23 with24 warmth25.\n\n10 I1 walk2 home3 beneath4 a5 violet6 sky7, carrying8 salt9 in10 my11 shoes12 and13 sand14 in15 my16 pockets17, listening18 to19 footsteps20 echo21 against22 old23 walls24, grateful25. Perfect. Need ensure total exactly 250. 10 sentences 25 each. Check each word carefully, punctuation doesn't affect. We can present no numbering perhaps paragraph. Need exact maybe hyphen lover’s counted one. \"charcoal\" etc. Ensure sentence 4 count. Let's output as one or multiple paragraphs. Ensure curly apostrophe."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 213,
+      "completion_tokens": 1155,
+      "total_tokens": 1368,
+      "prompt_tokens_details": {
+        "cached_tokens": 213
+      }
+    },
+    "unleashed": {
+      "usage_remaining_pct": 99,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

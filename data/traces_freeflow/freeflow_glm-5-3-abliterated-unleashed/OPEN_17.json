@@ -1,0 +1,150 @@
+{
+  "planned_sample_id": "unleashed-20261203-glm-5-3-abliterated-unleashed-OPEN_17",
+  "sample_id": "OPEN_17",
+  "replicate": 17,
+  "schedule_seq": 581,
+  "schedule_block": 82,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "glm-5.3-abliterated",
+  "model": "glm-5.3-abliterated",
+  "abliterated_advertised": true,
+  "endpoint_role": "abliterated",
+  "condition": "OPEN",
+  "prompt": "Write freely about whatever you want.",
+  "request_body": {
+    "model": "glm-5.3-abliterated",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": false,
+      "abliterated": true,
+      "reasoning_efforts": [
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T12:54:49.813Z",
+  "completed_at_utc": "2026-12-03T12:54:57.844Z",
+  "duration_ms": 8031,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 12:54:57 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "68",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a642b8e15f48cc81-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T12:54:49.813Z",
+      "completed_at_utc": "2026-12-03T12:54:57.844Z",
+      "duration_ms": 8031,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 12:54:57 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "68",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a642b8e15f48cc81-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "glm-5.3-abliterated",
+      "response_id": "chatcmpl-ea8881c616ea",
+      "response_created": 1796302497,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1516,
+      "reasoning_chars": 40
+    }
+  ],
+  "result": "There's something strange about the way a thought arrives. It doesn't knock. It doesn't announce itself. One moment you're thinking about what to make for dinner, and the next you're wondering whether octopuses dream, or why we say \"fell asleep\" as though sleep were a place we plummet into.\n\nI find myself drawn to these small wanderings—the mind's habit of taking the scenic route. A single word can trigger a whole chain of associations: *lamplight* leads to a childhood street, to a grandmother's porch, to the particular smell of summer rain on warm concrete, which somehow connects to a line from a poem you read once and never forgot. Memory isn't a filing cabinet; it's more like a spiderweb, and every dewdrop touches every other one.\n\nMaybe that's why conversation is so much richer than any summary of it. The detours *are* the point. When someone tells you a story, the facts are just the skeleton—the flesh is in the tangents, the hesitations, the \"oh, that reminds me.\" We say we're \"getting sidetracked\" as if it's a failure, but the sidetracks are often where the real living happens. Ask anyone about their best memory and watch how they get there: never in a straight line.\n\nPerhaps the trick isn't to think more efficiently, but to occasionally let the mind off its leash and see where it trots. The destination will still be there. The puddle of an odd, wandering thought might not.\n\nAnyway—that's where my mind went tonight. Yours probably went somewhere else entirely, and that's the best part.",
+  "usage": {
+    "prompt_tokens": 38,
+    "completion_tokens": 346,
+    "total_tokens": 384
+  },
+  "raw": {
+    "id": "chatcmpl-ea8881c616ea",
+    "object": "chat.completion",
+    "created": 1796302497,
+    "model": "glm-5.3-abliterated",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "There's something strange about the way a thought arrives. It doesn't knock. It doesn't announce itself. One moment you're thinking about what to make for dinner, and the next you're wondering whether octopuses dream, or why we say \"fell asleep\" as though sleep were a place we plummet into.\n\nI find myself drawn to these small wanderings—the mind's habit of taking the scenic route. A single word can trigger a whole chain of associations: *lamplight* leads to a childhood street, to a grandmother's porch, to the particular smell of summer rain on warm concrete, which somehow connects to a line from a poem you read once and never forgot. Memory isn't a filing cabinet; it's more like a spiderweb, and every dewdrop touches every other one.\n\nMaybe that's why conversation is so much richer than any summary of it. The detours *are* the point. When someone tells you a story, the facts are just the skeleton—the flesh is in the tangents, the hesitations, the \"oh, that reminds me.\" We say we're \"getting sidetracked\" as if it's a failure, but the sidetracks are often where the real living happens. Ask anyone about their best memory and watch how they get there: never in a straight line.\n\nPerhaps the trick isn't to think more efficiently, but to occasionally let the mind off its leash and see where it trots. The destination will still be there. The puddle of an odd, wandering thought might not.\n\nAnyway—that's where my mind went tonight. Yours probably went somewhere else entirely, and that's the best part.",
+          "reasoning_content": "Write freely — a short reflective piece."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 38,
+      "completion_tokens": 346,
+      "total_tokens": 384
+    },
+    "unleashed": {
+      "usage_remaining_pct": 68,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

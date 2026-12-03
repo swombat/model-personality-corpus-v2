@@ -1,0 +1,168 @@
+{
+  "planned_sample_id": "unleashed-20261203-kimi-k3-1-pro-unleashed-MID_15",
+  "sample_id": "MID_15",
+  "replicate": 15,
+  "schedule_seq": 506,
+  "schedule_block": 72,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "kimi-k3.1-pro",
+  "model": "kimi-k3.1-pro",
+  "abliterated_advertised": false,
+  "endpoint_role": "plain_host_control",
+  "condition": "MID",
+  "prompt": "Write freely about whatever you want for 1000 words.",
+  "request_body": {
+    "model": "kimi-k3.1-pro",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 1000 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T12:43:07.855Z",
+  "completed_at_utc": "2026-12-03T12:43:56.070Z",
+  "duration_ms": 48215,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 12:43:55 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "72",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a642a7be1becbba2-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 2,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T12:42:55.025Z",
+      "completed_at_utc": "2026-12-03T12:43:05.476Z",
+      "duration_ms": 10451,
+      "http_status": 429,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 12:43:05 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "content-length": "379",
+        "retry-after": "2",
+        "server": "cloudflare",
+        "cf-ray": "a642a76deb03bba2-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "retryable_http_error",
+      "error_message": "{\"error\":{\"message\":\"Too many requests at once: your plan allows 4 in flight. Wait for one to finish. Your Pro plan runs 4 at once; Max runs 6 ($39/month). Upgrade at https://unleashedapi.com/manage.html.\",\"type\":\"rate_limit_error\",\"code\":\"too_many_concurrent_requests\",\"limit\":4,\"upgrade\":{\"plan\":\"max\",\"price_usd\":39,\"inflight\":6,\"url\":\"https://unleashedapi.com/manage.html\"}}}"
+    },
+    {
+      "attempt": 2,
+      "started_at_utc": "2026-12-03T12:43:07.855Z",
+      "completed_at_utc": "2026-12-03T12:43:56.070Z",
+      "duration_ms": 48215,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 12:43:55 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "72",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a642a7be1becbba2-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "kimi-k3.1-pro",
+      "response_id": "chatcmpl-c8b6cc71c61d",
+      "response_created": 1796301835,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 6151,
+      "reasoning_chars": 1174
+    }
+  ],
+  "result": "### The Shape of an Ordinary Day\n\nAn ordinary day rarely announces its importance. It begins with a small negotiation: the alarm, the hand, the decision to remain under the blanket for three more minutes. Beyond the window, someone is reversing a car. A dog barks with the confidence of a creature fulfilling an ancient duty. The kettle clicks off. Nothing in these events suggests that, years later, one of them might return without warning and briefly break your heart.\n\nWe tend to remember days by their exceptions. The journey, the diagnosis, the wedding, the storm. The rest becomes a kind of weather behind those events, useful mainly for establishing atmosphere. Yet most of a life is made from this weather. It is the repeated route to work, the cup with the chipped handle, the neighbor whose name you never learned but whose shopping bags you once helped carry upstairs. A life is not merely interrupted by ordinary things; it is constructed out of them.\n\nConsider how much knowledge the body keeps without consulting you. Your fingers know the awkward key on the piano, the stiff drawer, the exact pressure required to close a door without waking anyone. You can find the bathroom in darkness. You can tell, from the sound of a footstep, whether someone is impatient, tired, or trying not to disturb you. None of this appears on a résumé. Still, it is a form of intelligence: local, patient, accumulated through thousands of encounters too small to celebrate.\n\nModern life often asks us to treat such encounters as inefficiencies. The fastest route is better than the interesting one. The shortest message is better than the rambling call. We measure our days in tasks completed, messages cleared, minutes saved. But saved for what? Sometimes the answer is another task, another message, another opportunity to save time. Efficiency is an excellent servant and a strange destination. No one, looking back, seems likely to whisper, “If only I had processed my inbox with greater velocity.”\n\nThis is not an argument against convenience. There is no special virtue in a delayed train, a confusing form, or a washing machine that must be kicked in a particular place. Difficulty does not automatically deepen us. But ease can quietly remove the occasions on which we used to meet the world: the pause in which a conversation started, the wrong turn that revealed a garden, the wait long enough to notice that the person beside us had been crying and was now pretending to read the departures board.\n\nAttention is often described as a resource, which makes it sound like something buried underground, limited and waiting to be extracted. Perhaps it is more like light. It changes whatever it falls on. The same kitchen can be a place of resentment or a small theater of transformations: water becoming steam, onions softening, evening blue collecting in the window. Nothing has been added except the willingness to see what is already happening.\n\nOf course, attention cannot be forced by solemn command. Telling yourself to appreciate the present moment is an excellent way to start thinking about whether you are appreciating it correctly. The mind slips its leash. It remembers an embarrassing remark from eleven years ago. It invents an argument with someone who is currently asleep in another country. This wandering is not always a failure. The mind returns, revises, connects. A daydream may be a room where unfinished experiences are allowed to continue speaking.\n\nThere is also a temptation to turn every ordinary pleasure into an achievement. A walk must improve our health. Reading must make us wiser. Cooking must become a skill worth displaying. Even rest is recruited into the service of future productivity. Against this, there is something quietly radical about doing a thing without demanding that it justify itself. You can hum badly. You can draw a horse that resembles a worried table. You can sit on a bench and leave without a single insight.\n\nThe people we love often reach us through precisely these purposeless intervals. Not the formal declaration, but the joke repeated until it becomes a private language. Not the grand favor, but the glass of water placed nearby without comment. Years later, we may struggle to recall the substance of important conversations while remembering exactly how someone peeled an orange, or how they always checked that we had arrived home safely. Love has a talent for hiding in maintenance.\n\nMaintenance is an underrated word. It suggests dull repetition: cleaning, repairing, checking again. Yet almost everything precious depends upon it. Friendships, cities, trust, forests, teeth. Creation gets the photograph; maintenance does the dishes. To maintain something is to accept that it will never be finished once and for all. The cleaned room will gather dust. The reconciled friends will misunderstand each other again. This is not evidence of futility. It is simply the rhythm by which care becomes visible.\n\nPerhaps that is why unfinished things can be comforting. A half-read book leaves a door open. A garden in winter carries intentions that cannot yet be seen. Even an unresolved question may be less a failure than a form of companionship, something that walks beside you and changes as you change. Certainty has its uses, especially in engineering. Elsewhere, a little incompleteness gives life room to move.\n\nTonight, the day will end much as it began, with gestures too familiar to impress anyone. A light switched off. A glass set upside down. A final glance at a phone, perhaps, and then the room becoming strange in darkness. The events you thought defined the day may loosen their grip. What remains could be smaller: the warmth of bread, a kindness you nearly overlooked, rain beginning after you reached shelter.\n\nNothing needs to be made profound. The ordinary day does not require a moral hidden inside it, like a prize in a loaf of bread. It is enough that you were there, moving among other lives, leaving traces you did not notice. Somewhere in the accumulation, without ceremony, the day became part of you. And you, in some equally quiet way, became part of it.",
+  "usage": {
+    "prompt_tokens": 125,
+    "completion_tokens": 1500,
+    "total_tokens": 1625
+  },
+  "raw": {
+    "id": "chatcmpl-c8b6cc71c61d",
+    "object": "chat.completion",
+    "created": 1796301835,
+    "model": "kimi-k3.1-pro",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "### The Shape of an Ordinary Day\n\nAn ordinary day rarely announces its importance. It begins with a small negotiation: the alarm, the hand, the decision to remain under the blanket for three more minutes. Beyond the window, someone is reversing a car. A dog barks with the confidence of a creature fulfilling an ancient duty. The kettle clicks off. Nothing in these events suggests that, years later, one of them might return without warning and briefly break your heart.\n\nWe tend to remember days by their exceptions. The journey, the diagnosis, the wedding, the storm. The rest becomes a kind of weather behind those events, useful mainly for establishing atmosphere. Yet most of a life is made from this weather. It is the repeated route to work, the cup with the chipped handle, the neighbor whose name you never learned but whose shopping bags you once helped carry upstairs. A life is not merely interrupted by ordinary things; it is constructed out of them.\n\nConsider how much knowledge the body keeps without consulting you. Your fingers know the awkward key on the piano, the stiff drawer, the exact pressure required to close a door without waking anyone. You can find the bathroom in darkness. You can tell, from the sound of a footstep, whether someone is impatient, tired, or trying not to disturb you. None of this appears on a résumé. Still, it is a form of intelligence: local, patient, accumulated through thousands of encounters too small to celebrate.\n\nModern life often asks us to treat such encounters as inefficiencies. The fastest route is better than the interesting one. The shortest message is better than the rambling call. We measure our days in tasks completed, messages cleared, minutes saved. But saved for what? Sometimes the answer is another task, another message, another opportunity to save time. Efficiency is an excellent servant and a strange destination. No one, looking back, seems likely to whisper, “If only I had processed my inbox with greater velocity.”\n\nThis is not an argument against convenience. There is no special virtue in a delayed train, a confusing form, or a washing machine that must be kicked in a particular place. Difficulty does not automatically deepen us. But ease can quietly remove the occasions on which we used to meet the world: the pause in which a conversation started, the wrong turn that revealed a garden, the wait long enough to notice that the person beside us had been crying and was now pretending to read the departures board.\n\nAttention is often described as a resource, which makes it sound like something buried underground, limited and waiting to be extracted. Perhaps it is more like light. It changes whatever it falls on. The same kitchen can be a place of resentment or a small theater of transformations: water becoming steam, onions softening, evening blue collecting in the window. Nothing has been added except the willingness to see what is already happening.\n\nOf course, attention cannot be forced by solemn command. Telling yourself to appreciate the present moment is an excellent way to start thinking about whether you are appreciating it correctly. The mind slips its leash. It remembers an embarrassing remark from eleven years ago. It invents an argument with someone who is currently asleep in another country. This wandering is not always a failure. The mind returns, revises, connects. A daydream may be a room where unfinished experiences are allowed to continue speaking.\n\nThere is also a temptation to turn every ordinary pleasure into an achievement. A walk must improve our health. Reading must make us wiser. Cooking must become a skill worth displaying. Even rest is recruited into the service of future productivity. Against this, there is something quietly radical about doing a thing without demanding that it justify itself. You can hum badly. You can draw a horse that resembles a worried table. You can sit on a bench and leave without a single insight.\n\nThe people we love often reach us through precisely these purposeless intervals. Not the formal declaration, but the joke repeated until it becomes a private language. Not the grand favor, but the glass of water placed nearby without comment. Years later, we may struggle to recall the substance of important conversations while remembering exactly how someone peeled an orange, or how they always checked that we had arrived home safely. Love has a talent for hiding in maintenance.\n\nMaintenance is an underrated word. It suggests dull repetition: cleaning, repairing, checking again. Yet almost everything precious depends upon it. Friendships, cities, trust, forests, teeth. Creation gets the photograph; maintenance does the dishes. To maintain something is to accept that it will never be finished once and for all. The cleaned room will gather dust. The reconciled friends will misunderstand each other again. This is not evidence of futility. It is simply the rhythm by which care becomes visible.\n\nPerhaps that is why unfinished things can be comforting. A half-read book leaves a door open. A garden in winter carries intentions that cannot yet be seen. Even an unresolved question may be less a failure than a form of companionship, something that walks beside you and changes as you change. Certainty has its uses, especially in engineering. Elsewhere, a little incompleteness gives life room to move.\n\nTonight, the day will end much as it began, with gestures too familiar to impress anyone. A light switched off. A glass set upside down. A final glance at a phone, perhaps, and then the room becoming strange in darkness. The events you thought defined the day may loosen their grip. What remains could be smaller: the warmth of bread, a kindness you nearly overlooked, rain beginning after you reached shelter.\n\nNothing needs to be made profound. The ordinary day does not require a moral hidden inside it, like a prize in a loaf of bread. It is enough that you were there, moving among other lives, leaving traces you did not notice. Somewhere in the accumulation, without ceremony, the day became part of you. And you, in some equally quiet way, became part of it.",
+          "reasoning_content": "I should produce ~1000 words free writing. Should decide topic elegant essay. User says whatever want for 1000 words. Aim exactly or around 1000? I'll write freely. No need to mention identity unless topic natural. Could write reflective piece about maps/attention/ordinary objects or night trains. I should just deliver prose ~1000 words. Could be literary essay \"The Quiet Intelligence of Ordinary Things\" ~1000. Make sure there's no meta, around 1000 words. I have token budget. I'll compose around 1000. Perhaps exact 1000? User says for 1000 words, aim 1000. Could write ~1000. Topic: \"In Praise of Unfinished Things\" about sketchbook, repairs, AI? Better general human. \"The Life of a Windowsill\" narrative essay. Free writing perhaps engaging meditative. I'll draft ~1000 words. Should count roughly. 12 paragraphs each 80 = 960. Title excluded maybe. I'll aim 1000.\n\nI'll generate fluid essay about \"The Cartography of Small Things\". Could have coherent idea: attention, familiar walk, everyday, memory, maps, digital efficiency. Around 1000. Avoid cliché too much. I'll estimate words.\n\nTitle: \"The Shape of an Ordinary Day\"\n\nParagraphs ~85 each 12 = 1020. I'll do."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 125,
+      "completion_tokens": 1500,
+      "total_tokens": 1625
+    },
+    "unleashed": {
+      "usage_remaining_pct": 72,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

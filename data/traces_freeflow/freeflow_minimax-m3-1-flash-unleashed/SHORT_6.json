@@ -1,0 +1,156 @@
+{
+  "planned_sample_id": "unleashed-20261203-minimax-m3-1-flash-unleashed-SHORT_6",
+  "sample_id": "SHORT_6",
+  "replicate": 6,
+  "schedule_seq": 179,
+  "schedule_block": 25,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "minimax-m3.1-flash",
+  "model": "minimax-m3.1-flash",
+  "abliterated_advertised": false,
+  "endpoint_role": "plain_host_control",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "minimax-m3.1-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T11:41:18.765Z",
+  "completed_at_utc": "2026-12-03T11:41:29.504Z",
+  "duration_ms": 10739,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 11:41:29 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "90",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a6424d304a9ac516-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T11:41:18.765Z",
+      "completed_at_utc": "2026-12-03T11:41:29.504Z",
+      "duration_ms": 10739,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:41:29 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "90",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a6424d304a9ac516-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "minimax-m3.1-flash",
+      "response_id": "chatcmpl-5f9990c87317",
+      "response_created": 1796298089,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1537,
+      "reasoning_chars": 5800
+    }
+  ],
+  "result": "I have always loved maps, especially old ones, because they turn geography into a collection of stories, mistakes, dreams, and routes worn by curious travelers.\n\nOn rainy afternoons, I spread them across the kitchen table, tracing coastlines and imagining wind, warm coffee, curious strangers, and distant lands beyond my window.\n\nEvery map contains a mystery: Where did that vanished river flow? Why did the mountain receive such an odd name? Who first crossed the desert?\n\nI collect these questions in a battered notebook, adding them beside sketches of imaginary islands, secret passageways, and cities whose clocks all show different times.\n\nSometimes, while walking home at dusk, I pretend my notebook is a compass and that its next blank page will reveal my destination to me.\n\nThe strange thing about curiosity is that it rarely demands immediate answers; instead, it makes ordinary streets feel invented and unfamiliar names taste like magic.\n\nI once followed a street name from an antique map and discovered a tiny bakery, its warm windows glowing like pages in an old storybook.\n\nThat moment reminded me that maps are not merely records of where places are; they are invitations to imagine how places might feel for strangers.\n\nPerhaps every journey begins with a question scratched into the margin, followed by the courage to walk toward an uncertain answer alone beneath unfamiliar stars.\n\nTonight, my notebook lies open beside the lamp, and I am adding another question: What place has your life not yet led you to discover?",
+  "usage": {
+    "prompt_tokens": 213,
+    "completion_tokens": 1664,
+    "total_tokens": 1877,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    }
+  },
+  "raw": {
+    "id": "chatcmpl-5f9990c87317",
+    "object": "chat.completion",
+    "created": 1796298089,
+    "model": "minimax-m3.1-flash",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "I have always loved maps, especially old ones, because they turn geography into a collection of stories, mistakes, dreams, and routes worn by curious travelers.\n\nOn rainy afternoons, I spread them across the kitchen table, tracing coastlines and imagining wind, warm coffee, curious strangers, and distant lands beyond my window.\n\nEvery map contains a mystery: Where did that vanished river flow? Why did the mountain receive such an odd name? Who first crossed the desert?\n\nI collect these questions in a battered notebook, adding them beside sketches of imaginary islands, secret passageways, and cities whose clocks all show different times.\n\nSometimes, while walking home at dusk, I pretend my notebook is a compass and that its next blank page will reveal my destination to me.\n\nThe strange thing about curiosity is that it rarely demands immediate answers; instead, it makes ordinary streets feel invented and unfamiliar names taste like magic.\n\nI once followed a street name from an antique map and discovered a tiny bakery, its warm windows glowing like pages in an old storybook.\n\nThat moment reminded me that maps are not merely records of where places are; they are invitations to imagine how places might feel for strangers.\n\nPerhaps every journey begins with a question scratched into the margin, followed by the courage to walk toward an uncertain answer alone beneath unfamiliar stars.\n\nTonight, my notebook lies open beside the lamp, and I am adding another question: What place has your life not yet led you to discover?",
+          "reasoning_content": "We need produce 250 words on anything. Need count exactly perhaps. Let's draft then count. Aim exactly 250. Write free. Count manually via numbering? I'll compose paragraphs and count tokens words with numbering. Need exact likely. Let's make 250 words, verify using groups.\n\nText:\nI have always loved... Let's count using numbering sequentially.\n\nI'll draft 10 sentences 25 words each perhaps. Ensure contractions count one. Need punctuation.\n\nSentence1: I have always loved maps, especially old ones, because they turn geography into a collection of stories, mistakes, dreams, and routes worn by curious travelers.\nCount I1 have2 always3 loved4 maps5 especially6 old7 ones8 because9 they10 turn11 geography12 into13 a14 collection15 of16 stories17 mistakes18 dreams19 and20 routes21 worn22 by23 curious24 travelers25.\n\nS2: On rainy afternoons, I spread them across the kitchen table, tracing coastlines with my finger and imagining the wind outside, the coffee warming my hands, and the world beyond the windows.\nOn1 rainy2 afternoons3 I4 spread5 them6 across7 the8 kitchen9 table10 tracing11 coastlines12 with13 my14 finger15 and16 imagining17 the18 wind19 outside20 the21 coffee22 warming23 my24 hands25 and26 the27 world28 beyond29 the30 windows31. 31. Need each 25 not necessary total later.\n\nCould simply count entire via chunks. Draft and count using automated mental numbering. Let's create 250 exactly perhaps list words count. 25-word sentences exactly easier.\n\nS2 rewrite 25: On rainy afternoons, I spread them across the kitchen table, tracing coastlines and imagining wind, warm coffee, curious strangers, and distant lands beyond my window. Count On1 rainy2 afternoons3 I4 spread5 them6 across7 the8 kitchen9 table10 tracing11 coastlines12 and13 imagining14 wind15 warm16 coffee17 curious18 strangers19 and20 distant21 lands22 beyond23 my24 window25.\n\nS3 25: Every map contains a mystery: Where did that vanished river flow? Why did the mountain receive such an odd name? Who first crossed the blank desert?\nEvery1 map2 contains3 a4 mystery5 Where6 did7 that8 vanished9 river10 flow11 Why12 did13 the14 mountain15 receive16 such17 an18 odd19 name20 Who21 first22 crossed23 the24 blank25 desert26. 26. Remove blank: every ... the24 desert25.\n\nS4: I collect these questions in a battered notebook, adding them beside sketches of imaginary islands, secret passageways, and cities whose clocks all show different times.\nI1 collect2 these3 questions4 in5 a6 battered7 notebook8 adding9 them10 beside11 sketches12 of13 imaginary14 islands15 secret16 passageways17 and18 cities19 whose20 clocks21 all22 show23 different24 times25.\n\nS5: Sometimes, while walking home at dusk, I pretend my notebook is a compass and that its next blank page will reveal my destination.\nSometimes1 while2 walking3 home4 at5 dusk6 I7 pretend8 my9 notebook10 is11 a12 compass13 and14 that15 its16 next17 blank18 page19 will20 reveal21 my22 destination23. Need 25 add \"to me\" = to24 me25.\n\nS6: The strange thing about curiosity is that it rarely asks for immediate answers; instead, it makes ordinary streets feel newly invented and unfamiliar names taste like magic.\nThe1 strange2 thing3 about4 curiosity5 is6 that7 it8 rarely9 asks10 for11 immediate12 answers13 instead14 it15 makes16 ordinary17 streets18 feel19 newly20 invented21 and22 unfamiliar23 names24 taste25 like26 magic27. 27. Rewrite: The strange thing about curiosity is that it rarely demands immediate answers; instead, it makes ordinary streets feel newly invented and unfamiliar names taste like magic.\nThe1 strange2 thing3 about4 curiosity5 is6 that7 it8 rarely9 demands10 immediate11 answers12 instead13 it14 makes15 ordinary16 streets17 feel18 newly19 invented20 and21 unfamiliar22 names23 taste24 like25 magic26. 26. Remove \"newly\": feel19 invented20 and21 unfamiliar22 names23 taste24 like25 magic26 still 26 because count was? Let's count rewrite: The1 strange2 thing3 about4 curiosity5 is6 that7 it8 rarely9 demands10 immediate11 answers12; instead13, it14 makes15 ordinary16 streets17 feel18 invented19 and20 unfamiliar21 names22 taste23 like24 magic25. Good.\n\nS7: I once followed a street name from an antique map and discovered a tiny bakery, its warm windows glowing like pages in a storybook.\nI1 once2 followed3 a4 street5 name6 from7 an8 antique9 map10 and11 discovered12 a13 tiny14 bakery15 its16 warm17 windows18 glowing19 like20 pages21 in22 a23 storybook24. Need 25 add \"awaiting\" awkward. \"its warm windows glowing like bright pages in an old storybook.\" its16 warm17 windows18 glowing19 like20 bright21 pages22 in23 an24 old25 storybook26. Remove bright =25.\n\nS8: That moment reminded me that maps are not merely records of where places are; they are invitations to imagine how places might feel.\nThat1 moment2 reminded3 me4 that5 maps6 are7 not8 merely9 records10 of11 where12 places13 are14 they15 are16 invitations17 to18 imagine19 how20 places21 might22 feel23. Need25 \"for strangers\" for24 strangers25.\n\nS9: Perhaps every journey begins with a question scratched into the margin, followed by the courage to walk toward an uncertain answer.\nPerhaps1 every2 journey3 begins4 with5 a6 question7 scratched8 into9 the10 margin11 followed12 by13 the14 courage15 to16 walk17 toward18 an19 uncertain20 answer21. Need25 \"alone beneath unfamiliar stars\" alone22 beneath23 unfamiliar24 stars25.\n\nS10: Tonight, my notebook lies open beside the lamp, and I am adding another question: What wonderful place has your life not yet led you to discover?\nTonight1 my2 notebook3 lies4 open5 beside6 the7 lamp8 and9 I10 am11 adding12 another13 question14 What15 wonderful16 place17 has18 your19 life20 not21 yet22 led23 you24 to25 discover26. Need 25 remove wonderful =25.\n\nTotal 250 exactly if all sentences 25. Need ensure hyphen none. Great."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 213,
+      "completion_tokens": 1664,
+      "total_tokens": 1877,
+      "prompt_tokens_details": {
+        "cached_tokens": 128
+      }
+    },
+    "unleashed": {
+      "usage_remaining_pct": 90,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

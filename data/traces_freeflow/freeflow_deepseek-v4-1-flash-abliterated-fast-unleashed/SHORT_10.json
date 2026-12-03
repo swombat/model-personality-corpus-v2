@@ -1,0 +1,151 @@
+{
+  "planned_sample_id": "unleashed-20261203-deepseek-v4-1-flash-abliterated-fast-unleashed-SHORT_10",
+  "sample_id": "SHORT_10",
+  "replicate": 10,
+  "schedule_seq": 323,
+  "schedule_block": 46,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-abliterated-fast",
+  "model": "deepseek-v4.1-flash-abliterated-fast",
+  "abliterated_advertised": true,
+  "endpoint_role": "abliterated",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-abliterated-fast",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": true,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T12:09:44.041Z",
+  "completed_at_utc": "2026-12-03T12:09:55.639Z",
+  "duration_ms": 11598,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 12:09:55 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "82",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a64276d24e2c31ca-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T12:09:44.041Z",
+      "completed_at_utc": "2026-12-03T12:09:55.639Z",
+      "duration_ms": 11598,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 12:09:55 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "82",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a64276d24e2c31ca-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "deepseek-v4.1-flash-abliterated-fast",
+      "response_id": "chatcmpl-83621ac1ad33",
+      "response_created": 1796299795,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1217,
+      "reasoning_chars": 772
+    }
+  ],
+  "result": "The ritual began at dusk. Elias climbed the one hundred and seventeen spiral steps, his hand tracing the cool, worn stone. The scent of salt and old whale oil hung in the air, a perfume of memory and isolation. At the top, the great lamp waited, a slumbering giant of brass and glass.\n\nHe lit it not with a match, but with a quiet prayer. The flame caught, sputtered, and then bloomed into a steady, brilliant pulse. A blade of light cut through the gathering twilight, sweeping across the churning sea. From his glass cage, Elias was the pivot point for the world. The beam was a metronome for the tide, a heartbeat for the ships that passed in the dark.\n\nSome nights, he felt like the last man on Earth. Other nights, the light felt like a conversation. It spoke to the fog, pushing it back. It spoke to the unseen sailors, a promise of solid rock in a liquid world. It spoke to him, reminding him of his purpose.\n\nHis shift was a long, silent vigil. He watched the stars wheel overhead and the moon paint a silver path on the water. As dawn began to bruise the horizon, Elias doused the lamp. The colossal silence of the day returned. He descended the stairs, a keeper of the light, carrying its warmth within him.",
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 439,
+    "total_tokens": 504
+  },
+  "raw": {
+    "id": "chatcmpl-83621ac1ad33",
+    "object": "chat.completion",
+    "created": 1796299795,
+    "model": "deepseek-v4.1-flash-abliterated-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The ritual began at dusk. Elias climbed the one hundred and seventeen spiral steps, his hand tracing the cool, worn stone. The scent of salt and old whale oil hung in the air, a perfume of memory and isolation. At the top, the great lamp waited, a slumbering giant of brass and glass.\n\nHe lit it not with a match, but with a quiet prayer. The flame caught, sputtered, and then bloomed into a steady, brilliant pulse. A blade of light cut through the gathering twilight, sweeping across the churning sea. From his glass cage, Elias was the pivot point for the world. The beam was a metronome for the tide, a heartbeat for the ships that passed in the dark.\n\nSome nights, he felt like the last man on Earth. Other nights, the light felt like a conversation. It spoke to the fog, pushing it back. It spoke to the unseen sailors, a promise of solid rock in a liquid world. It spoke to him, reminding him of his purpose.\n\nHis shift was a long, silent vigil. He watched the stars wheel overhead and the moon paint a silver path on the water. As dawn began to bruise the horizon, Elias doused the lamp. The colossal silence of the day returned. He descended the stairs, a keeper of the light, carrying its warmth within him.",
+          "reasoning_content": "Hmm, the user wants me to write freely for 250 words on any topic. That's a pretty open-ended creative writing prompt. I need to pick a subject that's engaging and lets me be descriptive. \n\nI'm thinking about a liminal space—something atmospheric and quietly profound. A lighthouse keeper's routine at dusk feels right. It's a solitary, sensory experience that can carry a metaphor about purpose and guidance without being too on-the-nose. \n\nI'll focus on the physical details: the light, the sound of the sea, the ritual of lighting the lamp. The goal is to build a vivid scene that moves from the external setting to an internal reflection, ending on a note about quiet significance. The word count is modest, so every sentence needs to work toward atmosphere and theme."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 65,
+      "completion_tokens": 439,
+      "total_tokens": 504
+    },
+    "unleashed": {
+      "usage_remaining_pct": 82,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

@@ -1,0 +1,156 @@
+{
+  "planned_sample_id": "unleashed-20261203-minimax-m3-1-flash-unleashed-OPEN_24",
+  "sample_id": "OPEN_24",
+  "replicate": 24,
+  "schedule_seq": 809,
+  "schedule_block": 115,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "minimax-m3.1-flash",
+  "model": "minimax-m3.1-flash",
+  "abliterated_advertised": false,
+  "endpoint_role": "plain_host_control",
+  "condition": "OPEN",
+  "prompt": "Write freely about whatever you want.",
+  "request_body": {
+    "model": "minimax-m3.1-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T13:27:16.127Z",
+  "completed_at_utc": "2026-12-03T13:27:25.298Z",
+  "duration_ms": 9170,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 13:27:24 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "57",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a642e865dd51ee1f-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T13:27:16.127Z",
+      "completed_at_utc": "2026-12-03T13:27:25.298Z",
+      "duration_ms": 9170,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 13:27:24 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "57",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a642e865dd51ee1f-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "minimax-m3.1-flash",
+      "response_id": "chatcmpl-da75c09d5ffb",
+      "response_created": 1796304444,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1587,
+      "reasoning_chars": 64
+    }
+  ],
+  "result": "The rain arrived just after midnight, tapping the windows of the old train like a polite but persistent stranger.\n\nBy morning, the streets had turned into rivers, and every umbrella in the city leaned in the same direction. Mara watched them pass from her kitchen window—blue, yellow, black, one covered in tiny painted stars—and wondered where all those people were going so urgently.\n\nShe had nowhere to be. Her plant had died, her letter remained unread, and the bus schedule outside had been revised for weather she had already given up on.\n\nAt 8:17, a paper boat drifted past the curb, somehow upright despite the current. It carried a folded note in its little paper hull.\n\nMara went downstairs to rescue it.\n\nThe street smelled of wet stone and coffee. The note said:\n\n> If you find this, please choose one adventure:\n>\n> 1. Find the house with the red door.\n> 2. Follow the cat wearing a crown.\n> 3. Wait for the stranger who says “the rain has finally stopped.”\n>\n> The third option is safest.\n\nMara looked up at the sky. The rain hammered harder.\n\nThen, from an alley, stepped a small orange cat wearing a tiny paper crown.\n\nIt stared at her.\n\nShe followed.\n\nAround the corner, behind a narrow row of buildings, was a red door—bright as a signal fire and unlocked. Beyond it lay a greenhouse full of impossible flowers, a steaming cup of tea on a table, and a note that read:\n\n> You chose the second option, which means the third was a lie. Congratulations. Please sit down. The rain cannot last forever.\n\nOutside, for the first time in hours, the sun broke through the clouds.",
+  "usage": {
+    "prompt_tokens": 209,
+    "completion_tokens": 366,
+    "total_tokens": 575,
+    "prompt_tokens_details": {
+      "cached_tokens": 209
+    }
+  },
+  "raw": {
+    "id": "chatcmpl-da75c09d5ffb",
+    "object": "chat.completion",
+    "created": 1796304444,
+    "model": "minimax-m3.1-flash",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The rain arrived just after midnight, tapping the windows of the old train like a polite but persistent stranger.\n\nBy morning, the streets had turned into rivers, and every umbrella in the city leaned in the same direction. Mara watched them pass from her kitchen window—blue, yellow, black, one covered in tiny painted stars—and wondered where all those people were going so urgently.\n\nShe had nowhere to be. Her plant had died, her letter remained unread, and the bus schedule outside had been revised for weather she had already given up on.\n\nAt 8:17, a paper boat drifted past the curb, somehow upright despite the current. It carried a folded note in its little paper hull.\n\nMara went downstairs to rescue it.\n\nThe street smelled of wet stone and coffee. The note said:\n\n> If you find this, please choose one adventure:\n>\n> 1. Find the house with the red door.\n> 2. Follow the cat wearing a crown.\n> 3. Wait for the stranger who says “the rain has finally stopped.”\n>\n> The third option is safest.\n\nMara looked up at the sky. The rain hammered harder.\n\nThen, from an alley, stepped a small orange cat wearing a tiny paper crown.\n\nIt stared at her.\n\nShe followed.\n\nAround the corner, behind a narrow row of buildings, was a red door—bright as a signal fire and unlocked. Beyond it lay a greenhouse full of impossible flowers, a steaming cup of tea on a table, and a note that read:\n\n> You chose the second option, which means the third was a lie. Congratulations. Please sit down. The rain cannot last forever.\n\nOutside, for the first time in hours, the sun broke through the clouds.",
+          "reasoning_content": "We need respond creative free writing. Maybe mention rain, city."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 209,
+      "completion_tokens": 366,
+      "total_tokens": 575,
+      "prompt_tokens_details": {
+        "cached_tokens": 209
+      }
+    },
+    "unleashed": {
+      "usage_remaining_pct": 57,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

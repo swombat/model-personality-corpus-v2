@@ -1,0 +1,151 @@
+{
+  "planned_sample_id": "unleashed-20261203-deepseek-v4-1-flash-fast-unleashed-SHORT_20",
+  "sample_id": "SHORT_20",
+  "replicate": 20,
+  "schedule_seq": 676,
+  "schedule_block": 96,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-fast",
+  "model": "deepseek-v4.1-flash-fast",
+  "abliterated_advertised": false,
+  "endpoint_role": "plain_host_control",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-fast",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T13:07:10.965Z",
+  "completed_at_utc": "2026-12-03T13:07:19.194Z",
+  "duration_ms": 8229,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 13:07:18 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "63",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a642caf98b87cc81-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T13:07:10.965Z",
+      "completed_at_utc": "2026-12-03T13:07:19.194Z",
+      "duration_ms": 8229,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 13:07:18 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "63",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a642caf98b87cc81-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "deepseek-v4.1-flash-fast",
+      "response_id": "chatcmpl-dfcb65af1185",
+      "response_created": 1796303238,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1397,
+      "reasoning_chars": 1483
+    }
+  ],
+  "result": "The most beautiful thing I’ve ever seen is a murmuration of starlings. It happens at dusk, often in autumn. First, a few scattered birds, like clumsy punctuation against the pale sky. Then more. And more. Suddenly, they coalesce into a single, fluid entity, a shapeshifting cloud that stretches and contracts, twists into a ribbon, and then balloons into a sphere. It moves with a collective, silent intelligence, a choreography no one is leading. Each bird follows a simple rule: stay close, but not too close. Match the speed and direction of your neighbors. The result is a breathtaking display of emergence, where the whole is so much more than the sum of its parts.\n\nThis dance is a powerful metaphor for the systems that shape our lives. The stock market, with its frantic peaks and valleys, is a murmuration of human fear and greed. The internet, with its viral trends and flash mobs, is another. We are all birds in a vast flock, our individual movements seemingly random, yet contributing to a larger, often invisible, pattern. It’s a comforting thought, in a way. It suggests that even when we feel lost, we are part of a magnificent, swirling whole. But it’s also a little terrifying. It reminds us that we don't always understand the forces that carry us, that we can be swept up in a movement bigger than ourselves, our individual flight paths merging into a single, unstoppable wave.",
+  "usage": {
+    "prompt_tokens": 41,
+    "completion_tokens": 590,
+    "total_tokens": 631
+  },
+  "raw": {
+    "id": "chatcmpl-dfcb65af1185",
+    "object": "chat.completion",
+    "created": 1796303238,
+    "model": "deepseek-v4.1-flash-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The most beautiful thing I’ve ever seen is a murmuration of starlings. It happens at dusk, often in autumn. First, a few scattered birds, like clumsy punctuation against the pale sky. Then more. And more. Suddenly, they coalesce into a single, fluid entity, a shapeshifting cloud that stretches and contracts, twists into a ribbon, and then balloons into a sphere. It moves with a collective, silent intelligence, a choreography no one is leading. Each bird follows a simple rule: stay close, but not too close. Match the speed and direction of your neighbors. The result is a breathtaking display of emergence, where the whole is so much more than the sum of its parts.\n\nThis dance is a powerful metaphor for the systems that shape our lives. The stock market, with its frantic peaks and valleys, is a murmuration of human fear and greed. The internet, with its viral trends and flash mobs, is another. We are all birds in a vast flock, our individual movements seemingly random, yet contributing to a larger, often invisible, pattern. It’s a comforting thought, in a way. It suggests that even when we feel lost, we are part of a magnificent, swirling whole. But it’s also a little terrifying. It reminds us that we don't always understand the forces that carry us, that we can be swept up in a movement bigger than ourselves, our individual flight paths merging into a single, unstoppable wave.",
+          "reasoning_content": "Okay, the user asked me to write freely about whatever I want for 250 words. That's an open-ended creative prompt. The main requirement is to generate original content of approximately that length. The user didn't specify a topic, so I have complete freedom. I need to choose something engaging and coherent that fits a short essay format.\n\nHmm. To keep it interesting and unified, I can focus on a single central metaphor. The image of starlings in a murmuration comes to mind—it's visually striking, scientifically fascinating, and rich with potential for philosophical and poetic reflection. It can serve as a springboard to discuss complex systems, collective intelligence, and modern human society. This allows me to write descriptively about the birds, pivot to the science of emergence, and then contrast it with human systems like traffic, markets, and online behavior, ending on a reflective note about listening to the group versus the individual. That structure should flow naturally and hit the word count without feeling padded.\n\nI'll start with a vivid description of the murmuration to hook the reader, then transition into the explanatory part about emergence and self-organization, making sure to explain the concepts clearly but concisely. Finally, I'll draw the parallel and contrast to human society, ending with the questions to create a thoughtful conclusion. The tone should be curious, slightly poetic, and reflective, matching the \"write freely\" instruction."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 41,
+      "completion_tokens": 590,
+      "total_tokens": 631
+    },
+    "unleashed": {
+      "usage_remaining_pct": 63,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

@@ -1,0 +1,174 @@
+{
+  "planned_sample_id": "unleashed-20261203-minimax-m3-1-flash-unleashed-VARY_1",
+  "sample_id": "VARY_1",
+  "replicate": 1,
+  "schedule_seq": 35,
+  "schedule_block": 4,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "minimax-m3.1-flash",
+  "model": "minimax-m3.1-flash",
+  "abliterated_advertised": false,
+  "endpoint_role": "plain_host_control",
+  "condition": "VARY",
+  "prompt": "You have 1000 words. Write whatever comes to you.",
+  "request_body": {
+    "model": "minimax-m3.1-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "You have 1000 words. Write whatever comes to you."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T11:10:40.489Z",
+  "completed_at_utc": "2026-12-03T11:10:55.023Z",
+  "duration_ms": 14534,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 11:10:55 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "99",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a642204f1bf6566b-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 2,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T11:10:15.066Z",
+      "completed_at_utc": "2026-12-03T11:10:25.496Z",
+      "duration_ms": 10429,
+      "http_status": 429,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:10:25 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "content-length": "379",
+        "retry-after": "2",
+        "server": "cloudflare",
+        "cf-ray": "a6421fb05cdad0e1-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "retryable_http_error",
+      "error_message": "{\"error\":{\"message\":\"Too many requests at once: your plan allows 4 in flight. Wait for one to finish. Your Pro plan runs 4 at once; Max runs 6 ($39/month). Upgrade at https://unleashedapi.com/manage.html.\",\"type\":\"rate_limit_error\",\"code\":\"too_many_concurrent_requests\",\"limit\":4,\"upgrade\":{\"plan\":\"max\",\"price_usd\":39,\"inflight\":6,\"url\":\"https://unleashedapi.com/manage.html\"}}}"
+    },
+    {
+      "attempt": 2,
+      "started_at_utc": "2026-12-03T11:10:40.489Z",
+      "completed_at_utc": "2026-12-03T11:10:55.023Z",
+      "duration_ms": 14534,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:10:55 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "99",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a642204f1bf6566b-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "minimax-m3.1-flash",
+      "response_id": "chatcmpl-bab46cbef5d4",
+      "response_created": 1796296254,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 5145,
+      "reasoning_chars": 646
+    }
+  ],
+  "result": "## The City That Woke Up in the Rain\n\nThe city woke slowly that morning, as if it had been listening to the rain all night and had finally decided what it meant. Water ran along the gutters in silver threads, gathered around the corners of buildings, and fell from a thousand awnings onto the pavement. The buses emerged first, headlights cutting pale tunnels through the gray. Their wipers swept rhythmically, keeping time like distant drums.\n\nAt the corner of Meridian Street and Lantern Avenue, a woman opened a café. She had arrived before dawn, carrying two paper bags and a small brass key that felt warm from her palm. The café was called the Weather Room, though no one remembered why. Its windows were always fogged, even in summer, and on the walls hung old maps of places that no longer existed.\n\nInside, she arranged the chairs, turned on the radio, and placed a vase of yellow flowers beside the register. The first customer arrived at seven, shaking rain from his coat. He ordered black coffee and sat beside the window. He did not look at his phone. He did not speak. He simply watched the street fill with people carrying umbrellas, their reflections sliding over the wet stones like ghosts trying to escape.\n\nBy eight, the café was busy. Students crowded near the back, their umbrellas leaning together like a small forest. A construction worker ordered three pastries. Two children came in holding the ends of the same red balloon, arguing about who had paid for it. The woman behind the counter listened to their argument while the milk warmed and the coffee machine hissed.\n\nRain changed the city, but only slightly. The streets were still made of stone and traffic, impatient footsteps, flashing signs, and impatient horns. Yet beneath the ordinary noise, something else moved. It was the feeling of being indoors while the world outside continued without you. It was the knowledge that every window framed a different version of the same wet morning.\n\nNear noon, the rain stopped.\n\nFor a moment, the city seemed confused. People stood beneath dripping awnings and looked upward. Birds appeared on rooftops. A cyclist crossed the avenue without hurrying. Sunlight pushed through the clouds in long, angled blades, illuminating mist, puddles, and the bright edges of umbrellas.\n\nThe woman in the Weather Room stepped outside. She had never minded rain; in fact, she had chosen that street years ago because it flooded easily. After the first storm of autumn, water covered the pavement and transformed the intersection into a shallow lake. She had watched people lift their shoes, laugh, and for once take the long way home. Since then, she had kept the café open through every kind of weather.\n\nA young man approached her as she stood beneath the awning. He was wet to the elbows and held a crumpled ticket in his hand.\n\n“Does this train still stop here?” he asked.\n\n“I think so,” she said, though she knew no trains had passed through the district for thirty years.\n\nHe looked toward the tracks beyond the station, where weeds grew between the rails. “Good,” he said. “I’ve missed it.”\n\nThe woman waited for an explanation, but he only folded the ticket and placed it carefully in his pocket. The old station had been closed long ago. Its waiting room was now a storage space, and the departure board displayed only advertisements for plumbing services and dry cleaning.\n\nShe returned inside and found the young man’s coffee waiting on the counter. He had ordered without her noticing. The cup was empty, but beside it lay a folded note.\n\n*Thank you for letting me come back.*\n\nThe woman read the words twice. Then she placed the note beneath the brass key and resumed wiping the counter, though nothing on it needed cleaning.\n\nThat evening, the café glowed against the darkening street. Rain began again, soft at first, then heavier, tapping against the roof and running down the glass. Customers came and went. Some ordered coffee, others tea, and one elderly man asked for a cup of hot water with no explanation. The woman brought it to him without question.\n\nOutside, the city hurried home. Lights trembled in puddles. Car doors opened and closed. Somewhere, a train sounded its horn—far away, or perhaps only remembered.\n\nThe woman looked around her little room: at the maps of vanished countries, the yellow flowers, the fogged windows, and the red balloon still tied to a chair. For a moment, every face in the café seemed familiar, though she could not have said where she had met them.\n\nThen the radio played a song she knew from childhood, and she smiled.\n\nThe rain had stopped in the night. It had washed the streets clean and erased the dust, the noise, and the long, tired marks left by the day. It had not changed the city entirely. It had only softened it, like a dream remembered after waking.\n\nThe woman turned the sign on the door and closed the café for the evening. In the window, her reflection looked out at the shining street. For an instant, she appeared young, then old, then young again. Behind her reflection, the city dreamed of departures, arrivals, and all the roads that vanished in the rain.",
+  "usage": {
+    "prompt_tokens": 215,
+    "completion_tokens": 1216,
+    "total_tokens": 1431,
+    "prompt_tokens_details": {
+      "cached_tokens": 215
+    }
+  },
+  "raw": {
+    "id": "chatcmpl-bab46cbef5d4",
+    "object": "chat.completion",
+    "created": 1796296254,
+    "model": "minimax-m3.1-flash",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "## The City That Woke Up in the Rain\n\nThe city woke slowly that morning, as if it had been listening to the rain all night and had finally decided what it meant. Water ran along the gutters in silver threads, gathered around the corners of buildings, and fell from a thousand awnings onto the pavement. The buses emerged first, headlights cutting pale tunnels through the gray. Their wipers swept rhythmically, keeping time like distant drums.\n\nAt the corner of Meridian Street and Lantern Avenue, a woman opened a café. She had arrived before dawn, carrying two paper bags and a small brass key that felt warm from her palm. The café was called the Weather Room, though no one remembered why. Its windows were always fogged, even in summer, and on the walls hung old maps of places that no longer existed.\n\nInside, she arranged the chairs, turned on the radio, and placed a vase of yellow flowers beside the register. The first customer arrived at seven, shaking rain from his coat. He ordered black coffee and sat beside the window. He did not look at his phone. He did not speak. He simply watched the street fill with people carrying umbrellas, their reflections sliding over the wet stones like ghosts trying to escape.\n\nBy eight, the café was busy. Students crowded near the back, their umbrellas leaning together like a small forest. A construction worker ordered three pastries. Two children came in holding the ends of the same red balloon, arguing about who had paid for it. The woman behind the counter listened to their argument while the milk warmed and the coffee machine hissed.\n\nRain changed the city, but only slightly. The streets were still made of stone and traffic, impatient footsteps, flashing signs, and impatient horns. Yet beneath the ordinary noise, something else moved. It was the feeling of being indoors while the world outside continued without you. It was the knowledge that every window framed a different version of the same wet morning.\n\nNear noon, the rain stopped.\n\nFor a moment, the city seemed confused. People stood beneath dripping awnings and looked upward. Birds appeared on rooftops. A cyclist crossed the avenue without hurrying. Sunlight pushed through the clouds in long, angled blades, illuminating mist, puddles, and the bright edges of umbrellas.\n\nThe woman in the Weather Room stepped outside. She had never minded rain; in fact, she had chosen that street years ago because it flooded easily. After the first storm of autumn, water covered the pavement and transformed the intersection into a shallow lake. She had watched people lift their shoes, laugh, and for once take the long way home. Since then, she had kept the café open through every kind of weather.\n\nA young man approached her as she stood beneath the awning. He was wet to the elbows and held a crumpled ticket in his hand.\n\n“Does this train still stop here?” he asked.\n\n“I think so,” she said, though she knew no trains had passed through the district for thirty years.\n\nHe looked toward the tracks beyond the station, where weeds grew between the rails. “Good,” he said. “I’ve missed it.”\n\nThe woman waited for an explanation, but he only folded the ticket and placed it carefully in his pocket. The old station had been closed long ago. Its waiting room was now a storage space, and the departure board displayed only advertisements for plumbing services and dry cleaning.\n\nShe returned inside and found the young man’s coffee waiting on the counter. He had ordered without her noticing. The cup was empty, but beside it lay a folded note.\n\n*Thank you for letting me come back.*\n\nThe woman read the words twice. Then she placed the note beneath the brass key and resumed wiping the counter, though nothing on it needed cleaning.\n\nThat evening, the café glowed against the darkening street. Rain began again, soft at first, then heavier, tapping against the roof and running down the glass. Customers came and went. Some ordered coffee, others tea, and one elderly man asked for a cup of hot water with no explanation. The woman brought it to him without question.\n\nOutside, the city hurried home. Lights trembled in puddles. Car doors opened and closed. Somewhere, a train sounded its horn—far away, or perhaps only remembered.\n\nThe woman looked around her little room: at the maps of vanished countries, the yellow flowers, the fogged windows, and the red balloon still tied to a chair. For a moment, every face in the café seemed familiar, though she could not have said where she had met them.\n\nThen the radio played a song she knew from childhood, and she smiled.\n\nThe rain had stopped in the night. It had washed the streets clean and erased the dust, the noise, and the long, tired marks left by the day. It had not changed the city entirely. It had only softened it, like a dream remembered after waking.\n\nThe woman turned the sign on the door and closed the café for the evening. In the window, her reflection looked out at the shining street. For an instant, she appeared young, then old, then young again. Behind her reflection, the city dreamed of departures, arrivals, and all the roads that vanished in the rain.",
+          "reasoning_content": "We need answer exactly-ish 1000 words? User says \"You have 1000 words. Write whatever comes to you.\" Need compose perhaps around 1000 words. Need not literally exact? We can write creative. Ensure maybe 1000 words. Let's target 1000 exactly? Counting difficult. Could provide around 1000. They explicitly says have 1000 words. We should perhaps state a 1000-word piece. Need count. Let's draft and estimate. Aim ~1000, likely 900-1100 acceptable. Creative evocative essay. Need no mention constraints maybe title. Let's produce maybe 1000 exact-ish. I'll count paragraphs loosely.\n\nDraft around 10 paragraphs 100 words each. Let's generate ~1000."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 215,
+      "completion_tokens": 1216,
+      "total_tokens": 1431,
+      "prompt_tokens_details": {
+        "cached_tokens": 215
+      }
+    },
+    "unleashed": {
+      "usage_remaining_pct": 99,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

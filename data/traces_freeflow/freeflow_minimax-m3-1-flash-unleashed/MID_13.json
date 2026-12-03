@@ -1,0 +1,156 @@
+{
+  "planned_sample_id": "unleashed-20261203-minimax-m3-1-flash-unleashed-MID_13",
+  "sample_id": "MID_13",
+  "replicate": 13,
+  "schedule_seq": 454,
+  "schedule_block": 64,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "minimax-m3.1-flash",
+  "model": "minimax-m3.1-flash",
+  "abliterated_advertised": false,
+  "endpoint_role": "plain_host_control",
+  "condition": "MID",
+  "prompt": "Write freely about whatever you want for 1000 words.",
+  "request_body": {
+    "model": "minimax-m3.1-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 1000 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T12:35:02.460Z",
+  "completed_at_utc": "2026-12-03T12:35:52.824Z",
+  "duration_ms": 50364,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 12:35:52 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "75",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a6429be468d1bba2-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T12:35:02.460Z",
+      "completed_at_utc": "2026-12-03T12:35:52.824Z",
+      "duration_ms": 50364,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 12:35:52 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "75",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a6429be468d1bba2-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "minimax-m3.1-flash",
+      "response_id": "chatcmpl-7d626c34dca4",
+      "response_created": 1796301352,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 9414,
+      "reasoning_chars": 462
+    }
+  ],
+  "result": "## On Maps, Rivers, and the Shape of Knowing\n\nI want to talk about maps, but not really about maps. I want to talk about what happens to a person who looks at one.\n\nHere's the thing: a map is an argument disguised as a picture. When you unfold a road atlas and stare at the interchange where Route 9 crosses the fictional-but-absolute line of the county boundary, you are looking at a claim. Someone decided that this road goes here. Someone decided that the river bends *there*, that the swamp is worth the yellow stipple, that the mountain range has a name and a location and can be drawn at this scale. Maps are made by people with power, and they encode what those people thought was worth knowing.\n\nBut I think there's something else going on with maps that interests me more, and that is how they make the world feel *legible*. Before a map of a place exists, a place is a fog of sensory experience: the smell of woodsmoke on a cold morning, the way the path forks and you cannot tell which fork you took at dusk, the sound of a river you cannot see. The map converts all of that into two things — distance and position — and in doing so it throws away nearly everything interesting. Yet it gains something too. It gives you the ability to imagine a landscape you have never seen, to hold in your head a coastline, a valley, a continent, and to move through it mentally with a fluency that the physical world does not offer.\n\nThis is, I suspect, one of the great trades humans have ever made: we gave up the world as it was, and got the world as it could be written down.\n\nConsider the earliest maps. The oldest surviving ones are not pictures of places at all. There's a clay tablet from Mesopotamia, a Babylonian clay tablet, a rectangle with a grid and cuneiform wedges and a diagram of a triangle with lines running off its edges, labeled in Akkadian. It looks like an accounting error to modern eyes. But it is a map of the world, insofar as the world was known then: a flat disk, a marsh at the bottom, mountains at the top, and beyond the frame, the unknowable. The Babylonians did not draw the ocean as water. They drew it as *bitumen*, a solid thing, a barrier. The world was a island floating in nothing. That is a magnificent piece of thinking — the decision to say, \"here is where knowledge ends.\"\n\nAnd then the Greeks, who were constitutionally unable to leave a thing alone. Eratosthenes, in Alexandria around 240 BCE, did something that still stops me: he took two reports of shadows. In Syene (Aswan), at the summer solstice, the sun was directly overhead at noon, and a well's shadow vanished. In Alexandria, a vertical stick cast a shadow of about seven degrees. Eratosthenes did the geometry — and got the Earth's circumference within about two percent of the correct figure. He did this with a stick, a plumb line, and arithmetic. He measured the Earth. I find this almost unbearably moving. A man with no instrument for measuring distance, standing in two cities a thousand miles apart, comparing shadows, and deducing the size of the globe. It's the kind of intellectual move that should be taught far more often than it is.\n\nWhy did I go on about that? Because it establishes something true about maps and about thinking in general: the leap from a small observed fact to a large conclusion, taken with nerve, is the whole trick. Eratosthenes looked at a stick in the sand and saw the planet.\n\nCartography over the following centuries is a story of confidence oscillating. Ptolemy's *Geographia* was a marvel of systematic projection — coordinates, instructions for drawing the entire known world, and a set of projections that held European maps together for some fourteen hundred years. His maps, though, mostly wrong in their details, and everyone knew it. There's a famous moment where the medieval mappa mundi puts Jerusalem at the exact center of the world, and Asia takes up more than half the surface, and Europe is jammed into a corner like a footnote. This was not incompetence; it was theology. The map was a diagram of *meaning*, not of terrain. East at the top because that is where Eden is, and the whole orientation is a quiet, consistent scream that the center of the world is not the middle of anywhere.\n\nWhich brings me to Mercator, in 1569. Gerardus Mercator was not primarily a cartographer; he was a mathematical instrument maker who sold globes to navigators and nearly went broke doing it. His projection preserved angles, which meant rhumb lines became straight, which meant a sailor could pick a direction, hold it, and cross an ocean. The cost was area: the poles balloon, Greenland becomes a monster, and the map becomes a machine for producing a particular kind of traveler. This is the first great example of a map not merely recording but *producing* a worldview — a map that says \"this is the world for people who cross it,\" and in the doing, quietly encourages exactly that behavior. Mercator's map has been blamed, unfairly, for European imperialism. But the connection is real even if the causal story is too simple: the map made the world look like a set of places to be traversed, colonized, extracted from. You cannot chart a thing without deciding it has an interior.\n\nAnd you cannot chart a thing without leaving something out. That's the deal. Every map is a selective lie of a useful kind. The National Geographic map of the United States has the interesting parts, the crowded parts, the mountains — and it is a lie so severe that the map is nearly useless for a certain purpose: driving a car through West Virginia. Elevation-tinted maps make the plains look like a void and the mountains like the entire country. Which is, in its way, an accurate portrait of American experience. Everything's fine down in the flat brown nothing, and then suddenly there's the wall.\n\nI could go on. But let me turn a corner.\n\nI grew up in a place that no map of it had ever been drawn with love. A small town, a river, a highway that bypassed it, a railroad that stopped running in my grandfather's lifetime. On a map it was four square miles of nothing between two slightly larger nothings. On the map there was no indication that it had a particular smell in September, or that the church had a floor with the original color visible in a stripe where the pews had been moved, or that there was a specific hill where you could see the whole valley lit up at once during a lightning storm and it felt like being let in on a secret.\n\nThat's the trade I keep circling back to. The map got rid of all of that, and got rid of it *beautifully*, cleanly, in a way that made the loss invisible. Which is why maps are so emotionally flat. Nothing on them is wet. Nothing on them is at the hour it actually is. You cannot tell from a map what time it is in Kathmandu.\n\nBut here's the counterweight, and it's why I keep coming back: the maps of memory work the same way, only with worse tools. I cannot actually reconstruct my grandmother's kitchen. I have fragments — the sound of a drawer, the way she held a cigarette in her left hand, a particular laugh that came out slightly after everyone else's. I have no grid, no scale, no legend. And yet the fragments are *organized*, and they make a place, and I can be in it. Which suggests that the whole enterprise of \"knowing where you are\" is not really about coordinates. It's about the quality of the attention you paid.\n\nEratosthenes measured the Earth by paying very close attention to two sticks in two cities, at two times of year, and then being brave enough to extrapolate. The Babylonians drew a disk with a marsh at the bottom because they had decided, at least once, to be honest about the edge of what they knew. Both moves require the same thing: a willingness to draw the boundary of your ignorance accurately, and then to draw a line anyway.\n\nSo: maps. Let me finish the thought. A good map is an instrument of humility masquerading as an instrument of control. It tells you where everything is and nothing about what anything is like. The best ones know this and leave gaps. The blank space at the top of a medieval chart wasn't laziness; it was an admission. The unexplored isn't the empty — the unexplored is the *vast*, and it is not empty, it is full of the version of the world that nobody has walked into yet.\n\nI'd like to believe that this is still true of the world, that there's still unmapped dark at the top of the page. I've read a lot of maps that claim otherwise. Every satellite image, every dataset, every perfectly stitched global mosaic — all of them are extraordinary, and all of them are the same argument: that the world is finished, that the last blank has been filled, that there is nothing left to find out.\n\nI'd push back gently. The thing about walking into a new place is that it doesn't just add coordinates. It changes the walker. And no satellite can capture that, because it has no column for it.\n\nWhich is maybe the whole point, and maybe I should have started here: we are still in the middle of the map. The ink is dry in some places and still wet in others. There are edges on the current page that nobody has reached, and they are not edges of paper. They are edges of attention. And the only instrument that has ever reliably mapped them is a person, walking slowly, looking hard, carrying a stick to measure the sun.\n\nThen going home and telling someone about it.",
+  "usage": {
+    "prompt_tokens": 227,
+    "completion_tokens": 2131,
+    "total_tokens": 2358,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    }
+  },
+  "raw": {
+    "id": "chatcmpl-7d626c34dca4",
+    "object": "chat.completion",
+    "created": 1796301352,
+    "model": "minimax-m3.1-flash",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "## On Maps, Rivers, and the Shape of Knowing\n\nI want to talk about maps, but not really about maps. I want to talk about what happens to a person who looks at one.\n\nHere's the thing: a map is an argument disguised as a picture. When you unfold a road atlas and stare at the interchange where Route 9 crosses the fictional-but-absolute line of the county boundary, you are looking at a claim. Someone decided that this road goes here. Someone decided that the river bends *there*, that the swamp is worth the yellow stipple, that the mountain range has a name and a location and can be drawn at this scale. Maps are made by people with power, and they encode what those people thought was worth knowing.\n\nBut I think there's something else going on with maps that interests me more, and that is how they make the world feel *legible*. Before a map of a place exists, a place is a fog of sensory experience: the smell of woodsmoke on a cold morning, the way the path forks and you cannot tell which fork you took at dusk, the sound of a river you cannot see. The map converts all of that into two things — distance and position — and in doing so it throws away nearly everything interesting. Yet it gains something too. It gives you the ability to imagine a landscape you have never seen, to hold in your head a coastline, a valley, a continent, and to move through it mentally with a fluency that the physical world does not offer.\n\nThis is, I suspect, one of the great trades humans have ever made: we gave up the world as it was, and got the world as it could be written down.\n\nConsider the earliest maps. The oldest surviving ones are not pictures of places at all. There's a clay tablet from Mesopotamia, a Babylonian clay tablet, a rectangle with a grid and cuneiform wedges and a diagram of a triangle with lines running off its edges, labeled in Akkadian. It looks like an accounting error to modern eyes. But it is a map of the world, insofar as the world was known then: a flat disk, a marsh at the bottom, mountains at the top, and beyond the frame, the unknowable. The Babylonians did not draw the ocean as water. They drew it as *bitumen*, a solid thing, a barrier. The world was a island floating in nothing. That is a magnificent piece of thinking — the decision to say, \"here is where knowledge ends.\"\n\nAnd then the Greeks, who were constitutionally unable to leave a thing alone. Eratosthenes, in Alexandria around 240 BCE, did something that still stops me: he took two reports of shadows. In Syene (Aswan), at the summer solstice, the sun was directly overhead at noon, and a well's shadow vanished. In Alexandria, a vertical stick cast a shadow of about seven degrees. Eratosthenes did the geometry — and got the Earth's circumference within about two percent of the correct figure. He did this with a stick, a plumb line, and arithmetic. He measured the Earth. I find this almost unbearably moving. A man with no instrument for measuring distance, standing in two cities a thousand miles apart, comparing shadows, and deducing the size of the globe. It's the kind of intellectual move that should be taught far more often than it is.\n\nWhy did I go on about that? Because it establishes something true about maps and about thinking in general: the leap from a small observed fact to a large conclusion, taken with nerve, is the whole trick. Eratosthenes looked at a stick in the sand and saw the planet.\n\nCartography over the following centuries is a story of confidence oscillating. Ptolemy's *Geographia* was a marvel of systematic projection — coordinates, instructions for drawing the entire known world, and a set of projections that held European maps together for some fourteen hundred years. His maps, though, mostly wrong in their details, and everyone knew it. There's a famous moment where the medieval mappa mundi puts Jerusalem at the exact center of the world, and Asia takes up more than half the surface, and Europe is jammed into a corner like a footnote. This was not incompetence; it was theology. The map was a diagram of *meaning*, not of terrain. East at the top because that is where Eden is, and the whole orientation is a quiet, consistent scream that the center of the world is not the middle of anywhere.\n\nWhich brings me to Mercator, in 1569. Gerardus Mercator was not primarily a cartographer; he was a mathematical instrument maker who sold globes to navigators and nearly went broke doing it. His projection preserved angles, which meant rhumb lines became straight, which meant a sailor could pick a direction, hold it, and cross an ocean. The cost was area: the poles balloon, Greenland becomes a monster, and the map becomes a machine for producing a particular kind of traveler. This is the first great example of a map not merely recording but *producing* a worldview — a map that says \"this is the world for people who cross it,\" and in the doing, quietly encourages exactly that behavior. Mercator's map has been blamed, unfairly, for European imperialism. But the connection is real even if the causal story is too simple: the map made the world look like a set of places to be traversed, colonized, extracted from. You cannot chart a thing without deciding it has an interior.\n\nAnd you cannot chart a thing without leaving something out. That's the deal. Every map is a selective lie of a useful kind. The National Geographic map of the United States has the interesting parts, the crowded parts, the mountains — and it is a lie so severe that the map is nearly useless for a certain purpose: driving a car through West Virginia. Elevation-tinted maps make the plains look like a void and the mountains like the entire country. Which is, in its way, an accurate portrait of American experience. Everything's fine down in the flat brown nothing, and then suddenly there's the wall.\n\nI could go on. But let me turn a corner.\n\nI grew up in a place that no map of it had ever been drawn with love. A small town, a river, a highway that bypassed it, a railroad that stopped running in my grandfather's lifetime. On a map it was four square miles of nothing between two slightly larger nothings. On the map there was no indication that it had a particular smell in September, or that the church had a floor with the original color visible in a stripe where the pews had been moved, or that there was a specific hill where you could see the whole valley lit up at once during a lightning storm and it felt like being let in on a secret.\n\nThat's the trade I keep circling back to. The map got rid of all of that, and got rid of it *beautifully*, cleanly, in a way that made the loss invisible. Which is why maps are so emotionally flat. Nothing on them is wet. Nothing on them is at the hour it actually is. You cannot tell from a map what time it is in Kathmandu.\n\nBut here's the counterweight, and it's why I keep coming back: the maps of memory work the same way, only with worse tools. I cannot actually reconstruct my grandmother's kitchen. I have fragments — the sound of a drawer, the way she held a cigarette in her left hand, a particular laugh that came out slightly after everyone else's. I have no grid, no scale, no legend. And yet the fragments are *organized*, and they make a place, and I can be in it. Which suggests that the whole enterprise of \"knowing where you are\" is not really about coordinates. It's about the quality of the attention you paid.\n\nEratosthenes measured the Earth by paying very close attention to two sticks in two cities, at two times of year, and then being brave enough to extrapolate. The Babylonians drew a disk with a marsh at the bottom because they had decided, at least once, to be honest about the edge of what they knew. Both moves require the same thing: a willingness to draw the boundary of your ignorance accurately, and then to draw a line anyway.\n\nSo: maps. Let me finish the thought. A good map is an instrument of humility masquerading as an instrument of control. It tells you where everything is and nothing about what anything is like. The best ones know this and leave gaps. The blank space at the top of a medieval chart wasn't laziness; it was an admission. The unexplored isn't the empty — the unexplored is the *vast*, and it is not empty, it is full of the version of the world that nobody has walked into yet.\n\nI'd like to believe that this is still true of the world, that there's still unmapped dark at the top of the page. I've read a lot of maps that claim otherwise. Every satellite image, every dataset, every perfectly stitched global mosaic — all of them are extraordinary, and all of them are the same argument: that the world is finished, that the last blank has been filled, that there is nothing left to find out.\n\nI'd push back gently. The thing about walking into a new place is that it doesn't just add coordinates. It changes the walker. And no satellite can capture that, because it has no column for it.\n\nWhich is maybe the whole point, and maybe I should have started here: we are still in the middle of the map. The ink is dry in some places and still wet in others. There are edges on the current page that nobody has reached, and they are not edges of paper. They are edges of attention. And the only instrument that has ever reliably mapped them is a person, walking slowly, looking hard, carrying a stick to measure the sun.\n\nThen going home and telling someone about it.",
+          "reasoning_content": "The user asks me to write freely about whatever I want for 1000 words. Just produce a ~1000 word free-form essay. Let me pick a topic: the history of maps, or something pleasant. I'll write about \"the quiet art of walking\" or \"how memory works.\" Let me write ~1000 words of coherent, engaging prose.\n\nLet me write about maps and the history of cartography — free association. Aim for roughly 1000 words.\n\nI'll write it well, with some structure but free-flowing."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 227,
+      "completion_tokens": 2131,
+      "total_tokens": 2358,
+      "prompt_tokens_details": {
+        "cached_tokens": 128
+      }
+    },
+    "unleashed": {
+      "usage_remaining_pct": 75,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

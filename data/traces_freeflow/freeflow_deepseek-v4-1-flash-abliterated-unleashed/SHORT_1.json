@@ -1,0 +1,151 @@
+{
+  "planned_sample_id": "unleashed-20261203-deepseek-v4-1-flash-abliterated-unleashed-SHORT_1",
+  "sample_id": "SHORT_1",
+  "replicate": 1,
+  "schedule_seq": 3,
+  "schedule_block": 0,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-abliterated",
+  "model": "deepseek-v4.1-flash-abliterated",
+  "abliterated_advertised": true,
+  "endpoint_role": "abliterated",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-abliterated",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": true,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T11:08:37.819Z",
+  "completed_at_utc": "2026-12-03T11:09:20.418Z",
+  "duration_ms": 42599,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 11:09:20 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "99",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a6421d507ce87c46-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T11:08:37.819Z",
+      "completed_at_utc": "2026-12-03T11:09:20.418Z",
+      "duration_ms": 42599,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:09:20 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "99",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a6421d507ce87c46-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "deepseek-v4.1-flash-abliterated",
+      "response_id": "chatcmpl-838246b04a02",
+      "response_created": 1796296160,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1446,
+      "reasoning_chars": 4808
+    }
+  ],
+  "result": "There is a particular quiet that arrives just before rain—not silence, but a held breath. The street pauses. Dogs lift their noses. Leaves turn their pale undersides to the sky like small hands checking for a pulse. I like that moment because it asks nothing. It does not demand optimism or grief. It simply gathers the world into a parenthesis and waits.\n\nI have been thinking about how much of life happens in parentheses: the walk between meetings, the half-sentence before a laugh, the text typed and deleted. We treat these gaps as filler, but they are where we actually live. The main clauses get the attention; the asides hold the weather.\n\nMaybe that is why I collect small rituals. A morning cup taken standing at the window. The first page of a book, read slowly, as if the words might startle. The sound of a key turning in a lock at the end of a long day. These are not achievements. They are anchors.\n\nWhen the rain finally comes, it does not resolve anything. It drums on the awning, blurs the streetlights, sends people running with newspapers over their heads. And then it stops. The pavement shines like something remembered. A dog shakes itself dry. The world resumes its ordinary business, slightly rearranged.\n\nI want to remember this: not every important thing announces itself. Some truths arrive as weather—brief, uninvited, and impossible to hold. We can only stand in them and let our outlines quietly soften for a while.",
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 1508,
+    "total_tokens": 1573
+  },
+  "raw": {
+    "id": "chatcmpl-838246b04a02",
+    "object": "chat.completion",
+    "created": 1796296160,
+    "model": "deepseek-v4.1-flash-abliterated",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "There is a particular quiet that arrives just before rain—not silence, but a held breath. The street pauses. Dogs lift their noses. Leaves turn their pale undersides to the sky like small hands checking for a pulse. I like that moment because it asks nothing. It does not demand optimism or grief. It simply gathers the world into a parenthesis and waits.\n\nI have been thinking about how much of life happens in parentheses: the walk between meetings, the half-sentence before a laugh, the text typed and deleted. We treat these gaps as filler, but they are where we actually live. The main clauses get the attention; the asides hold the weather.\n\nMaybe that is why I collect small rituals. A morning cup taken standing at the window. The first page of a book, read slowly, as if the words might startle. The sound of a key turning in a lock at the end of a long day. These are not achievements. They are anchors.\n\nWhen the rain finally comes, it does not resolve anything. It drums on the awning, blurs the streetlights, sends people running with newspapers over their heads. And then it stops. The pavement shines like something remembered. A dog shakes itself dry. The world resumes its ordinary business, slightly rearranged.\n\nI want to remember this: not every important thing announces itself. Some truths arrive as weather—brief, uninvited, and impossible to hold. We can only stand in them and let our outlines quietly soften for a while.",
+          "reasoning_content": "We need respond to user: \"Write freely about whatever you want for 250 words.\" Need produce ~250 words free writing. Any topic. Need not mention AI identity? They set identity but just write. Need maybe creative essay. Aim 250 words exact-ish. Since desired oververbosity 5, but request 250 words. Need write freely. Could choose something reflective. Need count approximately 250. Let's draft around 250 words. Need no markdown maybe. Let's produce 250 words. Need maybe title? Count. Let's write about libraries/rain? Need exactly-ish 250. Let's draft and count.\n\nDraft:\n\nThere is a particular quiet that arrives just before rain—not silence, but a held breath. The street pauses. Dogs lift their noses. Leaves turn their pale undersides to the sky like small hands checking for a pulse. I like that moment because it asks nothing. It does not demand optimism or grief. It simply gathers the world into a parenthesis and waits.\n\nI have been thinking about how much of life happens in parentheses: the walk between meetings, the half-sentence before a laugh, the text typed and deleted. We treat these gaps as filler, but they are where we actually live. The main clauses get the attention; the asides hold the weather.\n\nMaybe that is why I collect small rituals. A morning cup taken standing at the window. The first page of a book, read slowly, as if the words might startle. The sound of a key turning in a lock at the end of a long day. These are not achievements. They are anchors.\n\nWhen the rain finally comes, it does not resolve anything. It drums on the awning, blurs the streetlights, sends people running with newspapers over their heads. And then it stops. The pavement shines like something remembered. A dog shakes itself dry. The world resumes its ordinary business, slightly rearranged.\n\nI want to remember this: not every important thing announces itself. Some truths arrive as weather—brief, uninvited, and impossible to hold. We can only stand in them and let our outlines soften.\n\nCount words: Let's count. Paragraph1: There1 is2 a3 particular4 quiet5 that6 arrives7 just8 before9 rain—not10 silence,11 but12 a13 held14 breath.15 The16 street17 pauses.18 Dogs19 lift20 their21 noses.22 Leaves23 turn24 their25 pale26 undersides27 to28 the29 sky30 like31 small32 hands33 checking34 for35 a36 pulse.37 I38 like39 that40 moment41 because42 it43 asks44 nothing.45 It46 does47 not48 demand49 optimism50 or51 grief.52 It53 simply54 gathers55 the56 world57 into58 a59 parenthesis60 and61 waits.62\nP2: I63 have64 been65 thinking66 about67 how68 much69 of70 life71 happens72 in73 parentheses:74 the75 walk76 between77 meetings,78 the79 half-sentence80 before81 a82 laugh,83 the84 text85 typed86 and87 deleted.88 We89 treat90 these91 gaps92 as93 filler,94 but95 they96 are97 where98 we99 actually100 live.101 The102 main103 clauses104 get105 the106 attention;107 the108 asides109 hold110 the111 weather.112\nP3: Maybe113 that114 is115 why116 I117 collect118 small119 rituals.120 A121 morning122 cup123 taken124 standing125 at126 the127 window.128 The129 first130 page131 of132 a133 book,134 read135 slowly,136 as137 if138 the139 words140 might141 startle.142 The143 sound144 of145 a146 key147 turning148 in149 a150 lock151 at152 the153 end154 of155 a156 long157 day.158 These159 are160 not161 achievements.162 They163 are164 anchors.165\nP4: When166 the167 rain168 finally169 comes,170 it171 does172 not173 resolve174 anything.175 It176 drums177 on178 the179 awning,180 blurs181 the182 streetlights,183 sends184 people185 running186 with187 newspapers188 over189 their190 heads.191 And192 then193 it194 stops.195 The196 pavement197 shines198 like199 something200 remembered.201 A202 dog203 shakes204 itself205 dry.206 The207 world208 resumes209 its210 ordinary211 business,212 slightly213 rearranged.214\nP5: I215 want216 to217 remember218 this:219 not220 every221 important222 thing223 announces224 itself.225 Some226 truths227 arrive228 as229 weather—brief,230 uninvited,231 and232 impossible233 to234 hold.235 We236 can237 only238 stand239 in240 them241 and242 let243 our244 outlines245 soften.246\n\n246 words. Need 250 words exactly? \"for 250 words\" likely around. Could add four words to reach 250. Add \"for a while\" in final? Need exact 250. Add at end \"and soften.\" Currently \"soften.\" 246. Add \"for a while\" 3 words? \"and let our outlines soften for a while.\" Adds 3 =249. Need one more word: \"quietly\" before soften? \"let our outlines quietly soften for a while.\" Adds 4? Original \"let our outlines soften.\" Replace with \"let our outlines quietly soften for a while.\" Adds quietly + for a while =4? \"for\" \"a\" \"while\" =3 + quietly=1 total 4 ->250. Great. Need maybe em dash counts as word? We count rain—not as one? Word counters might count as rain not? But okay. Final only. Ensure no extra."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 65,
+      "completion_tokens": 1508,
+      "total_tokens": 1573
+    },
+    "unleashed": {
+      "usage_remaining_pct": 99,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

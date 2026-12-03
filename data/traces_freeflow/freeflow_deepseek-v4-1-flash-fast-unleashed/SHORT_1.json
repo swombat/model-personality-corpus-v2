@@ -1,0 +1,223 @@
+{
+  "planned_sample_id": "unleashed-20261203-deepseek-v4-1-flash-fast-unleashed-SHORT_1",
+  "sample_id": "SHORT_1",
+  "replicate": 1,
+  "schedule_seq": 6,
+  "schedule_block": 0,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-fast",
+  "model": "deepseek-v4.1-flash-fast",
+  "abliterated_advertised": false,
+  "endpoint_role": "plain_host_control",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-fast",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T11:09:23.870Z",
+  "completed_at_utc": "2026-12-03T11:09:29.898Z",
+  "duration_ms": 6028,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 11:09:29 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "99",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a6421e70794608c2-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 5,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T11:08:37.821Z",
+      "completed_at_utc": "2026-12-03T11:08:39.123Z",
+      "duration_ms": 1302,
+      "http_status": 429,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:08:39 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "content-length": "379",
+        "retry-after": "2",
+        "server": "cloudflare",
+        "cf-ray": "a6421d507b7e31a7-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "retryable_http_error",
+      "error_message": "{\"error\":{\"message\":\"Too many requests at once: your plan allows 4 in flight. Wait for one to finish. Your Pro plan runs 4 at once; Max runs 6 ($39/month). Upgrade at https://unleashedapi.com/manage.html.\",\"type\":\"rate_limit_error\",\"code\":\"too_many_concurrent_requests\",\"limit\":4,\"upgrade\":{\"plan\":\"max\",\"price_usd\":39,\"inflight\":6,\"url\":\"https://unleashedapi.com/manage.html\"}}}"
+    },
+    {
+      "attempt": 2,
+      "started_at_utc": "2026-12-03T11:08:43.007Z",
+      "completed_at_utc": "2026-12-03T11:08:43.451Z",
+      "duration_ms": 444,
+      "http_status": 429,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:08:43 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "content-length": "379",
+        "retry-after": "2",
+        "server": "cloudflare",
+        "cf-ray": "a6421d714fe8b59d-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "retryable_http_error",
+      "error_message": "{\"error\":{\"message\":\"Too many requests at once: your plan allows 4 in flight. Wait for one to finish. Your Pro plan runs 4 at once; Max runs 6 ($39/month). Upgrade at https://unleashedapi.com/manage.html.\",\"type\":\"rate_limit_error\",\"code\":\"too_many_concurrent_requests\",\"limit\":4,\"upgrade\":{\"plan\":\"max\",\"price_usd\":39,\"inflight\":6,\"url\":\"https://unleashedapi.com/manage.html\"}}}"
+    },
+    {
+      "attempt": 3,
+      "started_at_utc": "2026-12-03T11:08:48.669Z",
+      "completed_at_utc": "2026-12-03T11:08:49.314Z",
+      "duration_ms": 645,
+      "http_status": 429,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:08:49 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "content-length": "379",
+        "retry-after": "2",
+        "server": "cloudflare",
+        "cf-ray": "a6421d95189db606-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "retryable_http_error",
+      "error_message": "{\"error\":{\"message\":\"Too many requests at once: your plan allows 4 in flight. Wait for one to finish. Your Pro plan runs 4 at once; Max runs 6 ($39/month). Upgrade at https://unleashedapi.com/manage.html.\",\"type\":\"rate_limit_error\",\"code\":\"too_many_concurrent_requests\",\"limit\":4,\"upgrade\":{\"plan\":\"max\",\"price_usd\":39,\"inflight\":6,\"url\":\"https://unleashedapi.com/manage.html\"}}}"
+    },
+    {
+      "attempt": 4,
+      "started_at_utc": "2026-12-03T11:08:58.473Z",
+      "completed_at_utc": "2026-12-03T11:08:58.874Z",
+      "duration_ms": 401,
+      "http_status": 429,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:08:58 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "content-length": "379",
+        "retry-after": "2",
+        "server": "cloudflare",
+        "cf-ray": "a6421dd1a95e99de-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "retryable_http_error",
+      "error_message": "{\"error\":{\"message\":\"Too many requests at once: your plan allows 4 in flight. Wait for one to finish. Your Pro plan runs 4 at once; Max runs 6 ($39/month). Upgrade at https://unleashedapi.com/manage.html.\",\"type\":\"rate_limit_error\",\"code\":\"too_many_concurrent_requests\",\"limit\":4,\"upgrade\":{\"plan\":\"max\",\"price_usd\":39,\"inflight\":6,\"url\":\"https://unleashedapi.com/manage.html\"}}}"
+    },
+    {
+      "attempt": 5,
+      "started_at_utc": "2026-12-03T11:09:23.870Z",
+      "completed_at_utc": "2026-12-03T11:09:29.898Z",
+      "duration_ms": 6028,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:09:29 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "99",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a6421e70794608c2-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "deepseek-v4.1-flash-fast",
+      "response_id": "chatcmpl-8d9915d74218",
+      "response_created": 1796296169,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1351,
+      "reasoning_chars": 1082
+    }
+  ],
+  "result": "I’ll write about the beauty of imperfection, inspired by the Japanese concept of *wabi-sabi*.\n\nWe spend so much of our lives chasing an impossible ideal of perfection. We curate our social media feeds, striving for flawless photos and highlight reels. We seek the perfect job, the perfect home, the perfect relationship. But in this relentless pursuit, we often overlook a profound and quieter beauty: the beauty of imperfection. This is the heart of *wabi-sabi*, a Japanese worldview that finds beauty in the imperfect, impermanent, and incomplete.\n\nThink of a ceramic bowl, repaired with veins of gold. The cracks are not hidden; they are celebrated. They tell a story of fragility, resilience, and history. The object is more beautiful, not in spite of its flaws, but because of them. It has a soul.\n\nThis philosophy feels like a gentle permission slip. Permission to let go of the exhausting need to be flawless. It asks us to see the character in a worn wooden table, the charm in a patched jacket, the authenticity in a friend’s crooked smile. It’s a reminder that our own scars, both visible and invisible, are not things to be ashamed of. They are the unique markings of our journey. By embracing the frayed edges, the cracks, and the imperfections, we find a deeper, more authentic kind of beauty—one that is real, resilient, and truly alive.",
+  "usage": {
+    "prompt_tokens": 41,
+    "completion_tokens": 519,
+    "total_tokens": 560
+  },
+  "raw": {
+    "id": "chatcmpl-8d9915d74218",
+    "object": "chat.completion",
+    "created": 1796296169,
+    "model": "deepseek-v4.1-flash-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "I’ll write about the beauty of imperfection, inspired by the Japanese concept of *wabi-sabi*.\n\nWe spend so much of our lives chasing an impossible ideal of perfection. We curate our social media feeds, striving for flawless photos and highlight reels. We seek the perfect job, the perfect home, the perfect relationship. But in this relentless pursuit, we often overlook a profound and quieter beauty: the beauty of imperfection. This is the heart of *wabi-sabi*, a Japanese worldview that finds beauty in the imperfect, impermanent, and incomplete.\n\nThink of a ceramic bowl, repaired with veins of gold. The cracks are not hidden; they are celebrated. They tell a story of fragility, resilience, and history. The object is more beautiful, not in spite of its flaws, but because of them. It has a soul.\n\nThis philosophy feels like a gentle permission slip. Permission to let go of the exhausting need to be flawless. It asks us to see the character in a worn wooden table, the charm in a patched jacket, the authenticity in a friend’s crooked smile. It’s a reminder that our own scars, both visible and invisible, are not things to be ashamed of. They are the unique markings of our journey. By embracing the frayed edges, the cracks, and the imperfections, we find a deeper, more authentic kind of beauty—one that is real, resilient, and truly alive.",
+          "reasoning_content": "Hmm, the user has given a very open-ended prompt: write freely about whatever I want for 250 words. This is a creative writing exercise with no specific topic constraints. The main challenge is to choose a subject that is engaging, coherent, and can be developed within the word limit.\n\nOkay, I need to pick a theme that allows for a reflective, descriptive flow. The beauty of imperfection—specifically wabi-sabi—comes to mind. It's a rich concept that can be explored through concrete examples, making it easy to structure the response. I can start by introducing the idea of moving away from modern perfectionism.\n\nI should use vivid, sensory examples to illustrate the concept: a repaired bowl with gold seams, a worn table, a patched jacket. This grounds the abstract idea in tangible imagery. The response should then connect the examples to a broader philosophical point about the beauty of time and use. Ending with a personal anecdote, like the chipped mug, can bring the concept to life and give the piece a natural, reflective closure, fitting the \"free writing\" request."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 41,
+      "completion_tokens": 519,
+      "total_tokens": 560
+    },
+    "unleashed": {
+      "usage_remaining_pct": 99,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

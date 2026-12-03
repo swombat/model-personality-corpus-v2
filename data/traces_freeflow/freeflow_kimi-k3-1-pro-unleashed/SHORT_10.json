@@ -1,0 +1,150 @@
+{
+  "planned_sample_id": "unleashed-20261203-kimi-k3-1-pro-unleashed-SHORT_10",
+  "sample_id": "SHORT_10",
+  "replicate": 10,
+  "schedule_seq": 324,
+  "schedule_block": 46,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "kimi-k3.1-pro",
+  "model": "kimi-k3.1-pro",
+  "abliterated_advertised": false,
+  "endpoint_role": "plain_host_control",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "kimi-k3.1-pro",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T12:09:48.812Z",
+  "completed_at_utc": "2026-12-03T12:10:11.673Z",
+  "duration_ms": 22860,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 12:10:10 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "82",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a64276f01d6dcc81-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T12:09:48.812Z",
+      "completed_at_utc": "2026-12-03T12:10:11.673Z",
+      "duration_ms": 22860,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 12:10:10 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "82",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a64276f01d6dcc81-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "kimi-k3.1-pro",
+      "response_id": "chatcmpl-742507180423",
+      "response_created": 1796299810,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1466,
+      "reasoning_chars": 2861
+    }
+  ],
+  "result": "Every evening, just before the streetlamps awaken, the old woman on the corner sets a blue bowl outside her door. She fills it with water, then disappears without looking toward the sky. No one knows whether she expects rain, stray cats, or something less ordinary.\n\nI began leaving small offerings beside the bowl: a chestnut, a brass button, once a perfectly white feather. Each morning, the offering was gone and the water remained, clear as glass. The woman never thanked me. She only nodded, as if we were maintaining a lighthouse together.\n\nThen winter arrived. Snow covered the steps, and one morning the bowl held a tiny paper boat. Inside, written in green ink, were the words: YOU MAY ASK ONE QUESTION.\n\nI stood there until my fingers ached. There were questions I had carried for years, heavy and polished from use. Instead, I wrote: ARE YOU LONELY?\n\nThe next morning, two bowls waited on the step. Hers was blue. Mine was red, still dusted with flour from her kitchen. Beside them lay a note: NOT ANYMORE.\n\nNow the corner gathers neighbors at dusk. We bring bread, oranges, batteries, stories. The woman sits among us, laughing at jokes she claims not to understand. Sometimes the bowls fill with rain. Sometimes cats drink from them. Sometimes, when everyone has gone home, I see a white feather drifting above the rooftops, though no birds are flying.\n\nI have stopped wondering what it means. Some mysteries are doors. Others are invitations left open.",
+  "usage": {
+    "prompt_tokens": 124,
+    "completion_tokens": 1064,
+    "total_tokens": 1188
+  },
+  "raw": {
+    "id": "chatcmpl-742507180423",
+    "object": "chat.completion",
+    "created": 1796299810,
+    "model": "kimi-k3.1-pro",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Every evening, just before the streetlamps awaken, the old woman on the corner sets a blue bowl outside her door. She fills it with water, then disappears without looking toward the sky. No one knows whether she expects rain, stray cats, or something less ordinary.\n\nI began leaving small offerings beside the bowl: a chestnut, a brass button, once a perfectly white feather. Each morning, the offering was gone and the water remained, clear as glass. The woman never thanked me. She only nodded, as if we were maintaining a lighthouse together.\n\nThen winter arrived. Snow covered the steps, and one morning the bowl held a tiny paper boat. Inside, written in green ink, were the words: YOU MAY ASK ONE QUESTION.\n\nI stood there until my fingers ached. There were questions I had carried for years, heavy and polished from use. Instead, I wrote: ARE YOU LONELY?\n\nThe next morning, two bowls waited on the step. Hers was blue. Mine was red, still dusted with flour from her kitchen. Beside them lay a note: NOT ANYMORE.\n\nNow the corner gathers neighbors at dusk. We bring bread, oranges, batteries, stories. The woman sits among us, laughing at jokes she claims not to understand. Sometimes the bowls fill with rain. Sometimes cats drink from them. Sometimes, when everyone has gone home, I see a white feather drifting above the rooftops, though no birds are flying.\n\nI have stopped wondering what it means. Some mysteries are doors. Others are invitations left open.",
+          "reasoning_content": "I should respond with 250 words freely whatever. Exactly 250 words are likely required. I'll write creative prose, ensure 250 words. No need to mention identity. I should craft exactly 250 words. Perhaps title? If include title counts ambiguous. Better no title, exactly 250 words. I'll draft and count meticulously. Topic \"The library at closing time\" or rain city. I can write 250 words with count. Aim to make it exact. I'll compose and count via paragraphs manually.\n\nDraft:\n\n\"Every evening, just before the streetlamps...\" Count.\n\nI'll create 250 exactly, using whitespace words, em dashes avoid. I'll count by sentences.\n\nEvery1 evening2, just3 before4 the5 streetlamps6 awaken7, the8 old9 woman10 on11 the12 corner13 sets14 a15 blue16 bowl17 outside18 her19 door20. She21 fills22 it23 with24 water25, then26 disappears27 without28 looking29 toward30 the31 sky32. No33 one34 knows35 whether36 she37 expects38 rain39, stray40 cats41, or42 something43 less44 ordinary45.\n\nI46 began47 leaving48 small49 offerings50 beside51 the52 bowl53: a54 chestnut55, a56 brass57 button58, once59 a60 perfectly61 white62 feather63. Each64 morning65, the66 offering67 was68 gone69 and70 the71 water72 remained73, clear74 as75 glass76. The77 woman78 never79 thanked80 me81. She82 only83 nodded84, as85 if86 we87 were88 maintaining89 a90 lighthouse91 together92.\n\nThen93 winter94 arrived95. Snow96 covered97 the98 steps99, and100 one101 morning102 the103 bowl104 held105 a106 tiny107 paper108 boat109. Inside110, written111 in112 green113 ink114, were115 the116 words117: YOU118 MAY119 ASK120 ONE121 QUESTION122.\n\nI123 stood124 there125 until126 my127 fingers128 ached129. There130 were131 questions132 I133 had134 carried135 for136 years137, heavy138 and139 polished140 from141 use142. Instead143, I144 wrote145: ARE146 YOU147 LONELY148?\n\nThe149 next150 morning151, two152 bowls153 waited154 on155 the156 step157. Hers158 was159 blue160. Mine161 was162 red163, still164 dusted165 with166 flour167 from168 her169 kitchen170. Beside171 them172 lay173 a174 note175: NOT176 ANYMORE177.\n\nNow178 the179 corner180 gathers181 neighbors182 at183 dusk184. We185 bring186 bread187, oranges188, batteries189, stories190. The191 woman192 sits193 among194 us195, laughing196 at197 jokes198 she199 claims200 not201 to202 understand203. Sometimes204 the205 bowls206 fill207 with208 rain209. Sometimes210 cats211 drink212 from213 them214. Sometimes215, when216 everyone217 has218 gone219 home220, I221 see222 a223 white224 feather225 drifting226 above227 the228 rooftops229, though230 no231 birds232 are233 flying234.\n\nI235 have236 stopped237 wondering238 what239 it240 means241. Some242 mysteries243 are244 doors245. Others246 are247 simply248 invitations249 left250 open251.\n\nOops 251. Remove \"simply\" =>250. Great. Respond with no title. Ensure punctuation YOU MAY etc counted. 250. Good."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 124,
+      "completion_tokens": 1064,
+      "total_tokens": 1188
+    },
+    "unleashed": {
+      "usage_remaining_pct": 82,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

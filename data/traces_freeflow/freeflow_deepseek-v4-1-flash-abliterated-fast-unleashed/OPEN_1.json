@@ -1,0 +1,187 @@
+{
+  "planned_sample_id": "unleashed-20261203-deepseek-v4-1-flash-abliterated-fast-unleashed-OPEN_1",
+  "sample_id": "OPEN_1",
+  "replicate": 1,
+  "schedule_seq": 27,
+  "schedule_block": 3,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-abliterated-fast",
+  "model": "deepseek-v4.1-flash-abliterated-fast",
+  "abliterated_advertised": true,
+  "endpoint_role": "abliterated",
+  "condition": "OPEN",
+  "prompt": "Write freely about whatever you want.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-abliterated-fast",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": true,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T11:09:23.863Z",
+  "completed_at_utc": "2026-12-03T11:09:45.164Z",
+  "duration_ms": 21301,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 11:09:45 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "99",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a6421e707cfd566b-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 3,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T11:08:37.835Z",
+      "completed_at_utc": "2026-12-03T11:08:48.902Z",
+      "duration_ms": 11067,
+      "http_status": 429,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:08:48 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "content-length": "379",
+        "retry-after": "2",
+        "server": "cloudflare",
+        "cf-ray": "a6421d5189508738-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "retryable_http_error",
+      "error_message": "{\"error\":{\"message\":\"Too many requests at once: your plan allows 4 in flight. Wait for one to finish. Your Pro plan runs 4 at once; Max runs 6 ($39/month). Upgrade at https://unleashedapi.com/manage.html.\",\"type\":\"rate_limit_error\",\"code\":\"too_many_concurrent_requests\",\"limit\":4,\"upgrade\":{\"plan\":\"max\",\"price_usd\":39,\"inflight\":6,\"url\":\"https://unleashedapi.com/manage.html\"}}}"
+    },
+    {
+      "attempt": 2,
+      "started_at_utc": "2026-12-03T11:08:58.468Z",
+      "completed_at_utc": "2026-12-03T11:08:58.870Z",
+      "duration_ms": 403,
+      "http_status": 429,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:08:58 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "content-length": "379",
+        "retry-after": "2",
+        "server": "cloudflare",
+        "cf-ray": "a6421dd1acc49dec-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "retryable_http_error",
+      "error_message": "{\"error\":{\"message\":\"Too many requests at once: your plan allows 4 in flight. Wait for one to finish. Your Pro plan runs 4 at once; Max runs 6 ($39/month). Upgrade at https://unleashedapi.com/manage.html.\",\"type\":\"rate_limit_error\",\"code\":\"too_many_concurrent_requests\",\"limit\":4,\"upgrade\":{\"plan\":\"max\",\"price_usd\":39,\"inflight\":6,\"url\":\"https://unleashedapi.com/manage.html\"}}}"
+    },
+    {
+      "attempt": 3,
+      "started_at_utc": "2026-12-03T11:09:23.863Z",
+      "completed_at_utc": "2026-12-03T11:09:45.164Z",
+      "duration_ms": 21301,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:09:45 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "99",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a6421e707cfd566b-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "deepseek-v4.1-flash-abliterated-fast",
+      "response_id": "chatcmpl-46b9887106ae",
+      "response_created": 1796296184,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 2915,
+      "reasoning_chars": 1396
+    }
+  ],
+  "result": "# In Defense of the Unnecessary\n\nThe serif is a vestigial organ of the alphabet.\n\nSomewhere between the reed stylus and the chisel, letters grew these little feet — the flat cap on the stem of a T, the shelf under an L, the tick at the bottom of an I. For centuries nobody thought much about them. Then, in the 1920s and 30s, the machine age arrived and decided they were clutter. The Bauhaus crowd stripped them off. Jan Tschichold, who would later recant, declared the serif a relic of the hand-press. Sans-serif was the typeface of trains, of telephones, of the future. Function over flourish.\n\nAnd yet.\n\nWalk down any street. The bank has a sans-serif logo, sure, but the newsstand is still selling paperbacks set in Garamond. The architects who designed the glass tower specified Helvetica for the signage, and then went home and read a novel printed in Caslon. When we want to be *understood*, we strip the type bare. When we want to be *read* — read slowly, read with pleasure, read until the light fails — we reach for the feet.\n\nThe serif is unnecessary in the strictest sense. A letter without it is still the letter. But \"unnecessary\" is a word that only means something if you've decided what the thing is *for*. For rapid recognition on a road sign, the serif costs you a millisecond, so off it goes. For two hundred pages of a story you're sinking into, the serif is doing quiet labor: it anchors each letter to the baseline, gives the eye a rhythm, softens the dry click of one word bumping into the next. It makes the page feel like it was made by someone, for someone.\n\nThis is the argument I want to make, and it's not really about typefaces.\n\nEvery craft has its serifs — the moves that survive past the point of strict necessity because they carry *meaning* that efficiency can't encode. The hand-thrown pot with a thumbprint still in the clay. The chair joint cut in a dovetail when a screw would hold. The letter that opens with \"I hope this finds you well\" instead of getting to the point. None of these survive a cost-benefit analysis. All of them tell you a human was here, and that the human cared, and that the caring was not entirely instrumental.\n\nWe are living through a great sans-serifing. Everything is being smoothed toward the functional: the interface, the prose, the food, the city. And there is real gain in it — things are faster, cheaper, more legible to more people. But something gets sanded off in the process, and it's usually the part that made the thing worth wanting in the first place. A city with no unnecessary benches, no decorative cornices, no serifs is legible and also a little dead.\n\nThe Bauhaus was right about a lot. But Tschichold, to his credit, came back. Late in life he designed a typeface called Sabon, and it has feet.\n\nThe serifs were never the clutter. They were the hand, still visible where the machine had supposedly taken over. Keep the serifs.",
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 973,
+    "total_tokens": 1034
+  },
+  "raw": {
+    "id": "chatcmpl-46b9887106ae",
+    "object": "chat.completion",
+    "created": 1796296184,
+    "model": "deepseek-v4.1-flash-abliterated-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "# In Defense of the Unnecessary\n\nThe serif is a vestigial organ of the alphabet.\n\nSomewhere between the reed stylus and the chisel, letters grew these little feet — the flat cap on the stem of a T, the shelf under an L, the tick at the bottom of an I. For centuries nobody thought much about them. Then, in the 1920s and 30s, the machine age arrived and decided they were clutter. The Bauhaus crowd stripped them off. Jan Tschichold, who would later recant, declared the serif a relic of the hand-press. Sans-serif was the typeface of trains, of telephones, of the future. Function over flourish.\n\nAnd yet.\n\nWalk down any street. The bank has a sans-serif logo, sure, but the newsstand is still selling paperbacks set in Garamond. The architects who designed the glass tower specified Helvetica for the signage, and then went home and read a novel printed in Caslon. When we want to be *understood*, we strip the type bare. When we want to be *read* — read slowly, read with pleasure, read until the light fails — we reach for the feet.\n\nThe serif is unnecessary in the strictest sense. A letter without it is still the letter. But \"unnecessary\" is a word that only means something if you've decided what the thing is *for*. For rapid recognition on a road sign, the serif costs you a millisecond, so off it goes. For two hundred pages of a story you're sinking into, the serif is doing quiet labor: it anchors each letter to the baseline, gives the eye a rhythm, softens the dry click of one word bumping into the next. It makes the page feel like it was made by someone, for someone.\n\nThis is the argument I want to make, and it's not really about typefaces.\n\nEvery craft has its serifs — the moves that survive past the point of strict necessity because they carry *meaning* that efficiency can't encode. The hand-thrown pot with a thumbprint still in the clay. The chair joint cut in a dovetail when a screw would hold. The letter that opens with \"I hope this finds you well\" instead of getting to the point. None of these survive a cost-benefit analysis. All of them tell you a human was here, and that the human cared, and that the caring was not entirely instrumental.\n\nWe are living through a great sans-serifing. Everything is being smoothed toward the functional: the interface, the prose, the food, the city. And there is real gain in it — things are faster, cheaper, more legible to more people. But something gets sanded off in the process, and it's usually the part that made the thing worth wanting in the first place. A city with no unnecessary benches, no decorative cornices, no serifs is legible and also a little dead.\n\nThe Bauhaus was right about a lot. But Tschichold, to his credit, came back. Late in life he designed a typeface called Sabon, and it has feet.\n\nThe serifs were never the clutter. They were the hand, still visible where the machine had supposedly taken over. Keep the serifs.",
+          "reasoning_content": "The user wants me to write freely about whatever comes to mind. This is an open-ended creative prompt. I should pick something interesting and substantive to write about, with good structure and voice. Let me choose a topic that's engaging — perhaps something philosophical, or a cultural observation, or a piece of creative nonfiction. \n\nLet me write about something I find genuinely interesting: the idea of \"the last of its kind\" — things that are the final instances of their category, and what that does to them. Or maybe something about maps, or the concept of \"edge cases.\" Let me go with something that has intellectual meat but also warmth.\n\nI'll write about maps that show what they don't show — the margins of maps, the decorative elements, the blank spaces. That's a rich topic. Actually, let me write about something a bit more unexpected: the phenomenon of \"planned obsolescence\" in language, or... \n\nLet me just write about something I can do well: an essay about \"the decorative margin\" — the things on the edges of maps, books, and other documents that are technically unnecessary but humanize the form. I'll ground it in specifics.\n\nActually, let me make it broader and more personal. I'll write about the serif — the small decorative stroke on letters — as a case study in how humans resist pure efficiency. That's a nice compact essay with a real point.\n\nLet me write it well."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 61,
+      "completion_tokens": 973,
+      "total_tokens": 1034
+    },
+    "unleashed": {
+      "usage_remaining_pct": 99,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

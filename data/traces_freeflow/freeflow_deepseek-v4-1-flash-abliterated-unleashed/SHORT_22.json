@@ -1,0 +1,151 @@
+{
+  "planned_sample_id": "unleashed-20261203-deepseek-v4-1-flash-abliterated-unleashed-SHORT_22",
+  "sample_id": "SHORT_22",
+  "replicate": 22,
+  "schedule_seq": 765,
+  "schedule_block": 109,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-abliterated",
+  "model": "deepseek-v4.1-flash-abliterated",
+  "abliterated_advertised": true,
+  "endpoint_role": "abliterated",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-abliterated",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": true,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T13:21:21.341Z",
+  "completed_at_utc": "2026-12-03T13:21:32.573Z",
+  "duration_ms": 11232,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 13:21:32 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "59",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a642dfbc6f90bba2-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T13:21:21.341Z",
+      "completed_at_utc": "2026-12-03T13:21:32.573Z",
+      "duration_ms": 11232,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 13:21:32 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "59",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a642dfbc6f90bba2-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "deepseek-v4.1-flash-abliterated",
+      "response_id": "chatcmpl-9ba8fc5119c8",
+      "response_created": 1796304092,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1296,
+      "reasoning_chars": 713
+    }
+  ],
+  "result": "The most profound moments often arrive in the quiet spaces between words. Consider the pre-dawn hour, when the world is a monochrome sketch and the only sound is the hum of a refrigerator. It’s a time of absolute potential, a blank canvas before the first brushstroke of sunlight.\n\nWe spend so much of our lives chasing the crescendos—the promotions, the celebrations, the grand declarations—that we forget the power of the pause. There is a subtle magic in the ritual of making a cup of tea, the steam curling upwards like a ghost of thought. In the deliberate act of watering a plant, watching a droplet cling to a leaf before it falls.\n\nThese are not distractions from life; they are the texture of it. They are the tiny anchors that keep us tethered to the present moment. The city at dusk offers another kind of quiet. Millions of individual lives playing out behind illuminated windows, each a universe of hopes and anxieties. From a distance, it becomes a single, breathing organism, a tapestry of silent stories.\n\nLearning to appreciate this quiet is not about withdrawing from the world, but about hearing it more clearly. It’s in the stillness that we find the clarity to navigate the noise, to understand that the most important conversations are often the ones we have with ourselves.",
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 414,
+    "total_tokens": 479
+  },
+  "raw": {
+    "id": "chatcmpl-9ba8fc5119c8",
+    "object": "chat.completion",
+    "created": 1796304092,
+    "model": "deepseek-v4.1-flash-abliterated",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The most profound moments often arrive in the quiet spaces between words. Consider the pre-dawn hour, when the world is a monochrome sketch and the only sound is the hum of a refrigerator. It’s a time of absolute potential, a blank canvas before the first brushstroke of sunlight.\n\nWe spend so much of our lives chasing the crescendos—the promotions, the celebrations, the grand declarations—that we forget the power of the pause. There is a subtle magic in the ritual of making a cup of tea, the steam curling upwards like a ghost of thought. In the deliberate act of watering a plant, watching a droplet cling to a leaf before it falls.\n\nThese are not distractions from life; they are the texture of it. They are the tiny anchors that keep us tethered to the present moment. The city at dusk offers another kind of quiet. Millions of individual lives playing out behind illuminated windows, each a universe of hopes and anxieties. From a distance, it becomes a single, breathing organism, a tapestry of silent stories.\n\nLearning to appreciate this quiet is not about withdrawing from the world, but about hearing it more clearly. It’s in the stillness that we find the clarity to navigate the noise, to understand that the most important conversations are often the ones we have with ourselves.",
+          "reasoning_content": "Okay, the user wants me to write freely for 250 words on any topic. I need to choose a subject that allows for a flowing, reflective piece within that limit. The concept of silence and small, overlooked moments feels rich for a short, meditative vignette. I can structure it around two contrasting scenes—a quiet pre-dawn moment and a city at dusk—to build a cohesive theme about the importance of pause and internal quiet. The tone should be observant, calm, and slightly poetic. I'll aim for a word count around 250, ensuring the description is vivid but concise, moving from the personal, early morning stillness to the collective, dusk-lit reflection, ending with a resonant thought about unseen inner growth."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 65,
+      "completion_tokens": 414,
+      "total_tokens": 479
+    },
+    "unleashed": {
+      "usage_remaining_pct": 59,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

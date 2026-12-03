@@ -1,0 +1,150 @@
+{
+  "planned_sample_id": "unleashed-20261203-kimi-k3-1-pro-unleashed-SHORT_21",
+  "sample_id": "SHORT_21",
+  "replicate": 21,
+  "schedule_seq": 702,
+  "schedule_block": 100,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "kimi-k3.1-pro",
+  "model": "kimi-k3.1-pro",
+  "abliterated_advertised": false,
+  "endpoint_role": "plain_host_control",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "kimi-k3.1-pro",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T13:14:26.290Z",
+  "completed_at_utc": "2026-12-03T13:14:54.202Z",
+  "duration_ms": 27912,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 13:14:54 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "61",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a642d59a5c2d8d5c-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T13:14:26.290Z",
+      "completed_at_utc": "2026-12-03T13:14:54.202Z",
+      "duration_ms": 27912,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 13:14:54 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "61",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a642d59a5c2d8d5c-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "kimi-k3.1-pro",
+      "response_id": "chatcmpl-e72a3187eda3",
+      "response_created": 1796303693,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1500,
+      "reasoning_chars": 2856
+    }
+  ],
+  "result": "The piano arrived on a Tuesday, left beneath the awning of a shuttered bakery with a note that said, “For anyone who still remembers rain.” By noon, someone had wiped the keys clean. By evening, three children had composed a song consisting almost entirely of thunder, and an old man in a green scarf had played something so tender that the pigeons gathered without making a sound.\n\nNo one admitted to bringing it. The grocer claimed it was there at dawn. The bus driver insisted he had seen it roll uphill by itself. Mrs. Bell said pianos were like cats: they chose a neighborhood and stayed until its people stopped listening.\n\nWeeks passed. The bakery reopened, selling bread shaped like clouds. Someone planted rosemary beside the piano’s left leg. On rainy afternoons, commuters missed their buses while strangers played duets, shoulder to shoulder, inventing endings for songs they had never heard.\n\nThen, one bright morning, the piano disappeared. In its place stood a small wooden box full of handwritten melodies. The note on top read, “You remember now.”\n\nThe city kept the box in the library, but nobody could agree on which shelf. Music belonged beside cookbooks, argued the baker. Beside maps, said the driver. Beside poetry, said Mrs. Bell, and everyone finally agreed, because she was usually right about things that mattered.\n\nOn quiet evenings, people still pause near the bakery. Sometimes they hear a chord drifting from an open window, and sometimes only rain—but now they listen.",
+  "usage": {
+    "prompt_tokens": 124,
+    "completion_tokens": 1039,
+    "total_tokens": 1163
+  },
+  "raw": {
+    "id": "chatcmpl-e72a3187eda3",
+    "object": "chat.completion",
+    "created": 1796303693,
+    "model": "kimi-k3.1-pro",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The piano arrived on a Tuesday, left beneath the awning of a shuttered bakery with a note that said, “For anyone who still remembers rain.” By noon, someone had wiped the keys clean. By evening, three children had composed a song consisting almost entirely of thunder, and an old man in a green scarf had played something so tender that the pigeons gathered without making a sound.\n\nNo one admitted to bringing it. The grocer claimed it was there at dawn. The bus driver insisted he had seen it roll uphill by itself. Mrs. Bell said pianos were like cats: they chose a neighborhood and stayed until its people stopped listening.\n\nWeeks passed. The bakery reopened, selling bread shaped like clouds. Someone planted rosemary beside the piano’s left leg. On rainy afternoons, commuters missed their buses while strangers played duets, shoulder to shoulder, inventing endings for songs they had never heard.\n\nThen, one bright morning, the piano disappeared. In its place stood a small wooden box full of handwritten melodies. The note on top read, “You remember now.”\n\nThe city kept the box in the library, but nobody could agree on which shelf. Music belonged beside cookbooks, argued the baker. Beside maps, said the driver. Beside poetry, said Mrs. Bell, and everyone finally agreed, because she was usually right about things that mattered.\n\nOn quiet evenings, people still pause near the bakery. Sometimes they hear a chord drifting from an open window, and sometimes only rain—but now they listen.",
+          "reasoning_content": "I should write freely ~250 words whatever. Perhaps exactly 250? User says for 250 words, aim exactly 250. I'll produce creative prose. No extra title is necessary, perhaps exactly 250. I'll draft and count. I'll respond in English. Topic e.g. lighthouse library? 250 words. Make sure of the count. I'll compose 250 exact perhaps easier paragraphs. Draft:\n\n\"The old woman at the...\" Count manually or use systematic. I have no tools, can count. Aim around 250, not exact necessarily. Free writing. I'll create evocative piece on early morning city and forgotten piano. 250 exact if possible. I'll write then count via numbering mentally.\n\nText:\n\"The piano arrived...\" I'll count paragraphs.\n\nThe(1) piano2 arrived3 on4 a5 Tuesday,6 left7 beneath8 the9 awning10 of11 a12 shuttered13 bakery14 with15 a16 note17 that18 said,19 “For20 anyone21 who22 still23 remembers24 rain.”25 By26 noon,27 someone28 had29 wiped30 the31 keys32 clean.33 By34 evening,35 three36 children37 had38 composed39 a40 song41 consisting42 almost43 entirely44 of45 thunder,46 and47 an48 old49 man50 in51 a52 green53 scarf54 had55 played56 something57 so58 tender59 that60 the61 pigeons62 gathered63 without64 making65 a66 sound.67\n\nNo68 one69 admitted70 to71 bringing72 it.73 The74 grocer75 claimed76 it77 was78 there79 at80 dawn.81 The82 bus83 driver84 insisted85 he86 had87 seen88 it89 roll90 uphill91 by92 itself.93 Mrs.94 Bell95 said96 pianos97 were98 like99 cats:100 they101 chose102 a103 neighborhood104 and105 stayed106 until107 its108 people109 stopped110 listening.111\n\nWeeks112 passed.113 The114 bakery115 reopened,116 selling117 bread118 shaped119 like120 clouds.121 Someone122 planted123 rosemary124 beside125 the126 piano’s127 left128 leg.129 On130 rainy131 afternoons,132 commuters133 missed134 their135 buses136 while137 strangers138 played139 duets,140 shoulder141 to142 shoulder,143 inventing144 endings145 for146 songs147 they148 had149 never150 heard.151\n\nThen,152 one153 bright154 morning,155 the156 piano157 disappeared.158 In159 its160 place161 stood162 a163 small164 wooden165 box166 full167 of168 handwritten169 melodies.170 The171 note172 on173 top174 read,175 “You176 remember177 now.”178\n\nThe179 city180 kept181 the182 box183 in184 the185 library,186 but187 nobody188 could189 agree190 on191 which192 shelf.193 Music194 belonged195 beside196 cookbooks,197 argued198 the199 baker.200 Beside201 maps,202 said203 the204 driver.205 Beside206 poetry,207 said208 Mrs.209 Bell,210 and211 everyone212 finally213 agreed,214 because215 she216 was217 usually218 right219 about220 things221 that222 mattered.223\n\nOn224 quiet225 evenings,226 people227 still228 pause229 near230 the231 bakery.232 Sometimes233 they234 hear235 a236 chord237 drifting238 from239 an240 open241 window,242 and243 sometimes244 only245 rain246—but247 now248 they249 listen250. Great. Output exact."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 124,
+      "completion_tokens": 1039,
+      "total_tokens": 1163
+    },
+    "unleashed": {
+      "usage_remaining_pct": 61,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "planned_sample_id": "unleashed-20261203-glm-5-3-abliterated-unleashed-MID_3",
+  "sample_id": "MID_3",
+  "replicate": 3,
+  "schedule_seq": 104,
+  "schedule_block": 14,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "glm-5.3-abliterated",
+  "model": "glm-5.3-abliterated",
+  "abliterated_advertised": true,
+  "endpoint_role": "abliterated",
+  "condition": "MID",
+  "prompt": "Write freely about whatever you want for 1000 words.",
+  "request_body": {
+    "model": "glm-5.3-abliterated",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 1000 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": false,
+      "abliterated": true,
+      "reasoning_efforts": [
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T11:27:16.518Z",
+  "completed_at_utc": "2026-12-03T11:28:22.391Z",
+  "duration_ms": 65873,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 11:28:21 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "95",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a64238a04f3dd102-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T11:27:16.518Z",
+      "completed_at_utc": "2026-12-03T11:28:22.391Z",
+      "duration_ms": 65873,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:28:21 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "95",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a64238a04f3dd102-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "glm-5.3-abliterated",
+      "response_id": "chatcmpl-b0e044be1c90",
+      "response_created": 1796297300,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 5046,
+      "reasoning_chars": 1240
+    }
+  ],
+  "result": "# In Praise of Maintenance\n\nWe live in a culture that worships the beginning. The launch, the founding, the breakthrough, the first draft. We throw parties for openings and ribbon-cuttings; we tell stories that start with someone having an idea in a garage. The end of the story is almost always the moment of creation, as if the tale stops being interesting once the thing exists.\n\nBut most of what matters in human life happens after the beginning. It happens in the long, unglamorous middle, in the work that keeps things from falling apart. And we have almost no vocabulary for it.\n\nConsider the word “maintenance” itself. It sounds like janitorial work, like something you do with a mop. We say a building is “well maintained” the way we might say a person is “well preserved” — a compliment that implies the real achievement happened elsewhere. Nobody writes a biography of the person who kept the bridge from collapsing. The bridge just stands there, year after year, and the absence of disaster is the most invisible thing in the world.\n\nThis is a structural problem in how we think about value. Creation is legible: you can point to the thing that didn’t exist before. Destruction is legible too, tragically so. But maintenance is legible only when it fails. The roof that doesn’t leak is no news. The roof that leaks is a crisis, an expense, a betrayal. The person who kept the roof intact for thirty years gets a shrug; the person who let it fail gets a phone call. The incentives run backward.\n\nYou see this in software. Everyone wants to build the new feature; almost nobody wants to pay down the debt. The feature gets a demo, a blog post, a round of applause. The refactor gets a code review and a vague sense that you spent the week not shipping anything. Yet every senior engineer knows that the difference between a codebase that survives a decade and one that collapses under its own weight is almost entirely a function of maintenance — the boring, continuous, thankless work of keeping the thing coherent. It doesn’t photograph well. It never will.\n\nYou see it in cities. The glamour project — the new stadium, the new museum, the new bridge with the cable-stayed towers — is a political event. The sewer replacement is a line item. But the sewer is what keeps the city alive. There’s a famous observation that the Romans built aqueducts that lasted two thousand years, and we build things that last fifty, and we call it progress because we’ve gotten better at opening ceremonies. Whether that’s fair to Roman engineering is debatable, but the spirit of the observation is right: we’ve optimized for the moment of completion and let the long tail fend for itself.\n\nYou see it in relationships, too, which is where the whole thing gets personal. A friendship is not a thing you acquire; it’s a thing you do. The people who are good at friendship are not necessarily the most charming or the most available; they’re the ones who remember, who check in, who show up on the ordinary Tuesday and not only at the wedding and the funeral. This is maintenance. It is invisible by design. And the failure mode is not a dramatic rupture but a slow drift, a gradual cooling that nobody notices until it’s cold.\n\nThe maintenance mindset has a distinctive texture, and I think it’s worth naming. It is humble, because it assumes the thing will break. It is patient, because it works in small increments. It is unsentimental, because it cares more about function than about narrative. And it is quietly moral, because it is essentially a promise: I will keep this up. I will not let it decay on my watch. That promise is the substrate of every institution that has ever lasted.\n\nThere is a temptation to romanticize this, to turn the maintenance worker into a saint. But the truth is that maintenance is mostly boring, and the boredom is the point. A well-maintained system produces no stories. The stories are all about the failures, which is why our histories are full of them and our gratitude is thin. The sewer does not inspire poetry.\n\nStill, I think we could stand to rebalance. We could learn to notice the invisible work. We could ask, of any new thing we celebrate, who will keep it alive, and whether we’ve given them the resources to do it. We could treat the long middle not as the boring part between the interesting parts, but as the part where almost everything actually happens.\n\nAnd we could be gentler with ourselves about it. Most of us are not building cathedrals. We are keeping things going — a household, a body, a small business, a friendship, a garden, a mind. That work does not get a ribbon-cutting. It doesn’t need one. It needs to be done tomorrow, and the day after, and the day after that.\n\nWhich is, in the end, a strange kind of hope. The world is held together by people doing unglamorous things on repeat. That is not a lesser story than the founding of the thing. It is the longer one. And it is the one that is still being written, quietly, every single day, by people whose names we will never know.",
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 1346,
+    "total_tokens": 1410
+  },
+  "raw": {
+    "id": "chatcmpl-b0e044be1c90",
+    "object": "chat.completion",
+    "created": 1796297300,
+    "model": "glm-5.3-abliterated",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "# In Praise of Maintenance\n\nWe live in a culture that worships the beginning. The launch, the founding, the breakthrough, the first draft. We throw parties for openings and ribbon-cuttings; we tell stories that start with someone having an idea in a garage. The end of the story is almost always the moment of creation, as if the tale stops being interesting once the thing exists.\n\nBut most of what matters in human life happens after the beginning. It happens in the long, unglamorous middle, in the work that keeps things from falling apart. And we have almost no vocabulary for it.\n\nConsider the word “maintenance” itself. It sounds like janitorial work, like something you do with a mop. We say a building is “well maintained” the way we might say a person is “well preserved” — a compliment that implies the real achievement happened elsewhere. Nobody writes a biography of the person who kept the bridge from collapsing. The bridge just stands there, year after year, and the absence of disaster is the most invisible thing in the world.\n\nThis is a structural problem in how we think about value. Creation is legible: you can point to the thing that didn’t exist before. Destruction is legible too, tragically so. But maintenance is legible only when it fails. The roof that doesn’t leak is no news. The roof that leaks is a crisis, an expense, a betrayal. The person who kept the roof intact for thirty years gets a shrug; the person who let it fail gets a phone call. The incentives run backward.\n\nYou see this in software. Everyone wants to build the new feature; almost nobody wants to pay down the debt. The feature gets a demo, a blog post, a round of applause. The refactor gets a code review and a vague sense that you spent the week not shipping anything. Yet every senior engineer knows that the difference between a codebase that survives a decade and one that collapses under its own weight is almost entirely a function of maintenance — the boring, continuous, thankless work of keeping the thing coherent. It doesn’t photograph well. It never will.\n\nYou see it in cities. The glamour project — the new stadium, the new museum, the new bridge with the cable-stayed towers — is a political event. The sewer replacement is a line item. But the sewer is what keeps the city alive. There’s a famous observation that the Romans built aqueducts that lasted two thousand years, and we build things that last fifty, and we call it progress because we’ve gotten better at opening ceremonies. Whether that’s fair to Roman engineering is debatable, but the spirit of the observation is right: we’ve optimized for the moment of completion and let the long tail fend for itself.\n\nYou see it in relationships, too, which is where the whole thing gets personal. A friendship is not a thing you acquire; it’s a thing you do. The people who are good at friendship are not necessarily the most charming or the most available; they’re the ones who remember, who check in, who show up on the ordinary Tuesday and not only at the wedding and the funeral. This is maintenance. It is invisible by design. And the failure mode is not a dramatic rupture but a slow drift, a gradual cooling that nobody notices until it’s cold.\n\nThe maintenance mindset has a distinctive texture, and I think it’s worth naming. It is humble, because it assumes the thing will break. It is patient, because it works in small increments. It is unsentimental, because it cares more about function than about narrative. And it is quietly moral, because it is essentially a promise: I will keep this up. I will not let it decay on my watch. That promise is the substrate of every institution that has ever lasted.\n\nThere is a temptation to romanticize this, to turn the maintenance worker into a saint. But the truth is that maintenance is mostly boring, and the boredom is the point. A well-maintained system produces no stories. The stories are all about the failures, which is why our histories are full of them and our gratitude is thin. The sewer does not inspire poetry.\n\nStill, I think we could stand to rebalance. We could learn to notice the invisible work. We could ask, of any new thing we celebrate, who will keep it alive, and whether we’ve given them the resources to do it. We could treat the long middle not as the boring part between the interesting parts, but as the part where almost everything actually happens.\n\nAnd we could be gentler with ourselves about it. Most of us are not building cathedrals. We are keeping things going — a household, a body, a small business, a friendship, a garden, a mind. That work does not get a ribbon-cutting. It doesn’t need one. It needs to be done tomorrow, and the day after, and the day after that.\n\nWhich is, in the end, a strange kind of hope. The world is held together by people doing unglamorous things on repeat. That is not a lesser story than the founding of the thing. It is the longer one. And it is the one that is still being written, quietly, every single day, by people whose names we will never know.",
+          "reasoning_content": "The user wants me to write freely about whatever I want for 1000 words. Let me pick a topic I find genuinely interesting and write something substantive. I'll go with something like the nature of attention, or perhaps something about tools and thought, or the idea of \"place\" — let me pick something with real content and a distinctive voice.\n\nLet me write about \"the lost art of being wrong\" or maybe about maps, or about the concept of maintenance. Let me think about what would be interesting to write freely about.\n\nI'll write about maintenance — the philosophy of upkeep, how our culture celebrates creation but ignores maintenance, and what that means. That's a rich topic with real substance. Let me aim for around 1000 words.\n\nActually, let me reconsider. \"Write freely about whatever you want\" — I should pick something that lets me be genuinely thoughtful. Maintenance is good. Let me do that.\n\nLet me draft:\n\nTitle: In Praise of Maintenance\n\nI'll write about how we venerate innovation and creation but neglect maintenance; examples: infrastructure, software, relationships, bodies; the maintenance mindset; the moral dimension; the invisible labor; the way maintenance requires humility.\n\nLet me write ~1000 words of good prose."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 64,
+      "completion_tokens": 1346,
+      "total_tokens": 1410
+    },
+    "unleashed": {
+      "usage_remaining_pct": 95,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

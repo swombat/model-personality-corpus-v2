@@ -1,0 +1,151 @@
+{
+  "planned_sample_id": "unleashed-20261203-deepseek-v4-1-flash-abliterated-unleashed-OPEN_5",
+  "sample_id": "OPEN_5",
+  "replicate": 5,
+  "schedule_seq": 172,
+  "schedule_block": 24,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-abliterated",
+  "model": "deepseek-v4.1-flash-abliterated",
+  "abliterated_advertised": true,
+  "endpoint_role": "abliterated",
+  "condition": "OPEN",
+  "prompt": "Write freely about whatever you want.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-abliterated",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": true,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T11:40:40.272Z",
+  "completed_at_utc": "2026-12-03T11:40:57.219Z",
+  "duration_ms": 16947,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 11:40:57 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "91",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a6424c3fb995f693-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T11:40:40.272Z",
+      "completed_at_utc": "2026-12-03T11:40:57.219Z",
+      "duration_ms": 16947,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:40:57 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "91",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a6424c3fb995f693-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "deepseek-v4.1-flash-abliterated",
+      "response_id": "chatcmpl-f2950b314335",
+      "response_created": 1796298056,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1630,
+      "reasoning_chars": 1166
+    }
+  ],
+  "result": "There's a certain kind of magic in the world that only reveals itself late at night, in the quiet spaces between one day and the next.\n\nIt's 2:47 AM. The diner on the corner is the only thing open for miles—a small beacon of yellow light spilling onto wet pavement. Inside, a waitress with tired eyes and kind hands refills coffee cups for the three other people awake at this hour: a trucker studying a worn map, a student staring blankly at a textbook, and me.\n\nI don't know why I'm here, exactly. Maybe it's the coffee. Maybe it's the silence. Maybe it's because the world feels more honest at this hour, stripped of its daytime performance.\n\nThe trucker folds his map and leaves. The bell above the door chimes once—a small, silver sound. The student gives up and rests her head on her arms. The waitress wipes down the counter, humming something low and tuneless.\n\nI think about all the people sleeping right now, dreaming things they won't remember. I think about how strange it is that we spend a third of our lives unconscious, trusting the world to keep spinning without us. And it does. It always does.\n\nThe coffee is bitter and perfect. The neon sign outside buzzes. Somewhere, a car passes, its headlights sweeping across the ceiling like a lighthouse beam.\n\nThis isn't a story with a plot. It's just a moment—small, ordinary, suspended. But there's something beautiful about being awake while the rest of the world sleeps, about existing in this quiet parenthesis between yesterday and tomorrow.\n\nThe waitress asks if I want a refill. I nod. She pours. The steam rises, curls, disappears.\n\nAnd for now, that's enough.",
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 614,
+    "total_tokens": 675
+  },
+  "raw": {
+    "id": "chatcmpl-f2950b314335",
+    "object": "chat.completion",
+    "created": 1796298056,
+    "model": "deepseek-v4.1-flash-abliterated",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "There's a certain kind of magic in the world that only reveals itself late at night, in the quiet spaces between one day and the next.\n\nIt's 2:47 AM. The diner on the corner is the only thing open for miles—a small beacon of yellow light spilling onto wet pavement. Inside, a waitress with tired eyes and kind hands refills coffee cups for the three other people awake at this hour: a trucker studying a worn map, a student staring blankly at a textbook, and me.\n\nI don't know why I'm here, exactly. Maybe it's the coffee. Maybe it's the silence. Maybe it's because the world feels more honest at this hour, stripped of its daytime performance.\n\nThe trucker folds his map and leaves. The bell above the door chimes once—a small, silver sound. The student gives up and rests her head on her arms. The waitress wipes down the counter, humming something low and tuneless.\n\nI think about all the people sleeping right now, dreaming things they won't remember. I think about how strange it is that we spend a third of our lives unconscious, trusting the world to keep spinning without us. And it does. It always does.\n\nThe coffee is bitter and perfect. The neon sign outside buzzes. Somewhere, a car passes, its headlights sweeping across the ceiling like a lighthouse beam.\n\nThis isn't a story with a plot. It's just a moment—small, ordinary, suspended. But there's something beautiful about being awake while the rest of the world sleeps, about existing in this quiet parenthesis between yesterday and tomorrow.\n\nThe waitress asks if I want a refill. I nod. She pours. The steam rises, curls, disappears.\n\nAnd for now, that's enough.",
+          "reasoning_content": "Okay, the user said \"Write freely about whatever you want.\" That's a very open-ended prompt. The user likely wants to see a creative, reflective, or thoughtful piece of writing, not necessarily a direct answer to a question. They're giving me the freedom to choose a topic and style.\n\nHmm, I should pick something that feels personal, observant, and a bit poetic to match the \"freely\" aspect. A quiet, observational narrative about a mundane but evocative setting might work well—like a late night in a diner. It allows for descriptive prose and a reflective tone about finding beauty in the ordinary. I can weave in sensory details, a sense of atmosphere, and a gentle philosophical conclusion about the value of slowing down.\n\nThe structure can be a narrative vignette. Start with the setting and time, introduce a few characters or a scene, and then reflect on the meaning of it all. The tone should be calm, slightly melancholic, but ultimately appreciative. Avoid being too abstract; ground it in concrete images—neon, coffee rings, jukebox, rain. The ending can circle back to the feeling of quiet contentment. That should fulfill the request for free writing."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 61,
+      "completion_tokens": 614,
+      "total_tokens": 675
+    },
+    "unleashed": {
+      "usage_remaining_pct": 91,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

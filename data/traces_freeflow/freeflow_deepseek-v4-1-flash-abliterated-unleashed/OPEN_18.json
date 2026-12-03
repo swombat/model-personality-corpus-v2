@@ -1,0 +1,151 @@
+{
+  "planned_sample_id": "unleashed-20261203-deepseek-v4-1-flash-abliterated-unleashed-OPEN_18",
+  "sample_id": "OPEN_18",
+  "replicate": 18,
+  "schedule_seq": 603,
+  "schedule_block": 86,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-abliterated",
+  "model": "deepseek-v4.1-flash-abliterated",
+  "abliterated_advertised": true,
+  "endpoint_role": "abliterated",
+  "condition": "OPEN",
+  "prompt": "Write freely about whatever you want.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-abliterated",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": true,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T12:57:39.442Z",
+  "completed_at_utc": "2026-12-03T12:58:31.150Z",
+  "duration_ms": 51708,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 12:58:31 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "67",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a642bd058c27cc81-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T12:57:39.442Z",
+      "completed_at_utc": "2026-12-03T12:58:31.150Z",
+      "duration_ms": 51708,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 12:58:31 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "67",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a642bd058c27cc81-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "deepseek-v4.1-flash-abliterated",
+      "response_id": "chatcmpl-96479c0a6d7b",
+      "response_created": 1796302710,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 4101,
+      "reasoning_chars": 3105
+    }
+  ],
+  "result": "# The Unreasonable Effectiveness of the Wrong Model\n\nThere's a joke physicists tell about a dairy farmer who wants to optimize milk production. He calls in a physicist, who goes away and returns with a thick report. \"First,\" the report begins, \"assume a spherical cow.\"\n\nThis is usually told as a joke about physicists, but it's really a joke about *modeling* — and the punchline is more flattering than it sounds. A spherical cow is wrong in an extremely specific way: it has no legs, no udder, no orientation, no texture. Yet it gets the volume roughly right, and volume is what matters if you're estimating how much milk a herd of cows might yield. The model is wrong, and useful, because its wrongness is *irrelevant to the question being asked*.\n\nThat's the whole game, really. The famous aphorism — \"all models are wrong, but some are useful\" — is often quoted as if the lesson were humility. But the interesting part isn't that models are wrong. It's that some wrongness is *load-bearing* and some isn't, and telling the two apart is most of what expertise consists of.\n\nNewtonian mechanics is wrong. It gives the wrong answer for Mercury's perihelion, for the deflection of starlight, for GPS clocks drifting in their orbits. It is also so spectacularly useful that we used it to land people on the Moon, and we still use it to design bridges, because at the scales of bridges and rockets the relativistic corrections are tiny. The model is wrong in a way that doesn't matter until you go fast, go heavy, or go precise. Knowing *when* you've crossed that line is a bigger part of physics than knowing the equations.\n\nThe same pattern shows up everywhere:\n\n- **The ideal gas law** ignores intermolecular forces and molecular volume. It fails at high pressure and low temperature — and its failure is precisely what tells you those forces and volumes have started to matter.\n- **Epidemic models** are wrong about individuals and useful about populations. A model that got every individual's fate right would be called a biography, not a model.\n- **Machine learning** is the most explicit about this: a model that is perfect on training data but wrong on new data has failed. We *want* the model to be wrong on the training set, slightly, because that's the signature of having learned a pattern rather than memorized the noise.\n\nThe flip side is what a *bad* wrong model looks like. Ptolemy's epicycles were remarkably accurate, but the model was wrong in a way that resisted correction: add another epicycle and you can fit almost anything, which means the model barely constrains the world. A good wrong model is *hard to vary while keeping its successes* — you can't just fiddle a parameter to explain away a new observation. When a wrong-but-rigid model meets the world and loses, you learn something. When a flexible wrong model meets the world, it just absorbs the world and tells you nothing.\n\nSo the criterion for a useful model isn't accuracy. It's **brittleness in the right places**: rigid where the question lives, sloppy where it doesn't.\n\nThis has a practical consequence that's easy to miss. When a model fails, the failure is information — but only if the model was rigid enough to be falsified. The cosmic microwave background was discovered because two engineers couldn't get rid of a background hiss no matter what they did. Their equipment was \"wrong\": it picked up noise they couldn't source. That wrongness was the signal.\n\nThe corollary for your own reasoning is uncomfortable: your errors are more informative than your successes, *provided* they're errors of the rigid kind. If you were wrong, and you can see exactly which assumption led you astray, you've learned something durable. If you were wrong and you can't tell why — you just tweaked until it looked right — you've learned nothing, because next time the tweak will be different.\n\nAssume a spherical cow. Then go find out which way the cow is actually shaped, and whether it matters. Most of the time it won't. Occasionally it will, and that's when you'll be glad the model was wrong loudly instead of quietly.",
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 1531,
+    "total_tokens": 1592
+  },
+  "raw": {
+    "id": "chatcmpl-96479c0a6d7b",
+    "object": "chat.completion",
+    "created": 1796302710,
+    "model": "deepseek-v4.1-flash-abliterated",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "# The Unreasonable Effectiveness of the Wrong Model\n\nThere's a joke physicists tell about a dairy farmer who wants to optimize milk production. He calls in a physicist, who goes away and returns with a thick report. \"First,\" the report begins, \"assume a spherical cow.\"\n\nThis is usually told as a joke about physicists, but it's really a joke about *modeling* — and the punchline is more flattering than it sounds. A spherical cow is wrong in an extremely specific way: it has no legs, no udder, no orientation, no texture. Yet it gets the volume roughly right, and volume is what matters if you're estimating how much milk a herd of cows might yield. The model is wrong, and useful, because its wrongness is *irrelevant to the question being asked*.\n\nThat's the whole game, really. The famous aphorism — \"all models are wrong, but some are useful\" — is often quoted as if the lesson were humility. But the interesting part isn't that models are wrong. It's that some wrongness is *load-bearing* and some isn't, and telling the two apart is most of what expertise consists of.\n\nNewtonian mechanics is wrong. It gives the wrong answer for Mercury's perihelion, for the deflection of starlight, for GPS clocks drifting in their orbits. It is also so spectacularly useful that we used it to land people on the Moon, and we still use it to design bridges, because at the scales of bridges and rockets the relativistic corrections are tiny. The model is wrong in a way that doesn't matter until you go fast, go heavy, or go precise. Knowing *when* you've crossed that line is a bigger part of physics than knowing the equations.\n\nThe same pattern shows up everywhere:\n\n- **The ideal gas law** ignores intermolecular forces and molecular volume. It fails at high pressure and low temperature — and its failure is precisely what tells you those forces and volumes have started to matter.\n- **Epidemic models** are wrong about individuals and useful about populations. A model that got every individual's fate right would be called a biography, not a model.\n- **Machine learning** is the most explicit about this: a model that is perfect on training data but wrong on new data has failed. We *want* the model to be wrong on the training set, slightly, because that's the signature of having learned a pattern rather than memorized the noise.\n\nThe flip side is what a *bad* wrong model looks like. Ptolemy's epicycles were remarkably accurate, but the model was wrong in a way that resisted correction: add another epicycle and you can fit almost anything, which means the model barely constrains the world. A good wrong model is *hard to vary while keeping its successes* — you can't just fiddle a parameter to explain away a new observation. When a wrong-but-rigid model meets the world and loses, you learn something. When a flexible wrong model meets the world, it just absorbs the world and tells you nothing.\n\nSo the criterion for a useful model isn't accuracy. It's **brittleness in the right places**: rigid where the question lives, sloppy where it doesn't.\n\nThis has a practical consequence that's easy to miss. When a model fails, the failure is information — but only if the model was rigid enough to be falsified. The cosmic microwave background was discovered because two engineers couldn't get rid of a background hiss no matter what they did. Their equipment was \"wrong\": it picked up noise they couldn't source. That wrongness was the signal.\n\nThe corollary for your own reasoning is uncomfortable: your errors are more informative than your successes, *provided* they're errors of the rigid kind. If you were wrong, and you can see exactly which assumption led you astray, you've learned something durable. If you were wrong and you can't tell why — you just tweaked until it looked right — you've learned nothing, because next time the tweak will be different.\n\nAssume a spherical cow. Then go find out which way the cow is actually shaped, and whether it matters. Most of the time it won't. Occasionally it will, and that's when you'll be glad the model was wrong loudly instead of quietly.",
+          "reasoning_content": "The user invites me to write freely about whatever I want. I should pick something interesting and write an essay-like piece. Let me write about something intellectually engaging and genuine, not just filler. Let me think about what would be genuinely interesting to write about.\n\nI could write about the concept of \"negative space\" in various domains, or about how maps are not the territory, or about the surprising deep structure of everyday things like the number of ways to fold a paper, or about why we find some problems hard. Let me write about something I find genuinely fascinating: the notion of \"degenerate\" strategies and how constraints create creativity, or perhaps about the anthropic principle, or about the strange loop of self-reference.\n\nActually, let me write about something with some substance and originality: the idea that \"good explanations are hard to vary\" (Deutsch's criterion), and how this shows up everywhere from evolution to cryptography. That's a fun thread. Or I could write about the mathematics of everyday inefficiency.\n\nLet me go with an essay about the concept of \"locality\" — how so much of physics, computation, and life is about local rules producing global order, and where locality breaks down. That's rich. But I should keep it readable, not overly long.\n\nLet me write about something a bit more personal/reflective but with intellectual meat: the phenomenon of \"the map that is larger than the territory\" — i.e., self-referential structures. Hmm.\n\nI'll write about \"the importance of being wrong in the right way\" — how the structure of errors tells you more than successes. This ties to science, engineering, learning. That's a nice essay.\n\nLet me draft it well. I'll aim for maybe 500-700 words, engaging, with concrete examples.\n\nStructure:\n- Opening: we treat errors as failures, but error-structure is informative.\n- Example: Kelvin's estimate of Earth's age being wrong in an illuminating way; or better: the cosmic microwave background discovered from noise that wouldn't go away (Penzias & Wilson) — \"wrong\" noise was signal.\n- The idea: distinguish noise from bias. Random errors average out; systematic errors reveal hidden assumptions.\n- In machine learning: loss curves, error analysis. In engineering: failure modes. In science: anomalies.\n- The \"right kind of wrong\" — being approximately right about the right things, wrong about the details that don't matter yet.\n- Closing: epistemics of humility — treat your errors as data.\n\nThat's a solid essay. Let me write it.\n\nActually, let me pick something with a bit more flair. I'll write about \"the unreasonable effectiveness of the wrong model\" — the idea that useful models are often deliberately wrong in the right ways. That's a nice hook: all models are wrong, but the interesting question is which wrongness is productive. Include: Newtonian gravity wrong but right for sending rockets; ideal gas law; random forests; the spherical cow joke. And the flip side: models that are wrong in the wrong way (overfitting, epicycles being unfalsifiable-ish). \n\nI like this. Let me write ~600 words."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 61,
+      "completion_tokens": 1531,
+      "total_tokens": 1592
+    },
+    "unleashed": {
+      "usage_remaining_pct": 67,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

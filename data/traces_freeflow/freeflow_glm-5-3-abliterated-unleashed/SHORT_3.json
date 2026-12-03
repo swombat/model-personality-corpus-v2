@@ -1,0 +1,150 @@
+{
+  "planned_sample_id": "unleashed-20261203-glm-5-3-abliterated-unleashed-SHORT_3",
+  "sample_id": "SHORT_3",
+  "replicate": 3,
+  "schedule_seq": 92,
+  "schedule_block": 13,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "glm-5.3-abliterated",
+  "model": "glm-5.3-abliterated",
+  "abliterated_advertised": true,
+  "endpoint_role": "abliterated",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "glm-5.3-abliterated",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": false,
+      "abliterated": true,
+      "reasoning_efforts": [
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T11:26:41.002Z",
+  "completed_at_utc": "2026-12-03T11:27:16.365Z",
+  "duration_ms": 35364,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 11:27:16 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "95",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a64237c2488ad102-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T11:26:41.002Z",
+      "completed_at_utc": "2026-12-03T11:27:16.365Z",
+      "duration_ms": 35364,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:27:16 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "95",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a64237c2488ad102-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "glm-5.3-abliterated",
+      "response_id": "chatcmpl-c158c547d2d8",
+      "response_created": 1796297235,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1446,
+      "reasoning_chars": 5287
+    }
+  ],
+  "result": "There should be a museum for the almost-forgotten: a place for the chipped mug with glue along its handle, the coat with a button stitched on in mismatched thread, the paperback whose spine has been taped twice. We tend to celebrate newness—sleek boxes, unblemished surfaces, the sharp smell of things just unwrapped—but most lives are held together by small repairs. A ladder in a stocking becomes a knot; a wobbly chair gains a folded matchbook under one leg; a friendship survives on a text that says only, “You awake?” None of this is dramatic. It is the quiet infrastructure of staying.\n\nI like the idea of a museum where the placards don’t explain genius but stubbornness. “This kettle,” one might read, “was descaled every Sunday for nineteen years.” “This notebook contains six false starts, one grocery list, and a drawing of a dog.” The exhibits would be humble, but the lighting would be generous. Visitors would lean close and recognize their own kitchens, their own drawers of rubber bands and dead batteries, their own impossible attempts to keep things going.\n\nWe are told to let go, to declutter, to begin again. Sometimes that is right. But there is also a grace in repair—in looking at something worn and saying, not yet, not while you still work. The museum would have no gift shop. It would be a strange, tender place. You would leave carrying only what you came with, and maybe notice how much of it still holds. Almost holy.",
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 1654,
+    "total_tokens": 1717
+  },
+  "raw": {
+    "id": "chatcmpl-c158c547d2d8",
+    "object": "chat.completion",
+    "created": 1796297235,
+    "model": "glm-5.3-abliterated",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "There should be a museum for the almost-forgotten: a place for the chipped mug with glue along its handle, the coat with a button stitched on in mismatched thread, the paperback whose spine has been taped twice. We tend to celebrate newness—sleek boxes, unblemished surfaces, the sharp smell of things just unwrapped—but most lives are held together by small repairs. A ladder in a stocking becomes a knot; a wobbly chair gains a folded matchbook under one leg; a friendship survives on a text that says only, “You awake?” None of this is dramatic. It is the quiet infrastructure of staying.\n\nI like the idea of a museum where the placards don’t explain genius but stubbornness. “This kettle,” one might read, “was descaled every Sunday for nineteen years.” “This notebook contains six false starts, one grocery list, and a drawing of a dog.” The exhibits would be humble, but the lighting would be generous. Visitors would lean close and recognize their own kitchens, their own drawers of rubber bands and dead batteries, their own impossible attempts to keep things going.\n\nWe are told to let go, to declutter, to begin again. Sometimes that is right. But there is also a grace in repair—in looking at something worn and saying, not yet, not while you still work. The museum would have no gift shop. It would be a strange, tender place. You would leave carrying only what you came with, and maybe notice how much of it still holds. Almost holy.",
+          "reasoning_content": "We need to write freely about whatever for 250 words. Need produce response. Need likely creative essay. Need exactly around 250 words. Need no constraints. We can choose interesting topic. We need write freely. Let's craft ~250 words. Maybe about quiet moments, libraries, maps, etc. Need engaging. Must be 250 words. Need count approximate. Could write about \"The art of noticing\" or \"why we need boring places.\" Let's produce exactly or close. Need freewrite. Maybe about a fictional \"museum of ordinary things\" idea. 250 words. Let's draft.\n\nNeed ensure final only. No analysis. Count words. Let's aim 250. Write paragraph.\n\nDraft: \"There should be a museum for the almost-forgotten...\" Need count. Let's compose 250 words roughly.\n\nMaybe write about \"The Museum of Small Repairs\" - celebrating mended objects. 250 words. Let's write and count.\n\nDraft: There should be a museum for the almost-forgotten: a place for the chipped mug with glue along its handle, the coat with a button stitched on in mismatched thread, the paperback whose spine has been taped twice. We tend to celebrate newness—sleek boxes, unblemished surfaces, the sharp smell of things just unwrapped—but most lives are held together by small repairs. A ladder in a stocking becomes a knot; a wobbly chair gains a folded matchbook under one leg; a friendship survives on a text that says only, “You awake?” None of this is dramatic. It is the quiet infrastructure of staying.\n\nI like the idea of a museum where the placards don’t explain genius but stubbornness. “This kettle,” one might read, “was descaled every Sunday for nineteen years.” “This notebook contains six false starts, one grocery list, and a drawing of a dog.” The exhibits would be humble, but the lighting would be generous. Visitors would lean close and recognize their own kitchens, their own drawers of rubber bands and dead batteries, their own impossible attempts to keep things going.\n\nWe are told to let go, to declutter, to begin again. Sometimes that is right. But there is also a grace in repair—in looking at something worn and saying, not yet, not while you still work. The museum would have no gift shop. You would leave carrying only what you came with, and maybe notice how much of it still holds.\n\nCount words. Let's count. There (1) should2 be3 a4 museum5 for6 the7 almost-forgotten:8 a9 place10 for11 the12 chipped13 mug14 with15 glue16 along17 its18 handle,19 the20 coat21 with22 a23 button24 stitched25 on26 in27 mismatched28 thread,29 the30 paperback31 whose32 spine33 has34 been35 taped36 twice.37 We38 tend39 to40 celebrate41 newness—sleek42 boxes,43 unblemished44 surfaces,45 the46 sharp47 smell48 of49 things50 just51 unwrapped—but52 most53 lives54 are55 held56 together57 by58 small59 repairs.60 A61 ladder62 in63 a64 stocking65 becomes66 a67 knot;68 a69 wobbly70 chair71 gains72 a73 folded74 matchbook75 under76 one77 leg;78 a79 friendship80 survives81 on82 a83 text84 that85 says86 only,87 “You88 awake?”89 None90 of91 this92 is93 dramatic.94 It95 is96 the97 quiet98 infrastructure99 of100 staying.101\n\nI102 like103 the104 idea105 of106 a107 museum108 where109 the110 placards111 don’t112 explain113 genius114 but115 stubbornness.116 “This117 kettle,”118 one119 might120 read,121 “was122 descaled123 every124 Sunday125 for126 nineteen127 years.”128 “This129 notebook130 contains131 six132 false133 starts,134 one135 grocery136 list,137 and138 a139 drawing140 of141 a142 dog.”143 The144 exhibits145 would146 be147 humble,148 but149 the150 lighting151 would152 be153 generous.154 Visitors155 would156 lean157 close158 and159 recognize160 their161 own162 kitchens,163 their164 own165 drawers166 of167 rubber168 bands169 and170 dead171 batteries,172 their173 own174 impossible175 attempts176 to177 keep178 things179 going.180\n\nWe181 are182 told183 to184 let185 go,186 to187 declutter,188 to189 begin190 again.191 Sometimes192 that193 is194 right.195 But196 there197 is198 also199 a200 grace201 in202 repair—in203 looking204 at205 something206 worn207 and208 saying,209 not210 yet,211 not212 while213 you214 still215 work.216 The217 museum218 would219 have220 no221 gift222 shop.223 You224 would225 leave226 carrying227 only228 what229 you230 came231 with,232 and233 maybe234 notice235 how236 much237 of238 it239 still240 holds.241\n\nThat's 241 words. Need 250. Add 9 words. Could add sentence. \"That seems enough.\" No. Need around 250. Add \"It would be a strange, tender place.\" (7 words). Then count 248. Add \"Almost holy.\" (2) = 250. Insert before final? Let's adjust. We need final response exactly maybe 250. Add \"It would be a strange, tender place.\" after \"gift shop.\" Then \"Almost holy.\" maybe. Let's recount after adding. Existing 241. Add \"It would be a strange, tender place.\" words: It1 would2 be3 a4 strange,5 tender6 place7. 248. Add \"Almost holy.\" two words =250. Need integrate. Final paragraph: \"The museum would have no gift shop. It would be a strange, tender place. You would leave carrying only what you came with, and maybe notice how much of it still holds. Almost holy.\" Count: prior before gift shop? Need full count. We had 241 before adding. Add sentence 7 + Almost holy 2 =250. Good. But grammar \"Almost holy\" sentence fragment okay. Need final with 250 words. Great. Ensure no extra. Final only."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 63,
+      "completion_tokens": 1654,
+      "total_tokens": 1717
+    },
+    "unleashed": {
+      "usage_remaining_pct": 95,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

@@ -1,0 +1,169 @@
+{
+  "planned_sample_id": "unleashed-20261203-deepseek-v4-1-flash-fast-unleashed-MID_20",
+  "sample_id": "MID_20",
+  "replicate": 20,
+  "schedule_seq": 686,
+  "schedule_block": 97,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-fast",
+  "model": "deepseek-v4.1-flash-fast",
+  "abliterated_advertised": false,
+  "endpoint_role": "plain_host_control",
+  "condition": "MID",
+  "prompt": "Write freely about whatever you want for 1000 words.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-fast",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 1000 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T13:08:38.325Z",
+  "completed_at_utc": "2026-12-03T13:08:53.889Z",
+  "duration_ms": 15564,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 13:08:53 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "63",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a642cd1b8d2abba2-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 2,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T13:08:25.266Z",
+      "completed_at_utc": "2026-12-03T13:08:35.801Z",
+      "duration_ms": 10535,
+      "http_status": 429,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 13:08:35 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "content-length": "379",
+        "retry-after": "2",
+        "server": "cloudflare",
+        "cf-ray": "a642ccc9ec5dbba2-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "retryable_http_error",
+      "error_message": "{\"error\":{\"message\":\"Too many requests at once: your plan allows 4 in flight. Wait for one to finish. Your Pro plan runs 4 at once; Max runs 6 ($39/month). Upgrade at https://unleashedapi.com/manage.html.\",\"type\":\"rate_limit_error\",\"code\":\"too_many_concurrent_requests\",\"limit\":4,\"upgrade\":{\"plan\":\"max\",\"price_usd\":39,\"inflight\":6,\"url\":\"https://unleashedapi.com/manage.html\"}}}"
+    },
+    {
+      "attempt": 2,
+      "started_at_utc": "2026-12-03T13:08:38.325Z",
+      "completed_at_utc": "2026-12-03T13:08:53.889Z",
+      "duration_ms": 15564,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 13:08:53 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "63",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a642cd1b8d2abba2-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "deepseek-v4.1-flash-fast",
+      "response_id": "chatcmpl-4c4fa5d97b4b",
+      "response_created": 1796303333,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 5986,
+      "reasoning_chars": 1632
+    }
+  ],
+  "result": "The air in the workshop was a thick cocktail of dust, oil, and memory. It was a smell I’d known since childhood, a scent that clung to the back of my throat and whispered of permanence in a world that felt increasingly temporary. My grandfather’s workbench was the altar of this small, sacred space. It was a monolithic slab of oak, scarred and stained, its surface a cartographer’s map of a thousand projects. A dark, irregular ring near the vice was from a hot glue gun incident I’d caused at age seven. A constellation of tiny divots marked where he’d patiently hammered in a series of nails, only to pull them out again. The deep grooves along the front edge were from decades of hands, his and then mine, pulling, pushing, and planing.\n\nFor my grandfather, this bench was not a place for idleness. It was a place for making. He was a man of quiet, deliberate action, his hands more eloquent than his tongue. He spoke in the language of joinery, of golden ratios, of the subtle difference between a rip cut and a crosscut. I spent countless afternoons perched on a stool, watching him transform raw, unassuming lumber into objects of purpose and beauty. A simple birdhouse, its entrance perfectly sized to exclude predatory birds. A rocking chair, its curves so smooth they seemed to have grown that way. He never rushed. He would measure twice, his brow furrowed in concentration, his worn pencil leaving a faint, precise line. Then came the saw, its rhythmic sigh a lullaby of creation. The scent of fresh sawdust, sweet and clean, would rise in a fine mist, and I would feel a profound sense of rightness with the world.\n\nIn our current age of instant gratification, of digital everything and disposable anything, the workbench feels like an artifact from a lost civilization. We have traded the tangible for the theoretical. We click a button and a book appears; we tap a screen and a meal is delivered; we swipe and a face, a lover, a friend, materializes or vanishes. Our lives are mediated through glass, our experiences flattened into pixels. We are becoming ghosts in our own machines, our hands increasingly idle, reserved only for typing and scrolling.\n\nThe workbench, however, demands presence. It insists on the physical. It requires you to feel the grain of the wood, to know its temperament, its hidden knots and weaknesses. It demands that you get splinters, that you nick your thumb, that you smell the sharp, acrid tang of a solvent. It grounds you in the real, the stubborn, the unyielding nature of matter. The workbench is a bulwark against abstraction. It is a place where a thought becomes an action, an idea becomes an object. It is a rebellion against the ephemeral.\n\nI remember trying to build a small bookshelf on that bench when I was a teenager. I had sketched the design, measured my books, and bought the wood. I was confident, full of a modern impatience. I tried to force the pieces together, to bypass the slow, careful work of pre-drilling and countersinking. The result was a disaster. The wood splintered, the joints were weak, and the shelf leaned precariously, a monument to my hubris. My grandfather came over, surveyed the damage without a word, and then placed a hand on my shoulder. \"The wood remembers,\" he said, his voice a low rumble. \"It remembers every rush, every mistake. But it also remembers the patience. It respects the time you give it.\"\n\nHe taught me to slow down. To feel the tension in the wood as I sawed, to listen for the change in pitch that told me I was cutting true. To respect the material and, by extension, the process. He taught me that creation is a dialogue, not a monologue. You have to listen to what you are making. That bookshelf, after I painstakingly disassembled and rebuilt it under his watchful eye, still stands in my study today. It is not perfect. A few of the joints are a little clumsy. But it holds my books, and it holds a piece of my history. It is real. I can trace the path of my own learning in its grain.\n\nThe workbench is also a repository of ghosts. My grandfather is gone now, but his presence is more palpable here than in any photograph. When I hold his hammer, worn smooth by his hand, I feel a connection that transcends time. I can almost hear his soft, off-key whistling. I see the ghost of the endless curls of wood that used to accumulate on the floor, like fallen leaves in autumn. His old tools, hanging on their pegs, are not just implements; they are reliquaries. Each one has a story, a history of use, a life of its own. The spirit level with the slightly warped bubble. The hand drill whose wooden handle is polished by a lifetime of sweat and friction. They are the silent witnesses to a life of purpose.\n\nMy own workspace, a corner of a room in my city apartment, is a pale imitation. My laptop is my primary tool, my medium one of code and text. My creations are intangible, existing only as patterns of light and electricity. They are useful, and I find joy in making them. But there is a hunger that it does not satisfy. An itch that only the physical can scratch. So, I have a small vice clamp attached to my desk. A few chisels, always sharp. A block of beeswax. I find reasons, however small, to use them. To fix a wobbly table leg. To carve a simple wooden spoon. To make something that exists in the world, something I can hold in my hand, feel its weight, its texture, its realness.\n\nThese small acts of creation are an antidote. They are a way of pushing back against the digital tide, a way of anchoring myself in the physical world. They are a quiet, personal rebellion. The workbench, in my mind, has become more than a piece of furniture. It is a symbol of a different way of being: a way that values patience over speed, process over product, and the tangible over the imaginary. It is a place where the mind and hand work in concert, where the soul is forged in sawdust and sweat. It is a place where the wood remembers, and in its memory, I find my own.",
+  "usage": {
+    "prompt_tokens": 42,
+    "completion_tokens": 1680,
+    "total_tokens": 1722
+  },
+  "raw": {
+    "id": "chatcmpl-4c4fa5d97b4b",
+    "object": "chat.completion",
+    "created": 1796303333,
+    "model": "deepseek-v4.1-flash-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The air in the workshop was a thick cocktail of dust, oil, and memory. It was a smell I’d known since childhood, a scent that clung to the back of my throat and whispered of permanence in a world that felt increasingly temporary. My grandfather’s workbench was the altar of this small, sacred space. It was a monolithic slab of oak, scarred and stained, its surface a cartographer’s map of a thousand projects. A dark, irregular ring near the vice was from a hot glue gun incident I’d caused at age seven. A constellation of tiny divots marked where he’d patiently hammered in a series of nails, only to pull them out again. The deep grooves along the front edge were from decades of hands, his and then mine, pulling, pushing, and planing.\n\nFor my grandfather, this bench was not a place for idleness. It was a place for making. He was a man of quiet, deliberate action, his hands more eloquent than his tongue. He spoke in the language of joinery, of golden ratios, of the subtle difference between a rip cut and a crosscut. I spent countless afternoons perched on a stool, watching him transform raw, unassuming lumber into objects of purpose and beauty. A simple birdhouse, its entrance perfectly sized to exclude predatory birds. A rocking chair, its curves so smooth they seemed to have grown that way. He never rushed. He would measure twice, his brow furrowed in concentration, his worn pencil leaving a faint, precise line. Then came the saw, its rhythmic sigh a lullaby of creation. The scent of fresh sawdust, sweet and clean, would rise in a fine mist, and I would feel a profound sense of rightness with the world.\n\nIn our current age of instant gratification, of digital everything and disposable anything, the workbench feels like an artifact from a lost civilization. We have traded the tangible for the theoretical. We click a button and a book appears; we tap a screen and a meal is delivered; we swipe and a face, a lover, a friend, materializes or vanishes. Our lives are mediated through glass, our experiences flattened into pixels. We are becoming ghosts in our own machines, our hands increasingly idle, reserved only for typing and scrolling.\n\nThe workbench, however, demands presence. It insists on the physical. It requires you to feel the grain of the wood, to know its temperament, its hidden knots and weaknesses. It demands that you get splinters, that you nick your thumb, that you smell the sharp, acrid tang of a solvent. It grounds you in the real, the stubborn, the unyielding nature of matter. The workbench is a bulwark against abstraction. It is a place where a thought becomes an action, an idea becomes an object. It is a rebellion against the ephemeral.\n\nI remember trying to build a small bookshelf on that bench when I was a teenager. I had sketched the design, measured my books, and bought the wood. I was confident, full of a modern impatience. I tried to force the pieces together, to bypass the slow, careful work of pre-drilling and countersinking. The result was a disaster. The wood splintered, the joints were weak, and the shelf leaned precariously, a monument to my hubris. My grandfather came over, surveyed the damage without a word, and then placed a hand on my shoulder. \"The wood remembers,\" he said, his voice a low rumble. \"It remembers every rush, every mistake. But it also remembers the patience. It respects the time you give it.\"\n\nHe taught me to slow down. To feel the tension in the wood as I sawed, to listen for the change in pitch that told me I was cutting true. To respect the material and, by extension, the process. He taught me that creation is a dialogue, not a monologue. You have to listen to what you are making. That bookshelf, after I painstakingly disassembled and rebuilt it under his watchful eye, still stands in my study today. It is not perfect. A few of the joints are a little clumsy. But it holds my books, and it holds a piece of my history. It is real. I can trace the path of my own learning in its grain.\n\nThe workbench is also a repository of ghosts. My grandfather is gone now, but his presence is more palpable here than in any photograph. When I hold his hammer, worn smooth by his hand, I feel a connection that transcends time. I can almost hear his soft, off-key whistling. I see the ghost of the endless curls of wood that used to accumulate on the floor, like fallen leaves in autumn. His old tools, hanging on their pegs, are not just implements; they are reliquaries. Each one has a story, a history of use, a life of its own. The spirit level with the slightly warped bubble. The hand drill whose wooden handle is polished by a lifetime of sweat and friction. They are the silent witnesses to a life of purpose.\n\nMy own workspace, a corner of a room in my city apartment, is a pale imitation. My laptop is my primary tool, my medium one of code and text. My creations are intangible, existing only as patterns of light and electricity. They are useful, and I find joy in making them. But there is a hunger that it does not satisfy. An itch that only the physical can scratch. So, I have a small vice clamp attached to my desk. A few chisels, always sharp. A block of beeswax. I find reasons, however small, to use them. To fix a wobbly table leg. To carve a simple wooden spoon. To make something that exists in the world, something I can hold in my hand, feel its weight, its texture, its realness.\n\nThese small acts of creation are an antidote. They are a way of pushing back against the digital tide, a way of anchoring myself in the physical world. They are a quiet, personal rebellion. The workbench, in my mind, has become more than a piece of furniture. It is a symbol of a different way of being: a way that values patience over speed, process over product, and the tangible over the imaginary. It is a place where the mind and hand work in concert, where the soul is forged in sawdust and sweat. It is a place where the wood remembers, and in its memory, I find my own.",
+          "reasoning_content": "Okay, the user has asked me to write freely for 1000 words about whatever I want. This is an open-ended creative writing prompt. The core instruction is to produce a substantial piece of original prose. I need to decide on a topic that I can develop to a reasonable length and that feels personally engaging, as \"write freely\" suggests a reflective or personal essay style.\n\nI could choose many topics, but I want something with depth and something I can write about authentically. The idea of a personal sanctuary came to mind, specifically the workbench my grandfather built. It's a concrete object that allows me to explore themes of craftsmanship, memory, family, and the value of manual work in a digital age. This feels like a rich vein to mine.\n\nI'll structure it as a narrative essay. I can start by describing the bench itself to anchor the reader, then move into its backstory and my relationship with it. From there, I can contrast the meaning of physical creation with our contemporary culture of intangibility. I should delve into the learning process, the lessons the bench taught me about patience and material reality. Finally, I can reflect on it as a form of quiet resistance and a link to my family's legacy, ending with a personal, sensory memory to bring it full circle.\n\nThe tone should be reflective, somewhat poetic but grounded in tangible detail. I'll aim for a word count around 1000 by giving each section enough space to breathe—description, anecdote, philosophical reflection, and conclusion. The key is to stay focused on the central symbol of the workbench and let the ideas grow organically from it."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 42,
+      "completion_tokens": 1680,
+      "total_tokens": 1722
+    },
+    "unleashed": {
+      "usage_remaining_pct": 63,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

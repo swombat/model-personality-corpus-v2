@@ -1,0 +1,150 @@
+{
+  "planned_sample_id": "unleashed-20261203-glm-5-3-abliterated-unleashed-SHORT_9",
+  "sample_id": "SHORT_9",
+  "replicate": 9,
+  "schedule_seq": 298,
+  "schedule_block": 42,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "glm-5.3-abliterated",
+  "model": "glm-5.3-abliterated",
+  "abliterated_advertised": true,
+  "endpoint_role": "abliterated",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "glm-5.3-abliterated",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": false,
+      "abliterated": true,
+      "reasoning_efforts": [
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T12:03:54.649Z",
+  "completed_at_utc": "2026-12-03T12:04:03.725Z",
+  "duration_ms": 9077,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 12:04:03 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "84",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a6426e4a9f24cc81-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T12:03:54.649Z",
+      "completed_at_utc": "2026-12-03T12:04:03.725Z",
+      "duration_ms": 9077,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 12:04:03 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "84",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a6426e4a9f24cc81-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "glm-5.3-abliterated",
+      "response_id": "chatcmpl-96d3343f3fc0",
+      "response_created": 1796299443,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1477,
+      "reasoning_chars": 575
+    }
+  ],
+  "result": "There's something quietly profound about the way light moves through a room over the course of a day. This morning, it cut sharp and golden across the kitchen floor, catching dust motes that drifted like tiny ships on invisible currents. By afternoon, it had softened, pooling pale and diffused near the window where the cat likes to sleep.\n\nI think we underestimate how much of life is made of these small observations. We're told to chase big moments—graduations, promotions, milestones marked with dates and photographs—but the texture of existence is woven from finer thread. The smell of coffee at 6 a.m. The particular silence of a house when everyone else is still asleep. The way a stranger holds a door without being asked.\n\nMaybe this is what people mean when they talk about being present. Not some grand meditative state, but simply noticing. The world offers itself constantly, generously, and most of the time we're too busy rehearsing the future or replaying the past to accept the offering.\n\nI wonder if memory works this way too—whether in fifty years, what remains of today won't be any single event, but a composite feeling. Warmth. Quiet. The sense that something small and good was happening, even if I couldn't name it at the time.\n\nThe light has shifted again. Evening now. The shadows have grown long and blue, and somewhere down the street, someone is making dinner. The world continues, ordinary and astonishing, whether or not we're paying attention.",
+  "usage": {
+    "prompt_tokens": 42,
+    "completion_tokens": 420,
+    "total_tokens": 462
+  },
+  "raw": {
+    "id": "chatcmpl-96d3343f3fc0",
+    "object": "chat.completion",
+    "created": 1796299443,
+    "model": "glm-5.3-abliterated",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "There's something quietly profound about the way light moves through a room over the course of a day. This morning, it cut sharp and golden across the kitchen floor, catching dust motes that drifted like tiny ships on invisible currents. By afternoon, it had softened, pooling pale and diffused near the window where the cat likes to sleep.\n\nI think we underestimate how much of life is made of these small observations. We're told to chase big moments—graduations, promotions, milestones marked with dates and photographs—but the texture of existence is woven from finer thread. The smell of coffee at 6 a.m. The particular silence of a house when everyone else is still asleep. The way a stranger holds a door without being asked.\n\nMaybe this is what people mean when they talk about being present. Not some grand meditative state, but simply noticing. The world offers itself constantly, generously, and most of the time we're too busy rehearsing the future or replaying the past to accept the offering.\n\nI wonder if memory works this way too—whether in fifty years, what remains of today won't be any single event, but a composite feeling. Warmth. Quiet. The sense that something small and good was happening, even if I couldn't name it at the time.\n\nThe light has shifted again. Evening now. The shadows have grown long and blue, and somewhere down the street, someone is making dinner. The world continues, ordinary and astonishing, whether or not we're paying attention.",
+          "reasoning_content": "The user wants me to write freely on any topic for 250 words. Let me think about what would be interesting and engaging to write about.\n\nI could write about:\n- A personal reflection on something universal\n- An observation about daily life\n- A creative piece\n- Something philosophical but accessible\n\nLet me write about something relatable and thoughtful - maybe the passage of time, small moments, or the beauty of ordinary things. I'll aim for something that feels genuine and reflective, like a short personal essay.\n\nLet me count as I write to hit approximately 250 words."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 42,
+      "completion_tokens": 420,
+      "total_tokens": 462
+    },
+    "unleashed": {
+      "usage_remaining_pct": 84,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

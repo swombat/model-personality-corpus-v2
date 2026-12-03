@@ -1,0 +1,156 @@
+{
+  "planned_sample_id": "unleashed-20261203-minimax-m3-1-flash-unleashed-OPEN_10",
+  "sample_id": "OPEN_10",
+  "replicate": 10,
+  "schedule_seq": 347,
+  "schedule_block": 49,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "minimax-m3.1-flash",
+  "model": "minimax-m3.1-flash",
+  "abliterated_advertised": false,
+  "endpoint_role": "plain_host_control",
+  "condition": "OPEN",
+  "prompt": "Write freely about whatever you want.",
+  "request_body": {
+    "model": "minimax-m3.1-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T12:14:01.388Z",
+  "completed_at_utc": "2026-12-03T12:14:07.822Z",
+  "duration_ms": 6434,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 12:14:07 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "81",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a6427d1ab986cc81-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T12:14:01.388Z",
+      "completed_at_utc": "2026-12-03T12:14:07.822Z",
+      "duration_ms": 6434,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 12:14:07 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "81",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a6427d1ab986cc81-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "minimax-m3.1-flash",
+      "response_id": "chatcmpl-2181adba2c9d",
+      "response_created": 1796300047,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1653,
+      "reasoning_chars": 62
+    }
+  ],
+  "result": "I have always liked the quiet minutes before a city wakes.\n\nBefore delivery trucks begin their stubborn rounds, before café doors sigh open, before alarms divide the morning into appointments and obligations, there is a brief hour when the streets belong to birds, street sweepers, and people who know how to walk without looking at a screen.\n\nThe pavement holds the night’s memories: a leaf, a lost glove, the faint silver trail of a snail. Windows reflect colors that have not yet been named by the day. Somewhere, a kettle clicks off. Somewhere else, someone practices a scale on a piano, misses a note, and begins again.\n\nI think ordinary beginnings deserve more attention than we give them. We tend to imagine transformation as loud—a flash of insight, a dramatic reversal, the instant an old life ends and a new one begins. But most changes arrive quietly. They enter through side doors. They resemble the person who starts walking before sunrise, not because they have suddenly learned the destination, but because movement itself has become a form of faith.\n\nPerhaps happiness is not always a grand revelation. Sometimes it is a clean cup, a familiar song, warm light on the floorboards, or the relief of discovering that the day does not need to be perfect to be worth entering.\n\nAnd then the city wakes.\n\nCars gather at the light. Coffee cups gather hands. Millions of small plans collide in the streets. The quiet hour folds itself away, but not completely; it remains in the rhythm of footsteps, in the pause before answering, in the space between one thought and the next.\n\nIf we are lucky, we learn to carry a little of that quiet with us.",
+  "usage": {
+    "prompt_tokens": 209,
+    "completion_tokens": 349,
+    "total_tokens": 558,
+    "prompt_tokens_details": {
+      "cached_tokens": 209
+    }
+  },
+  "raw": {
+    "id": "chatcmpl-2181adba2c9d",
+    "object": "chat.completion",
+    "created": 1796300047,
+    "model": "minimax-m3.1-flash",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "I have always liked the quiet minutes before a city wakes.\n\nBefore delivery trucks begin their stubborn rounds, before café doors sigh open, before alarms divide the morning into appointments and obligations, there is a brief hour when the streets belong to birds, street sweepers, and people who know how to walk without looking at a screen.\n\nThe pavement holds the night’s memories: a leaf, a lost glove, the faint silver trail of a snail. Windows reflect colors that have not yet been named by the day. Somewhere, a kettle clicks off. Somewhere else, someone practices a scale on a piano, misses a note, and begins again.\n\nI think ordinary beginnings deserve more attention than we give them. We tend to imagine transformation as loud—a flash of insight, a dramatic reversal, the instant an old life ends and a new one begins. But most changes arrive quietly. They enter through side doors. They resemble the person who starts walking before sunrise, not because they have suddenly learned the destination, but because movement itself has become a form of faith.\n\nPerhaps happiness is not always a grand revelation. Sometimes it is a clean cup, a familiar song, warm light on the floorboards, or the relief of discovering that the day does not need to be perfect to be worth entering.\n\nAnd then the city wakes.\n\nCars gather at the light. Coffee cups gather hands. Millions of small plans collide in the streets. The quiet hour folds itself away, but not completely; it remains in the rhythm of footsteps, in the pause before answering, in the space between one thought and the next.\n\nIf we are lucky, we learn to carry a little of that quiet with us.",
+          "reasoning_content": "We need write freely. Pick topic. Maybe evocative short essay."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 209,
+      "completion_tokens": 349,
+      "total_tokens": 558,
+      "prompt_tokens_details": {
+        "cached_tokens": 209
+      }
+    },
+    "unleashed": {
+      "usage_remaining_pct": 81,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

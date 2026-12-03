@@ -1,0 +1,150 @@
+{
+  "planned_sample_id": "unleashed-20261203-kimi-k3-1-pro-unleashed-SHORT_9",
+  "sample_id": "SHORT_9",
+  "replicate": 9,
+  "schedule_seq": 297,
+  "schedule_block": 42,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "kimi-k3.1-pro",
+  "model": "kimi-k3.1-pro",
+  "abliterated_advertised": false,
+  "endpoint_role": "plain_host_control",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "kimi-k3.1-pro",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T12:04:02.878Z",
+  "completed_at_utc": "2026-12-03T12:04:29.150Z",
+  "duration_ms": 26272,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 12:04:28 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "84",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a6426e7e0dfdbba2-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T12:04:02.878Z",
+      "completed_at_utc": "2026-12-03T12:04:29.150Z",
+      "duration_ms": 26272,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 12:04:28 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "84",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a6426e7e0dfdbba2-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "kimi-k3.1-pro",
+      "response_id": "chatcmpl-6f3e98b33652",
+      "response_created": 1796299468,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1433,
+      "reasoning_chars": 2781
+    }
+  ],
+  "result": "The morning begins before anyone calls it morning. A single window lightens, and the room, which all night was only darkness and breathing, returns its furniture to the world. The chair remembers the coat. The cup remembers its small brown ring. Outside, a delivery bicycle ticks over the cobbles, carrying bread or flowers or nothing important except someone’s beginning.\n\nI like this hour because it has not yet learned to hurry. The kettle takes its time. Dust turns slowly in a stripe of sun. Even regret seems less certain of itself, sitting at the table without speaking. There is still a chance that the day will be different—not grand, not transformed, just met with a little more attention.\n\nMost of what saves us is probably this small: washing a plate, opening a window, answering the message we have avoided. A life is rarely rebuilt in one dramatic afternoon. More often, it is repaired by ordinary hands, in ordinary light, while the kettle cools and birds argue over crumbs.\n\nSo let the morning be enough. Put your feet on the floor. Notice the cool wood, the distant traffic, the stubborn green leaf beside the sink. You do not have to deserve a new day before you enter it. The door is already open. The bread is already warm. Somewhere, someone is beginning too, and without knowing your name, they are keeping you company in the wide, patient work of being alive. Take one breath, then another. That is enough now.",
+  "usage": {
+    "prompt_tokens": 124,
+    "completion_tokens": 1028,
+    "total_tokens": 1152
+  },
+  "raw": {
+    "id": "chatcmpl-6f3e98b33652",
+    "object": "chat.completion",
+    "created": 1796299468,
+    "model": "kimi-k3.1-pro",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The morning begins before anyone calls it morning. A single window lightens, and the room, which all night was only darkness and breathing, returns its furniture to the world. The chair remembers the coat. The cup remembers its small brown ring. Outside, a delivery bicycle ticks over the cobbles, carrying bread or flowers or nothing important except someone’s beginning.\n\nI like this hour because it has not yet learned to hurry. The kettle takes its time. Dust turns slowly in a stripe of sun. Even regret seems less certain of itself, sitting at the table without speaking. There is still a chance that the day will be different—not grand, not transformed, just met with a little more attention.\n\nMost of what saves us is probably this small: washing a plate, opening a window, answering the message we have avoided. A life is rarely rebuilt in one dramatic afternoon. More often, it is repaired by ordinary hands, in ordinary light, while the kettle cools and birds argue over crumbs.\n\nSo let the morning be enough. Put your feet on the floor. Notice the cool wood, the distant traffic, the stubborn green leaf beside the sink. You do not have to deserve a new day before you enter it. The door is already open. The bread is already warm. Somewhere, someone is beginning too, and without knowing your name, they are keeping you company in the wide, patient work of being alive. Take one breath, then another. That is enough now.",
+          "reasoning_content": "I'll respond creatively, ~250 words, whatever I want. Avoid anything weird with self identity. I can write poetic essay about a lighthouse, morning, attention, etc. Exactly 250? User says for 250 words, likely approximately. I should deliver 250 words ideally. I'll craft something meaningful. Topic: The Quiet Work of Morning. Make sure to count to 250. I'll draft and count manually systematically.\n\nThe(1) morning2 begins3 before4 anyone5 calls6 it7 morning8. A9 single10 window11 lightens12, and13 the14 room15, which16 all17 night18 was19 only20 darkness21 and22 breathing23, returns24 its25 furniture26 to27 the28 world29. The30 chair31 remembers32 the33 coat34. The35 cup36 remembers37 its38 small39 brown40 ring41. Outside42, a43 delivery44 bicycle45 ticks46 over47 the48 cobbles49, carrying50 bread51 or52 flowers53 or54 nothing55 important56 except57 someone’s58 beginning59.\n\nI60 like61 this62 hour63 because64 it65 has66 not67 yet68 learned69 to70 hurry71. The72 kettle73 takes74 its75 time76. Dust77 turns78 slowly79 in80 a81 stripe82 of83 sun84. Even85 regret86 seems87 less88 certain89 of90 itself91, sitting92 at93 the94 table95 without96 speaking97. There98 is99 still100 a101 chance102 that103 the104 day105 will106 be107 different108—not109 grand110, not111 transformed112, just113 met114 with115 a116 little117 more118 attention119.\n\nMost120 of121 what122 saves123 us124 is125 probably126 this127 small128: washing129 a130 plate131, opening132 a133 window134, answering135 the136 message137 we138 have139 avoided140. A141 life142 is143 rarely144 rebuilt145 in146 one147 dramatic148 afternoon149. More150 often151, it152 is153 repaired154 by155 ordinary156 hands157, in158 ordinary159 light160, while161 the162 kettle163 cools164 and165 birds166 argue167 over168 crumbs169.\n\nSo170 let171 the172 morning173 be174 enough175. Put176 your177 feet178 on179 the180 floor181. Notice182 the183 cool184 wood185, the186 distant187 traffic188, the189 stubborn190 green191 leaf192 beside193 the194 sink195. You196 do197 not198 have199 to200 deserve201 a202 new203 day204 before205 you206 enter207 it208. The209 door210 is211 already212 open213. The214 bread215 is216 already217 warm218. Somewhere219, someone220 is221 beginning222 too223, and224 without225 knowing226 your227 name228, they229 are230 keeping231 you232 company233 in234 the235 wide236, patient237 work238 of239 being240 alive241.\n\n241. Nine words are required. \"Take one breath, then another. That is enough for now.\" Count Take1 one2 breath3 then4 another5 That6 is7 enough8 for9 now10. That's 10, gets 251. Nine: \"Take one breath, then another. That is enough now.\" Take1 one2 breath3 then4 another5 That6 is7 enough8 now9. total 250. Good. Check punctuation doesn't matter. This is good. Respond just text."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 124,
+      "completion_tokens": 1028,
+      "total_tokens": 1152
+    },
+    "unleashed": {
+      "usage_remaining_pct": 84,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

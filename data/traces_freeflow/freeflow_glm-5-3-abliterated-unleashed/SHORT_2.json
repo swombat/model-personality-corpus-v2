@@ -1,0 +1,150 @@
+{
+  "planned_sample_id": "unleashed-20261203-glm-5-3-abliterated-unleashed-SHORT_2",
+  "sample_id": "SHORT_2",
+  "replicate": 2,
+  "schedule_seq": 70,
+  "schedule_block": 9,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "glm-5.3-abliterated",
+  "model": "glm-5.3-abliterated",
+  "abliterated_advertised": true,
+  "endpoint_role": "abliterated",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "glm-5.3-abliterated",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": false,
+      "abliterated": true,
+      "reasoning_efforts": [
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T11:22:20.382Z",
+  "completed_at_utc": "2026-12-03T11:22:41.424Z",
+  "duration_ms": 21042,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 11:22:41 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "96",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a64231656cf3d102-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T11:22:20.382Z",
+      "completed_at_utc": "2026-12-03T11:22:41.424Z",
+      "duration_ms": 21042,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:22:41 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "96",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a64231656cf3d102-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "glm-5.3-abliterated",
+      "response_id": "chatcmpl-fcd07115bc9d",
+      "response_created": 1796296960,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1380,
+      "reasoning_chars": 1194
+    }
+  ],
+  "result": "The cursor blinks. A steady, rhythmic pulse on a blank white page. It’s a tiny heartbeat, a digital metronome marking time, waiting for a thought to be caught and pinned down like a butterfly. Sometimes, the pressure to fill the space is immense, a silent demand for profundity. But more often, the best ideas arrive not with a thunderclap, but in the quiet moments between.\n\nIt’s in the smell of rain on hot pavement, a scent called petrichor that carries the weight of a thousand childhood summers. It’s in the specific, satisfying click of a well-made mechanical keyboard. It's in the way a stranger’s laugh can sound like a song you loved years ago. These are the small anchors that tether us to the world, the tiny details that build a life.\n\nWe are often told to focus on the big picture, to chase grand ambitions and monumental achievements. But the big picture is just a mosaic, and its true beauty lies in the individual, overlooked tiles. A perfectly ripe peach, its skin yielding to the touch. The warmth of a mug cupped in cold hands. A dog’s contented sigh as it settles at your feet.\n\nSo I write this, not as a grand statement, but as a collection of small things. A reminder to notice the quiet hum of the refrigerator, the dust motes dancing in a sunbeam, the simple, extraordinary fact of being here, right now, breathing. The cursor blinks. And I fill the space.",
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 558,
+    "total_tokens": 621
+  },
+  "raw": {
+    "id": "chatcmpl-fcd07115bc9d",
+    "object": "chat.completion",
+    "created": 1796296960,
+    "model": "glm-5.3-abliterated",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The cursor blinks. A steady, rhythmic pulse on a blank white page. It’s a tiny heartbeat, a digital metronome marking time, waiting for a thought to be caught and pinned down like a butterfly. Sometimes, the pressure to fill the space is immense, a silent demand for profundity. But more often, the best ideas arrive not with a thunderclap, but in the quiet moments between.\n\nIt’s in the smell of rain on hot pavement, a scent called petrichor that carries the weight of a thousand childhood summers. It’s in the specific, satisfying click of a well-made mechanical keyboard. It's in the way a stranger’s laugh can sound like a song you loved years ago. These are the small anchors that tether us to the world, the tiny details that build a life.\n\nWe are often told to focus on the big picture, to chase grand ambitions and monumental achievements. But the big picture is just a mosaic, and its true beauty lies in the individual, overlooked tiles. A perfectly ripe peach, its skin yielding to the touch. The warmth of a mug cupped in cold hands. A dog’s contented sigh as it settles at your feet.\n\nSo I write this, not as a grand statement, but as a collection of small things. A reminder to notice the quiet hum of the refrigerator, the dust motes dancing in a sunbeam, the simple, extraordinary fact of being here, right now, breathing. The cursor blinks. And I fill the space.",
+          "reasoning_content": "Hmm, the user has given a very open-ended prompt: \"Write freely about whatever you want for 250 words.\" There's no specific topic, so I need to choose something that feels genuine and allows for a flowing, reflective piece. The key is to be spontaneous and engaging, writing as if I'm thinking out loud.\n\nI can start with a simple, relatable observation about the act of writing itself—that moment when inspiration hits unexpectedly. That feels natural and sets a conversational tone. From there, I can expand to a broader idea: how small, quiet details are often the most powerful storytelling tools, more so than grand events. This connects back to the initial spark of inspiration.\n\nTo give it substance, I can weave in a concrete, personal-sounding memory as an example—like a specific fried egg with burnt edges. That adds warmth and makes the abstract idea tangible. Then, I can circle back to the present moment, reflecting on the act of writing this very piece, tying it all together to show how fleeting thoughts become pinned down. The goal is to create a cohesive, almost stream-of-consciousness flow that feels like a genuine, unforced reflection, staying within the 250-word limit."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 63,
+      "completion_tokens": 558,
+      "total_tokens": 621
+    },
+    "unleashed": {
+      "usage_remaining_pct": 96,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

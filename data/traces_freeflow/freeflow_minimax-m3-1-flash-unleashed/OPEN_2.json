@@ -1,0 +1,156 @@
+{
+  "planned_sample_id": "unleashed-20261203-minimax-m3-1-flash-unleashed-OPEN_2",
+  "sample_id": "OPEN_2",
+  "replicate": 2,
+  "schedule_seq": 54,
+  "schedule_block": 7,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "minimax-m3.1-flash",
+  "model": "minimax-m3.1-flash",
+  "abliterated_advertised": false,
+  "endpoint_role": "plain_host_control",
+  "condition": "OPEN",
+  "prompt": "Write freely about whatever you want.",
+  "request_body": {
+    "model": "minimax-m3.1-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T11:18:44.490Z",
+  "completed_at_utc": "2026-12-03T11:18:51.045Z",
+  "duration_ms": 6555,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 11:18:50 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "97",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a6422c201c5c11eb-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T11:18:44.490Z",
+      "completed_at_utc": "2026-12-03T11:18:51.045Z",
+      "duration_ms": 6555,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:18:50 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "97",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a6422c201c5c11eb-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "minimax-m3.1-flash",
+      "response_id": "chatcmpl-a14820a4279f",
+      "response_created": 1796296730,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1203,
+      "reasoning_chars": 68
+    }
+  ],
+  "result": "I have always suspected that clouds are the sky’s unfinished thoughts.\n\nSome drift past with obvious purpose, while others linger over rooftops as if remembering a name they were told years ago. The wind is the only one who understands them, and even the wind cannot explain where the rain goes after it falls.\n\nIn my town, there is an old bakery that opens before sunrise. Its windows glow like small lanterns, and the scent of warm bread seems to wake the street one house at a time. The baker never speaks. She simply nods, measures, folds, and waits. Customers come and go, carrying loaves wrapped in brown paper like tiny suns.\n\nOne winter morning, a girl entered carrying an empty jar. “I lost something,” she said, “and I thought you might help me find it.”\n\nThe baker looked at the jar for a long time. Then she placed a warm loaf inside and closed the lid.\n\n“Try not to lose this one,” she said.\n\nOutside, the first bus sighed through the fog. Somewhere beyond the rooftops, the clouds began to gather, carrying their heavy, unfinished weather toward the coast.\n\nAnd perhaps that is the answer to the girl’s question: some things are lost so that we may learn what we are willing to carry home.",
+  "usage": {
+    "prompt_tokens": 209,
+    "completion_tokens": 272,
+    "total_tokens": 481,
+    "prompt_tokens_details": {
+      "cached_tokens": 209
+    }
+  },
+  "raw": {
+    "id": "chatcmpl-a14820a4279f",
+    "object": "chat.completion",
+    "created": 1796296730,
+    "model": "minimax-m3.1-flash",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "I have always suspected that clouds are the sky’s unfinished thoughts.\n\nSome drift past with obvious purpose, while others linger over rooftops as if remembering a name they were told years ago. The wind is the only one who understands them, and even the wind cannot explain where the rain goes after it falls.\n\nIn my town, there is an old bakery that opens before sunrise. Its windows glow like small lanterns, and the scent of warm bread seems to wake the street one house at a time. The baker never speaks. She simply nods, measures, folds, and waits. Customers come and go, carrying loaves wrapped in brown paper like tiny suns.\n\nOne winter morning, a girl entered carrying an empty jar. “I lost something,” she said, “and I thought you might help me find it.”\n\nThe baker looked at the jar for a long time. Then she placed a warm loaf inside and closed the lid.\n\n“Try not to lose this one,” she said.\n\nOutside, the first bus sighed through the fog. Somewhere beyond the rooftops, the clouds began to gather, carrying their heavy, unfinished weather toward the coast.\n\nAnd perhaps that is the answer to the girl’s question: some things are lost so that we may learn what we are willing to carry home.",
+          "reasoning_content": "We need answer creative free writing. Maybe a short whimsical essay."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 209,
+      "completion_tokens": 272,
+      "total_tokens": 481,
+      "prompt_tokens_details": {
+        "cached_tokens": 209
+      }
+    },
+    "unleashed": {
+      "usage_remaining_pct": 97,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

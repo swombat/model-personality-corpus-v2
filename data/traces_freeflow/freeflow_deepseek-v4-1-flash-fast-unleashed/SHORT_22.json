@@ -1,0 +1,151 @@
+{
+  "planned_sample_id": "unleashed-20261203-deepseek-v4-1-flash-fast-unleashed-SHORT_22",
+  "sample_id": "SHORT_22",
+  "replicate": 22,
+  "schedule_seq": 764,
+  "schedule_block": 109,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-fast",
+  "model": "deepseek-v4.1-flash-fast",
+  "abliterated_advertised": false,
+  "endpoint_role": "plain_host_control",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-fast",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T13:21:02.447Z",
+  "completed_at_utc": "2026-12-03T13:21:11.286Z",
+  "duration_ms": 8839,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 13:21:11 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "59",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a642df465bf2cc81-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T13:21:02.447Z",
+      "completed_at_utc": "2026-12-03T13:21:11.286Z",
+      "duration_ms": 8839,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 13:21:11 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "59",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a642df465bf2cc81-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "deepseek-v4.1-flash-fast",
+      "response_id": "chatcmpl-baabf425ea10",
+      "response_created": 1796304070,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1455,
+      "reasoning_chars": 1053
+    }
+  ],
+  "result": "**The Art of the Pause**\n\nThe world is a relentless current, pulling us ever forward. We are a species obsessed with momentum, filling every silence with a podcast, every waiting moment with a glance at a glowing screen. We’ve engineered a life with no buffer, no breathing room. But there is a quiet magic in the spaces between.\n\nI found it on a park bench, on a Tuesday afternoon. I’d left my phone at home, a small act of rebellion. At first, the silence was disorienting, a vacuum where notifications and to-do lists should be. But then, the world began to fill it. Not with noise, but with detail.\n\nI saw the intricate dance of a squirrel, its tail a frantic question mark as it negotiated the politics of a peanut. I watched the way the late sun bled through the leaves, painting the sidewalk in shifting patterns of gold and shadow. I noticed the deep, rhythmic hum of a bumblebee, a tiny engine of purpose. These were not the grand events of a life, but the connective tissue. They were the reality that existed when I wasn't looking, the texture of the world that my busyness had rendered invisible.\n\nWe treat stillness like an enemy, a sign of unproductivity. We are terrified of the quiet, for in it we might hear our own thoughts. But the pause isn't an empty void—it's a canvas. It's where we find our breath, our perspective, and the small, exquisite details of a world that is always there, patiently waiting for us to simply stop and look.",
+  "usage": {
+    "prompt_tokens": 41,
+    "completion_tokens": 544,
+    "total_tokens": 585
+  },
+  "raw": {
+    "id": "chatcmpl-baabf425ea10",
+    "object": "chat.completion",
+    "created": 1796304070,
+    "model": "deepseek-v4.1-flash-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "**The Art of the Pause**\n\nThe world is a relentless current, pulling us ever forward. We are a species obsessed with momentum, filling every silence with a podcast, every waiting moment with a glance at a glowing screen. We’ve engineered a life with no buffer, no breathing room. But there is a quiet magic in the spaces between.\n\nI found it on a park bench, on a Tuesday afternoon. I’d left my phone at home, a small act of rebellion. At first, the silence was disorienting, a vacuum where notifications and to-do lists should be. But then, the world began to fill it. Not with noise, but with detail.\n\nI saw the intricate dance of a squirrel, its tail a frantic question mark as it negotiated the politics of a peanut. I watched the way the late sun bled through the leaves, painting the sidewalk in shifting patterns of gold and shadow. I noticed the deep, rhythmic hum of a bumblebee, a tiny engine of purpose. These were not the grand events of a life, but the connective tissue. They were the reality that existed when I wasn't looking, the texture of the world that my busyness had rendered invisible.\n\nWe treat stillness like an enemy, a sign of unproductivity. We are terrified of the quiet, for in it we might hear our own thoughts. But the pause isn't an empty void—it's a canvas. It's where we find our breath, our perspective, and the small, exquisite details of a world that is always there, patiently waiting for us to simply stop and look.",
+          "reasoning_content": "Hmm, the user has asked me to write freely for 250 words on any topic. This is an open-ended creative writing prompt. The key is to choose a subject that allows for a flowing, descriptive, and somewhat reflective piece within the word limit. I want to avoid something too technical or structured. A personal, observational narrative about a quiet moment in nature could work well. It can be descriptive, sensory, and end with a gentle philosophical or emotional takeaway, which fits the \"freely\" aspect. I'm thinking of starting with a specific, grounded image—a park bench in autumn—to immediately set a mood. From there, I can describe the scene in detail: the cold bench, the falling leaves, the light, the surrounding sounds and stillness. This builds a vivid picture. The second half can transition from the description into a reflection on the value of such pauses, making the piece feel complete and meaningful without being preachy. The title \"The Art of the Pause\" ties it together nicely, suggesting the theme of stillness amidst life's noise."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 41,
+      "completion_tokens": 544,
+      "total_tokens": 585
+    },
+    "unleashed": {
+      "usage_remaining_pct": 59,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

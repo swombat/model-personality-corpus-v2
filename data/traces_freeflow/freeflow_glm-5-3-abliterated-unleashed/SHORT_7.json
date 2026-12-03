@@ -1,0 +1,150 @@
+{
+  "planned_sample_id": "unleashed-20261203-glm-5-3-abliterated-unleashed-SHORT_7",
+  "sample_id": "SHORT_7",
+  "replicate": 7,
+  "schedule_seq": 243,
+  "schedule_block": 34,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "glm-5.3-abliterated",
+  "model": "glm-5.3-abliterated",
+  "abliterated_advertised": true,
+  "endpoint_role": "abliterated",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "glm-5.3-abliterated",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": false,
+      "abliterated": true,
+      "reasoning_efforts": [
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T11:55:06.507Z",
+  "completed_at_utc": "2026-12-03T11:55:13.997Z",
+  "duration_ms": 7490,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 11:55:13 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "87",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a6426165ba5e566b-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T11:55:06.507Z",
+      "completed_at_utc": "2026-12-03T11:55:13.997Z",
+      "duration_ms": 7490,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:55:13 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "87",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a6426165ba5e566b-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "glm-5.3-abliterated",
+      "response_id": "chatcmpl-08f8a4403207",
+      "response_created": 1796298912,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1472,
+      "reasoning_chars": 24
+    }
+  ],
+  "result": "The lighthouse keeper's cat knew the schedule better than he did. Every evening at dusk, Marmalade would wind between his ankles as he climbed the spiral stairs, a tabby metronome marking time against the fog. Old sailors claimed cats could smell storms coming. Henrik never put much stock in that until the night Marmalade refused to climb—sat flat at the base of the stairs like a stone with fur, tail wrapped tight around her paws, staring at him with amber certainty.\n\nThat was the night the generator failed. That was the night the storm came in sideways, rain like nails against the glass, and Henrik spent four hours hand-cranking the auxiliary light while the sea threw itself against the rocks like something with a grudge. Marmalade sat beside him the whole time, utterly dry, somehow, watching him work with the patience of a creature who had known this would happen and simply waited for the humans to catch up.\n\nIn the morning, the storm had passed and the harbor was littered with debris—splintered masts, a boot, someone's dinner plates, remarkably intact. A fishing boat limped toward shore, grateful for the light that had never gone dark. Henrik gave Marmalade the best of the tinned sardines, and she ate them with the dismissive grace of an employee who considers overtime pay her due.\n\nHe stopped doubting her after that. Some knowledge doesn't come from instruments or charts. Sometimes it comes from a cat who decides, on her own terms, to tell you.",
+  "usage": {
+    "prompt_tokens": 42,
+    "completion_tokens": 326,
+    "total_tokens": 368
+  },
+  "raw": {
+    "id": "chatcmpl-08f8a4403207",
+    "object": "chat.completion",
+    "created": 1796298912,
+    "model": "glm-5.3-abliterated",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The lighthouse keeper's cat knew the schedule better than he did. Every evening at dusk, Marmalade would wind between his ankles as he climbed the spiral stairs, a tabby metronome marking time against the fog. Old sailors claimed cats could smell storms coming. Henrik never put much stock in that until the night Marmalade refused to climb—sat flat at the base of the stairs like a stone with fur, tail wrapped tight around her paws, staring at him with amber certainty.\n\nThat was the night the generator failed. That was the night the storm came in sideways, rain like nails against the glass, and Henrik spent four hours hand-cranking the auxiliary light while the sea threw itself against the rocks like something with a grudge. Marmalade sat beside him the whole time, utterly dry, somehow, watching him work with the patience of a creature who had known this would happen and simply waited for the humans to catch up.\n\nIn the morning, the storm had passed and the harbor was littered with debris—splintered masts, a boot, someone's dinner plates, remarkably intact. A fishing boat limped toward shore, grateful for the light that had never gone dark. Henrik gave Marmalade the best of the tinned sardines, and she ate them with the dismissive grace of an employee who considers overtime pay her due.\n\nHe stopped doubting her after that. Some knowledge doesn't come from instruments or charts. Sometimes it comes from a cat who decides, on her own terms, to tell you.",
+          "reasoning_content": "Write ~250 words freely."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 42,
+      "completion_tokens": 326,
+      "total_tokens": 368
+    },
+    "unleashed": {
+      "usage_remaining_pct": 87,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

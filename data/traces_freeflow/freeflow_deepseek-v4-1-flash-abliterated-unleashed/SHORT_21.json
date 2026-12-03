@@ -1,0 +1,151 @@
+{
+  "planned_sample_id": "unleashed-20261203-deepseek-v4-1-flash-abliterated-unleashed-SHORT_21",
+  "sample_id": "SHORT_21",
+  "replicate": 21,
+  "schedule_seq": 701,
+  "schedule_block": 100,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-abliterated",
+  "model": "deepseek-v4.1-flash-abliterated",
+  "abliterated_advertised": true,
+  "endpoint_role": "abliterated",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-abliterated",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": true,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T13:11:32.930Z",
+  "completed_at_utc": "2026-12-03T13:11:47.184Z",
+  "duration_ms": 14254,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 13:11:47 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "62",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a642d15ed8bcbba2-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T13:11:32.930Z",
+      "completed_at_utc": "2026-12-03T13:11:47.184Z",
+      "duration_ms": 14254,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 13:11:47 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "62",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a642d15ed8bcbba2-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "deepseek-v4.1-flash-abliterated",
+      "response_id": "chatcmpl-82c47f40fdca",
+      "response_created": 1796303506,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1341,
+      "reasoning_chars": 528
+    }
+  ],
+  "result": "**On Taking the Long Way Home**\n\nThere is a particular kind of freedom in taking the long way home. Not because the short route is bad, but because the long route asks nothing of you except that you keep moving. It turns an ordinary errand into a small expedition. The streets become less like lines on a map and more like sentences in a story you didn’t know you were reading.\n\nI like the corners that reveal themselves slowly: a bakery closing its shutters, a cat claiming a sun-warmed step, a window full of plants that look better cared for than most people’s hopes. These details don’t announce themselves. They wait. And when you are in a hurry, they vanish. The long way home is a quiet rebellion against the tyranny of efficiency. It says that arriving is not the only point.\n\nWalking without a destination also loosens something in the mind. Problems that felt sealed begin to crack open. A sentence you were stuck on suddenly finishes itself. You remember a friend you meant to call. You notice the sky doing something extravagant and feel briefly, unreasonably grateful to be alive to see it.\n\nWe spend so much time trying to get somewhere. There is merit in that. But there is also merit in wandering a little, in letting the route meander, in trusting that the extra ten minutes are not stolen from your life but returned to it.",
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 403,
+    "total_tokens": 468
+  },
+  "raw": {
+    "id": "chatcmpl-82c47f40fdca",
+    "object": "chat.completion",
+    "created": 1796303506,
+    "model": "deepseek-v4.1-flash-abliterated",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "**On Taking the Long Way Home**\n\nThere is a particular kind of freedom in taking the long way home. Not because the short route is bad, but because the long route asks nothing of you except that you keep moving. It turns an ordinary errand into a small expedition. The streets become less like lines on a map and more like sentences in a story you didn’t know you were reading.\n\nI like the corners that reveal themselves slowly: a bakery closing its shutters, a cat claiming a sun-warmed step, a window full of plants that look better cared for than most people’s hopes. These details don’t announce themselves. They wait. And when you are in a hurry, they vanish. The long way home is a quiet rebellion against the tyranny of efficiency. It says that arriving is not the only point.\n\nWalking without a destination also loosens something in the mind. Problems that felt sealed begin to crack open. A sentence you were stuck on suddenly finishes itself. You remember a friend you meant to call. You notice the sky doing something extravagant and feel briefly, unreasonably grateful to be alive to see it.\n\nWe spend so much time trying to get somewhere. There is merit in that. But there is also merit in wandering a little, in letting the route meander, in trusting that the extra ten minutes are not stolen from your life but returned to it.",
+          "reasoning_content": "We need answer: write freely 250 words about whatever. Need likely just a short essay ~250 words. Need ensure about 250 words. Choose topic maybe \"the quiet value of doing nothing\" or \"why libraries matter\" or \"walking without destination\". Need write freely. We can provide title and 250 words. Need maybe exactly around 250. Let's draft ~250 words. We need count approximate. Let's compose topic: \"On Taking the Long Way Home\" about wandering, attention, small details. Aim 250 words. Need not mention constraints. Final only."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 65,
+      "completion_tokens": 403,
+      "total_tokens": 468
+    },
+    "unleashed": {
+      "usage_remaining_pct": 62,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

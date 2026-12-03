@@ -1,0 +1,150 @@
+{
+  "planned_sample_id": "unleashed-20261203-kimi-k3-1-pro-unleashed-SHORT_2",
+  "sample_id": "SHORT_2",
+  "replicate": 2,
+  "schedule_seq": 68,
+  "schedule_block": 9,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "kimi-k3.1-pro",
+  "model": "kimi-k3.1-pro",
+  "abliterated_advertised": false,
+  "endpoint_role": "plain_host_control",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "kimi-k3.1-pro",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T11:21:30.037Z",
+  "completed_at_utc": "2026-12-03T11:21:56.352Z",
+  "duration_ms": 26315,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 11:21:56 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "96",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a642302acbf5c516-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T11:21:30.037Z",
+      "completed_at_utc": "2026-12-03T11:21:56.352Z",
+      "duration_ms": 26315,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:21:56 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "96",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a642302acbf5c516-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "kimi-k3.1-pro",
+      "response_id": "chatcmpl-18c05168b000",
+      "response_created": 1796296916,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1527,
+      "reasoning_chars": 2631
+    }
+  ],
+  "result": "On quiet afternoons, the city seems to loosen its collar. Sunlight slides between buildings, catching dust above the bakery, where a woman arranges loaves as carefully as if they were sleeping children. A cyclist passes without ringing his bell. Somewhere upstairs, someone practices the same four notes on a trumpet, failing, beginning again.\n\nI like these hours because nothing asks to become important. A cracked cup can remain a cracked cup; an unfinished letter can wait beside the window, gathering the soft authority of neglect. Even my thoughts, usually so eager to march toward conclusions, wander off to inspect a stain on the ceiling.\n\nPerhaps attention is not always a spotlight. Sometimes it is a porch light, left on for whatever returns. The trumpet finds its fifth note. The baker carries a tray outside and offers the cyclist a heel of bread. He stops. They talk without gestures, two people briefly spared from destinations.\n\nBy evening, rain will probably erase the chalk menu and darken the awnings. The letter may never be sent. Still, something will have happened: not progress exactly, nor revelation, but a small redistribution of warmth. A loaf broken, a melody almost learned, a stranger given reason to linger. Tomorrow the city will button itself up again, efficient and loud. Yet under that noise, the porch light will remain, patient as bread cooling on a sill, proof that gentleness needs no announcement to survive, and that an ordinary afternoon can quietly outlast the life we planned instead.",
+  "usage": {
+    "prompt_tokens": 124,
+    "completion_tokens": 976,
+    "total_tokens": 1100
+  },
+  "raw": {
+    "id": "chatcmpl-18c05168b000",
+    "object": "chat.completion",
+    "created": 1796296916,
+    "model": "kimi-k3.1-pro",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "On quiet afternoons, the city seems to loosen its collar. Sunlight slides between buildings, catching dust above the bakery, where a woman arranges loaves as carefully as if they were sleeping children. A cyclist passes without ringing his bell. Somewhere upstairs, someone practices the same four notes on a trumpet, failing, beginning again.\n\nI like these hours because nothing asks to become important. A cracked cup can remain a cracked cup; an unfinished letter can wait beside the window, gathering the soft authority of neglect. Even my thoughts, usually so eager to march toward conclusions, wander off to inspect a stain on the ceiling.\n\nPerhaps attention is not always a spotlight. Sometimes it is a porch light, left on for whatever returns. The trumpet finds its fifth note. The baker carries a tray outside and offers the cyclist a heel of bread. He stops. They talk without gestures, two people briefly spared from destinations.\n\nBy evening, rain will probably erase the chalk menu and darken the awnings. The letter may never be sent. Still, something will have happened: not progress exactly, nor revelation, but a small redistribution of warmth. A loaf broken, a melody almost learned, a stranger given reason to linger. Tomorrow the city will button itself up again, efficient and loud. Yet under that noise, the porch light will remain, patient as bread cooling on a sill, proof that gentleness needs no announcement to survive, and that an ordinary afternoon can quietly outlast the life we planned instead.",
+          "reasoning_content": "I'll respond freely 250 words exactly probably. Should choose topic evocative. The target is 250 words. I should count meticulously. Could write about rain in city or library. No intro. Exactly 250 words. I'll draft and count. Aim 250. Text:\n\n\"On quiet afternoons, the city...\" Count using numbering.\n\nOn1 quiet2 afternoons3, the4 city5 seems6 to7 loosen8 its9 collar10. Sunlight11 slides12 between13 buildings14, catching15 dust16 above17 the18 bakery19, where20 a21 woman22 arranges23 loaves24 as25 carefully26 as27 if28 they29 were30 sleeping31 children32. A33 cyclist34 passes35 without36 ringing37 his38 bell39. Somewhere40 upstairs41, someone42 practices43 the44 same45 four46 notes47 on48 a49 trumpet50, failing51, beginning52 again53.\n\nI54 like55 these56 hours57 because58 nothing59 asks60 to61 become62 important63. A64 cracked65 cup66 can67 remain68 a69 cracked70 cup71; an72 unfinished73 letter74 can75 wait76 beside77 the78 window79, gathering80 the81 soft62? Continue: soft81? Wait number soft82? after gathering80 the81 soft82. Good.\nsoft82 authority83 of84 neglect85. Even86 my87 thoughts88, usually89 so90 eager91 to92 march93 toward94 conclusions95, wander96 off97 to98 inspect99 a100 stain101 on102 the103 ceiling104.\n\nPerhaps105 attention106 is107 not108 always109 a110 spotlight111. Sometimes112 it113 is114 a115 porch116 light117, left118 on119 for120 whatever121 returns122. The123 trumpet124 finds125 its126 fifth127 note128. The129 baker130 carries131 a132 tray133 outside134 and135 offers136 the137 cyclist138 a139 heel140 of141 bread142. He143 stops144. They145 talk146 without147 gestures148, two149 people150 briefly151 spared152 from153 destinations154.\n\nBy155 evening156, rain157 will158 probably159 erase160 the161 chalk162 menu163 and164 darken165 the166 awnings167. The168 letter169 may170 never171 be172 sent173. Still174, something175 will176 have177 happened178: not179 progress180 exactly181, nor182 revelation183, but184 a185 small186 redistribution187 of188 warmth189. A190 loaf191 broken192, a193 melody194 almost195 learned196, a197 stranger198 given199 reason200 to201 linger202. Tomorrow203 the204 city205 will206 button207 itself208 up209 again210, efficient211 and212 loud213. Yet214 under215 that216 noise217, the218 porch219 light220 will221 remain222, patient223 as224 bread225 cooling226 on227 a228 sill229, proof230 that231 gentleness232 needs233 no234 announcement235 to236 survive237, and238 that239 an240 ordinary241 afternoon242 can243 quietly244 outlast245 the246 life247 we248 planned249. Nice 249. Add \"instead\"250. This is good 250. Check no odd counts. Respond just essay."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 124,
+      "completion_tokens": 976,
+      "total_tokens": 1100
+    },
+    "unleashed": {
+      "usage_remaining_pct": 96,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

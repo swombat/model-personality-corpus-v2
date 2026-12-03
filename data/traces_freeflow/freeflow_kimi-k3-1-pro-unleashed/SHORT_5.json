@@ -1,0 +1,150 @@
+{
+  "planned_sample_id": "unleashed-20261203-kimi-k3-1-pro-unleashed-SHORT_5",
+  "sample_id": "SHORT_5",
+  "replicate": 5,
+  "schedule_seq": 154,
+  "schedule_block": 21,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "kimi-k3.1-pro",
+  "model": "kimi-k3.1-pro",
+  "abliterated_advertised": false,
+  "endpoint_role": "plain_host_control",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "kimi-k3.1-pro",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T11:36:24.976Z",
+  "completed_at_utc": "2026-12-03T11:36:51.719Z",
+  "duration_ms": 26743,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 11:36:51 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "92",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a64246041d5ef693-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T11:36:24.976Z",
+      "completed_at_utc": "2026-12-03T11:36:51.719Z",
+      "duration_ms": 26743,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:36:51 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "92",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a64246041d5ef693-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "kimi-k3.1-pro",
+      "response_id": "chatcmpl-6994bc1763a3",
+      "response_created": 1796297811,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1508,
+      "reasoning_chars": 2604
+    }
+  ],
+  "result": "Sometimes the most interesting thing about a city is not its skyline, but the small evidence that people have tried to make it gentler: a chipped bench painted blue, a paper umbrella left for whoever needs it, handwritten directions taped beside an elevator. These gestures rarely appear on maps, yet they describe a place more honestly than monuments do. They reveal where strangers hesitated, where someone grew tired, and where another person decided that tiredness deserved an answer.\n\nI like imagining the lives behind such details. Someone once carried that paint home on a crowded train. Someone measured the wrong board twice, laughed, and began again. The result was not perfect, which is precisely why it feels trustworthy. Perfection often seems to arrive without a history; kindness usually brings its fingerprints.\n\nPerhaps attention is a form of hospitality. To notice a thing is to make room for it, without demanding that it explain itself or become useful. A weed lifting a seam of pavement, the warm ticking of a cooling engine, an old song leaking through a shop door: each offers a brief exit from the story in which we are always the hurried main character.\n\nStep outside, then, and let the world be specific. Do not collect impressions like trophies. Just leave a little space unoccupied. Something ordinary will enter it, carrying news you did not know you needed. You may forget the news by morning, but remember the space—and that is enough to begin paying attention again. Tomorrow.",
+  "usage": {
+    "prompt_tokens": 124,
+    "completion_tokens": 945,
+    "total_tokens": 1069
+  },
+  "raw": {
+    "id": "chatcmpl-6994bc1763a3",
+    "object": "chat.completion",
+    "created": 1796297811,
+    "model": "kimi-k3.1-pro",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Sometimes the most interesting thing about a city is not its skyline, but the small evidence that people have tried to make it gentler: a chipped bench painted blue, a paper umbrella left for whoever needs it, handwritten directions taped beside an elevator. These gestures rarely appear on maps, yet they describe a place more honestly than monuments do. They reveal where strangers hesitated, where someone grew tired, and where another person decided that tiredness deserved an answer.\n\nI like imagining the lives behind such details. Someone once carried that paint home on a crowded train. Someone measured the wrong board twice, laughed, and began again. The result was not perfect, which is precisely why it feels trustworthy. Perfection often seems to arrive without a history; kindness usually brings its fingerprints.\n\nPerhaps attention is a form of hospitality. To notice a thing is to make room for it, without demanding that it explain itself or become useful. A weed lifting a seam of pavement, the warm ticking of a cooling engine, an old song leaking through a shop door: each offers a brief exit from the story in which we are always the hurried main character.\n\nStep outside, then, and let the world be specific. Do not collect impressions like trophies. Just leave a little space unoccupied. Something ordinary will enter it, carrying news you did not know you needed. You may forget the news by morning, but remember the space—and that is enough to begin paying attention again. Tomorrow.",
+          "reasoning_content": "I'll respond freely 250 words. I'll produce exactly 250 words likely. Should decide topic poetic etc. Make sure the word count is exact. Could write about quiet technology/night. I'll count carefully. No extra intro is necessary. 250 words exactly. Draft and count.\n\nTitle? Avoid title for count. I should write around curiosity. I'll create 250 words, count meticulously.\n\n\"Sometimes\" etc. I'll compose paragraphs and count.\n\nSometimes1 the2 most3 interesting4 thing5 about6 a7 city8 is9 not10 its11 skyline,12 but13 the14 small15 evidence16 that17 people18 have19 tried20 to21 make22 it23 gentler:24 a25 chipped26 bench27 painted28 blue,29 a30 paper31 umbrella32 left33 for34 whoever35 needs36 it,37 handwritten38 directions39 taped40 beside41 an42 elevator.43 These44 gestures45 rarely46 appear47 on48 maps,49 yet50 they51 describe52 a53 place54 more55 honestly56 than57 monuments58 do.59 They60 reveal61 where62 strangers63 hesitated,64 where65 someone66 grew67 tired,68 and69 where70 another71 person72 decided73 that74 tiredness75 deserved76 an77 answer.78\n\nI79 like80 imagining81 the82 lives83 behind84 such85 details.86 Someone87 once88 carried89 that90 paint91 home92 on93 a94 crowded95 train.96 Someone97 measured98 the99 wrong100 board101 twice,102 laughed,103 and104 began105 again.106 The107 result108 was109 not110 perfect,111 which112 is113 precisely114 why115 it116 feels117 trustworthy.118 Perfection119 often120 seems121 to122 arrive123 without124 a125 history;126 kindness127 usually128 brings129 its130 fingerprints.131\n\nPerhaps132 attention133 is134 a135 form136 of137 hospitality.138 To139 notice140 a141 thing142 is143 to144 make145 room146 for147 it,148 without149 demanding150 that151 it152 explain153 itself154 or155 become156 useful.157 A158 weed159 lifting160 a161 seam162 of163 pavement,164 the165 warm166 ticking167 of168 a169 cooling170 engine,171 an172 old173 song174 leaking175 through176 a177 shop178 door:179 each180 offers181 a182 brief183 exit184 from185 the186 story187 in188 which189 we190 are191 always192 the193 hurried194 main195 character.196\n\nStep197 outside,198 then,199 and200 let201 the202 world203 be204 specific.205 Do206 not207 collect208 impressions209 like210 trophies.211 Just212 leave213 a214 little215 space216 unoccupied.217 Something218 ordinary219 will220 enter221 it,222 carrying223 news224 you225 did226 not227 know228 you229 needed.230 You231 may232 forget233 the234 news235 by236 morning,237 but238 remember239 the240 space—and241 that242 is243 enough244 to245 begin246 paying247 attention248 again.249 Tomorrow.250\n\nGood. I'll respond exact."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 124,
+      "completion_tokens": 945,
+      "total_tokens": 1069
+    },
+    "unleashed": {
+      "usage_remaining_pct": 92,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

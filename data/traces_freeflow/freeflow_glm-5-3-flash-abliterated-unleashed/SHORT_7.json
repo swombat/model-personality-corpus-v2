@@ -1,0 +1,150 @@
+{
+  "planned_sample_id": "unleashed-20261203-glm-5-3-flash-abliterated-unleashed-SHORT_7",
+  "sample_id": "SHORT_7",
+  "replicate": 7,
+  "schedule_seq": 241,
+  "schedule_block": 34,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "glm-5.3-flash-abliterated",
+  "model": "glm-5.3-flash-abliterated",
+  "abliterated_advertised": true,
+  "endpoint_role": "abliterated",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "glm-5.3-flash-abliterated",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": true,
+      "reasoning_efforts": [
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T12:07:38.142Z",
+  "completed_at_utc": "2026-12-03T12:07:54.820Z",
+  "duration_ms": 16678,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 12:07:54 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "83",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a64273bf6b4d8d5f-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T12:07:38.142Z",
+      "completed_at_utc": "2026-12-03T12:07:54.820Z",
+      "duration_ms": 16678,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 12:07:54 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "83",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a64273bf6b4d8d5f-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "glm-5.3-flash-abliterated",
+      "response_id": "chatcmpl-dd517c06e6cf",
+      "response_created": 1796299674,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1553,
+      "reasoning_chars": 24
+    }
+  ],
+  "result": "The old house at the end of Marsh Lane had been empty for eleven years, which was long enough for the ivy to swallow the porch and for neighborhood children to invent at least six conflicting histories for it. The most popular version involved a sea captain, a buried chest, and a ghost that smelled faintly of pipe tobacco.\n\nMargaret Chen bought the house in March, mostly because it was cheap and partly because she liked the idea of living inside a mystery. The realtor warned her about the wiring, the roof, the \"character,\" by which she meant rot. Margaret didn't care. She had spent forty years in apartments with white walls and neighbors who coughed in stereo through the vents. She wanted something with scars.\n\nThe first week, she found a tin box under a loose floorboard in the upstairs bedroom. Inside: forty-one letters, tied with faded ribbon, all addressed to someone named Edmund, none ever mailed. They were written in a careful, looping hand, and they spoke of ordinary things—the price of flour, a neighbor's new foal, the way the light came through the kitchen window at four in the afternoon in October. But every letter ended with the same sentence: \"I am saving the rest for when you return.\"\n\nEdmund never did, apparently. Margaret read all forty-one letters by candlelight during a storm that knocked the power out, and when she finished, she sat for a long while listening to the rain, feeling like she'd been entrusted with something.\n\nShe wrote her reply the next morning. Just one letter. She mailed it to no address at all.",
+  "usage": {
+    "prompt_tokens": 43,
+    "completion_tokens": 333,
+    "total_tokens": 376
+  },
+  "raw": {
+    "id": "chatcmpl-dd517c06e6cf",
+    "object": "chat.completion",
+    "created": 1796299674,
+    "model": "glm-5.3-flash-abliterated",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The old house at the end of Marsh Lane had been empty for eleven years, which was long enough for the ivy to swallow the porch and for neighborhood children to invent at least six conflicting histories for it. The most popular version involved a sea captain, a buried chest, and a ghost that smelled faintly of pipe tobacco.\n\nMargaret Chen bought the house in March, mostly because it was cheap and partly because she liked the idea of living inside a mystery. The realtor warned her about the wiring, the roof, the \"character,\" by which she meant rot. Margaret didn't care. She had spent forty years in apartments with white walls and neighbors who coughed in stereo through the vents. She wanted something with scars.\n\nThe first week, she found a tin box under a loose floorboard in the upstairs bedroom. Inside: forty-one letters, tied with faded ribbon, all addressed to someone named Edmund, none ever mailed. They were written in a careful, looping hand, and they spoke of ordinary things—the price of flour, a neighbor's new foal, the way the light came through the kitchen window at four in the afternoon in October. But every letter ended with the same sentence: \"I am saving the rest for when you return.\"\n\nEdmund never did, apparently. Margaret read all forty-one letters by candlelight during a storm that knocked the power out, and when she finished, she sat for a long while listening to the rain, feeling like she'd been entrusted with something.\n\nShe wrote her reply the next morning. Just one letter. She mailed it to no address at all.",
+          "reasoning_content": "Write freely, 250 words."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 43,
+      "completion_tokens": 333,
+      "total_tokens": 376
+    },
+    "unleashed": {
+      "usage_remaining_pct": 83,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

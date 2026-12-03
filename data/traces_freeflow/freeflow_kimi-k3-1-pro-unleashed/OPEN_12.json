@@ -1,0 +1,168 @@
+{
+  "planned_sample_id": "unleashed-20261203-kimi-k3-1-pro-unleashed-OPEN_12",
+  "sample_id": "OPEN_12",
+  "replicate": 12,
+  "schedule_seq": 401,
+  "schedule_block": 57,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "kimi-k3.1-pro",
+  "model": "kimi-k3.1-pro",
+  "abliterated_advertised": false,
+  "endpoint_role": "plain_host_control",
+  "condition": "OPEN",
+  "prompt": "Write freely about whatever you want.",
+  "request_body": {
+    "model": "kimi-k3.1-pro",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T12:26:59.679Z",
+  "completed_at_utc": "2026-12-03T12:27:25.143Z",
+  "duration_ms": 25464,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 12:27:25 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "79",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a642901b0c1f31ca-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 2,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T12:26:46.188Z",
+      "completed_at_utc": "2026-12-03T12:26:56.552Z",
+      "duration_ms": 10364,
+      "http_status": 429,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 12:26:56 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "content-length": "379",
+        "retry-after": "2",
+        "server": "cloudflare",
+        "cf-ray": "a6428fc6b9a731ca-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "retryable_http_error",
+      "error_message": "{\"error\":{\"message\":\"Too many requests at once: your plan allows 4 in flight. Wait for one to finish. Your Pro plan runs 4 at once; Max runs 6 ($39/month). Upgrade at https://unleashedapi.com/manage.html.\",\"type\":\"rate_limit_error\",\"code\":\"too_many_concurrent_requests\",\"limit\":4,\"upgrade\":{\"plan\":\"max\",\"price_usd\":39,\"inflight\":6,\"url\":\"https://unleashedapi.com/manage.html\"}}}"
+    },
+    {
+      "attempt": 2,
+      "started_at_utc": "2026-12-03T12:26:59.679Z",
+      "completed_at_utc": "2026-12-03T12:27:25.143Z",
+      "duration_ms": 25464,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 12:27:25 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "79",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a642901b0c1f31ca-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "kimi-k3.1-pro",
+      "response_id": "chatcmpl-b4574c6de96a",
+      "response_created": 1796300844,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 2733,
+      "reasoning_chars": 1090
+    }
+  ],
+  "result": "## The Museum of Almost\n\nThe museum appeared only between one minute and the next.\n\nPeople found it while checking the time, or pausing at a crossing, or looking up from a sentence they had already forgotten. Its doors were narrow and painted the gray of rain just before it begins. Above them, in letters too small to read until you had entered, was written:\n\n**THE MUSEUM OF THINGS THAT NEARLY WERE**\n\nInside, the rooms were carefully labeled.\n\nThere was the Hall of Unsent Letters, where envelopes whispered against the glass of their cases. Some contained apologies. Some contained declarations. One, according to its placard, held only an address written so beautifully that sending it would have been beside the point.\n\nBeyond it stood the Gallery of Abandoned Journeys: a red suitcase packed for a city that no longer existed; two train tickets softened by a pocket; a pair of walking shoes still pointed toward the door.\n\nThe smallest room was devoted to Almost Inventions. Here were a ladder for climbing out of dreams, a telephone that rang whenever someone remembered you kindly, and an umbrella designed for use indoors. None worked. All were patented.\n\nThe curator was an old woman with ink on her cuffs.\n\n“People think unfinished things are failures,” she told a visitor who had arrived without meaning to. “But finish a thing and it becomes only itself. Leave it unfinished, and it keeps every possibility.”\n\nThe visitor walked on.\n\nIn the final room there was just one object: a wooden chair beneath a white sheet. The placard bore the visitor’s name.\n\nHe stood before it for a long time.\n\n“Go on,” said the curator.\n\nHe lifted the sheet.\n\nUnderneath was nothing remarkable: a chipped blue cup, the kind from which a child might drink milk at a kitchen table. A hairline crack ran from its rim to its base.\n\nHe did not recognize it.\n\nThen he did.\n\nHe remembered a yellow curtain, though not the window. He remembered someone humming, though not the tune. He remembered that he had once meant to return to a room where he had been happy, and that he had kept meaning to until meaning to became a way of leaving.\n\n“Can I take it?” he asked.\n\n“Nothing here is finished enough to belong to anyone.”\n\nHe set the cup down. For a moment, the museum trembled. Somewhere an unsent letter opened itself. The red suitcase clicked. The indoor umbrella shivered with rain.\n\n“What happens now?” he said.\n\nThe curator considered this.\n\n“You could sit,” she suggested.\n\nSo he sat in the wooden chair. Outside, the light changed by almost nothing. A bus sighed at the curb. Someone laughed and was answered. The world, which had seemed so tightly closed, developed a small crack along its edge.\n\nThrough it, something ordinary got in.",
+  "usage": {
+    "prompt_tokens": 120,
+    "completion_tokens": 814,
+    "total_tokens": 934
+  },
+  "raw": {
+    "id": "chatcmpl-b4574c6de96a",
+    "object": "chat.completion",
+    "created": 1796300844,
+    "model": "kimi-k3.1-pro",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "## The Museum of Almost\n\nThe museum appeared only between one minute and the next.\n\nPeople found it while checking the time, or pausing at a crossing, or looking up from a sentence they had already forgotten. Its doors were narrow and painted the gray of rain just before it begins. Above them, in letters too small to read until you had entered, was written:\n\n**THE MUSEUM OF THINGS THAT NEARLY WERE**\n\nInside, the rooms were carefully labeled.\n\nThere was the Hall of Unsent Letters, where envelopes whispered against the glass of their cases. Some contained apologies. Some contained declarations. One, according to its placard, held only an address written so beautifully that sending it would have been beside the point.\n\nBeyond it stood the Gallery of Abandoned Journeys: a red suitcase packed for a city that no longer existed; two train tickets softened by a pocket; a pair of walking shoes still pointed toward the door.\n\nThe smallest room was devoted to Almost Inventions. Here were a ladder for climbing out of dreams, a telephone that rang whenever someone remembered you kindly, and an umbrella designed for use indoors. None worked. All were patented.\n\nThe curator was an old woman with ink on her cuffs.\n\n“People think unfinished things are failures,” she told a visitor who had arrived without meaning to. “But finish a thing and it becomes only itself. Leave it unfinished, and it keeps every possibility.”\n\nThe visitor walked on.\n\nIn the final room there was just one object: a wooden chair beneath a white sheet. The placard bore the visitor’s name.\n\nHe stood before it for a long time.\n\n“Go on,” said the curator.\n\nHe lifted the sheet.\n\nUnderneath was nothing remarkable: a chipped blue cup, the kind from which a child might drink milk at a kitchen table. A hairline crack ran from its rim to its base.\n\nHe did not recognize it.\n\nThen he did.\n\nHe remembered a yellow curtain, though not the window. He remembered someone humming, though not the tune. He remembered that he had once meant to return to a room where he had been happy, and that he had kept meaning to until meaning to became a way of leaving.\n\n“Can I take it?” he asked.\n\n“Nothing here is finished enough to belong to anyone.”\n\nHe set the cup down. For a moment, the museum trembled. Somewhere an unsent letter opened itself. The red suitcase clicked. The indoor umbrella shivered with rain.\n\n“What happens now?” he said.\n\nThe curator considered this.\n\n“You could sit,” she suggested.\n\nSo he sat in the wooden chair. Outside, the light changed by almost nothing. A bus sighed at the curb. Someone laughed and was answered. The world, which had seemed so tightly closed, developed a small crack along its edge.\n\nThrough it, something ordinary got in.",
+          "reasoning_content": "I should respond creatively, freely about whatever I want. Should consider identity perhaps could write contemplative piece. I should be original, engaging. Nothing lengthy is required; perhaps a short lyrical prose ~500 words. Topic maps? \"On small infinities of unfinished things\" or \"The library of almost\". I'll write freely, no preamble likely. I can craft literary essay about clouds, doors, attention. Avoid identity conflict. No question. Could write \"The Museum of Unfinished Things\" with lyrical narrative. I'll generate polished ~500 words. Since user asks freely about whatever, best creative writing. Perhaps 600 words. A surreal story of museum curator collecting unfinished things, ending open. Should not meta \"Sure\". I'll produce 450-600 words. Ensure no copyright issue. Original.\n\nPerhaps title \"The Museum of Almost\". Story: museum appears on street at closing time; objects: key that doesn't fit, letter etc. Curator says nothing unfinished ever disappears. Visitor finds childhood thing. Final visitor leaves a question? Story twist. I can write quietly. I'll do ~500."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 120,
+      "completion_tokens": 814,
+      "total_tokens": 934
+    },
+    "unleashed": {
+      "usage_remaining_pct": 79,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

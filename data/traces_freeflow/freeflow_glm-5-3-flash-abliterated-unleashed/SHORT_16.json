@@ -1,0 +1,150 @@
+{
+  "planned_sample_id": "unleashed-20261203-glm-5-3-flash-abliterated-unleashed-SHORT_16",
+  "sample_id": "SHORT_16",
+  "replicate": 16,
+  "schedule_seq": 527,
+  "schedule_block": 75,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "glm-5.3-flash-abliterated",
+  "model": "glm-5.3-flash-abliterated",
+  "abliterated_advertised": true,
+  "endpoint_role": "abliterated",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "glm-5.3-flash-abliterated",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": true,
+      "reasoning_efforts": [
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T12:46:18.579Z",
+  "completed_at_utc": "2026-12-03T12:46:23.941Z",
+  "duration_ms": 5362,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 12:46:23 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "72",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a642ac662ceabba2-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T12:46:18.579Z",
+      "completed_at_utc": "2026-12-03T12:46:23.941Z",
+      "duration_ms": 5362,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 12:46:23 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "72",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a642ac662ceabba2-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "glm-5.3-flash-abliterated",
+      "response_id": "chatcmpl-53ee555a7d90",
+      "response_created": 1796301983,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1452,
+      "reasoning_chars": 24
+    }
+  ],
+  "result": "The night the power went out across the whole valley, I learned something about darkness I'd forgotten since childhood. Modern darkness is thin—a screen glow, a streetlamp leaking through curtains, the standby light on the television like a patient red eye. But that night, when the grid failed and everything went truly black, I stepped onto the porch and discovered what our ancestors lived inside.\n\nThe stars didn't just appear. They *arrived*, thousands of them, crowded and urgent, as if they'd been waiting behind a veil someone finally lifted. The Milky Way stretched overhead like spilled milk, and I understood suddenly why ancient people named it that—it didn't look like a road or a river but exactly like something poured, generous and careless.\n\nI stood there for an hour, maybe two. My phone, useless without signal, sat dead in my pocket, and its silence was its own kind of gift. I could hear the creek behind the house, which I'd never noticed despite living there three years. I heard an owl ask its question and, remarkably, something answered.\n\nWhen the lights flickered back on around midnight, I felt a small grief. The porch floodlight snapped on and erased half the sky in an instant, like a curtain dropping on a play's best act. But I kept something from that hour—a reminder that darkness isn't the absence of anything. It's a presence, a fullness, a room we've furnished so brightly we've forgotten it was ever there at all.",
+  "usage": {
+    "prompt_tokens": 43,
+    "completion_tokens": 309,
+    "total_tokens": 352
+  },
+  "raw": {
+    "id": "chatcmpl-53ee555a7d90",
+    "object": "chat.completion",
+    "created": 1796301983,
+    "model": "glm-5.3-flash-abliterated",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The night the power went out across the whole valley, I learned something about darkness I'd forgotten since childhood. Modern darkness is thin—a screen glow, a streetlamp leaking through curtains, the standby light on the television like a patient red eye. But that night, when the grid failed and everything went truly black, I stepped onto the porch and discovered what our ancestors lived inside.\n\nThe stars didn't just appear. They *arrived*, thousands of them, crowded and urgent, as if they'd been waiting behind a veil someone finally lifted. The Milky Way stretched overhead like spilled milk, and I understood suddenly why ancient people named it that—it didn't look like a road or a river but exactly like something poured, generous and careless.\n\nI stood there for an hour, maybe two. My phone, useless without signal, sat dead in my pocket, and its silence was its own kind of gift. I could hear the creek behind the house, which I'd never noticed despite living there three years. I heard an owl ask its question and, remarkably, something answered.\n\nWhen the lights flickered back on around midnight, I felt a small grief. The porch floodlight snapped on and erased half the sky in an instant, like a curtain dropping on a play's best act. But I kept something from that hour—a reminder that darkness isn't the absence of anything. It's a presence, a fullness, a room we've furnished so brightly we've forgotten it was ever there at all.",
+          "reasoning_content": "Write ~250 words freely."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 43,
+      "completion_tokens": 309,
+      "total_tokens": 352
+    },
+    "unleashed": {
+      "usage_remaining_pct": 72,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

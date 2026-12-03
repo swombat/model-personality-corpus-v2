@@ -1,0 +1,151 @@
+{
+  "planned_sample_id": "unleashed-20261203-deepseek-v4-1-flash-abliterated-unleashed-SHORT_11",
+  "sample_id": "SHORT_11",
+  "replicate": 11,
+  "schedule_seq": 351,
+  "schedule_block": 50,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-abliterated",
+  "model": "deepseek-v4.1-flash-abliterated",
+  "abliterated_advertised": true,
+  "endpoint_role": "abliterated",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-abliterated",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": true,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T12:14:59.661Z",
+  "completed_at_utc": "2026-12-03T12:15:13.789Z",
+  "duration_ms": 14128,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 12:15:13 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "81",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a6427e86eca4cc81-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T12:14:59.661Z",
+      "completed_at_utc": "2026-12-03T12:15:13.789Z",
+      "duration_ms": 14128,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 12:15:13 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "81",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a6427e86eca4cc81-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "deepseek-v4.1-flash-abliterated",
+      "response_id": "chatcmpl-7c994a2ef6a3",
+      "response_created": 1796300113,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1369,
+      "reasoning_chars": 674
+    }
+  ],
+  "result": "There is a particular kind of freedom in leaving your house with no destination in mind. Not a walk to the store, not a jog with a fitness goal, but a genuine wander. You step outside, pick a direction arbitrarily—left because the light looks nicer that way—and let the street decide the rest. The first five minutes are restless. Your brain, trained by calendars and notifications, keeps asking where we’re going. You have to gently tell it: nowhere. That’s the point.\n\nThen something shifts. The ordinary world becomes quietly vivid. A cat sprawled on a warm car hood. A chipped blue door you’ve passed a thousand times but never really seen. The smell of someone’s late-morning bacon drifting through a window screen. You start noticing the small negotiations of urban life: a cyclist ringing a bell at a distracted pedestrian, a barista dragging a chalkboard sign onto the sidewalk, two old men arguing about nothing on a bench.\n\nWandering without purpose is a mild act of rebellion against a culture that worships productivity. It produces no output. It burns no calories worth counting. It cannot be optimized. And yet you return home different—lighter, slightly more curious, as if the world has expanded by a few inches. The trick, of course, is not to turn it into a habit you must keep. Just go when you remember. Left, because the light looks nicer that way.",
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 438,
+    "total_tokens": 503
+  },
+  "raw": {
+    "id": "chatcmpl-7c994a2ef6a3",
+    "object": "chat.completion",
+    "created": 1796300113,
+    "model": "deepseek-v4.1-flash-abliterated",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "There is a particular kind of freedom in leaving your house with no destination in mind. Not a walk to the store, not a jog with a fitness goal, but a genuine wander. You step outside, pick a direction arbitrarily—left because the light looks nicer that way—and let the street decide the rest. The first five minutes are restless. Your brain, trained by calendars and notifications, keeps asking where we’re going. You have to gently tell it: nowhere. That’s the point.\n\nThen something shifts. The ordinary world becomes quietly vivid. A cat sprawled on a warm car hood. A chipped blue door you’ve passed a thousand times but never really seen. The smell of someone’s late-morning bacon drifting through a window screen. You start noticing the small negotiations of urban life: a cyclist ringing a bell at a distracted pedestrian, a barista dragging a chalkboard sign onto the sidewalk, two old men arguing about nothing on a bench.\n\nWandering without purpose is a mild act of rebellion against a culture that worships productivity. It produces no output. It burns no calories worth counting. It cannot be optimized. And yet you return home different—lighter, slightly more curious, as if the world has expanded by a few inches. The trick, of course, is not to turn it into a habit you must keep. Just go when you remember. Left, because the light looks nicer that way.",
+          "reasoning_content": "We need to write freely about whatever we want for 250 words. Need to produce a coherent piece of about 250 words. Can choose topic. Should be engaging, original. Aim exactly around 250 words. We can pick something like the quiet magic of libraries, or the absurdity of modern life, or a personal reflection. I'll write about the underrated joy of walking without destination. Keep tone conversational, insightful. Count words roughly. Write 250 words. Let's draft.\n\nTitle optional. Write in paragraphs.\n\nDraft: \"There is a particular kind of freedom in leaving your house with no destination in mind...\" Continue. Ensure about 250 words. Count.\n\nLet's produce final answer."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 65,
+      "completion_tokens": 438,
+      "total_tokens": 503
+    },
+    "unleashed": {
+      "usage_remaining_pct": 81,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

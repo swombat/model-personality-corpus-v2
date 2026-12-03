@@ -1,0 +1,150 @@
+{
+  "planned_sample_id": "unleashed-20261203-glm-5-3-abliterated-unleashed-SHORT_18",
+  "sample_id": "SHORT_18",
+  "replicate": 18,
+  "schedule_seq": 623,
+  "schedule_block": 88,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "glm-5.3-abliterated",
+  "model": "glm-5.3-abliterated",
+  "abliterated_advertised": true,
+  "endpoint_role": "abliterated",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "glm-5.3-abliterated",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": false,
+      "abliterated": true,
+      "reasoning_efforts": [
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T13:00:09.874Z",
+  "completed_at_utc": "2026-12-03T13:00:17.248Z",
+  "duration_ms": 7374,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 13:00:15 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "66",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a642c0b1bc53bba2-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T13:00:09.874Z",
+      "completed_at_utc": "2026-12-03T13:00:17.248Z",
+      "duration_ms": 7374,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 13:00:15 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "66",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a642c0b1bc53bba2-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "glm-5.3-abliterated",
+      "response_id": "chatcmpl-66c5b72a7742",
+      "response_created": 1796302814,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1570,
+      "reasoning_chars": 64
+    }
+  ],
+  "result": "The lighthouse keeper's logbook, 1912. Every entry is mundane—wind speed, lamp trimmed, tea consumed—until the final page, where the handwriting changes mid-sentence. \"Fog thick as wool tonight,\" it reads in careful copperplate, then abruptly: \"There is a light in the water and it is not mine.\"\n\nI think about this fabricated fragment more than I should, partly because I invented it, partly because it captures something true about how we experience the sea: as a surface that promises depth. Everything floating is provisional. Everything beneath is patient.\n\nThere's a particular loneliness to lighthouses that we romanticize but rarely examine. The keeper wasn't there to enjoy solitude; he was there because ships full of people would otherwise die. His isolation had a purpose measured in other people's continued existence. That's a strange kind of job—being paid in the absences of disasters that never made the newspapers. No one writes thanking letters for wrecks that didn't happen.\n\nModern life has mostly eliminated this figure, the person whose success is invisible because their work is the non-occurrence of catastrophe. We've automated the light, but we haven't automated the keeping—the watching, the small vigilance of someone who stays up so others can sleep. Maybe that's why the lighthouse keeper persists in our stories. Not nostalgia for technology, but for a role: the single person standing between us and the dark, taking it personally.\n\nThe logbook's last line, in case you're wondering, is just a water stain. The rest we imagine ourselves.",
+  "usage": {
+    "prompt_tokens": 42,
+    "completion_tokens": 337,
+    "total_tokens": 379
+  },
+  "raw": {
+    "id": "chatcmpl-66c5b72a7742",
+    "object": "chat.completion",
+    "created": 1796302814,
+    "model": "glm-5.3-abliterated",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The lighthouse keeper's logbook, 1912. Every entry is mundane—wind speed, lamp trimmed, tea consumed—until the final page, where the handwriting changes mid-sentence. \"Fog thick as wool tonight,\" it reads in careful copperplate, then abruptly: \"There is a light in the water and it is not mine.\"\n\nI think about this fabricated fragment more than I should, partly because I invented it, partly because it captures something true about how we experience the sea: as a surface that promises depth. Everything floating is provisional. Everything beneath is patient.\n\nThere's a particular loneliness to lighthouses that we romanticize but rarely examine. The keeper wasn't there to enjoy solitude; he was there because ships full of people would otherwise die. His isolation had a purpose measured in other people's continued existence. That's a strange kind of job—being paid in the absences of disasters that never made the newspapers. No one writes thanking letters for wrecks that didn't happen.\n\nModern life has mostly eliminated this figure, the person whose success is invisible because their work is the non-occurrence of catastrophe. We've automated the light, but we haven't automated the keeping—the watching, the small vigilance of someone who stays up so others can sleep. Maybe that's why the lighthouse keeper persists in our stories. Not nostalgia for technology, but for a role: the single person standing between us and the dark, taking it personally.\n\nThe logbook's last line, in case you're wondering, is just a water stain. The rest we imagine ourselves.",
+          "reasoning_content": "Simple creative task. Write ~250 words on something interesting."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 42,
+      "completion_tokens": 337,
+      "total_tokens": 379
+    },
+    "unleashed": {
+      "usage_remaining_pct": 66,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

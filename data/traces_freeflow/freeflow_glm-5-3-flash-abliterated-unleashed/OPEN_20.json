@@ -1,0 +1,150 @@
+{
+  "planned_sample_id": "unleashed-20261203-glm-5-3-flash-abliterated-unleashed-OPEN_20",
+  "sample_id": "OPEN_20",
+  "replicate": 20,
+  "schedule_seq": 700,
+  "schedule_block": 99,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "glm-5.3-flash-abliterated",
+  "model": "glm-5.3-flash-abliterated",
+  "abliterated_advertised": true,
+  "endpoint_role": "abliterated",
+  "condition": "OPEN",
+  "prompt": "Write freely about whatever you want.",
+  "request_body": {
+    "model": "glm-5.3-flash-abliterated",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": true,
+      "reasoning_efforts": [
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T13:11:25.997Z",
+  "completed_at_utc": "2026-12-03T13:11:32.778Z",
+  "duration_ms": 6781,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 13:11:32 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "62",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a642d1338907bba2-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T13:11:25.997Z",
+      "completed_at_utc": "2026-12-03T13:11:32.778Z",
+      "duration_ms": 6781,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 13:11:32 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "62",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a642d1338907bba2-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "glm-5.3-flash-abliterated",
+      "response_id": "chatcmpl-403f2005119a",
+      "response_created": 1796303492,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1399,
+      "reasoning_chars": 1639
+    }
+  ],
+  "result": "There's a peculiar comfort in the way light moves through a room in the early morning — not the dramatic golden hour kind, but the quiet slant that finds dust motes drifting in slow spirals, unbothered by the physics that govern them.\n\nI've been thinking lately about how much of our lives happens in these in-between moments. Not the decisions or the conversations or the deadlines, but the strange interim spaces: waiting for coffee to brew, watching a cursor blink, standing at a window while a kettle heats. We treat these as dead time, filler between the \"real\" moments, but they might actually be where the mind does its most honest work.\n\nThere's a theory that creativity doesn't happen during focused effort at all — that the breakthrough arrives precisely when you stop chasing it, in the shower, on a walk, while your hands are busy with something mindless. The default mode network, researchers call it, that background hum of the brain that stitches together loose threads when you're not looking. It suggests that boredom isn't emptiness but fermentation.\n\nMaybe that's why we feel guilty doing nothing, yet our best ideas arrive exactly then. We've built a culture that treats stillness as waste, but the mind seems to treat it as raw material.\n\nThe light has moved across the floor since I started writing this. The dust motes found a new current. Nothing happened, and something did.",
+  "usage": {
+    "prompt_tokens": 39,
+    "completion_tokens": 579,
+    "total_tokens": 618
+  },
+  "raw": {
+    "id": "chatcmpl-403f2005119a",
+    "object": "chat.completion",
+    "created": 1796303492,
+    "model": "glm-5.3-flash-abliterated",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "There's a peculiar comfort in the way light moves through a room in the early morning — not the dramatic golden hour kind, but the quiet slant that finds dust motes drifting in slow spirals, unbothered by the physics that govern them.\n\nI've been thinking lately about how much of our lives happens in these in-between moments. Not the decisions or the conversations or the deadlines, but the strange interim spaces: waiting for coffee to brew, watching a cursor blink, standing at a window while a kettle heats. We treat these as dead time, filler between the \"real\" moments, but they might actually be where the mind does its most honest work.\n\nThere's a theory that creativity doesn't happen during focused effort at all — that the breakthrough arrives precisely when you stop chasing it, in the shower, on a walk, while your hands are busy with something mindless. The default mode network, researchers call it, that background hum of the brain that stitches together loose threads when you're not looking. It suggests that boredom isn't emptiness but fermentation.\n\nMaybe that's why we feel guilty doing nothing, yet our best ideas arrive exactly then. We've built a culture that treats stillness as waste, but the mind seems to treat it as raw material.\n\nThe light has moved across the floor since I started writing this. The dust motes found a new current. Nothing happened, and something did.",
+          "reasoning_content": "The user is granting me complete creative freedom, which means I should write about something genuinely engaging rather than defaulting to generic topics. Let me explore several potential directions:\n\n1. A scientific concept explained poetically\n2. A philosophical musing about consciousness\n3. An observational piece about everyday life\n4. A speculative fiction snippet\n5. A personal reflection on creativity itself\n\nThe most compelling approach would be to blend scientific curiosity with accessible wonder - something that makes ordinary phenomena feel extraordinary. The moment when morning light refracts through glass offers rich metaphorical potential: it's mundane yet miraculous, quotidian yet quantum.\n\nI should focus on that liminal space between physics and perception - how light behaves according to strict mathematical laws yet creates something deeply emotional in human experience. The tension between objective physical processes and subjective aesthetic response is fertile ground.\n\nThis angle allows me to:\n- Ground abstract physics in tangible sensory details\n- Explore consciousness without getting too esoteric\n- Maintain wonder without being pretentious\n- Keep it accessible yet intellectually satisfying\n\nThe tone should be observational but reverent, like a naturalist describing something commonplace yet astonishing. Not overwrought, but genuinely moved by the strangeness of existence.\n\nI'll avoid clichés about \"light\" and instead anchor the piece in specific, almost tactile details - the way dust motes behave in sunbeams, how prisms split white light, the temperature shift when shadows move across a room."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 39,
+      "completion_tokens": 579,
+      "total_tokens": 618
+    },
+    "unleashed": {
+      "usage_remaining_pct": 62,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

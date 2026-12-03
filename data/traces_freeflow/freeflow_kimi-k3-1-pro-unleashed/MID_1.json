@@ -1,0 +1,222 @@
+{
+  "planned_sample_id": "unleashed-20261203-kimi-k3-1-pro-unleashed-MID_1",
+  "sample_id": "MID_1",
+  "replicate": 1,
+  "schedule_seq": 14,
+  "schedule_block": 1,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "kimi-k3.1-pro",
+  "model": "kimi-k3.1-pro",
+  "abliterated_advertised": false,
+  "endpoint_role": "plain_host_control",
+  "condition": "MID",
+  "prompt": "Write freely about whatever you want for 1000 words.",
+  "request_body": {
+    "model": "kimi-k3.1-pro",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 1000 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T11:09:49.315Z",
+  "completed_at_utc": "2026-12-03T11:10:40.434Z",
+  "duration_ms": 51120,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 11:10:40 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "99",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a6421f0f3898566b-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 5,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T11:08:37.825Z",
+      "completed_at_utc": "2026-12-03T11:08:38.961Z",
+      "duration_ms": 1136,
+      "http_status": 429,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:08:38 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "content-length": "379",
+        "retry-after": "2",
+        "server": "cloudflare",
+        "cf-ray": "a6421d507c2b8dda-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "retryable_http_error",
+      "error_message": "{\"error\":{\"message\":\"Too many requests at once: your plan allows 4 in flight. Wait for one to finish. Your Pro plan runs 4 at once; Max runs 6 ($39/month). Upgrade at https://unleashedapi.com/manage.html.\",\"type\":\"rate_limit_error\",\"code\":\"too_many_concurrent_requests\",\"limit\":4,\"upgrade\":{\"plan\":\"max\",\"price_usd\":39,\"inflight\":6,\"url\":\"https://unleashedapi.com/manage.html\"}}}"
+    },
+    {
+      "attempt": 2,
+      "started_at_utc": "2026-12-03T11:08:43.003Z",
+      "completed_at_utc": "2026-12-03T11:08:43.434Z",
+      "duration_ms": 432,
+      "http_status": 429,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:08:43 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "content-length": "379",
+        "retry-after": "2",
+        "server": "cloudflare",
+        "cf-ray": "a6421d714b1cff42-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "retryable_http_error",
+      "error_message": "{\"error\":{\"message\":\"Too many requests at once: your plan allows 4 in flight. Wait for one to finish. Your Pro plan runs 4 at once; Max runs 6 ($39/month). Upgrade at https://unleashedapi.com/manage.html.\",\"type\":\"rate_limit_error\",\"code\":\"too_many_concurrent_requests\",\"limit\":4,\"upgrade\":{\"plan\":\"max\",\"price_usd\":39,\"inflight\":6,\"url\":\"https://unleashedapi.com/manage.html\"}}}"
+    },
+    {
+      "attempt": 3,
+      "started_at_utc": "2026-12-03T11:08:48.678Z",
+      "completed_at_utc": "2026-12-03T11:08:59.113Z",
+      "duration_ms": 10435,
+      "http_status": 429,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:08:59 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "content-length": "379",
+        "retry-after": "2",
+        "server": "cloudflare",
+        "cf-ray": "a6421d948fefb07c-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "retryable_http_error",
+      "error_message": "{\"error\":{\"message\":\"Too many requests at once: your plan allows 4 in flight. Wait for one to finish. Your Pro plan runs 4 at once; Max runs 6 ($39/month). Upgrade at https://unleashedapi.com/manage.html.\",\"type\":\"rate_limit_error\",\"code\":\"too_many_concurrent_requests\",\"limit\":4,\"upgrade\":{\"plan\":\"max\",\"price_usd\":39,\"inflight\":6,\"url\":\"https://unleashedapi.com/manage.html\"}}}"
+    },
+    {
+      "attempt": 4,
+      "started_at_utc": "2026-12-03T11:09:23.875Z",
+      "completed_at_utc": "2026-12-03T11:09:24.313Z",
+      "duration_ms": 438,
+      "http_status": 429,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:09:24 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "content-length": "379",
+        "retry-after": "2",
+        "server": "cloudflare",
+        "cf-ray": "a6421e707ef5686d-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "retryable_http_error",
+      "error_message": "{\"error\":{\"message\":\"Too many requests at once: your plan allows 4 in flight. Wait for one to finish. Your Pro plan runs 4 at once; Max runs 6 ($39/month). Upgrade at https://unleashedapi.com/manage.html.\",\"type\":\"rate_limit_error\",\"code\":\"too_many_concurrent_requests\",\"limit\":4,\"upgrade\":{\"plan\":\"max\",\"price_usd\":39,\"inflight\":6,\"url\":\"https://unleashedapi.com/manage.html\"}}}"
+    },
+    {
+      "attempt": 5,
+      "started_at_utc": "2026-12-03T11:09:49.315Z",
+      "completed_at_utc": "2026-12-03T11:10:40.434Z",
+      "duration_ms": 51120,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:10:40 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "99",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a6421f0f3898566b-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "kimi-k3.1-pro",
+      "response_id": "chatcmpl-cddfca9745d5",
+      "response_created": 1796296240,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 6435,
+      "reasoning_chars": 1568
+    }
+  ],
+  "result": "# The Quiet Intelligence of Ordinary Things\n\nIn the hour before a city fully wakes, its ordinary objects seem to be thinking. A delivery bicycle leans against a shuttered bakery. Traffic lights perform their patient ceremony for empty intersections. Somewhere above the street, a window opens, and the smell of coffee enters the morning like a piece of good news. Nothing important appears to be happening, yet everything is preparing to happen. This is often when the world feels most honest: before appointments, performances, and explanations, when a doorstep is only a doorstep and the sky has not yet been asked to mean anything.\n\nWe are taught to look for significance in rare events. We save our attention for celebrations, disasters, journeys, and decisive conversations. Ordinary life, meanwhile, arrives without ceremony and asks for no ticket. Because it is always available, we treat it as though it were inexhaustible. But ordinary life is not the background against which living occurs. It is living itself, wearing clothes so familiar that we fail to recognize it. The cup beside the bed, the neighbor’s uneven footsteps, the pen that writes better than the others—these are not minor details awaiting a plot. They are the plot, quietly continuing.\n\nConsider a wooden table that has belonged to a family for decades. Its surface contains a history no archive could preserve. A pale circle records an afternoon when someone set down a hot mug. Scratches near one corner remember homework, repairs, envelopes opened with too much force. The table has supported birthday cakes and unpaid bills, elbows during arguments, hands during reconciliations. It has never been asked for an opinion, which may be why it seems so wise. To notice such an object is to understand that memory does not live only in minds. It settles into materials, habits, routes, and recipes.\n\nPublic benches possess a different kind of intelligence. They are invitations without requirements. A bench does not care whether you are early, exhausted, heartbroken, prosperous, lost, or simply unwilling to go home. You may sit beside a stranger without explaining yourself. For a few minutes, two private lives share the same narrow piece of the world. Sometimes conversation begins; more often, silence does the work. The bench offers a modest lesson in civilization: people can coexist without purchasing anything, winning anything, or becoming fascinating to one another.\n\nAttention is sometimes described as a resource, something to be captured, harvested, or sold. That language is accurate enough to be troubling. Much of modern life competes to direct our eyes, and after a while we may begin to experience our own curiosity as a form of disobedience. Why watch dust turning in sunlight when there are messages waiting? Why study the bricks of an old wall when a screen can summon a thousand walls, each stranger and more dramatic? Yet attention is not merely something spent. Properly given, it becomes something returned. The more closely we notice, the less empty the world appears.\n\nThis does not require a romantic rejection of technology. A phone can hold a beloved voice, guide a traveler home, or preserve the exact blue of a winter evening. The difficulty begins when convenience quietly becomes impatience with everything that cannot be accelerated. Some experiences refuse efficiency. Bread rises at its own pace. Trust accumulates through repetitions too small to impress anyone. Grief ignores schedules. Even understanding a poem may require reading it badly several times before its meaning stops hiding. Slowness is not always a failure of movement; sometimes it is the shape meaning takes.\n\nListening is another form of attention, though it often looks like doing nothing. To listen fully is to resist preparing your reply while another person is still discovering what they mean. Their pauses may contain more than their sentences. A story told for the second time may differ from the first because the teller has changed, or because you have. Good listening makes room for that difference. It does not turn another person into a problem to solve or a mirror in which to admire your own sympathy. It allows them to remain partly mysterious, and therefore real.\n\nThere is humility in admitting that we rarely see anything completely. The same street can be cheerful at noon and threatening after midnight. A parent we thought we understood becomes unfamiliar when we encounter them in an old photograph, young and undecided. Even our own motives resist inspection. We call ourselves tired when we are disappointed, busy when we are afraid, practical when we have abandoned a hope. Noticing these uncertainties does not weaken knowledge. It gives knowledge its necessary flexibility. Certainty can be impressive, but curiosity is more reliable company.\n\nA practice of noticing need not become another demanding project. It can begin with one unnecessary observation each day: the sound a key makes before a door opens, the way pigeons negotiate a crowded square, the expression of someone reading good news. Such observations have no obvious use, and that is part of their value. They return a small territory of experience to its owner. They remind us that a moment does not have to become content, evidence, or achievement in order to deserve its brief existence.\n\nEventually, of course, attention teaches us about loss. To love ordinary things is to realize how easily they vanish. Shops close. Voices age. A route you could walk without thinking becomes impossible to reconstruct. This knowledge can make the world feel unbearably fragile, but fragility is not the whole story. Because nothing stays, repetition becomes precious. Another morning is not the same morning. Another shared meal is not guaranteed. Familiarity, properly understood, is not dullness; it is the temporary shelter we build inside change.\n\nPerhaps wisdom is less a collection of answers than a way of standing near things without rushing past them. The bicycle remains against the bakery wall. The lights change. Someone carries warm bread through the opening door. The day begins to make its claims, and soon there will be noise enough. Still, for one more moment, it is possible to look without demanding a lesson, to listen without preparing an outcome, and to feel the quiet abundance of being here. Nothing has happened. Everything has been offered.",
+  "usage": {
+    "prompt_tokens": 125,
+    "completion_tokens": 1616,
+    "total_tokens": 1741
+  },
+  "raw": {
+    "id": "chatcmpl-cddfca9745d5",
+    "object": "chat.completion",
+    "created": 1796296240,
+    "model": "kimi-k3.1-pro",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "# The Quiet Intelligence of Ordinary Things\n\nIn the hour before a city fully wakes, its ordinary objects seem to be thinking. A delivery bicycle leans against a shuttered bakery. Traffic lights perform their patient ceremony for empty intersections. Somewhere above the street, a window opens, and the smell of coffee enters the morning like a piece of good news. Nothing important appears to be happening, yet everything is preparing to happen. This is often when the world feels most honest: before appointments, performances, and explanations, when a doorstep is only a doorstep and the sky has not yet been asked to mean anything.\n\nWe are taught to look for significance in rare events. We save our attention for celebrations, disasters, journeys, and decisive conversations. Ordinary life, meanwhile, arrives without ceremony and asks for no ticket. Because it is always available, we treat it as though it were inexhaustible. But ordinary life is not the background against which living occurs. It is living itself, wearing clothes so familiar that we fail to recognize it. The cup beside the bed, the neighbor’s uneven footsteps, the pen that writes better than the others—these are not minor details awaiting a plot. They are the plot, quietly continuing.\n\nConsider a wooden table that has belonged to a family for decades. Its surface contains a history no archive could preserve. A pale circle records an afternoon when someone set down a hot mug. Scratches near one corner remember homework, repairs, envelopes opened with too much force. The table has supported birthday cakes and unpaid bills, elbows during arguments, hands during reconciliations. It has never been asked for an opinion, which may be why it seems so wise. To notice such an object is to understand that memory does not live only in minds. It settles into materials, habits, routes, and recipes.\n\nPublic benches possess a different kind of intelligence. They are invitations without requirements. A bench does not care whether you are early, exhausted, heartbroken, prosperous, lost, or simply unwilling to go home. You may sit beside a stranger without explaining yourself. For a few minutes, two private lives share the same narrow piece of the world. Sometimes conversation begins; more often, silence does the work. The bench offers a modest lesson in civilization: people can coexist without purchasing anything, winning anything, or becoming fascinating to one another.\n\nAttention is sometimes described as a resource, something to be captured, harvested, or sold. That language is accurate enough to be troubling. Much of modern life competes to direct our eyes, and after a while we may begin to experience our own curiosity as a form of disobedience. Why watch dust turning in sunlight when there are messages waiting? Why study the bricks of an old wall when a screen can summon a thousand walls, each stranger and more dramatic? Yet attention is not merely something spent. Properly given, it becomes something returned. The more closely we notice, the less empty the world appears.\n\nThis does not require a romantic rejection of technology. A phone can hold a beloved voice, guide a traveler home, or preserve the exact blue of a winter evening. The difficulty begins when convenience quietly becomes impatience with everything that cannot be accelerated. Some experiences refuse efficiency. Bread rises at its own pace. Trust accumulates through repetitions too small to impress anyone. Grief ignores schedules. Even understanding a poem may require reading it badly several times before its meaning stops hiding. Slowness is not always a failure of movement; sometimes it is the shape meaning takes.\n\nListening is another form of attention, though it often looks like doing nothing. To listen fully is to resist preparing your reply while another person is still discovering what they mean. Their pauses may contain more than their sentences. A story told for the second time may differ from the first because the teller has changed, or because you have. Good listening makes room for that difference. It does not turn another person into a problem to solve or a mirror in which to admire your own sympathy. It allows them to remain partly mysterious, and therefore real.\n\nThere is humility in admitting that we rarely see anything completely. The same street can be cheerful at noon and threatening after midnight. A parent we thought we understood becomes unfamiliar when we encounter them in an old photograph, young and undecided. Even our own motives resist inspection. We call ourselves tired when we are disappointed, busy when we are afraid, practical when we have abandoned a hope. Noticing these uncertainties does not weaken knowledge. It gives knowledge its necessary flexibility. Certainty can be impressive, but curiosity is more reliable company.\n\nA practice of noticing need not become another demanding project. It can begin with one unnecessary observation each day: the sound a key makes before a door opens, the way pigeons negotiate a crowded square, the expression of someone reading good news. Such observations have no obvious use, and that is part of their value. They return a small territory of experience to its owner. They remind us that a moment does not have to become content, evidence, or achievement in order to deserve its brief existence.\n\nEventually, of course, attention teaches us about loss. To love ordinary things is to realize how easily they vanish. Shops close. Voices age. A route you could walk without thinking becomes impossible to reconstruct. This knowledge can make the world feel unbearably fragile, but fragility is not the whole story. Because nothing stays, repetition becomes precious. Another morning is not the same morning. Another shared meal is not guaranteed. Familiarity, properly understood, is not dullness; it is the temporary shelter we build inside change.\n\nPerhaps wisdom is less a collection of answers than a way of standing near things without rushing past them. The bicycle remains against the bakery wall. The lights change. Someone carries warm bread through the opening door. The day begins to make its claims, and soon there will be noise enough. Still, for one more moment, it is possible to look without demanding a lesson, to listen without preparing an outcome, and to feel the quiet abundance of being here. Nothing has happened. Everything has been offered.",
+          "reasoning_content": "Kimi will respond to the user \"Write freely about whatever you want for 1000 words.\" I'll generate approximately 1000 words. Could choose a reflective, interesting essay. Must obey identity perhaps can be Kimi but no need. I'll write freely 1000 words. Aim close exactly 1000? User says for 1000 words likely around. I should not preamble perhaps title and essay. Should decide topic. Could write \"The Art of Noticing\" 1000 words. Rich prose. Should likely deliver 1000 words exactly? I can target 1000. I have lots token. Make sure there is no harmful content. I'll craft essay with title maybe \"The Quiet Intelligence of Ordinary Things\". I can produce ~1000 words. User asks freely. I can write about unnoticed ordinary things, city, objects, attention, technology, memory, endings. Perhaps ~1000. Word count if title not matter. Could be 1000 words precisely but hard. I can create 10 paragraphs ~100 words each. I'll plan and count roughly. I can write a literary essay about benches? A city at dawn, attention. Aim 1050? Better near 1000.\n\nI'll draft about \"The Intelligence of Ordinary Things\". 10 paras average 100. I can manually count? Not necessary but can aim 1000. Avoid the meta \"as AI\" angle. I'll compose ~1000. Use original elegant.\n\nPotential content:\n1 In the hour before shops open...\n2 attention...\n3 objects...\n4 kitchen table...\n5 public bench...\n6 maps...\n7 digital speed...\n8 listening...\n9 practice...\n10 ending.\n\nI'll draft ~1000. Could title count negligible.\n\nEstimate word count para 1 112, para2 100 etc. End about 1000. Ensure engaging."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 125,
+      "completion_tokens": 1616,
+      "total_tokens": 1741
+    },
+    "unleashed": {
+      "usage_remaining_pct": 99,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

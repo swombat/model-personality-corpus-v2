@@ -1,0 +1,168 @@
+{
+  "planned_sample_id": "unleashed-20261203-glm-5-3-abliterated-unleashed-SHORT_15",
+  "sample_id": "SHORT_15",
+  "replicate": 15,
+  "schedule_seq": 501,
+  "schedule_block": 71,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "glm-5.3-abliterated",
+  "model": "glm-5.3-abliterated",
+  "abliterated_advertised": true,
+  "endpoint_role": "abliterated",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "glm-5.3-abliterated",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": false,
+      "abliterated": true,
+      "reasoning_efforts": [
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T12:42:42.027Z",
+  "completed_at_utc": "2026-12-03T12:42:54.873Z",
+  "duration_ms": 12846,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 12:42:54 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "73",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a642a71cacc5bba2-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 2,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T12:42:29.038Z",
+      "completed_at_utc": "2026-12-03T12:42:39.455Z",
+      "duration_ms": 10417,
+      "http_status": 429,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 12:42:39 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "content-length": "379",
+        "retry-after": "2",
+        "server": "cloudflare",
+        "cf-ray": "a642a6cb8a44bba2-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "retryable_http_error",
+      "error_message": "{\"error\":{\"message\":\"Too many requests at once: your plan allows 4 in flight. Wait for one to finish. Your Pro plan runs 4 at once; Max runs 6 ($39/month). Upgrade at https://unleashedapi.com/manage.html.\",\"type\":\"rate_limit_error\",\"code\":\"too_many_concurrent_requests\",\"limit\":4,\"upgrade\":{\"plan\":\"max\",\"price_usd\":39,\"inflight\":6,\"url\":\"https://unleashedapi.com/manage.html\"}}}"
+    },
+    {
+      "attempt": 2,
+      "started_at_utc": "2026-12-03T12:42:42.027Z",
+      "completed_at_utc": "2026-12-03T12:42:54.873Z",
+      "duration_ms": 12846,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 12:42:54 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "73",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a642a71cacc5bba2-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "glm-5.3-abliterated",
+      "response_id": "chatcmpl-11c6e8f26703",
+      "response_created": 1796301774,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1537,
+      "reasoning_chars": 32
+    }
+  ],
+  "result": "There's something quietly remarkable about how mornings work. You wake up carrying yesterday's unfinished thoughts—the argument you replayed, the email you forgot to send, the song stuck in your head—and then coffee happens, and light comes through the window, and slowly the day reasserts itself. The mind resets, not completely, but enough.\n\nI think about how much of life happens in these small transitions. Not the milestones people photograph, but the in-between moments: walking to the car, waiting for water to boil, the pause before answering a question. We treat them as dead time, but they're where the mind actually lives—wandering, connecting, making sense of things we didn't realize needed making sense of.\n\nThere's a strange comfort in realizing that most of existence is unspectacular. No one is having a life-changing epiphany every day. The person who cut you off in traffic is worried about their mother's surgery. The barista who seemed rude is exhausted from a double shift. Everyone is carrying something, and most of us are doing a decent job of carrying it without dropping it on strangers.\n\nMaybe that's the whole quiet deal of being human: we're all improvising, all slightly behind on sleep, all hoping the people we love know it even when we forget to say it. And somehow, despite the mess, the mornings keep coming, the coffee keeps brewing, and the light keeps coming through the window—asking nothing, expecting nothing, just showing up the way the day does, again and again, until we learn to do the same.",
+  "usage": {
+    "prompt_tokens": 42,
+    "completion_tokens": 329,
+    "total_tokens": 371
+  },
+  "raw": {
+    "id": "chatcmpl-11c6e8f26703",
+    "object": "chat.completion",
+    "created": 1796301774,
+    "model": "glm-5.3-abliterated",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "There's something quietly remarkable about how mornings work. You wake up carrying yesterday's unfinished thoughts—the argument you replayed, the email you forgot to send, the song stuck in your head—and then coffee happens, and light comes through the window, and slowly the day reasserts itself. The mind resets, not completely, but enough.\n\nI think about how much of life happens in these small transitions. Not the milestones people photograph, but the in-between moments: walking to the car, waiting for water to boil, the pause before answering a question. We treat them as dead time, but they're where the mind actually lives—wandering, connecting, making sense of things we didn't realize needed making sense of.\n\nThere's a strange comfort in realizing that most of existence is unspectacular. No one is having a life-changing epiphany every day. The person who cut you off in traffic is worried about their mother's surgery. The barista who seemed rude is exhausted from a double shift. Everyone is carrying something, and most of us are doing a decent job of carrying it without dropping it on strangers.\n\nMaybe that's the whole quiet deal of being human: we're all improvising, all slightly behind on sleep, all hoping the people we love know it even when we forget to say it. And somehow, despite the mess, the mornings keep coming, the coffee keeps brewing, and the light keeps coming through the window—asking nothing, expecting nothing, just showing up the way the day does, again and again, until we learn to do the same.",
+          "reasoning_content": "Write a short essay, ~250 words."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 42,
+      "completion_tokens": 329,
+      "total_tokens": 371
+    },
+    "unleashed": {
+      "usage_remaining_pct": 73,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

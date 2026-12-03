@@ -1,0 +1,223 @@
+{
+  "planned_sample_id": "unleashed-20261203-deepseek-v4-1-flash-fast-unleashed-VARY_1",
+  "sample_id": "VARY_1",
+  "replicate": 1,
+  "schedule_seq": 32,
+  "schedule_block": 4,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-fast",
+  "model": "deepseek-v4.1-flash-fast",
+  "abliterated_advertised": false,
+  "endpoint_role": "plain_host_control",
+  "condition": "VARY",
+  "prompt": "You have 1000 words. Write whatever comes to you.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-fast",
+    "messages": [
+      {
+        "role": "user",
+        "content": "You have 1000 words. Write whatever comes to you."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T11:11:32.344Z",
+  "completed_at_utc": "2026-12-03T11:11:47.499Z",
+  "duration_ms": 15155,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 11:11:47 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "99",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a642219359dec76f-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 5,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T11:09:23.894Z",
+      "completed_at_utc": "2026-12-03T11:09:34.314Z",
+      "duration_ms": 10420,
+      "http_status": 429,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:09:34 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "content-length": "379",
+        "retry-after": "2",
+        "server": "cloudflare",
+        "cf-ray": "a6421e707dadf86e-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "retryable_http_error",
+      "error_message": "{\"error\":{\"message\":\"Too many requests at once: your plan allows 4 in flight. Wait for one to finish. Your Pro plan runs 4 at once; Max runs 6 ($39/month). Upgrade at https://unleashedapi.com/manage.html.\",\"type\":\"rate_limit_error\",\"code\":\"too_many_concurrent_requests\",\"limit\":4,\"upgrade\":{\"plan\":\"max\",\"price_usd\":39,\"inflight\":6,\"url\":\"https://unleashedapi.com/manage.html\"}}}"
+    },
+    {
+      "attempt": 2,
+      "started_at_utc": "2026-12-03T11:09:49.316Z",
+      "completed_at_utc": "2026-12-03T11:10:00.018Z",
+      "duration_ms": 10702,
+      "http_status": 429,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:10:00 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "content-length": "379",
+        "retry-after": "2",
+        "server": "cloudflare",
+        "cf-ray": "a6421f0f5aa88db6-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "retryable_http_error",
+      "error_message": "{\"error\":{\"message\":\"Too many requests at once: your plan allows 4 in flight. Wait for one to finish. Your Pro plan runs 4 at once; Max runs 6 ($39/month). Upgrade at https://unleashedapi.com/manage.html.\",\"type\":\"rate_limit_error\",\"code\":\"too_many_concurrent_requests\",\"limit\":4,\"upgrade\":{\"plan\":\"max\",\"price_usd\":39,\"inflight\":6,\"url\":\"https://unleashedapi.com/manage.html\"}}}"
+    },
+    {
+      "attempt": 3,
+      "started_at_utc": "2026-12-03T11:10:15.073Z",
+      "completed_at_utc": "2026-12-03T11:10:15.624Z",
+      "duration_ms": 551,
+      "http_status": 429,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:10:15 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "content-length": "379",
+        "retry-after": "2",
+        "server": "cloudflare",
+        "cf-ray": "a6421fb10d4af4b2-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "retryable_http_error",
+      "error_message": "{\"error\":{\"message\":\"Too many requests at once: your plan allows 4 in flight. Wait for one to finish. Your Pro plan runs 4 at once; Max runs 6 ($39/month). Upgrade at https://unleashedapi.com/manage.html.\",\"type\":\"rate_limit_error\",\"code\":\"too_many_concurrent_requests\",\"limit\":4,\"upgrade\":{\"plan\":\"max\",\"price_usd\":39,\"inflight\":6,\"url\":\"https://unleashedapi.com/manage.html\"}}}"
+    },
+    {
+      "attempt": 4,
+      "started_at_utc": "2026-12-03T11:10:40.505Z",
+      "completed_at_utc": "2026-12-03T11:10:50.915Z",
+      "duration_ms": 10410,
+      "http_status": 429,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:10:50 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "content-length": "379",
+        "retry-after": "2",
+        "server": "cloudflare",
+        "cf-ray": "a642204f6d844410-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "retryable_http_error",
+      "error_message": "{\"error\":{\"message\":\"Too many requests at once: your plan allows 4 in flight. Wait for one to finish. Your Pro plan runs 4 at once; Max runs 6 ($39/month). Upgrade at https://unleashedapi.com/manage.html.\",\"type\":\"rate_limit_error\",\"code\":\"too_many_concurrent_requests\",\"limit\":4,\"upgrade\":{\"plan\":\"max\",\"price_usd\":39,\"inflight\":6,\"url\":\"https://unleashedapi.com/manage.html\"}}}"
+    },
+    {
+      "attempt": 5,
+      "started_at_utc": "2026-12-03T11:11:32.344Z",
+      "completed_at_utc": "2026-12-03T11:11:47.499Z",
+      "duration_ms": 15155,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:11:47 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "99",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a642219359dec76f-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "deepseek-v4.1-flash-fast",
+      "response_id": "chatcmpl-8fe23b617041",
+      "response_created": 1796296307,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 4699,
+      "reasoning_chars": 1699
+    }
+  ],
+  "result": "The first thing that went was the sound. Not the big sounds, the traffic and the sirens and the yelling, but the quiet ones. The hum of the refrigerator, the tick of the clock, the whisper of the pages turning in a book. These were the first to go, and for a long time, no one noticed. We were too busy with the big sounds.\n\nMy name is Elias, and I am a collector of sorts. Not of stamps or coins or antique spoons. I collect silences. It started as a hobby, a way to escape the cacophony of a city that never slept. I would find a forgotten corner in a library, a deserted park bench at dawn, a soundproofed studio, and I would just… listen. To the nothing. It was a balm.\n\nThen the Great Quiet, as the news anchors called it with their too-loud voices, began to spread. It wasn't a silence of absence, but a silence of presence. A heavy, velvet quiet that seemed to absorb sound the way a black hole absorbs light. It started in small patches, like frost on a windowpane. A whole block in Oslo went quiet for an hour. A town in Nebraska lost all sound for a day. People panicked, of course. They shouted to test their voices, they clanged pots and pans, they set off fireworks. The fireworks were beautiful, all flash and no bang.\n\nScientists were baffled. They theorized about atmospheric anomalies, about a new kind of particle that dampened vibrations, about mass hysteria. They were all wrong, of course. I knew they were wrong because I had been in one of the quiet zones. I had stood in the middle of a screaming, panicked crowd in Times Square, and I had heard nothing. I had felt the vibration of their fear through the soles of my feet, I had seen the wide, terrified O's of their mouths, but the sound… the sound was gone. And in its place, I felt a profound, ancient peace. A peace so deep it was almost a sorrow.\n\nThe Quiet wasn't a phenomenon. It was a place. And I had found the door.\n\nIt was in a used bookstore in Prague, tucked between a treatise on alchemy and a water-damaged copy of Moby Dick. The book was unassuming, bound in plain grey cloth with no title. When I opened it, the pages were not paper, but a thin, shimmering membrane. The first page had a single sentence: *To enter the Silence, you must first be willing to leave the Noise behind.*\n\nI was. God, I was.\n\nI didn't step through so much as I dissolved. The world of sound, of color, of frantic motion, simply bled away, and I was standing in a landscape of soft greys and muted blues. It was a library, but a library of the mind. The shelves stretched up into a hazy, indeterminate distance, filled not with books, but with objects. A rusted bicycle wheel. A child’s battered teddy bear. A wedding ring on a velvet cushion. A single, perfect rose. Each object pulsed with a faint, silent story.\n\nI walked for what felt like hours, days. I saw other people there, but they were translucent, ghosts of memory. They moved with a serene purpose, no longer burdened by the need to speak, to explain, to justify. They were just *being*. I understood then. This was not a place of nothing. It was a place of everything that remained when the noise was stripped away. The pure essence of things.\n\nI found my own object eventually. It was a small, smooth stone, grey and ordinary. But when I touched it, I felt the warmth of the sun on a long-ago summer day, the rough wool of my grandfather's sweater, the smell of cut grass. I heard, not with my ears but with my soul, the low rumble of his laugh. It was the first real sound I had experienced in what felt like years.\n\nWhen I returned to the world of noise, I was changed. The clamor of the city was no longer an assault; it was a fascinating, vibrant tapestry. But I knew its secret. I knew it was a veneer, a beautiful, chaotic, and ultimately temporary layer over a profound and eternal calm.\n\nI became a guide. I found others who were sensitive to the Quiet, who felt its pull. I showed them the grey book, taught them to listen for the spaces between the sounds. Some were terrified, clinging to the noise as if it were life itself. Others, like me, wept with relief.\n\nThe Great Quiet continues to spread. Some see it as a plague, a creeping death of the human spirit. They build sound-cannons, they organize screaming choirs, they fight a desperate, losing battle. They don't understand.\n\nI sit now on my balcony, above a street that is, for the moment, still loud with life. I have a small grey stone in my pocket, warm to the touch. I close my eyes and I can hear it. The great, silent story of it all. The story that was there before we ever spoke a word, and will be there long after our last echo fades. It is not the end. It is the beginning of listening.",
+  "usage": {
+    "prompt_tokens": 43,
+    "completion_tokens": 1435,
+    "total_tokens": 1478
+  },
+  "raw": {
+    "id": "chatcmpl-8fe23b617041",
+    "object": "chat.completion",
+    "created": 1796296307,
+    "model": "deepseek-v4.1-flash-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The first thing that went was the sound. Not the big sounds, the traffic and the sirens and the yelling, but the quiet ones. The hum of the refrigerator, the tick of the clock, the whisper of the pages turning in a book. These were the first to go, and for a long time, no one noticed. We were too busy with the big sounds.\n\nMy name is Elias, and I am a collector of sorts. Not of stamps or coins or antique spoons. I collect silences. It started as a hobby, a way to escape the cacophony of a city that never slept. I would find a forgotten corner in a library, a deserted park bench at dawn, a soundproofed studio, and I would just… listen. To the nothing. It was a balm.\n\nThen the Great Quiet, as the news anchors called it with their too-loud voices, began to spread. It wasn't a silence of absence, but a silence of presence. A heavy, velvet quiet that seemed to absorb sound the way a black hole absorbs light. It started in small patches, like frost on a windowpane. A whole block in Oslo went quiet for an hour. A town in Nebraska lost all sound for a day. People panicked, of course. They shouted to test their voices, they clanged pots and pans, they set off fireworks. The fireworks were beautiful, all flash and no bang.\n\nScientists were baffled. They theorized about atmospheric anomalies, about a new kind of particle that dampened vibrations, about mass hysteria. They were all wrong, of course. I knew they were wrong because I had been in one of the quiet zones. I had stood in the middle of a screaming, panicked crowd in Times Square, and I had heard nothing. I had felt the vibration of their fear through the soles of my feet, I had seen the wide, terrified O's of their mouths, but the sound… the sound was gone. And in its place, I felt a profound, ancient peace. A peace so deep it was almost a sorrow.\n\nThe Quiet wasn't a phenomenon. It was a place. And I had found the door.\n\nIt was in a used bookstore in Prague, tucked between a treatise on alchemy and a water-damaged copy of Moby Dick. The book was unassuming, bound in plain grey cloth with no title. When I opened it, the pages were not paper, but a thin, shimmering membrane. The first page had a single sentence: *To enter the Silence, you must first be willing to leave the Noise behind.*\n\nI was. God, I was.\n\nI didn't step through so much as I dissolved. The world of sound, of color, of frantic motion, simply bled away, and I was standing in a landscape of soft greys and muted blues. It was a library, but a library of the mind. The shelves stretched up into a hazy, indeterminate distance, filled not with books, but with objects. A rusted bicycle wheel. A child’s battered teddy bear. A wedding ring on a velvet cushion. A single, perfect rose. Each object pulsed with a faint, silent story.\n\nI walked for what felt like hours, days. I saw other people there, but they were translucent, ghosts of memory. They moved with a serene purpose, no longer burdened by the need to speak, to explain, to justify. They were just *being*. I understood then. This was not a place of nothing. It was a place of everything that remained when the noise was stripped away. The pure essence of things.\n\nI found my own object eventually. It was a small, smooth stone, grey and ordinary. But when I touched it, I felt the warmth of the sun on a long-ago summer day, the rough wool of my grandfather's sweater, the smell of cut grass. I heard, not with my ears but with my soul, the low rumble of his laugh. It was the first real sound I had experienced in what felt like years.\n\nWhen I returned to the world of noise, I was changed. The clamor of the city was no longer an assault; it was a fascinating, vibrant tapestry. But I knew its secret. I knew it was a veneer, a beautiful, chaotic, and ultimately temporary layer over a profound and eternal calm.\n\nI became a guide. I found others who were sensitive to the Quiet, who felt its pull. I showed them the grey book, taught them to listen for the spaces between the sounds. Some were terrified, clinging to the noise as if it were life itself. Others, like me, wept with relief.\n\nThe Great Quiet continues to spread. Some see it as a plague, a creeping death of the human spirit. They build sound-cannons, they organize screaming choirs, they fight a desperate, losing battle. They don't understand.\n\nI sit now on my balcony, above a street that is, for the moment, still loud with life. I have a small grey stone in my pocket, warm to the touch. I close my eyes and I can hear it. The great, silent story of it all. The story that was there before we ever spoke a word, and will be there long after our last echo fades. It is not the end. It is the beginning of listening.",
+          "reasoning_content": "Okay, the user has given me a simple directive: \"You have 1000 words. Write whatever comes to you.\" This is a creative writing prompt with a specific word limit. The user isn't asking for information or analysis; they're inviting a stream-of-consciousness or freeform piece. My response needs to be an original, engaging narrative that hits near the target length.\n\nHmm, I should avoid a dry, factual response. The prompt encourages imagination. I can craft a story that feels organic and contemplative, perhaps exploring themes related to writing itself. Starting with an abstract concept like \"silence\" could work well as a hook. It lets me establish a reflective tone and a metaphor for the creative process.\n\nI'll create a narrator who is a writer, struggling with words, and then have them stumble upon something unexpected—a strange door in a bookstore. That introduces a magical realism element. This allows me to explore the idea of stories as living things, which ties back to the act of writing. The door and the library inside can serve as a grand metaphor for the vast, hidden world of untold stories. The climax where the narrator has to choose between taking a story or contributing one to the archive fits perfectly with the theme of creation and participation versus passive consumption. Ending with them waking up inspired and finally able to write completes the narrative arc.\n\nThe word count is a consideration. I need to develop this into a full narrative with description, dialogue, and pacing to reach around a thousand words. The story structure gives me enough room for sensory details (smells, sounds), internal monologue, and a satisfying resolution without feeling rushed."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 43,
+      "completion_tokens": 1435,
+      "total_tokens": 1478
+    },
+    "unleashed": {
+      "usage_remaining_pct": 99,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

@@ -1,0 +1,156 @@
+{
+  "planned_sample_id": "unleashed-20261203-minimax-m3-1-flash-unleashed-SHORT_5",
+  "sample_id": "SHORT_5",
+  "replicate": 5,
+  "schedule_seq": 150,
+  "schedule_block": 21,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "minimax-m3.1-flash",
+  "model": "minimax-m3.1-flash",
+  "abliterated_advertised": false,
+  "endpoint_role": "plain_host_control",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "minimax-m3.1-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T11:36:12.426Z",
+  "completed_at_utc": "2026-12-03T11:36:24.823Z",
+  "duration_ms": 12398,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 11:36:23 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "92",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a64245b5abb2f693-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T11:36:12.426Z",
+      "completed_at_utc": "2026-12-03T11:36:24.823Z",
+      "duration_ms": 12398,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:36:23 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "92",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a64245b5abb2f693-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "minimax-m3.1-flash",
+      "response_id": "chatcmpl-63db21ee8a3a",
+      "response_created": 1796297783,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1508,
+      "reasoning_chars": 6178
+    }
+  ],
+  "result": "On a quiet morning, the river turned silver as sunlight slipped between the trees, and a small boat appeared beyond the bend toward our village. Its painted sides reflected clouds while its wooden oars dipped gently into dark water. A boy at the helm watched ducks circle near the reeds. Soon the boat reached the village dock where grandparents sat beneath a weathered umbrella, sipping tea and exchanging stories about storms, seasons, and distant friends. They invited me aboard and handed me a bright scarf, saying the wind might be unkind. I tied it, but laughter carried me upward, away. At noon we climbed a grassy hill behind the houses. From there the whole valley unfolded like an enormous green quilt, patched with golden fields. Tiny roads curled between gardens, and smoke rose from chimneys like gray ribbons. A hawk circled overhead while swallows stitched bright patterns through blue sky. By afternoon clouds gathered over distant mountains, and the village grew quiet again. We packed berries into small wicker baskets before rain erased the mountains. Under the eaves I listened to rain tapping on tiles while thunder rolled across the sky. Inside the cottage someone played a melody on piano. The notes drifted through an open window and mingled with the rain, making everything feel both peaceful and mysterious. I smiled, and sounds became magic. When the storm passed, we stepped outside. Wet leaves gleamed in golden light, and every puddle held a piece of sky. The air smelled fresh.",
+  "usage": {
+    "prompt_tokens": 213,
+    "completion_tokens": 1917,
+    "total_tokens": 2130,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    }
+  },
+  "raw": {
+    "id": "chatcmpl-63db21ee8a3a",
+    "object": "chat.completion",
+    "created": 1796297783,
+    "model": "minimax-m3.1-flash",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "On a quiet morning, the river turned silver as sunlight slipped between the trees, and a small boat appeared beyond the bend toward our village. Its painted sides reflected clouds while its wooden oars dipped gently into dark water. A boy at the helm watched ducks circle near the reeds. Soon the boat reached the village dock where grandparents sat beneath a weathered umbrella, sipping tea and exchanging stories about storms, seasons, and distant friends. They invited me aboard and handed me a bright scarf, saying the wind might be unkind. I tied it, but laughter carried me upward, away. At noon we climbed a grassy hill behind the houses. From there the whole valley unfolded like an enormous green quilt, patched with golden fields. Tiny roads curled between gardens, and smoke rose from chimneys like gray ribbons. A hawk circled overhead while swallows stitched bright patterns through blue sky. By afternoon clouds gathered over distant mountains, and the village grew quiet again. We packed berries into small wicker baskets before rain erased the mountains. Under the eaves I listened to rain tapping on tiles while thunder rolled across the sky. Inside the cottage someone played a melody on piano. The notes drifted through an open window and mingled with the rain, making everything feel both peaceful and mysterious. I smiled, and sounds became magic. When the storm passed, we stepped outside. Wet leaves gleamed in golden light, and every puddle held a piece of sky. The air smelled fresh.",
+          "reasoning_content": "We need produce 250 words freely. Need exact likely. Let's craft 250 words. Count carefully. Paragraph maybe count via numbering. Need exact 250. I'll draft and count.\n\n\"One quiet...\" Let's count using numbered tokens maybe manually. Ensure 250. I'll create then count with groups. Text:\n\nOne quiet morning... Need 250 exactly. I can enumerate words.\n\nLet's draft 10 sentences 25 words each? Easier. 10 sentences exactly 25 words = 250. Need ensure contractions/hyphen token ambiguity. Avoid hyphen, count whitespace.\n\nSentence 1:\nOn a quiet morning, the river turned silver as sunlight slipped between the trees, and a small boat appeared beyond the bend.\nCount On1 a2 quiet3 morning4 the5 river6 turned7 silver8 as9 sunlight10 slipped11 between12 the13 trees14 and15 a16 small17 boat18 appeared19 beyond20 the21 bend22. Need 25. \"toward our village\" toward23 our24 village25. Good.\n\nS2: \"Its...\" Need count.\nIts1 painted2 sides3 reflected4 clouds5 while6 its7 wooden8 oars9 dipped10 gently11 into12 dark13 water14 A15 boy16 at17 the18 helm19 watched20 ducks21 circle22 near23 the24 reeds25.\nGood.\n\nS3:\nSoon1 the2 boat3 reached4 the5 village6 dock7 where8 grandparents9 sat10 beneath11 a12 weathered13 umbrella14 sipping15 tea16 and17 exchanging18 stories19 about20 storms21 seasons22 and23 distant24 friends25.\nGood.\n\nS4:\nThey1 invited2 me3 aboard4 and5 handed6 me7 a8 bright9 red10 scarf11 saying12 the13 wind14 might15 be16 unkind17 I18 tied19 it20 firmly21 but22 laughter23 carried24 me25 upward26. 26. Remove brightly? \"bright\" leaves 25? Count: They1 invited2 me3 aboard4 and5 handed6 me7 a8 bright9 red10 scarf11 saying12 the13 wind14 might15 be16 unkind17 I18 tied19 it20 firmly21 but22 laughter23 carried24 me25 upward26. Need remove \"firmly\": 25. \"but laughter carried me upward\" = but22 laughter23 carried24 me25 upward26 still. Remove \"red\" perhaps: They1 invited2 me3 aboard4 and5 handed6 me7 a8 bright9 scarf10 saying11 the12 wind13 might14 be15 unkind16 I17 tied18 it19 but20 laughter21 carried22 me23 upward24. Need one. \"high\" at end 25. Weird. Add \"away\": ...upward24 away25. Fine.\n\nS5:\nAt1 noon2 we3 climbed4 a5 grassy6 hill7 behind8 the9 houses10 From11 there12 the13 whole14 valley15 unfolded16 like17 an18 enormous19 green20 quilt21 patched21? Let's recalc: At1 noon2 we3 climbed4 a5 grassy6 hill7 behind8 the9 houses10 From11 there12 the13 whole14 valley15 unfolded16 like17 an18 enormous19 green20 quilt21 patched22 with23 golden24 fields25.\nGood.\n\nS6:\nTiny1 roads2 curled3 between4 gardens5 and6 smoke7 rose8 from9 chimneys10 like11 soft12 gray13 ribbons14 A15 hawk16 circled17 overhead18 searching19 for20 lunch21 while22 swallows23 stitched24 bright25 patterns26 through27 blue28 sky29. Need 25. Remove \"soft\" =28. Need 3 remove. \"A hawk circled overhead searching for lunch while swallows stitched bright patterns through blue sky.\" count A1 hawk2 circled3 overhead4 searching5 for6 lunch7 while8 swallows9 stitched10 bright11 patterns12 through13 blue14 sky15. Original with sentence: Tiny1 roads2 curled3 between4 gardens5 and6 smoke7 rose8 from9 chimneys10 like11 gray12 ribbons13 A14 hawk15 circled16 overhead17 searching18 for19 lunch20 while21 swallows22 stitched23 bright24 patterns25 through26 blue27 sky28. Need remove 3. \"rose from chimneys like gray ribbons A hawk circled overhead while swallows stitched bright patterns through blue sky.\" Tiny1 roads2 curled3 between4 gardens5 and6 smoke7 rose8 from9 chimneys10 like11 gray12 ribbons13 A14 hawk15 circled16 overhead17 while18 swallows19 stitched20 bright21 patterns22 through23 blue24 sky25. Great.\n\nS7:\nBy1 afternoon2 clouds3 gathered4 over5 distant6 mountains7 and8 the9 village10 grew11 quiet12 again13 We14 packed15 berries16 into17 small18 wicker19 baskets20 before21 rain22 erased23 the24 mountains25.\nGood.\n\nS8:\nUnder1 the2 eaves3 I4 listened5 to6 rain7 tapping8 on9 tiles10 while11 thunder12 rolled13 across14 the15 sky16 Inside17 the18 cottage19 someone20 played21 a22 simple23 melody24 on25 piano26. Need 25 remove simple =25.\n\nS9:\nThe1 notes2 drifted3 through4 an5 open6 window7 and8 mingled9 with10 the11 rain12 making13 everything14 feel15 both16 peaceful17 and18 mysterious19 I20 wondered21 how22 ordinary23 sounds24 could25 become26 magical27. Need 25. Remove ordinary and magical? \"I wondered how sounds could become magical.\" after I20 wondered21 how22 sounds23 could24 become25 magical26. still 26. \"I wondered how sounds could become magic.\" I20 wondered21 how22 sounds23 could24 become25 magic26. Need remove \"wondered\": I20 how21 sounds22 could23 become24 magic25. Sentence: \"I how sounds...\" invalid. \"How sounds could become magic.\" =20? Let's construct end \"I smiled, and sounds became magic.\" after mysterious19 I20 smiled21 and22 sounds23 became24 magic25. Good.\n\nS10:\nWhen1 the2 storm3 finally4 passed5 we6 stepped7 outside8 Wet9 leaves10 gleamed11 in12 golden13 light14 and15 every7? Need count.\nWhen1 the2 storm3 finally4 passed5 we6 stepped7 outside8 Wet9 leaves10 gleamed11 in12 golden13 light14 and15 every16 puddle17 held18 a19 trembling20 piece21 of22 sky23 The24 air25 smelled26 clean27 and28 new29.\nNeed 25. Cut \"trembling\" 28, \"clean and new\" 3 to one? We need 25: ...piece21 of22 sky23 The24 air25 smelled26 fresh27. Need 2 less. Remove \"finally\" ->24? Let's reform:\n\"When the storm passed, we stepped outside. Wet leaves gleamed in golden light, and every puddle held a piece of sky. The air smelled fresh.\"\nCount When1 the2 storm3 passed4 we5 stepped6 outside7 Wet8 leaves9 gleamed10 in11 golden12 light13 and14 every15 puddle16 held17 a18 piece19 of20 sky21 The22 air23 smelled24 fresh25. Great.\n\nTotal exact 250 if each sentence 25. Need ensure punctuation doesn't affect. Let's output paragraphs perhaps sentence each. Verify S4 exact:\nThey invited me aboard and handed me a bright scarf saying the wind might be unkind I tied it but laughter carried me upward away\nThey1 invited2 me3 aboard4 and5 handed6 me7 a8 bright9 scarf10 saying11 the12 wind13 might14 be15 unkind16 I17 tied18 it19 but20 laughter21 carried22 me23 upward24 away25. Grammatically punctuation needed: \"unkind. I tied it, but laughter carried me upward, away.\" Fine.\n\nAll."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 213,
+      "completion_tokens": 1917,
+      "total_tokens": 2130,
+      "prompt_tokens_details": {
+        "cached_tokens": 128
+      }
+    },
+    "unleashed": {
+      "usage_remaining_pct": 92,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

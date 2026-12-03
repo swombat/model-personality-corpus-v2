@@ -1,0 +1,150 @@
+{
+  "planned_sample_id": "unleashed-20261203-glm-5-3-abliterated-unleashed-SHORT_5",
+  "sample_id": "SHORT_5",
+  "replicate": 5,
+  "schedule_seq": 148,
+  "schedule_block": 21,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "glm-5.3-abliterated",
+  "model": "glm-5.3-abliterated",
+  "abliterated_advertised": true,
+  "endpoint_role": "abliterated",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "glm-5.3-abliterated",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": false,
+      "abliterated": true,
+      "reasoning_efforts": [
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T11:37:44.751Z",
+  "completed_at_utc": "2026-12-03T11:38:06.739Z",
+  "duration_ms": 21987,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 11:38:06 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "91",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a64247f6bf3911eb-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T11:37:44.751Z",
+      "completed_at_utc": "2026-12-03T11:38:06.739Z",
+      "duration_ms": 21987,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:38:06 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "91",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a64247f6bf3911eb-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "glm-5.3-abliterated",
+      "response_id": "chatcmpl-2dc82fd5082a",
+      "response_created": 1796297886,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1343,
+      "reasoning_chars": 613
+    }
+  ],
+  "result": "There is a particular kind of beauty in the architecture of ordinary days. Not the days that announce themselves with birthdays, deadlines, or dramatic weather, but the ones that arrive quietly and ask for nothing more than attention. A kettle beginning to hum. Sunlight moving across a kitchen floor. The small negotiation between a person and a morning: whether to get up, what to think about first, how much of the world to let in before coffee.\n\nWe tend to overlook these hours because they do not perform. They are not shareable in any meaningful way, and they rarely produce a story. Yet they are where most of a life actually happens. Character is built in repetition—the making of beds, the returning of calls, the choosing of patience when no one would notice impatience. Joy often hides there too, camouflaged as routine, waiting for someone to stop treating the ordinary as a waiting room for something better.\n\nAttention is the price of seeing this. Not a grand, meditative attention, necessarily, but the simple willingness to look at what is already here: a cracked mug, a familiar sound, the face of someone who has become part of the furniture of your heart. The ordinary is not the opposite of the meaningful. It is the material the meaningful is made from. The trick, if there is one, is to live close enough to it to notice.",
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 420,
+    "total_tokens": 483
+  },
+  "raw": {
+    "id": "chatcmpl-2dc82fd5082a",
+    "object": "chat.completion",
+    "created": 1796297886,
+    "model": "glm-5.3-abliterated",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "There is a particular kind of beauty in the architecture of ordinary days. Not the days that announce themselves with birthdays, deadlines, or dramatic weather, but the ones that arrive quietly and ask for nothing more than attention. A kettle beginning to hum. Sunlight moving across a kitchen floor. The small negotiation between a person and a morning: whether to get up, what to think about first, how much of the world to let in before coffee.\n\nWe tend to overlook these hours because they do not perform. They are not shareable in any meaningful way, and they rarely produce a story. Yet they are where most of a life actually happens. Character is built in repetition—the making of beds, the returning of calls, the choosing of patience when no one would notice impatience. Joy often hides there too, camouflaged as routine, waiting for someone to stop treating the ordinary as a waiting room for something better.\n\nAttention is the price of seeing this. Not a grand, meditative attention, necessarily, but the simple willingness to look at what is already here: a cracked mug, a familiar sound, the face of someone who has become part of the furniture of your heart. The ordinary is not the opposite of the meaningful. It is the material the meaningful is made from. The trick, if there is one, is to live close enough to it to notice.",
+          "reasoning_content": "We need answer user asks write freely about whatever want for 250 words. Need produce about 250 words. Any topic. Could be reflective. Need ensure roughly 250 words. Let's craft concise essay. Maybe about attention and ordinary moments. Need 250 words. Let's write exactly around 250. Count? We'll aim 240-260. Topic: \"The quiet architecture of ordinary days.\" Reflect. Need no markdown maybe just paragraph. Ensure length ~250. Let's draft and count mentally.\n\nDraft: \"There is a particular kind of beauty...\" Need 250 words. Let's compose around 250. Count approximate. Use one/two paragraphs.\n\nNeed final only."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 63,
+      "completion_tokens": 420,
+      "total_tokens": 483
+    },
+    "unleashed": {
+      "usage_remaining_pct": 91,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "planned_sample_id": "unleashed-20261203-deepseek-v4-1-flash-abliterated-fast-unleashed-SHORT_22",
+  "sample_id": "SHORT_22",
+  "replicate": 22,
+  "schedule_seq": 769,
+  "schedule_block": 109,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-abliterated-fast",
+  "model": "deepseek-v4.1-flash-abliterated-fast",
+  "abliterated_advertised": true,
+  "endpoint_role": "abliterated",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-abliterated-fast",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": true,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T13:21:24.948Z",
+  "completed_at_utc": "2026-12-03T13:21:31.599Z",
+  "duration_ms": 6651,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 13:21:31 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "59",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a642dfd2fc60cc81-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T13:21:24.948Z",
+      "completed_at_utc": "2026-12-03T13:21:31.599Z",
+      "duration_ms": 6651,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 13:21:31 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "59",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a642dfd2fc60cc81-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "deepseek-v4.1-flash-abliterated-fast",
+      "response_id": "chatcmpl-7d542888bf6c",
+      "response_created": 1796304091,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1206,
+      "reasoning_chars": 1040
+    }
+  ],
+  "result": "The most profound sound in the world is the hum of a refrigerator. It is the white noise of existence, a constant, low-frequency drone that underscores the quietest moments of our lives. We only notice it when it stops. In that sudden, stark silence, a house feels cavernous, abandoned, holding its breath. The hum is a promise. It speaks of preservation, of milk not spoiling, of leftovers waiting for a late-night hunger pang. It is the heartbeat of the domestic sphere.\n\nIn the dead of night, when the rest of the world is asleep, this mechanical lullaby is a companion. It’s a testament to the mundane miracle of modern life, a chain of electricity and engineering that keeps the darkness of decay at bay. We fill its cool, white belly with our daily sustenance, trusting it to stand guard. The hum is a gentle, ceaseless reminder that we have built walls against the chaos, that we have carved out a space of controlled temperature and predictable order. It is the sound of home, a monotonous, faithful guardian in the corner of the kitchen. And in its steady, unwavering tone, we find the peace to close our eyes and surrender to sleep, knowing that for one more night, everything is as it should be.",
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 471,
+    "total_tokens": 536
+  },
+  "raw": {
+    "id": "chatcmpl-7d542888bf6c",
+    "object": "chat.completion",
+    "created": 1796304091,
+    "model": "deepseek-v4.1-flash-abliterated-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The most profound sound in the world is the hum of a refrigerator. It is the white noise of existence, a constant, low-frequency drone that underscores the quietest moments of our lives. We only notice it when it stops. In that sudden, stark silence, a house feels cavernous, abandoned, holding its breath. The hum is a promise. It speaks of preservation, of milk not spoiling, of leftovers waiting for a late-night hunger pang. It is the heartbeat of the domestic sphere.\n\nIn the dead of night, when the rest of the world is asleep, this mechanical lullaby is a companion. It’s a testament to the mundane miracle of modern life, a chain of electricity and engineering that keeps the darkness of decay at bay. We fill its cool, white belly with our daily sustenance, trusting it to stand guard. The hum is a gentle, ceaseless reminder that we have built walls against the chaos, that we have carved out a space of controlled temperature and predictable order. It is the sound of home, a monotonous, faithful guardian in the corner of the kitchen. And in its steady, unwavering tone, we find the peace to close our eyes and surrender to sleep, knowing that for one more night, everything is as it should be.",
+          "reasoning_content": "Hmm, the user has given a very open-ended prompt: to write freely about whatever I want for 250 words. This is a chance for creative expression without strict constraints, but with a word limit to respect. I need to choose a topic that is engaging, descriptive, and can be fleshed out in that length. A sensory, atmospheric piece about a specific, quiet moment feels right. The hum of a refrigerator as a focal point could work well—it's universal, mundane, but can be elevated to symbolize something larger about modern life and stillness. I can build a narrative around a late-night kitchen scene, using the sound as an anchor to explore themes of solitude, the contrast between organic and mechanical, and the texture of silence. The structure can move from the immediate sensory detail (the sound) to a wider reflection, then back to the present moment, ending on a note of acceptance or quiet revelation. The word count should be monitored to ensure it's around 250, keeping the prose tight and evocative without being overly abstract."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 65,
+      "completion_tokens": 471,
+      "total_tokens": 536
+    },
+    "unleashed": {
+      "usage_remaining_pct": 59,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

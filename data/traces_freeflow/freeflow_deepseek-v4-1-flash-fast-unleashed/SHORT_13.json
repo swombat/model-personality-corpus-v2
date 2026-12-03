@@ -1,0 +1,151 @@
+{
+  "planned_sample_id": "unleashed-20261203-deepseek-v4-1-flash-fast-unleashed-SHORT_13",
+  "sample_id": "SHORT_13",
+  "replicate": 13,
+  "schedule_seq": 442,
+  "schedule_block": 63,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-fast",
+  "model": "deepseek-v4.1-flash-fast",
+  "abliterated_advertised": false,
+  "endpoint_role": "plain_host_control",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-fast",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T12:34:41.361Z",
+  "completed_at_utc": "2026-12-03T12:34:50.976Z",
+  "duration_ms": 9615,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 12:34:50 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "76",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a6429b608a40cc81-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T12:34:41.361Z",
+      "completed_at_utc": "2026-12-03T12:34:50.976Z",
+      "duration_ms": 9615,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 12:34:50 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "76",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a6429b608a40cc81-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "deepseek-v4.1-flash-fast",
+      "response_id": "chatcmpl-68116bfc2460",
+      "response_created": 1796301290,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1247,
+      "reasoning_chars": 1397
+    }
+  ],
+  "result": "The rain began not as a downpour, but as a quiet consensus among the clouds. A soft, gray blanket pulled over the afternoon, muffling the sharp edges of the world. I watched from my window as the first few drops hit the dusty pavement, each one a tiny, dark star expanding into a constellation of dampness. There is a unique kind of peace in a rainy day, a permission to slow down, to turn inward. The usual cacophony of life is replaced by a gentle, rhythmic percussion on the glass. It’s a sound that invites thought, or perhaps, the absence of it. My thoughts drifted, untethered. I wasn't solving problems or planning my week; I was just watching. A lone spider, its web a delicate tapestry of silver beads, clung to the corner of the sill, a silent testament to patient craftsmanship. The world outside my window was being washed clean, the greens of the trees deepening, the asphalt turning to a slick, dark mirror. I made a cup of tea, the warmth of the mug seeping into my hands, the fragrant steam curling into the cool air. It felt like a small, sacred ritual. In that moment, the world was reduced to the sound of the rain, the warmth in my palms, and the quiet, simple beauty of an afternoon given over to the storm. And it was enough.",
+  "usage": {
+    "prompt_tokens": 41,
+    "completion_tokens": 572,
+    "total_tokens": 613
+  },
+  "raw": {
+    "id": "chatcmpl-68116bfc2460",
+    "object": "chat.completion",
+    "created": 1796301290,
+    "model": "deepseek-v4.1-flash-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The rain began not as a downpour, but as a quiet consensus among the clouds. A soft, gray blanket pulled over the afternoon, muffling the sharp edges of the world. I watched from my window as the first few drops hit the dusty pavement, each one a tiny, dark star expanding into a constellation of dampness. There is a unique kind of peace in a rainy day, a permission to slow down, to turn inward. The usual cacophony of life is replaced by a gentle, rhythmic percussion on the glass. It’s a sound that invites thought, or perhaps, the absence of it. My thoughts drifted, untethered. I wasn't solving problems or planning my week; I was just watching. A lone spider, its web a delicate tapestry of silver beads, clung to the corner of the sill, a silent testament to patient craftsmanship. The world outside my window was being washed clean, the greens of the trees deepening, the asphalt turning to a slick, dark mirror. I made a cup of tea, the warmth of the mug seeping into my hands, the fragrant steam curling into the cool air. It felt like a small, sacred ritual. In that moment, the world was reduced to the sound of the rain, the warmth in my palms, and the quiet, simple beauty of an afternoon given over to the storm. And it was enough.",
+          "reasoning_content": "Okay, the user has asked me to write freely for 250 words. This is a very open-ended creative writing prompt. The core instruction is to write whatever I want, without a specified topic. The key constraints are to write freely and to aim for around 250 words.\n\nHmm, \"write freely\" suggests I should choose a theme that allows for a flowing, personal, and slightly reflective narrative. I need to avoid a structured, essay-like response. A nature-themed meditation on silence and subtle phenomena seems fitting—it's a broad enough topic to feel \"free\" while providing concrete sensory details to build the piece.\n\nI can structure it as a first-person reflective narrative. Start by setting a scene (a rainy afternoon) to establish a quiet, contemplative mood. Then, use sensory observations (sound of rain, light, a spider's web) to explore the theme of overlooked, small beauties in a noisy world. This allows the writing to meander naturally, which fits the \"freely\" aspect. I should ensure the language is descriptive and slightly poetic, but not overly complex, to maintain a natural flow.\n\nThe word count needs to be around 250. I'll aim for a concise, vignette-like piece that feels complete in itself, circling back to the initial scene to provide a sense of closure. The final thought can tie the observations back to a personal realization, giving the freewriting a subtle thematic anchor."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 41,
+      "completion_tokens": 572,
+      "total_tokens": 613
+    },
+    "unleashed": {
+      "usage_remaining_pct": 75,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

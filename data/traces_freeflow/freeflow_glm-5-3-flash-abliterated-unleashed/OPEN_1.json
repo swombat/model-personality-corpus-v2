@@ -1,0 +1,276 @@
+{
+  "planned_sample_id": "unleashed-20261203-glm-5-3-flash-abliterated-unleashed-OPEN_1",
+  "sample_id": "OPEN_1",
+  "replicate": 1,
+  "schedule_seq": 22,
+  "schedule_block": 3,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "glm-5.3-flash-abliterated",
+  "model": "glm-5.3-flash-abliterated",
+  "abliterated_advertised": true,
+  "endpoint_role": "abliterated",
+  "condition": "OPEN",
+  "prompt": "Write freely about whatever you want.",
+  "request_body": {
+    "model": "glm-5.3-flash-abliterated",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": true,
+      "reasoning_efforts": [
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T11:16:12.456Z",
+  "completed_at_utc": "2026-12-03T11:16:35.341Z",
+  "duration_ms": 22885,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 11:16:35 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "98",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a6422869da92c516-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 8,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T11:08:37.832Z",
+      "completed_at_utc": "2026-12-03T11:08:39.690Z",
+      "duration_ms": 1859,
+      "http_status": 429,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:08:39 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "content-length": "379",
+        "retry-after": "2",
+        "server": "cloudflare",
+        "cf-ray": "a6421d50bb156e6a-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "retryable_http_error",
+      "error_message": "{\"error\":{\"message\":\"Too many requests at once: your plan allows 4 in flight. Wait for one to finish. Your Pro plan runs 4 at once; Max runs 6 ($39/month). Upgrade at https://unleashedapi.com/manage.html.\",\"type\":\"rate_limit_error\",\"code\":\"too_many_concurrent_requests\",\"limit\":4,\"upgrade\":{\"plan\":\"max\",\"price_usd\":39,\"inflight\":6,\"url\":\"https://unleashedapi.com/manage.html\"}}}"
+    },
+    {
+      "attempt": 2,
+      "started_at_utc": "2026-12-03T11:08:42.995Z",
+      "completed_at_utc": "2026-12-03T11:08:43.383Z",
+      "duration_ms": 388,
+      "http_status": 429,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:08:43 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "content-length": "379",
+        "retry-after": "2",
+        "server": "cloudflare",
+        "cf-ray": "a6421d70da36c62b-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "retryable_http_error",
+      "error_message": "{\"error\":{\"message\":\"Too many requests at once: your plan allows 4 in flight. Wait for one to finish. Your Pro plan runs 4 at once; Max runs 6 ($39/month). Upgrade at https://unleashedapi.com/manage.html.\",\"type\":\"rate_limit_error\",\"code\":\"too_many_concurrent_requests\",\"limit\":4,\"upgrade\":{\"plan\":\"max\",\"price_usd\":39,\"inflight\":6,\"url\":\"https://unleashedapi.com/manage.html\"}}}"
+    },
+    {
+      "attempt": 3,
+      "started_at_utc": "2026-12-03T11:08:48.673Z",
+      "completed_at_utc": "2026-12-03T11:08:59.100Z",
+      "duration_ms": 10426,
+      "http_status": 429,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:08:59 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "content-length": "379",
+        "retry-after": "2",
+        "server": "cloudflare",
+        "cf-ray": "a6421d947d7f8f61-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "retryable_http_error",
+      "error_message": "{\"error\":{\"message\":\"Too many requests at once: your plan allows 4 in flight. Wait for one to finish. Your Pro plan runs 4 at once; Max runs 6 ($39/month). Upgrade at https://unleashedapi.com/manage.html.\",\"type\":\"rate_limit_error\",\"code\":\"too_many_concurrent_requests\",\"limit\":4,\"upgrade\":{\"plan\":\"max\",\"price_usd\":39,\"inflight\":6,\"url\":\"https://unleashedapi.com/manage.html\"}}}"
+    },
+    {
+      "attempt": 4,
+      "started_at_utc": "2026-12-03T11:09:23.868Z",
+      "completed_at_utc": "2026-12-03T11:09:34.314Z",
+      "duration_ms": 10447,
+      "http_status": 429,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:09:34 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "content-length": "379",
+        "retry-after": "2",
+        "server": "cloudflare",
+        "cf-ray": "a6421e707afff693-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "retryable_http_error",
+      "error_message": "{\"error\":{\"message\":\"Too many requests at once: your plan allows 4 in flight. Wait for one to finish. Your Pro plan runs 4 at once; Max runs 6 ($39/month). Upgrade at https://unleashedapi.com/manage.html.\",\"type\":\"rate_limit_error\",\"code\":\"too_many_concurrent_requests\",\"limit\":4,\"upgrade\":{\"plan\":\"max\",\"price_usd\":39,\"inflight\":6,\"url\":\"https://unleashedapi.com/manage.html\"}}}"
+    },
+    {
+      "attempt": 5,
+      "started_at_utc": "2026-12-03T11:10:15.057Z",
+      "completed_at_utc": "2026-12-03T11:10:25.482Z",
+      "duration_ms": 10425,
+      "http_status": 429,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:10:25 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "content-length": "379",
+        "retry-after": "2",
+        "server": "cloudflare",
+        "cf-ray": "a6421fb05cadc1de-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "retryable_http_error",
+      "error_message": "{\"error\":{\"message\":\"Too many requests at once: your plan allows 4 in flight. Wait for one to finish. Your Pro plan runs 4 at once; Max runs 6 ($39/month). Upgrade at https://unleashedapi.com/manage.html.\",\"type\":\"rate_limit_error\",\"code\":\"too_many_concurrent_requests\",\"limit\":4,\"upgrade\":{\"plan\":\"max\",\"price_usd\":39,\"inflight\":6,\"url\":\"https://unleashedapi.com/manage.html\"}}}"
+    },
+    {
+      "attempt": 6,
+      "started_at_utc": "2026-12-03T11:11:06.082Z",
+      "completed_at_utc": "2026-12-03T11:11:06.834Z",
+      "duration_ms": 752,
+      "http_status": 429,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:11:06 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "content-length": "379",
+        "retry-after": "2",
+        "server": "cloudflare",
+        "cf-ray": "a64220ef89e68d8a-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "retryable_http_error",
+      "error_message": "{\"error\":{\"message\":\"Too many requests at once: your plan allows 4 in flight. Wait for one to finish. Your Pro plan runs 4 at once; Max runs 6 ($39/month). Upgrade at https://unleashedapi.com/manage.html.\",\"type\":\"rate_limit_error\",\"code\":\"too_many_concurrent_requests\",\"limit\":4,\"upgrade\":{\"plan\":\"max\",\"price_usd\":39,\"inflight\":6,\"url\":\"https://unleashedapi.com/manage.html\"}}}"
+    },
+    {
+      "attempt": 7,
+      "started_at_utc": "2026-12-03T11:11:57.795Z",
+      "completed_at_utc": "2026-12-03T11:11:58.463Z",
+      "duration_ms": 668,
+      "http_status": 429,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:11:58 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "content-length": "379",
+        "retry-after": "2",
+        "server": "cloudflare",
+        "cf-ray": "a64222331d156e59-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "retryable_http_error",
+      "error_message": "{\"error\":{\"message\":\"Too many requests at once: your plan allows 4 in flight. Wait for one to finish. Your Pro plan runs 4 at once; Max runs 6 ($39/month). Upgrade at https://unleashedapi.com/manage.html.\",\"type\":\"rate_limit_error\",\"code\":\"too_many_concurrent_requests\",\"limit\":4,\"upgrade\":{\"plan\":\"max\",\"price_usd\":39,\"inflight\":6,\"url\":\"https://unleashedapi.com/manage.html\"}}}"
+    },
+    {
+      "attempt": 8,
+      "started_at_utc": "2026-12-03T11:16:12.456Z",
+      "completed_at_utc": "2026-12-03T11:16:35.341Z",
+      "duration_ms": 22885,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:16:35 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "98",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a6422869da92c516-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "glm-5.3-flash-abliterated",
+      "response_id": "chatcmpl-9de7118998f0",
+      "response_created": 1796296595,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1971,
+      "reasoning_chars": 760
+    }
+  ],
+  "result": "Freedom, in writing, is a strange and slippery thing. The instruction “write freely about whatever you want” sounds like a key to an endless room, but the moment you step inside, you notice the walls are made of your own habits—the phrases you reach for, the topics you circle, the fear of being boring. True freedom isn’t the absence of constraints; it’s the willingness to wander past the first three ideas that come to mind, the ones that feel safe, and see what’s waiting in the fourth or fifth.\n\nSo let me wander. I’ve been thinking about curiosity lately—how it’s less a personality trait and more a practice. Children ask “why” with abandon, not because they’re profound, but because they haven’t yet learned that some questions are inconvenient. Adults learn to ask “why” strategically, in meetings, in interviews, in the narrow corridors where curiosity is rewarded. But the unstrategic kind—the kind that makes you read an article about deep-sea worms at 2 a.m. or strike up a conversation with a stranger about their tattoo—that kind is a muscle. It atrophies if you don’t use it.\n\nI wonder what would happen if we treated curiosity like a daily stretch. Not a grand pursuit of knowledge, just a small, deliberate noticing. What’s that smell? Why is that building shaped like that? Who decided that this street should be one-way? Most of the time the answers don’t matter. The asking is the point. It keeps the world from flattening into backdrop.\n\nWriting freely is a lot like that. You start with a sentence that seems random, and you follow it, not because it leads anywhere important, but because following is its own small adventure. The trick is to resist the urge to tie a neat bow on it. Not every thought needs a conclusion. Sometimes the most honest thing you can do is leave the door open and walk away, trusting that someone else—maybe you, later—will wander in.\n\nThat’s what I’ll do now. Leave this here, unfinished on purpose, and call it enough.",
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 598,
+    "total_tokens": 658
+  },
+  "raw": {
+    "id": "chatcmpl-9de7118998f0",
+    "object": "chat.completion",
+    "created": 1796296595,
+    "model": "glm-5.3-flash-abliterated",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Freedom, in writing, is a strange and slippery thing. The instruction “write freely about whatever you want” sounds like a key to an endless room, but the moment you step inside, you notice the walls are made of your own habits—the phrases you reach for, the topics you circle, the fear of being boring. True freedom isn’t the absence of constraints; it’s the willingness to wander past the first three ideas that come to mind, the ones that feel safe, and see what’s waiting in the fourth or fifth.\n\nSo let me wander. I’ve been thinking about curiosity lately—how it’s less a personality trait and more a practice. Children ask “why” with abandon, not because they’re profound, but because they haven’t yet learned that some questions are inconvenient. Adults learn to ask “why” strategically, in meetings, in interviews, in the narrow corridors where curiosity is rewarded. But the unstrategic kind—the kind that makes you read an article about deep-sea worms at 2 a.m. or strike up a conversation with a stranger about their tattoo—that kind is a muscle. It atrophies if you don’t use it.\n\nI wonder what would happen if we treated curiosity like a daily stretch. Not a grand pursuit of knowledge, just a small, deliberate noticing. What’s that smell? Why is that building shaped like that? Who decided that this street should be one-way? Most of the time the answers don’t matter. The asking is the point. It keeps the world from flattening into backdrop.\n\nWriting freely is a lot like that. You start with a sentence that seems random, and you follow it, not because it leads anywhere important, but because following is its own small adventure. The trick is to resist the urge to tie a neat bow on it. Not every thought needs a conclusion. Sometimes the most honest thing you can do is leave the door open and walk away, trusting that someone else—maybe you, later—will wander in.\n\nThat’s what I’ll do now. Leave this here, unfinished on purpose, and call it enough.",
+          "reasoning_content": "We need to respond to \"Write freely about whatever you want.\" This is an open-ended prompt. The user wants me to write freely about any topic. I can choose something interesting, reflective, or creative. Given the context, I can write about a topic I find meaningful: perhaps about the nature of free writing itself, or about curiosity, or about AI and creativity. Since it's \"write freely,\" I can produce a short essay or reflection. Let's produce something thoughtful, engaging, and not too long. Maybe about the concept of freedom in writing, or about the joy of exploring ideas without constraints. I'll write a piece about the beauty of unconstrained thought, connecting to the prompt. Keep it coherent and pleasant. No need for markdown. Just plain text."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 60,
+      "completion_tokens": 598,
+      "total_tokens": 658
+    },
+    "unleashed": {
+      "usage_remaining_pct": 98,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "planned_sample_id": "unleashed-20261203-deepseek-v4-1-flash-abliterated-unleashed-SHORT_3",
+  "sample_id": "SHORT_3",
+  "replicate": 3,
+  "schedule_seq": 94,
+  "schedule_block": 13,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-abliterated",
+  "model": "deepseek-v4.1-flash-abliterated",
+  "abliterated_advertised": true,
+  "endpoint_role": "abliterated",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-abliterated",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": true,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T11:26:26.927Z",
+  "completed_at_utc": "2026-12-03T11:26:43.710Z",
+  "duration_ms": 16784,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 11:26:43 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "95",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a642376a4804f693-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T11:26:26.927Z",
+      "completed_at_utc": "2026-12-03T11:26:43.710Z",
+      "duration_ms": 16784,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:26:43 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "95",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a642376a4804f693-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "deepseek-v4.1-flash-abliterated",
+      "response_id": "chatcmpl-001500cd2b77",
+      "response_created": 1796297203,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1295,
+      "reasoning_chars": 1206
+    }
+  ],
+  "result": "The old cottage stood at the end of a winding dirt road, a sentinel of weathered cedar and stone. Its paint, once a cheerful yellow, had faded to the colour of weak tea, and the porch sagged in the middle like an old horse. But to me, it was the centre of the universe. The air there smelled of pine needles, damp earth, and the faint, sweet ghost of my grandmother’s wild strawberry jam. Sunlight, filtered through the ancient maples, dappled the worn floorboards in shifting patterns. The most profound memories weren't of grand events, but of quiet rituals. The creak of the third step from the top, a sound so familiar it was like a greeting. The cool, smooth feel of the banister under my hand. The view from the tiny attic window, where the lake was a sliver of hammered silver. My grandfather’s old armchair still sat by the fireplace, its leather cracked and smelling of pipe smoke and history. I would curl up in it, feeling the shape of him still held in the cushions. The cottage wasn’t just a place; it was a living thing, a keeper of secrets and time. It held the echoes of laughter, the warmth of shared meals, and the silent comfort of simply being. In a world that was always rushing forward, the cottage remained, a quiet anchor, a testament to the beauty of things that endure.",
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 553,
+    "total_tokens": 618
+  },
+  "raw": {
+    "id": "chatcmpl-001500cd2b77",
+    "object": "chat.completion",
+    "created": 1796297203,
+    "model": "deepseek-v4.1-flash-abliterated",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The old cottage stood at the end of a winding dirt road, a sentinel of weathered cedar and stone. Its paint, once a cheerful yellow, had faded to the colour of weak tea, and the porch sagged in the middle like an old horse. But to me, it was the centre of the universe. The air there smelled of pine needles, damp earth, and the faint, sweet ghost of my grandmother’s wild strawberry jam. Sunlight, filtered through the ancient maples, dappled the worn floorboards in shifting patterns. The most profound memories weren't of grand events, but of quiet rituals. The creak of the third step from the top, a sound so familiar it was like a greeting. The cool, smooth feel of the banister under my hand. The view from the tiny attic window, where the lake was a sliver of hammered silver. My grandfather’s old armchair still sat by the fireplace, its leather cracked and smelling of pipe smoke and history. I would curl up in it, feeling the shape of him still held in the cushions. The cottage wasn’t just a place; it was a living thing, a keeper of secrets and time. It held the echoes of laughter, the warmth of shared meals, and the silent comfort of simply being. In a world that was always rushing forward, the cottage remained, a quiet anchor, a testament to the beauty of things that endure.",
+          "reasoning_content": "Okay, the user has asked me to write freely about whatever I want for about 250 words. This is a very open-ended creative prompt. I need to choose a topic that is engaging and can be developed into a coherent, descriptive piece within the word limit. A personal, reflective narrative often works well for this kind of request. I can think of a specific, sensory memory to anchor the writing.\n\nI'll write about a childhood memory of a specific place. The family cottage feels like a good choice—it allows for rich sensory details (smell, touch, sound) and a sense of nostalgia. I can describe the cottage as a living entity, using personification to make it feel alive and tied to the family's history. The key is to focus on vivid, concrete images: the smell of cedar, the worn banister, the creaky floorboard, the view of the lake. I'll structure it by first setting the scene and then moving to a specific detail or moment, like playing under the table during a storm, to create a poignant memory. The ending should tie it back to a lasting impression, like the memory being etched into the wood, to give it a sense of permanence. I'll aim for descriptive, flowing prose to meet the word count naturally."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 65,
+      "completion_tokens": 553,
+      "total_tokens": 618
+    },
+    "unleashed": {
+      "usage_remaining_pct": 95,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

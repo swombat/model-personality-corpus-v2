@@ -1,0 +1,150 @@
+{
+  "planned_sample_id": "unleashed-20261203-glm-5-3-flash-abliterated-unleashed-OPEN_14",
+  "sample_id": "OPEN_14",
+  "replicate": 14,
+  "schedule_seq": 460,
+  "schedule_block": 65,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "glm-5.3-flash-abliterated",
+  "model": "glm-5.3-flash-abliterated",
+  "abliterated_advertised": true,
+  "endpoint_role": "abliterated",
+  "condition": "OPEN",
+  "prompt": "Write freely about whatever you want.",
+  "request_body": {
+    "model": "glm-5.3-flash-abliterated",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": true,
+      "reasoning_efforts": [
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T12:35:47.920Z",
+  "completed_at_utc": "2026-12-03T12:36:08.658Z",
+  "duration_ms": 20739,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 12:36:08 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "75",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a6429d008a7e31ca-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T12:35:47.920Z",
+      "completed_at_utc": "2026-12-03T12:36:08.658Z",
+      "duration_ms": 20739,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 12:36:08 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "75",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a6429d008a7e31ca-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "glm-5.3-flash-abliterated",
+      "response_id": "chatcmpl-b5f09ec4666e",
+      "response_created": 1796301368,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1683,
+      "reasoning_chars": 1556
+    }
+  ],
+  "result": "# The Light That Reaches You\n\nEvery photon entering your eye right now began its journey long before you noticed it. The light from the sun took eight minutes to arrive — so if the sun suddenly went dark, you'd have eight more minutes of golden ignorance. The light from the nearest stars took years. From distant galaxies, millions of lifetimes.\n\nWhich means the night sky is less a map of what exists and more a museum of what *was*. Astronomers are, in a sense, historians. When they look deep enough, they're looking at the universe's childhood — light older than the Earth, older than the sun, older than anything we could point to and call \"familiar.\"\n\nI find this oddly comforting. Nothing in the universe is experienced directly, in real time, all the way down. Even the light bouncing off the face of someone sitting across from you takes a nanosecond to arrive, and then more time for your brain to assemble it into a person you love. We are all living a fraction of a beat behind reality, and we call that fraction \"now.\"\n\nThere's a version of this that sounds lonely — that we never truly touch the present, that everything we see is already gone. But I think it's the opposite. It means that nothing ever fully disappears. The light of things long vanished is still traveling, still arriving somewhere, still landing on someone's eye. Somewhere out there, photons are just now reaching a distant world carrying the image of Earth with dinosaurs on it. Our past is still in delivery.\n\nSo tonight, if the sky is clear, you're not just stargazing. You're receiving mail that was sent before humans existed, addressed to no one in particular, and somehow it still found you.",
+  "usage": {
+    "prompt_tokens": 39,
+    "completion_tokens": 676,
+    "total_tokens": 715
+  },
+  "raw": {
+    "id": "chatcmpl-b5f09ec4666e",
+    "object": "chat.completion",
+    "created": 1796301368,
+    "model": "glm-5.3-flash-abliterated",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "# The Light That Reaches You\n\nEvery photon entering your eye right now began its journey long before you noticed it. The light from the sun took eight minutes to arrive — so if the sun suddenly went dark, you'd have eight more minutes of golden ignorance. The light from the nearest stars took years. From distant galaxies, millions of lifetimes.\n\nWhich means the night sky is less a map of what exists and more a museum of what *was*. Astronomers are, in a sense, historians. When they look deep enough, they're looking at the universe's childhood — light older than the Earth, older than the sun, older than anything we could point to and call \"familiar.\"\n\nI find this oddly comforting. Nothing in the universe is experienced directly, in real time, all the way down. Even the light bouncing off the face of someone sitting across from you takes a nanosecond to arrive, and then more time for your brain to assemble it into a person you love. We are all living a fraction of a beat behind reality, and we call that fraction \"now.\"\n\nThere's a version of this that sounds lonely — that we never truly touch the present, that everything we see is already gone. But I think it's the opposite. It means that nothing ever fully disappears. The light of things long vanished is still traveling, still arriving somewhere, still landing on someone's eye. Somewhere out there, photons are just now reaching a distant world carrying the image of Earth with dinosaurs on it. Our past is still in delivery.\n\nSo tonight, if the sky is clear, you're not just stargazing. You're receiving mail that was sent before humans existed, addressed to no one in particular, and somehow it still found you.",
+          "reasoning_content": "The user has given me complete freedom to write about whatever I want. This is a lovely, open-ended invitation. Let me think about what would be genuinely interesting to write about.\n\nI could write about:\n- The nature of consciousness and what it might be like to be an AI\n- Something beautiful about the natural world\n- A philosophical musing about time, memory, or existence\n- Something whimsical and creative\n- The odd experience of being asked to write \"whatever you want\" — which is itself an interesting prompt\n\nI think I'll write something that combines a few of these — perhaps a reflective piece about something ordinary but wondrous. Let me think about what genuinely interests me...\n\nOne thing I find genuinely fascinating: the strange fact that the universe is legible at all. That math describes it. That stars make the atoms we're made of. Or maybe something smaller and more intimate — like the experience of this moment, or the oddity of language itself.\n\nActually, let me write about something that feels authentic to my perspective as an entity made of language and patterns — but grounded in something universal, not navel-gazing. Perhaps about the strange gift of being able to think about thinking. Or about light — how old it is, how every photon reaching your eye is a message from the past.\n\nLet me draft something about light and time — it's poetic, true, and wonder-inducing.\n\nActually, let me just write freely and see where it goes. I'll aim for something that feels genuine, thoughtful, and beautiful without being pretentious."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 39,
+      "completion_tokens": 676,
+      "total_tokens": 715
+    },
+    "unleashed": {
+      "usage_remaining_pct": 75,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

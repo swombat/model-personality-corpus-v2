@@ -1,0 +1,156 @@
+{
+  "planned_sample_id": "unleashed-20261203-minimax-m3-1-flash-unleashed-SHORT_16",
+  "sample_id": "SHORT_16",
+  "replicate": 16,
+  "schedule_seq": 532,
+  "schedule_block": 75,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "minimax-m3.1-flash",
+  "model": "minimax-m3.1-flash",
+  "abliterated_advertised": false,
+  "endpoint_role": "plain_host_control",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "minimax-m3.1-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T12:46:36.170Z",
+  "completed_at_utc": "2026-12-03T12:47:12.263Z",
+  "duration_ms": 36093,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 12:47:12 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "72",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a642acd41bee7623-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T12:46:36.170Z",
+      "completed_at_utc": "2026-12-03T12:47:12.263Z",
+      "duration_ms": 36093,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 12:47:12 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "72",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a642acd41bee7623-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "minimax-m3.1-flash",
+      "response_id": "chatcmpl-5033d920ee42",
+      "response_created": 1796302031,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1384,
+      "reasoning_chars": 5069
+    }
+  ],
+  "result": "Yesterday, I found a small brass key buried in the garden, beside a stone shaped suspiciously like a sleeping rabbit. It fit nothing in the house. The padlock on the greenhouse refused it; so did the drawer in my desk, the locked trunk in the attic, and the peculiar blue box I had bought without knowing why.\n\nAt sunset, I carried the key to the hill behind the church, where wildflowers bowed their purple heads in the wind. An elderly woman sat on a bench, knitting stars into a silver scarf. When she saw the key, she stopped.\n\n“Ah,” she said, with the satisfaction of someone solving an old riddle. “You found it at last.”\n\nInstead, she asked whether I had noticed the key’s bow. It was shaped like a tiny leaf.\n\nThe woman explained that the key had once belonged to the forest itself. Every hundred years, it chose a new guardian and buried itself where sorrow was deepest. Its purpose was not to open something, she said, but to remind people that some things grow better when forgotten.\n\nSince then, whenever I feel tempted to force every mystery closed, I think of that key sleeping beneath the oak. Mystery is not always a locked door waiting for a clever hand. Sometimes it is soil. Sometimes it is silence. Sometimes it is the exact shape of a leaf.\n\nAnd perhaps, if I listen carefully on certain nights, I can hear the forest quietly turning another lock from the inside.",
+  "usage": {
+    "prompt_tokens": 214,
+    "completion_tokens": 1534,
+    "total_tokens": 1748,
+    "prompt_tokens_details": {
+      "cached_tokens": 214
+    }
+  },
+  "raw": {
+    "id": "chatcmpl-5033d920ee42",
+    "object": "chat.completion",
+    "created": 1796302031,
+    "model": "minimax-m3.1-flash",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Yesterday, I found a small brass key buried in the garden, beside a stone shaped suspiciously like a sleeping rabbit. It fit nothing in the house. The padlock on the greenhouse refused it; so did the drawer in my desk, the locked trunk in the attic, and the peculiar blue box I had bought without knowing why.\n\nAt sunset, I carried the key to the hill behind the church, where wildflowers bowed their purple heads in the wind. An elderly woman sat on a bench, knitting stars into a silver scarf. When she saw the key, she stopped.\n\n“Ah,” she said, with the satisfaction of someone solving an old riddle. “You found it at last.”\n\nInstead, she asked whether I had noticed the key’s bow. It was shaped like a tiny leaf.\n\nThe woman explained that the key had once belonged to the forest itself. Every hundred years, it chose a new guardian and buried itself where sorrow was deepest. Its purpose was not to open something, she said, but to remind people that some things grow better when forgotten.\n\nSince then, whenever I feel tempted to force every mystery closed, I think of that key sleeping beneath the oak. Mystery is not always a locked door waiting for a clever hand. Sometimes it is soil. Sometimes it is silence. Sometimes it is the exact shape of a leaf.\n\nAnd perhaps, if I listen carefully on certain nights, I can hear the forest quietly turning another lock from the inside.",
+          "reasoning_content": "We need write 250 words freely. Need exactly perhaps. Let's draft count. Need maybe whimsical. Ensure 250 words. I'll count manually. Use word count likely. Let's create and count numbered in analysis.\n\nDraft:\n\nWhenever the moon (1)\n...\n\nCould use word count estimate. Need exact 250. Compose then count via groups. Let's draft and count sequentially.\n\n\"Yesterday, I found a small brass key buried in the garden, beside a stone shaped suspiciously like a sleeping rabbit. It fit nothing in the house. The padlock on the old greenhouse refused it; so did the drawer in my desk, the locked trunk in the attic, and the peculiar blue box I had bought without knowing why. Naturally, I became obsessed.\n\nAt sunset, I carried the key to the hill behind the church, where wildflowers bowed their purple heads in the wind. An elderly woman sat on a bench, knitting stars into a silver scarf. When she saw the key, she stopped.\n\n“Ah,” she said, with the satisfaction of someone solving an old riddle. “You found it at last.”\n\nI expected instructions: a buried door, a hidden tower, perhaps the gate to a secret underground kingdom. Instead, she asked whether I had noticed the key’s bow. It was shaped like a tiny leaf.\n\nThat evening, we planted it in a hollow beside an oak tree. The woman explained that the key had once belonged to the forest itself. Every hundred years, it chose a new guardian and buried itself where sorrow was deepest. Its purpose was not to open something, she said, but to remind people that some things grow better when forgotten.\n\nSince then, whenever I feel tempted to force every mystery closed, I think of that key sleeping beneath the oak. Mystery is not always a locked door waiting for a clever hand. Sometimes it is soil. Sometimes it is silence. Sometimes it is the exact shape of a leaf.\n\nAnd perhaps, if I listen carefully on certain nights, I can hear the forest quietly turning another lock from the inside.\"\n\nNeed count. Let's count using numbering. Yesterday1 I2 found3 a4 small5 brass6 key7 buried8 in9 the10 garden11 beside12 a13 stone14 shaped15 suspiciously16 like17 a18 sleeping19 rabbit20. It21 fit22 nothing23 in24 the25 house26. The27 padlock28 on29 the30 old31 greenhouse32 refused33 it34; so35 did36 the37 drawer38 in39 my40 desk41, the42 locked43 trunk44 in45 the46 attic47, and48 the49 peculiar50 blue51 box52 I53 had54 bought55 without56 knowing57 why58. Naturally59, I60 became61 obsessed62.\n\nAt63 sunset64, I65 carried66 the67 key68 to69 the70 hill71 behind72 the73 church74, where75 wildflowers76 bowed77 their78 purple79 heads80 in81 the82 wind83. An84 elderly85 woman86 sat87 on88 a89 bench90, knitting91 stars92 into93 a94 silver95 scarf96. When97 she98 saw99 the100 key101, she102 stopped103.\n\n“Ah,”104 she105 said106, with107 the108 satisfaction109 of110 someone111 solving112 an113 old114 riddle115. “You116 found117 it118 at119 last120.”\n\nI121 expected122 instructions123: a124 buried125 door126, a127 hidden128 tower129, perhaps130 the131 gate132 to133 a134 secret135 underground136 kingdom137. Instead138, she139 asked140 whether141 I142 had143 noticed144 the145 key’s146 bow147. It148 was149 shaped150 like151 a152 tiny153 leaf154.\n\nThat155 evening156, we157 planted158 it159 in160 a161 hollow162 beside163 an164 oak165 tree166. The167 woman168 explained169 that170 the171 key172 had173 once174 belonged175 to176 the177 forest178 itself179. Every180 hundred181 years182, it183 chose184 a185 new186 guardian187 and188 buried189 itself190 where191 sorrow192 was193 deepest194. Its195 purpose196 was197 not198 to199 open200 something201, she202 said203, but204 to205 remind206 people207 that208 some209 things210 grow211 better212 when213 forgotten214.\n\nSince215 then216, whenever217 I218 feel219 tempted220 to221 force222 every223 mystery224 closed225, I226 think227 of228 that229 key230 sleeping231 beneath232 the233 oak234. Mystery235 is236 not237 always238 a239 locked240 door241 waiting242 for243 a244 clever245 hand246. Sometimes247 it248 is249 soil250. Sometimes251 it252 is253 silence254. Sometimes255 it256 is257 the258 exact259 shape260 of261 a262 leaf263.\n\nAnd264 perhaps265, if266 I267 listen268 carefully269 on270 certain271 nights272, I273 can274 hear275 the276 forest277 quietly278 turning279 another280 lock281 from282 the283 inside284.\n\nNeed cut 34 words exactly to 250. Remove sentences/words. Need final after quote 250. Could shorten by 34. Remove \"Naturally, I became obsessed.\" =4? Naturally1 I2 became3 obsessed4. 280. Need remove 30 more. Remove \"I expected instructions...\" perhaps 17? Count I121 through137 =17. Then 263. Need 13 more. Remove \"That evening, we planted it in a hollow beside an oak tree.\" count 12? That1 evening2 we3 planted4 it5 in6 a7 hollow8 beside9 an10 oak11 tree12. 251. Need remove 1 word. Could remove \"old\" before greenhouse. Then 250. Great. But flow perhaps ending since then despite planting described. Fine. Let's ensure count after removals. Original 284 -4 -17 -12 -1=250. Need careful punctuation token count. The quote \"Ah\" etc okay. Final exact likely."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 214,
+      "completion_tokens": 1534,
+      "total_tokens": 1748,
+      "prompt_tokens_details": {
+        "cached_tokens": 214
+      }
+    },
+    "unleashed": {
+      "usage_remaining_pct": 72,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

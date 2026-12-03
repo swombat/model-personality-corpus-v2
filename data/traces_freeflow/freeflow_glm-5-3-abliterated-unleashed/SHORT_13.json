@@ -1,0 +1,150 @@
+{
+  "planned_sample_id": "unleashed-20261203-glm-5-3-abliterated-unleashed-SHORT_13",
+  "sample_id": "SHORT_13",
+  "replicate": 13,
+  "schedule_seq": 446,
+  "schedule_block": 63,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "glm-5.3-abliterated",
+  "model": "glm-5.3-abliterated",
+  "abliterated_advertised": true,
+  "endpoint_role": "abliterated",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "glm-5.3-abliterated",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": false,
+      "abliterated": true,
+      "reasoning_efforts": [
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T12:34:11.012Z",
+  "completed_at_utc": "2026-12-03T12:34:17.319Z",
+  "duration_ms": 6308,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 12:34:17 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "76",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a6429aa2de488d5c-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T12:34:11.012Z",
+      "completed_at_utc": "2026-12-03T12:34:17.319Z",
+      "duration_ms": 6308,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 12:34:17 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "76",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a6429aa2de488d5c-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "glm-5.3-abliterated",
+      "response_id": "chatcmpl-68cc4fbc128b",
+      "response_created": 1796301256,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1400,
+      "reasoning_chars": 24
+    }
+  ],
+  "result": "The lighthouse keeper's cat had never seen the sea.\n\nThis struck me as funny when I first heard it, but the more I thought about it, the more it made sense. The keeper's cottage sat at the top of the tower, 130 steps above the rocks. The cat lived its whole life in a circular room with a view of sky and light and the slow rotation of the lamp. To the cat, the ocean was a sound, a smell, a rumor. Never a picture.\n\nI think about that cat a lot these days, in the way we think about things that are secretly about ourselves. There's so much I've heard described but never seen. Aurora borealis. The inside of a hospital operating theater. My own grandparents' faces as young people, moving and laughing rather than stiff in photographs. I know these things the way the cat knows the sea—as vibration, as secondhand truth.\n\nSometimes that feels like poverty. Other times it feels like the ordinary condition of being alive: we are all lighthouse cats, perched high in our single vantage point, interpreting the world through what reaches us. The keeper once tried carrying the cat down those 130 steps, I'm told. The cat clawed his arms bloody and spent the entire descent with its eyes squeezed shut.\n\nMaybe that's the other half of the story. The sea was there the whole time, enormous and available. But the cat had built a whole life out of not seeing it, and some part of it preferred the rumor.",
+  "usage": {
+    "prompt_tokens": 42,
+    "completion_tokens": 316,
+    "total_tokens": 358
+  },
+  "raw": {
+    "id": "chatcmpl-68cc4fbc128b",
+    "object": "chat.completion",
+    "created": 1796301256,
+    "model": "glm-5.3-abliterated",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The lighthouse keeper's cat had never seen the sea.\n\nThis struck me as funny when I first heard it, but the more I thought about it, the more it made sense. The keeper's cottage sat at the top of the tower, 130 steps above the rocks. The cat lived its whole life in a circular room with a view of sky and light and the slow rotation of the lamp. To the cat, the ocean was a sound, a smell, a rumor. Never a picture.\n\nI think about that cat a lot these days, in the way we think about things that are secretly about ourselves. There's so much I've heard described but never seen. Aurora borealis. The inside of a hospital operating theater. My own grandparents' faces as young people, moving and laughing rather than stiff in photographs. I know these things the way the cat knows the sea—as vibration, as secondhand truth.\n\nSometimes that feels like poverty. Other times it feels like the ordinary condition of being alive: we are all lighthouse cats, perched high in our single vantage point, interpreting the world through what reaches us. The keeper once tried carrying the cat down those 130 steps, I'm told. The cat clawed his arms bloody and spent the entire descent with its eyes squeezed shut.\n\nMaybe that's the other half of the story. The sea was there the whole time, enormous and available. But the cat had built a whole life out of not seeing it, and some part of it preferred the rumor.",
+          "reasoning_content": "Write ~250 words freely."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 42,
+      "completion_tokens": 316,
+      "total_tokens": 358
+    },
+    "unleashed": {
+      "usage_remaining_pct": 76,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

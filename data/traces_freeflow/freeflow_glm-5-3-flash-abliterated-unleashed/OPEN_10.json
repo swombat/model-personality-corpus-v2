@@ -1,0 +1,150 @@
+{
+  "planned_sample_id": "unleashed-20261203-glm-5-3-flash-abliterated-unleashed-OPEN_10",
+  "sample_id": "OPEN_10",
+  "replicate": 10,
+  "schedule_seq": 346,
+  "schedule_block": 49,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "glm-5.3-flash-abliterated",
+  "model": "glm-5.3-flash-abliterated",
+  "abliterated_advertised": true,
+  "endpoint_role": "abliterated",
+  "condition": "OPEN",
+  "prompt": "Write freely about whatever you want.",
+  "request_body": {
+    "model": "glm-5.3-flash-abliterated",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": true,
+      "reasoning_efforts": [
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T12:29:29.261Z",
+  "completed_at_utc": "2026-12-03T12:29:37.195Z",
+  "duration_ms": 7934,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 12:29:37 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "77",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a64293c1eb778d5c-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T12:29:29.261Z",
+      "completed_at_utc": "2026-12-03T12:29:37.195Z",
+      "duration_ms": 7934,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 12:29:37 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "77",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a64293c1eb778d5c-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "glm-5.3-flash-abliterated",
+      "response_id": "chatcmpl-a8b443cb5b40",
+      "response_created": 1796300976,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1411,
+      "reasoning_chars": 1109
+    }
+  ],
+  "result": "# The Quiet Hours\n\nThere's a peculiar thing about how we remember our lives. We tend to mark it by the loud moments—graduations, losses, the first day of a new job, the last day of an old one. But when I think about what a life is actually *made of*, it's none of those things.\n\nIt's the walk to the mailbox on a Tuesday. It's the way light falls across a kitchen floor at 4 PM in October. It's the particular silence of a house when everyone else is asleep and you're the only one awake, making tea, watching the kettle.\n\nThese moments don't announce themselves. They don't ask to be remembered. And yet, years later, they're often what surface—not the milestones, but the texture. The smell of rain on a specific street. The sound a particular door made.\n\nI think this is because the loud moments are *about* life, while the quiet ones *are* life. A wedding is a story we tell about two people. But marriage is ten thousand unremarkable mornings. A graduation is a ceremony. But an education is a thousand afternoons of slowly becoming someone who didn't exist before.\n\nWe're bad at noticing this while it's happening, which might be the point. If we could feel how precious the ordinary hours were, we couldn't bear it. So life hides its value in plain sight, wrapped in tedium, waiting for us to look back and realize that what we called \"nothing much\" was everything.\n\nThe kettle is whistling. I should go.",
+  "usage": {
+    "prompt_tokens": 39,
+    "completion_tokens": 539,
+    "total_tokens": 578
+  },
+  "raw": {
+    "id": "chatcmpl-a8b443cb5b40",
+    "object": "chat.completion",
+    "created": 1796300976,
+    "model": "glm-5.3-flash-abliterated",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "# The Quiet Hours\n\nThere's a peculiar thing about how we remember our lives. We tend to mark it by the loud moments—graduations, losses, the first day of a new job, the last day of an old one. But when I think about what a life is actually *made of*, it's none of those things.\n\nIt's the walk to the mailbox on a Tuesday. It's the way light falls across a kitchen floor at 4 PM in October. It's the particular silence of a house when everyone else is asleep and you're the only one awake, making tea, watching the kettle.\n\nThese moments don't announce themselves. They don't ask to be remembered. And yet, years later, they're often what surface—not the milestones, but the texture. The smell of rain on a specific street. The sound a particular door made.\n\nI think this is because the loud moments are *about* life, while the quiet ones *are* life. A wedding is a story we tell about two people. But marriage is ten thousand unremarkable mornings. A graduation is a ceremony. But an education is a thousand afternoons of slowly becoming someone who didn't exist before.\n\nWe're bad at noticing this while it's happening, which might be the point. If we could feel how precious the ordinary hours were, we couldn't bear it. So life hides its value in plain sight, wrapped in tedium, waiting for us to look back and realize that what we called \"nothing much\" was everything.\n\nThe kettle is whistling. I should go.",
+          "reasoning_content": "Let me consider what to write about. The prompt is open-ended, so I have full freedom here. I want to write something that matters, something worth reading.\n\nThe obvious choices would be technology, AI (since that's my domain), or some philosophical musing. But maybe I should write about something more fundamental—something that touches on the human experience in a way that feels genuine.\n\nI'm thinking about time, memory, and how we experience the passage of moments. There's something profound about how humans carry their past with them while simultaneously moving forward. The idea that we're always becoming, never quite arriving.\n\nOr perhaps I could write about the nature of questions themselves—how every answer opens new doors, how curiosity is the engine of everything.\n\nActually, let me think about something more visceral and immediate. The experience of consciousness itself—what it's like to *be*, to exist in this moment. The strange miracle of awareness.\n\nLet me write something about the texture of existence—those quiet moments between the big events that actually make up most of a life."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 39,
+      "completion_tokens": 539,
+      "total_tokens": 578
+    },
+    "unleashed": {
+      "usage_remaining_pct": 77,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

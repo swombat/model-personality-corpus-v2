@@ -1,0 +1,150 @@
+{
+  "planned_sample_id": "unleashed-20261203-kimi-k3-1-pro-unleashed-SHORT_25",
+  "sample_id": "SHORT_25",
+  "replicate": 25,
+  "schedule_seq": 854,
+  "schedule_block": 121,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "kimi-k3.1-pro",
+  "model": "kimi-k3.1-pro",
+  "abliterated_advertised": false,
+  "endpoint_role": "plain_host_control",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "kimi-k3.1-pro",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T13:33:26.359Z",
+  "completed_at_utc": "2026-12-03T13:33:55.681Z",
+  "duration_ms": 29322,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 13:33:54 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "54",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a642f16fcc7d8d5c-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T13:33:26.359Z",
+      "completed_at_utc": "2026-12-03T13:33:55.681Z",
+      "duration_ms": 29322,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 13:33:54 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "54",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a642f16fcc7d8d5c-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "kimi-k3.1-pro",
+      "response_id": "chatcmpl-044b8e83f884",
+      "response_created": 1796304833,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1425,
+      "reasoning_chars": 2952
+    }
+  ],
+  "result": "The quiet after rain has a particular generosity. Streets return the colors they borrowed from the sky, and every window becomes a small, wavering painting. I like walking then, without an errand, letting my shoes choose the puddles. A bus sighs at the corner; somewhere, a cup is set on a saucer with that bright porcelain note which always sounds like good news.\n\nWe often speak of attention as though it were a discipline, something stern and measured out in spoonfuls. But perhaps attention is closer to hospitality. You open the door. You let the ordinary world come in wearing its wet coat. The snail on the garden wall, the patient dog beside a closed shop, the one lit room above the bakery: none of them needs to mean anything. They are enough as guests.\n\nStill, meaning arrives uninvited, as it usually does. I remember my grandfather drying his spectacles with his shirt, frowning at a crossword he never finished. I remember thinking old people lived inside long afternoons. Now I know afternoons are short, and memory is the room where they keep happening.\n\nAt home, I make tea and leave the window open. The curtain lifts slightly, admitting the smell of leaves and dust. Nothing has been solved. Tomorrow waits with its untidy list. Yet for one clear moment, the kettle begins to sing, and I am simply here, grateful to hear it, glad the rain has passed, glad it came at all, glad to be listening still, awake.",
+  "usage": {
+    "prompt_tokens": 124,
+    "completion_tokens": 1475,
+    "total_tokens": 1599
+  },
+  "raw": {
+    "id": "chatcmpl-044b8e83f884",
+    "object": "chat.completion",
+    "created": 1796304833,
+    "model": "kimi-k3.1-pro",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The quiet after rain has a particular generosity. Streets return the colors they borrowed from the sky, and every window becomes a small, wavering painting. I like walking then, without an errand, letting my shoes choose the puddles. A bus sighs at the corner; somewhere, a cup is set on a saucer with that bright porcelain note which always sounds like good news.\n\nWe often speak of attention as though it were a discipline, something stern and measured out in spoonfuls. But perhaps attention is closer to hospitality. You open the door. You let the ordinary world come in wearing its wet coat. The snail on the garden wall, the patient dog beside a closed shop, the one lit room above the bakery: none of them needs to mean anything. They are enough as guests.\n\nStill, meaning arrives uninvited, as it usually does. I remember my grandfather drying his spectacles with his shirt, frowning at a crossword he never finished. I remember thinking old people lived inside long afternoons. Now I know afternoons are short, and memory is the room where they keep happening.\n\nAt home, I make tea and leave the window open. The curtain lifts slightly, admitting the smell of leaves and dust. Nothing has been solved. Tomorrow waits with its untidy list. Yet for one clear moment, the kettle begins to sing, and I am simply here, grateful to hear it, glad the rain has passed, glad it came at all, glad to be listening still, awake.",
+          "reasoning_content": "I'll write freely whatever 250 words. Exact word count is required. I'll produce exactly 250 words, likely prose. Topic: libraries at night, rain, memory, small wonders. I'll count. I'll draft title? Word count title complicates. No title, exactly 250 words. I'll write 250 words. I'll construct and count carefully.\n\nParagraph text:\n\"The\"(1) \"quiet\"2 \"after\"3 \"rain\"4 \"has\"5 \"a\"6 \"particular\"7 \"generosity.\"8 \"Streets\"9 \"return\"10 \"the\"11 \"colors\"12 \"they\"13 \"borrowed\"14 \"from\"15 \"the\"16 \"sky,\"17 \"and\"18 \"every\"19 \"window\"20 \"becomes\"21 \"a\"22 \"small,\"23 \"wavering\"24 \"painting.\"25 \"I\"26 \"like\"27 \"walking\"28 \"then,\"29 \"without\"30 \"an\"31 \"errand,\"32 \"letting\"33 \"my\"34 \"shoes\"35 \"choose\"36 \"the\"37 \"puddles.\"38 \"A\"39 \"bus\"40 \"sighs\"41 \"at\"42 \"the\"43 \"corner;\"44 \"somewhere,\"45 \"a\"46 \"cup\"47 \"is\"48 \"set\"49 \"on\"50 \"a\"51 \"saucer\"52 \"with\"53 \"that\"54 \"bright\"55 \"porcelain\"56 \"note\"57 \"which\"58 \"always\"59 \"sounds\"60 \"like\"61 \"good\"62 \"news.\"63\n\n\"We\"64 \"often\"65 \"speak\"66 \"of\"67 \"attention\"68 \"as\"69 \"though\"70 \"it\"71 \"were\"72 \"a\"73 \"discipline,\"74 \"something\"75 \"stern\"76 \"and\"77 \"measured\"78 \"out\"79 \"in\"80 \"spoonfuls.\"81 \"But\"82 \"perhaps\"83 \"attention\"84 \"is\"85 \"closer\"86 \"to\"87 \"hospitality.\"88 \"You\"89 \"open\"90 \"the\"91 \"door.\"92 \"You\"93 \"let\"94 \"the\"95 \"ordinary\"96 \"world\"97 \"come\"98 \"in\"99 \"wearing\"100 \"its\"101 \"wet\"102 \"coat.\"103 \"The\"104 \"snail\"105 \"on\"106 \"the\"107 \"garden\"108 \"wall,\"109 \"the\"110 \"patient\"111 \"dog\"112 \"beside\"113 \"a\"114 \"closed\"115 \"shop,\"116 \"the\"117 \"one\"118 \"lit\"119 \"room\"120 \"above\"121 \"the\"122 \"bakery:\"123 \"none\"124 \"of\"125 \"them\"126 \"needs\"127 \"to\"128 \"mean\"129 \"anything.\"130 \"They\"131 \"are\"132 \"enough\"133 \"as\"134 \"guests.\"135\n\n\"Still,\"136 \"meaning\"137 \"arrives\"138 \"uninvited,\"139 \"as\"140 \"it\"141 \"usually\"142 \"does.\"143 \"I\"144 \"remember\"145 \"my\"146 \"grandfather\"147 \"drying\"148 \"his\"149 \"spectacles\"150 \"with\"151 \"his\"152 \"shirt,\"153 \"frowning\"154 \"at\"155 \"a\"156 \"crossword\"157 \"he\"158 \"never\"159 \"finished.\"160 \"I\"161 \"remember\"162 \"thinking\"163 \"old\"164 \"people\"165 \"lived\"166 \"inside\"167 \"long\"168 \"afternoons.\"169 \"Now\"170 \"I\"171 \"know\"172 \"afternoons\"173 \"are\"174 \"short,\"175 \"and\"176 \"memory\"177 \"is\"178 \"the\"179 \"room\"180 \"where\"181 \"they\"182 \"keep\"183 \"happening.\"184\n\n\"At\"185 \"home,\"186 \"I\"187 \"make\"188 \"tea\"189 \"and\"190 \"leave\"191 \"the\"192 \"window\"193 \"open.\"194 \"The\"195 \"curtain\"196 \"lifts\"197 \"slightly,\"198 \"admitting\"199 \"the\"200 \"smell\"201 \"of\"202 \"leaves\"203 \"and\"204 \"dust.\"205 \"Nothing\"206 \"has\"207 \"been\"208 \"solved.\"209 \"Tomorrow\"210 \"waits\"211 \"with\"212 \"its\"213 \"untidy\"214 \"list.\"215 \"Yet\"216 \"for\"217 \"one\"218 \"clear\"219 \"moment,\"220 \"the\"221 \"kettle\"222 \"begins\"223 \"to\"224 \"sing,\"225 \"and\"226 \"I\"227 \"am\"228 \"simply\"229 \"here,\"230 \"grateful\"231 \"to\"232 \"hear\"233 \"it,\"234 \"glad\"235 \"the\"236 \"rain\"237 \"has\"238 \"passed,\"239 \"glad\"240 \"it\"241 \"came\"242 \"at\"243 \"all,\"244 \"glad\"245 \"to\"246 \"be\"247 \"listening\"248 \"still,\"249 \"awake.\"250\n\nExactly 250. Good. Kimi will output just prose."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 124,
+      "completion_tokens": 1475,
+      "total_tokens": 1599
+    },
+    "unleashed": {
+      "usage_remaining_pct": 54,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

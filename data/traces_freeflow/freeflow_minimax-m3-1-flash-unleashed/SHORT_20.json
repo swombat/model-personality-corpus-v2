@@ -1,0 +1,156 @@
+{
+  "planned_sample_id": "unleashed-20261203-minimax-m3-1-flash-unleashed-SHORT_20",
+  "sample_id": "SHORT_20",
+  "replicate": 20,
+  "schedule_seq": 675,
+  "schedule_block": 96,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "minimax-m3.1-flash",
+  "model": "minimax-m3.1-flash",
+  "abliterated_advertised": false,
+  "endpoint_role": "plain_host_control",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "minimax-m3.1-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T13:14:40.430Z",
+  "completed_at_utc": "2026-12-03T13:14:49.203Z",
+  "duration_ms": 8773,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 13:14:49 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "61",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a642d5f2bae4ee1f-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T13:14:40.430Z",
+      "completed_at_utc": "2026-12-03T13:14:49.203Z",
+      "duration_ms": 8773,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 13:14:49 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "61",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a642d5f2bae4ee1f-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "minimax-m3.1-flash",
+      "response_id": "chatcmpl-253f0265a772",
+      "response_created": 1796303688,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1405,
+      "reasoning_chars": 3810
+    }
+  ],
+  "result": "I have always liked the peculiar feeling of standing in a familiar place and suddenly seeing it as if for the first time. It happens on ordinary mornings, perhaps while waiting for a kettle to boil or watching rain gather along a windowsill. The room remains unchanged, but my attention shifts, and small details become almost theatrical: dust hovering in a beam of light, the soft click of a radiator, the different colors of the clouds.\n\nThese moments remind me that attention is less like a spotlight and more like a window we angle toward the world. We choose what to notice, and what we notice begins to shape our experience. A crowded street can feel full of strangers, or it can offer glimpses of ten private stories. A difficult day can be defined only by its problems, or by one kind sentence, a warm meal, or twenty minutes of unexpected quiet.\n\nMaybe creativity is simply this willingness to look again. Most days do not announce themselves as important, and yet they may contain the seed of something useful, beautiful, or true. Writing helps me linger there. It gives scattered impressions a place to meet, and sometimes they produce an idea I could not have planned.\n\nI do not need every moment to be profound. I only want to remain available to it. That sounds modest, but it may be enough: pause, notice, wonder, and carry a little of that wonder into the next hour and let the day settle.",
+  "usage": {
+    "prompt_tokens": 213,
+    "completion_tokens": 1179,
+    "total_tokens": 1392,
+    "prompt_tokens_details": {
+      "cached_tokens": 213
+    }
+  },
+  "raw": {
+    "id": "chatcmpl-253f0265a772",
+    "object": "chat.completion",
+    "created": 1796303688,
+    "model": "minimax-m3.1-flash",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "I have always liked the peculiar feeling of standing in a familiar place and suddenly seeing it as if for the first time. It happens on ordinary mornings, perhaps while waiting for a kettle to boil or watching rain gather along a windowsill. The room remains unchanged, but my attention shifts, and small details become almost theatrical: dust hovering in a beam of light, the soft click of a radiator, the different colors of the clouds.\n\nThese moments remind me that attention is less like a spotlight and more like a window we angle toward the world. We choose what to notice, and what we notice begins to shape our experience. A crowded street can feel full of strangers, or it can offer glimpses of ten private stories. A difficult day can be defined only by its problems, or by one kind sentence, a warm meal, or twenty minutes of unexpected quiet.\n\nMaybe creativity is simply this willingness to look again. Most days do not announce themselves as important, and yet they may contain the seed of something useful, beautiful, or true. Writing helps me linger there. It gives scattered impressions a place to meet, and sometimes they produce an idea I could not have planned.\n\nI do not need every moment to be profound. I only want to remain available to it. That sounds modest, but it may be enough: pause, notice, wonder, and carry a little of that wonder into the next hour and let the day settle.",
+          "reasoning_content": "We need exactly-ish 250 words. Write freely. Need count. Let's compose and count carefully. Could use paragraphs. Need 250 words. Let's draft then count.\n\nText:\nI have always liked the peculiar feeling of standing in a familiar place and suddenly seeing it as if for the first time. It happens on ordinary mornings, perhaps while waiting for a kettle to boil or watching rain gather along a windowsill. The room remains unchanged, but my attention shifts, and small details become almost theatrical: dust hovering in a beam of light, the soft click of a radiator, the different colors of the clouds.\n\nThese moments remind me that attention is less like a spotlight and more like a window we angle toward the world. We choose what to notice, and what we notice begins to shape our experience. A crowded street can feel full of strangers, or it can offer glimpses of ten private stories. A difficult day can be defined only by its problems, or by one kind sentence, a warm meal, or twenty minutes of unexpected quiet.\n\nMaybe creativity is simply this willingness to look again. Most days do not announce themselves as important, and yet they may contain the seed of something useful, beautiful, or true. Writing helps me linger there. It gives scattered impressions a place to meet, and sometimes they produce an idea I could not have planned.\n\nI do not need every moment to be profound. I only want to remain available to it. That sounds modest, but it may be enough: pause, notice, wonder, and carry a little of that wonder into the next hour.\n\nCount. I(1) have2 always3 liked4 the5 peculiar6 feeling7 of8 standing9 in10 a11 familiar12 place13 and14 suddenly15 seeing16 it17 as18 if19 for20 the21 first22 time23. It24 happens25 on26 ordinary27 mornings28 perhaps29 while30 waiting31 for32 a33 kettle34 to35 boil36 or37 watching38 rain39 gather40 along41 a42 windowsill43. The44 room45 remains46 unchanged47 but48 my49 attention50 shifts51 and52 small53 details54 become55 almost56 theatrical57 dust58 hovering59 in60 a61 beam62 of63 light64 the65 soft66 click67 of68 a69 radiator70 the71 different72 colors73 of74 the75 clouds76.\n\nThese77 moments78 remind79 me80 that81 attention82 is83 less84 like85 a86 spotlight87 and88 more89 like90 a91 window92 we93 angle94 toward95 the96 world97. We98 choose99 what100 to101 notice102 and103 what104 we105 notice106 begins107 to108 shape109 our110 experience111. A112 crowded113 street114 can115 feel116 full117 of118 strangers119 or120 it121 can122 offer123 glimpses124 of125 ten126 private127 stories128. A129 difficult130 day131 can132 be133 defined134 only135 by136 its137 problems138 or139 by140 one141 kind142 sentence143 a144 warm145 meal146 or147 twenty148 minutes149 of150 unexpected151 quiet152.\n\nMaybe153 creativity154 is155 simply156 this157 willingness158 to159 look160 again161. Most162 days163 do164 not165 announce166 themselves167 as168 important169 and170 yet171 they172 may173 contain174 the175 seed176 of177 something178 useful179 beautiful180 or181 true182. Writing183 helps184 me185 linger186 there187. It188 gives189 scattered190 impressions191 a192 place193 to194 meet195 and196 sometimes197 they198 produce199 an200 idea201 I202 could203 not204 have205 planned206.\n\nI207 do208 not209 need210 every211 moment212 to213 be214 profound215. I216 only217 want218 to219 remain220 available221 to222 it223. That224 sounds225 modest226 but227 it228 may229 be230 enough231 pause232 notice233 wonder234 and235 carry236 a237 little238 of239 that240 wonder241 into242 the243 next244 hour245. Need 250 exactly. Add \"before sleep claims me\" before final? Current last sentence ends hour. Add \"and sleep\" etc. Need 5 words. \"and let the day settle.\" = and246 let247 the248 day249 settle250. Great. Ensure punctuation and hyphen counts likely. Final exactly 250."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 213,
+      "completion_tokens": 1179,
+      "total_tokens": 1392,
+      "prompt_tokens_details": {
+        "cached_tokens": 213
+      }
+    },
+    "unleashed": {
+      "usage_remaining_pct": 61,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

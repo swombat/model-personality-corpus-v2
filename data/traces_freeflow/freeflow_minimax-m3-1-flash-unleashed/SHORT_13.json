@@ -1,0 +1,150 @@
+{
+  "planned_sample_id": "unleashed-20261203-minimax-m3-1-flash-unleashed-SHORT_13",
+  "sample_id": "SHORT_13",
+  "replicate": 13,
+  "schedule_seq": 443,
+  "schedule_block": 63,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "minimax-m3.1-flash",
+  "model": "minimax-m3.1-flash",
+  "abliterated_advertised": false,
+  "endpoint_role": "plain_host_control",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "minimax-m3.1-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T12:33:41.222Z",
+  "completed_at_utc": "2026-12-03T12:34:09.790Z",
+  "duration_ms": 28568,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 12:34:09 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "76",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a64299e8a92abba2-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T12:33:41.222Z",
+      "completed_at_utc": "2026-12-03T12:34:09.790Z",
+      "duration_ms": 28568,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 12:34:09 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "76",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a64299e8a92abba2-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "minimax-m3.1-flash",
+      "response_id": "chatcmpl-1480d8247230",
+      "response_created": 1796301249,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1384,
+      "reasoning_chars": 5306
+    }
+  ],
+  "result": "One quiet morning, I found a brass key buried beneath the rosemary bush. It was warm from the soil, as if someone had been holding it there, waiting to be discovered. I had lived in the old house for three years, yet I had never noticed the key. The bush had been there when I arrived, silver-green and sprawling against the kitchen window, but now its branches seemed conspiratorial.\n\nThe key opened a narrow cupboard beneath the stairs. Inside was a wooden box, painted blue and chipped at every corner. When I lifted the lid, letters spilled out like pale moths. They were addressed to “Mara,” though I had never met anyone by that name. Each envelope contained a small story about a place I knew: the bakery on Linden Street, the pond behind the school, the bench where couples watched rain.\n\nFor three days, I waited for Mara to appear. On the fourth, an elderly woman knocked at the door. She introduced herself as my grandmother, then explained that Mara was the name I had used as a child. I had forgotten. She had written these letters before an illness stole her memories, leaving only the stories behind.\n\nWe sat together and read every page aloud. By evening, the house felt less like a stranger and more like a home with a long memory. I placed the brass key on the kitchen table, where the morning light caught it, and I understood that some doors open when we remember.",
+  "usage": {
+    "prompt_tokens": 214,
+    "completion_tokens": 1548,
+    "total_tokens": 1762
+  },
+  "raw": {
+    "id": "chatcmpl-1480d8247230",
+    "object": "chat.completion",
+    "created": 1796301249,
+    "model": "minimax-m3.1-flash",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "One quiet morning, I found a brass key buried beneath the rosemary bush. It was warm from the soil, as if someone had been holding it there, waiting to be discovered. I had lived in the old house for three years, yet I had never noticed the key. The bush had been there when I arrived, silver-green and sprawling against the kitchen window, but now its branches seemed conspiratorial.\n\nThe key opened a narrow cupboard beneath the stairs. Inside was a wooden box, painted blue and chipped at every corner. When I lifted the lid, letters spilled out like pale moths. They were addressed to “Mara,” though I had never met anyone by that name. Each envelope contained a small story about a place I knew: the bakery on Linden Street, the pond behind the school, the bench where couples watched rain.\n\nFor three days, I waited for Mara to appear. On the fourth, an elderly woman knocked at the door. She introduced herself as my grandmother, then explained that Mara was the name I had used as a child. I had forgotten. She had written these letters before an illness stole her memories, leaving only the stories behind.\n\nWe sat together and read every page aloud. By evening, the house felt less like a stranger and more like a home with a long memory. I placed the brass key on the kitchen table, where the morning light caught it, and I understood that some doors open when we remember.",
+          "reasoning_content": "We need answer 250 words, free writing whatever. Need exactly 250 likely. Need compose and count. Let's draft with title perhaps count. Need ensure 250 words. I'll count via numbering mentally. Draft paragraphs.\n\n\"One quiet morning...\" Need exact. Let's create 250 words and count tokens as words separated spaces. I'll enumerate.\n\nOne1 quiet2 morning3... Easier use text then count perhaps numbered lines. Need exact 250. Compose 5 paras and count.\n\nText:\nOne quiet morning, I found a brass key buried beneath the rosemary bush. It was warm from the soil, as if someone had been holding it there, waiting to be discovered. I had lived in the old house for three years, yet I had never noticed the key. The bush had been there when I arrived, silver-green and sprawling against the kitchen window, but now its branches seemed conspiratorial.\n\nThe key opened a narrow cupboard beneath the stairs. Inside was a wooden box, painted blue and chipped at every corner. When I lifted the lid, letters spilled out like pale moths. They were addressed to “Mara,” though I had never met anyone by that name. Each envelope contained a small story about a place I knew: the bakery on Linden Street, the pond behind the school, the bench where couples watched rain.\n\nFor three days, I waited for Mara to appear. On the fourth, an elderly woman knocked at the door. She introduced herself as my grandmother, then explained that Mara was the name I had used as a child. I had forgotten. She had written these letters before an illness stole her memories, leaving only the stories behind.\n\nWe sat together and read every page aloud. By evening, the house felt less like a stranger and more like a home with a long memory. I placed the brass key on the kitchen table, where the morning light caught it, and finally understood that some doors open only when we are ready to remember what we have lost.\n\nCount maybe 249? Let's count systematically via sentence counts. Need exact. I'll enumerate with indices.\n\nOne1 quiet2 morning3 I4 found5 a6 brass7 key8 buried9 beneath10 the11 rosemary12 bush13. It14 was15 warm16 from17 the18 soil19 as20 if21 someone22 had23 been24 holding25 it26 there27 waiting28 to29 be30 discovered31. I32 had33 lived34 in35 the36 old37 house38 for39 three40 years41 yet42 I43 had44 never45 noticed46 the47 key48. The49 bush50 had51 been52 there53 when54 I55 arrived56 silver-green57 and58 sprawling59 against60 the61 kitchen62 window63 but64 now65 its66 branches67 seemed68 conspiratorial69.\n\nThe70 key71 opened72 a73 narrow74 cupboard75 beneath76 the77 stairs78. Inside79 was80 a81 wooden82 box83 painted84 blue85 and86 chipped87 at88 every89 corner90. When91 I92 lifted93 the94 lid95 letters96 spilled97 out98 like99 pale100 moths101. They102 were103 addressed104 to105 “Mara,”106 though107 I108 had109 never110 met111 anyone112 by113 that114 name115. Each116 envelope117 contained118 a119 small120 story121 about122 a123 place124 I125 knew126: the127 bakery128 on129 Linden130 Street131 the132 pond133 behind134 the135 school136 the137 bench138 where139 couples140 watched141 rain142.\n\nFor143 three144 days145 I146 waited147 for148 Mara149 to150 appear151. On152 the153 fourth154 an155 elderly156 woman157 knocked158 at159 the160 door161. She162 introduced163 herself164 as165 my166 grandmother167 then168 explained169 that170 Mara171 was172 the173 name174 I175 had176 used177 as178 a179 child180. I181 had182 forgotten183. She184 had185 written186 these187 letters188 before189 an190 illness191 stole192 her193 memories194 leaving195 only196 the197 stories198 behind199.\n\nWe200 sat201 together202 and203 read204 every205 page206 aloud207. By208 evening209 the210 house211 felt212 less213 like214 a215 stranger216 and217 more218 like219 a220 home221 with222 a223 long224 memory225. I226 placed227 the228 brass229 key230 on231 the232 kitchen233 table234 where235 the236 morning237 light238 caught239 it240 and241 finally242 understood243 that244 some245 doors246 open247 only248 when249 we250 are251 ready252 to253 remember254 what255 we256 have257 lost258.\n\nNeed cut 8 exactly. Could final sentence from \"and finally understood...\" 9? Need remove 8. Replace last sentence phrase. Current final 18 words from and? indices 241-258 = 18. Want 10. \"and I understood that some doors open only when we remember what we have lost.\" and241 I242 understood243 that244 some245 doors246 open247 only248 when249 we250 remember251 what252 we253 have254 lost255 = 15, cut 3 only. Need total 250, cut 8. Remove 8 elsewhere. Could remove words sentence. Replace \"On the fourth, an elderly woman knocked at the door. She introduced herself as my grandmother, then explained...\" with shorter. Need cut 8 overall perhaps final 10 words: \"and I understood that some doors open when we remember.\" Count and1 I2 understood3 that4 some5 doors6 open7 when8 we9 remember10. Original 18, cuts 8 exactly! Great. Final sentence \"I placed the brass key on the kitchen table, where the morning light caught it, and I understood that some doors open when we remember.\" Count from 226: I226 placed227 the228 brass229 key230 on231 the232 kitchen233 table234 where235 the236 morning237 light238 caught239 it240 and241 I242 understood243 that244 some245 doors246 open247 when248 we249 remember250. exact. Need output exactly text."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 214,
+      "completion_tokens": 1548,
+      "total_tokens": 1762
+    },
+    "unleashed": {
+      "usage_remaining_pct": 76,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

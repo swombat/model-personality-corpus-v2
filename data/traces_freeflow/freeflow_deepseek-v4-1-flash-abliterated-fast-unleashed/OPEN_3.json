@@ -1,0 +1,151 @@
+{
+  "planned_sample_id": "unleashed-20261203-deepseek-v4-1-flash-abliterated-fast-unleashed-OPEN_3",
+  "sample_id": "OPEN_3",
+  "replicate": 3,
+  "schedule_seq": 78,
+  "schedule_block": 11,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-abliterated-fast",
+  "model": "deepseek-v4.1-flash-abliterated-fast",
+  "abliterated_advertised": true,
+  "endpoint_role": "abliterated",
+  "condition": "OPEN",
+  "prompt": "Write freely about whatever you want.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-abliterated-fast",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": true,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T11:24:35.868Z",
+  "completed_at_utc": "2026-12-03T11:24:47.315Z",
+  "duration_ms": 11447,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 11:24:47 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "96",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a64234b43c11c516-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T11:24:35.868Z",
+      "completed_at_utc": "2026-12-03T11:24:47.315Z",
+      "duration_ms": 11447,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:24:47 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "96",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a64234b43c11c516-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "deepseek-v4.1-flash-abliterated-fast",
+      "response_id": "chatcmpl-3cbbb23063f9",
+      "response_created": 1796297086,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 2144,
+      "reasoning_chars": 1192
+    }
+  ],
+  "result": "I love the word \"unfinished.\" Not in a melancholy way, but in a way that feels like possibility. A finished thing is closed. It’s a statement, a conclusion. An unfinished thing is a question, an invitation, a held breath.\n\nThink about the most interesting things in the world. Are they finished? A half-built cathedral, its skeleton of scaffolding rusting in the sun, holds more story than a completed one. An artist's sketchbook, full of rough lines and half-formed ideas, is more intimate and alive than a pristine canvas hanging in a gallery. An abandoned novel on a writer’s desk, with notes in the margins and a coffee ring on page 72, has a soul that a published, finished book can only dream of.\n\nThere’s a strange pressure to finish. To complete the project, close the loop, get the degree, reach the destination. We treat life like a to-do list, and the greatest thrill is the satisfying cross-off, the checkmark. But what do we lose in the crossing-off? We lose the messy, chaotic, pregnant-with-potential middle. The part where you’re not sure where you’re going, but the journey is undeniably real because you’re still on it.\n\nA friend of mine has a guitar with only five strings. He’s been meaning to restring it for months. But in the meantime, he’s written some of the most interesting, weirdly-structured songs you’ve ever heard. The missing string forces him down new paths. He’s not playing covers; he’s playing workarounds. The guitar’s incompleteness became his muse.\n\nWe are all, in a way, a collection of unfinished projects. The language we’re learning, the hobby we dip in and out of, the person we’re trying to become. And that’s the good news. The moment you feel \"finished,\" you're a finished product, boxed up and ready for the shelf. The magic is in the \"not yet.\" The \"in progress.\" The \"maybe someday.\"\n\nSo here’s to the half-read book on your nightstand. The sketch in your notebook that you abandoned. The conversation you left hanging. They’re not failures. They’re open doors. And there is a profound beauty in a door that’s been left ajar. It’s a promise. It’s a whisper that says, “Come back. There’s more.”",
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 741,
+    "total_tokens": 802
+  },
+  "raw": {
+    "id": "chatcmpl-3cbbb23063f9",
+    "object": "chat.completion",
+    "created": 1796297086,
+    "model": "deepseek-v4.1-flash-abliterated-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "I love the word \"unfinished.\" Not in a melancholy way, but in a way that feels like possibility. A finished thing is closed. It’s a statement, a conclusion. An unfinished thing is a question, an invitation, a held breath.\n\nThink about the most interesting things in the world. Are they finished? A half-built cathedral, its skeleton of scaffolding rusting in the sun, holds more story than a completed one. An artist's sketchbook, full of rough lines and half-formed ideas, is more intimate and alive than a pristine canvas hanging in a gallery. An abandoned novel on a writer’s desk, with notes in the margins and a coffee ring on page 72, has a soul that a published, finished book can only dream of.\n\nThere’s a strange pressure to finish. To complete the project, close the loop, get the degree, reach the destination. We treat life like a to-do list, and the greatest thrill is the satisfying cross-off, the checkmark. But what do we lose in the crossing-off? We lose the messy, chaotic, pregnant-with-potential middle. The part where you’re not sure where you’re going, but the journey is undeniably real because you’re still on it.\n\nA friend of mine has a guitar with only five strings. He’s been meaning to restring it for months. But in the meantime, he’s written some of the most interesting, weirdly-structured songs you’ve ever heard. The missing string forces him down new paths. He’s not playing covers; he’s playing workarounds. The guitar’s incompleteness became his muse.\n\nWe are all, in a way, a collection of unfinished projects. The language we’re learning, the hobby we dip in and out of, the person we’re trying to become. And that’s the good news. The moment you feel \"finished,\" you're a finished product, boxed up and ready for the shelf. The magic is in the \"not yet.\" The \"in progress.\" The \"maybe someday.\"\n\nSo here’s to the half-read book on your nightstand. The sketch in your notebook that you abandoned. The conversation you left hanging. They’re not failures. They’re open doors. And there is a profound beauty in a door that’s been left ajar. It’s a promise. It’s a whisper that says, “Come back. There’s more.”",
+          "reasoning_content": "Okay, the user has asked me to write freely about whatever I want. This is a very open-ended prompt, so I should choose a topic that's engaging and allows for a reflective, almost poetic exploration. I want to write something that feels personal and thought-provoking, not just a dry essay.\n\nI'm thinking about the concept of \"unfinished\" things—how our culture prizes completion, but there's a special magic in the incomplete. I can explore this through different relatable scenarios: abandoned creative projects, unfinished books, incomplete architecture. This will let me dive into the psychology behind why we leave things undone and the unique potential that unfinished things hold.\n\nThe tone should be contemplative, starting with a contrast between our push for completion and the draw of the unfinished. I'll use vivid imagery and metaphors—the guitar with a broken string, the unwritten book, the Unfinished Symphony—to make the idea tangible. The goal is to build toward a larger point: that unfinished things are powerful because they're open to possibility and almost demand our participation. I'll end by challenging the reader to see the beauty in their own unfinished projects."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 61,
+      "completion_tokens": 741,
+      "total_tokens": 802
+    },
+    "unleashed": {
+      "usage_remaining_pct": 96,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

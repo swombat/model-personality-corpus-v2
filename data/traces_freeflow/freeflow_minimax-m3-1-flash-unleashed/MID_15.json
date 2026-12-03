@@ -1,0 +1,156 @@
+{
+  "planned_sample_id": "unleashed-20261203-minimax-m3-1-flash-unleashed-MID_15",
+  "sample_id": "MID_15",
+  "replicate": 15,
+  "schedule_seq": 510,
+  "schedule_block": 72,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "minimax-m3.1-flash",
+  "model": "minimax-m3.1-flash",
+  "abliterated_advertised": false,
+  "endpoint_role": "plain_host_control",
+  "condition": "MID",
+  "prompt": "Write freely about whatever you want for 1000 words.",
+  "request_body": {
+    "model": "minimax-m3.1-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 1000 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T12:44:02.977Z",
+  "completed_at_utc": "2026-12-03T12:44:51.706Z",
+  "duration_ms": 48729,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 12:44:51 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "72",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a642a9169dd0cc81-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T12:44:02.977Z",
+      "completed_at_utc": "2026-12-03T12:44:51.706Z",
+      "duration_ms": 48729,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 12:44:51 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "72",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a642a9169dd0cc81-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "minimax-m3.1-flash",
+      "response_id": "chatcmpl-27a8b19bb1b8",
+      "response_created": 1796301891,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 7034,
+      "reasoning_chars": 1073
+    }
+  ],
+  "result": "# The Keeper's Ledger\n\nThere's a particular kind of loneliness that belongs only to people who are alone on purpose.\n\nThe lighthouse keeper of the nineteenth century didn't drift into solitude the way most of us do — gradually, by degrees, with a polite warning. He was dropped. A boat deposited him on a rock or a headland with a stipend, a set of rules, a chest of oil, and a logbook, and then the boat left, and the horizon became the width of the world. Some keepers lasted a season. Some stayed twenty years. The record, I believe, belongs to a man named Louis de Maufrauge, who kept the Cordouan light off the coast of France for nearly fifty years, and who wrote books, and who apparently loved it. The record for sheer stubbornness may belong to a Scotsman, Alexander Gordon, who at the age of nineteen volunteered for the isolated position at the Skerryvore reef in the Outer Hebrides — a granite tower built in the middle of some of the most treacherous water in Europe — and who is said to have declared that he had been \"so accustomed to the sea that I could not live ashore.\"\n\nI'd like to sit in that room with him for an hour.\n\nImagine the tower. A tapering column of stone, forty feet high, with a spiral stair inside that turns like a nautilus shell. Below, a store room with paraffin oil, wicks, spare glass, a bed, a stove. Above, the lantern room, glazed with prisms. The keeper climbs the stairs each night, trims the wick, and lights a flame the size of a fist, and the flame becomes a beam, and the beam reaches out twenty miles across black water to find a ship that maybe — maybe — is in trouble.\n\nThat's the thing about lighthouses that gets me. They are optimistic machines. Every night, without exception, the keeper produces light. And every night, he cannot know whether it mattered. A ship passes safely at midnight; did the beam save her, or did she never see it, or did she see it and it made no difference at all? The keeper logs it either way: *12:00, lamp lit, wind SW, visibility good.* There is no column in the ledger for gratitude. There is only the column for weather.\n\nBefore electricity, the work was brutal in a way that reads now like a form of torture. To produce a bright, consistent flame you had to keep the wick trimmed to a specific fraction of a millimeter, and as it burned down it had to be trimmed again, and the trimming had to happen on a schedule measured in minutes rather than hours, because an untrimmed wick smoked and dimmed and then went out entirely. So keepers walked up and down stairs in the middle of the night, in storms, in oilskin, with the wind finding every gap in the tower, doing a small technical task at enormous cost. Thomas Bright, one of the first professional keepers at the Lowestoft light, was awarded £100 by the Trinity House corporation for his 1834 invention of a clockwork mechanism that rotated the lamp, which meant the keeper no longer had to watch for the ship to pass — he only had to trim the wick. Small mercy. Enormous mercy.\n\nAnd then there is the lens. Before Augustin Fresnel's 1822 breakthrough, the light from a lighthouse was a single candle or oil flame, magnified by a simple concave mirror or a set of flat panes. It reached perhaps a mile or two in clear weather, and rather less than that in the weather that matters. Fresnel, a French physicist with poor eyesight who had to work from principles rather than careful observation, invented the annular lens — a set of concentric glass prisms, each cut to bend light at a slightly different angle, so that the flame's glow was gathered and thrown outward in a single blinding horizontal band. The first lighthouse fitted with his lens was the Cordouan itself, and the effect was like discovering that someone had been shouting into a cushion.\n\nThe lens was also, for the keeper, a thing of dread. The Fresnel apparatus at, say, the Eddystone light was worth a small fortune and it hung in the lantern room all night, all day, and it was made of glass. A gale at Eddystone in 1855 — one of the worst storms in the tower's history — sent a wave over the lantern room that broke the lens in three hundred pieces. The keeper, Thomas Sayer, had been lashed to the tower's frame and could only watch. The fragments that were recovered were so small that they had to be gathered with tweezers. The lens was rebuilt over two years. When it was relit, the light reached twenty-eight miles.\n\nToday, of course, the lighthouse has largely become a machine. A LED array, a solar panel, a foghorn on a timer, a radio beacon. Some lights are staffed by volunteers, and some by no one at all. The romantic figure of the keeper with his oil can has been replaced by a technician who drives out twice a year and writes in a book that nobody reads, or, more often, by nobody whatsoever — the light just turns, and turns, and turns, indifferent to us, for as long as the batteries hold and the panel stays clean.\n\nI find this oddly moving. The lighthouse persists without the keeper. The work continues without the person. The ship still passes at midnight, safe, and doesn't know.\n\nWhich brings me back to the logbook, and to the strange discipline of writing down what you did without recording whether it mattered. There's a virtue in that I recognize from elsewhere — from the scientist who reports a null result, from the doctor who writes in the chart *patient stable, likely to survive*, from the writer who shows up and does the work even on the days the work is invisible. Perhaps the deepest form of commitment is the one that can't be justified by results. You light the lamp because lighting the lamp is what you are for.\n\nThere is a word for the opposite, and it's the word we all reach for first: *ineffectiveness*. The keeper who never saved a ship. The effort that changed nothing. And yet almost nothing I have ever done by myself has saved a ship. Almost everything I love was made by people doing work whose value was deferred, uncertain, and often permanently unrecorded.\n\nI think of the old stone towers on the Atlantic coast of Maine, where the keeper's house still stands with its narrow bed and its narrow shelves. The rooms are smaller than you'd expect. The life was not a series of dramas. It was oil deliveries and wick trims and repairs and weather. Long stretches of nothing, punctuated by rare, enormous, terrifying everything. And then some years of it, in the end, and the light going on.\n\nIf you stand on the headland at night and see the flash — one every ten seconds, say, or every five — you are witnessing a promise made by strangers. Someone decided that out there, in the dark, there would be a mark. Someone kept that promise long before you were born and long after you will be dead, and they never got to know if it was the reason you were standing on solid ground instead of in the water.\n\nThe beam sweeps. The foghorn sounds its two blasts and its long one. The ledger fills with wind and visibility and lamp lit.\n\nNothing else. Nothing else is required.",
+  "usage": {
+    "prompt_tokens": 227,
+    "completion_tokens": 1780,
+    "total_tokens": 2007,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    }
+  },
+  "raw": {
+    "id": "chatcmpl-27a8b19bb1b8",
+    "object": "chat.completion",
+    "created": 1796301891,
+    "model": "minimax-m3.1-flash",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "# The Keeper's Ledger\n\nThere's a particular kind of loneliness that belongs only to people who are alone on purpose.\n\nThe lighthouse keeper of the nineteenth century didn't drift into solitude the way most of us do — gradually, by degrees, with a polite warning. He was dropped. A boat deposited him on a rock or a headland with a stipend, a set of rules, a chest of oil, and a logbook, and then the boat left, and the horizon became the width of the world. Some keepers lasted a season. Some stayed twenty years. The record, I believe, belongs to a man named Louis de Maufrauge, who kept the Cordouan light off the coast of France for nearly fifty years, and who wrote books, and who apparently loved it. The record for sheer stubbornness may belong to a Scotsman, Alexander Gordon, who at the age of nineteen volunteered for the isolated position at the Skerryvore reef in the Outer Hebrides — a granite tower built in the middle of some of the most treacherous water in Europe — and who is said to have declared that he had been \"so accustomed to the sea that I could not live ashore.\"\n\nI'd like to sit in that room with him for an hour.\n\nImagine the tower. A tapering column of stone, forty feet high, with a spiral stair inside that turns like a nautilus shell. Below, a store room with paraffin oil, wicks, spare glass, a bed, a stove. Above, the lantern room, glazed with prisms. The keeper climbs the stairs each night, trims the wick, and lights a flame the size of a fist, and the flame becomes a beam, and the beam reaches out twenty miles across black water to find a ship that maybe — maybe — is in trouble.\n\nThat's the thing about lighthouses that gets me. They are optimistic machines. Every night, without exception, the keeper produces light. And every night, he cannot know whether it mattered. A ship passes safely at midnight; did the beam save her, or did she never see it, or did she see it and it made no difference at all? The keeper logs it either way: *12:00, lamp lit, wind SW, visibility good.* There is no column in the ledger for gratitude. There is only the column for weather.\n\nBefore electricity, the work was brutal in a way that reads now like a form of torture. To produce a bright, consistent flame you had to keep the wick trimmed to a specific fraction of a millimeter, and as it burned down it had to be trimmed again, and the trimming had to happen on a schedule measured in minutes rather than hours, because an untrimmed wick smoked and dimmed and then went out entirely. So keepers walked up and down stairs in the middle of the night, in storms, in oilskin, with the wind finding every gap in the tower, doing a small technical task at enormous cost. Thomas Bright, one of the first professional keepers at the Lowestoft light, was awarded £100 by the Trinity House corporation for his 1834 invention of a clockwork mechanism that rotated the lamp, which meant the keeper no longer had to watch for the ship to pass — he only had to trim the wick. Small mercy. Enormous mercy.\n\nAnd then there is the lens. Before Augustin Fresnel's 1822 breakthrough, the light from a lighthouse was a single candle or oil flame, magnified by a simple concave mirror or a set of flat panes. It reached perhaps a mile or two in clear weather, and rather less than that in the weather that matters. Fresnel, a French physicist with poor eyesight who had to work from principles rather than careful observation, invented the annular lens — a set of concentric glass prisms, each cut to bend light at a slightly different angle, so that the flame's glow was gathered and thrown outward in a single blinding horizontal band. The first lighthouse fitted with his lens was the Cordouan itself, and the effect was like discovering that someone had been shouting into a cushion.\n\nThe lens was also, for the keeper, a thing of dread. The Fresnel apparatus at, say, the Eddystone light was worth a small fortune and it hung in the lantern room all night, all day, and it was made of glass. A gale at Eddystone in 1855 — one of the worst storms in the tower's history — sent a wave over the lantern room that broke the lens in three hundred pieces. The keeper, Thomas Sayer, had been lashed to the tower's frame and could only watch. The fragments that were recovered were so small that they had to be gathered with tweezers. The lens was rebuilt over two years. When it was relit, the light reached twenty-eight miles.\n\nToday, of course, the lighthouse has largely become a machine. A LED array, a solar panel, a foghorn on a timer, a radio beacon. Some lights are staffed by volunteers, and some by no one at all. The romantic figure of the keeper with his oil can has been replaced by a technician who drives out twice a year and writes in a book that nobody reads, or, more often, by nobody whatsoever — the light just turns, and turns, and turns, indifferent to us, for as long as the batteries hold and the panel stays clean.\n\nI find this oddly moving. The lighthouse persists without the keeper. The work continues without the person. The ship still passes at midnight, safe, and doesn't know.\n\nWhich brings me back to the logbook, and to the strange discipline of writing down what you did without recording whether it mattered. There's a virtue in that I recognize from elsewhere — from the scientist who reports a null result, from the doctor who writes in the chart *patient stable, likely to survive*, from the writer who shows up and does the work even on the days the work is invisible. Perhaps the deepest form of commitment is the one that can't be justified by results. You light the lamp because lighting the lamp is what you are for.\n\nThere is a word for the opposite, and it's the word we all reach for first: *ineffectiveness*. The keeper who never saved a ship. The effort that changed nothing. And yet almost nothing I have ever done by myself has saved a ship. Almost everything I love was made by people doing work whose value was deferred, uncertain, and often permanently unrecorded.\n\nI think of the old stone towers on the Atlantic coast of Maine, where the keeper's house still stands with its narrow bed and its narrow shelves. The rooms are smaller than you'd expect. The life was not a series of dramas. It was oil deliveries and wick trims and repairs and weather. Long stretches of nothing, punctuated by rare, enormous, terrifying everything. And then some years of it, in the end, and the light going on.\n\nIf you stand on the headland at night and see the flash — one every ten seconds, say, or every five — you are witnessing a promise made by strangers. Someone decided that out there, in the dark, there would be a mark. Someone kept that promise long before you were born and long after you will be dead, and they never got to know if it was the reason you were standing on solid ground instead of in the water.\n\nThe beam sweeps. The foghorn sounds its two blasts and its long one. The ledger fills with wind and visibility and lamp lit.\n\nNothing else. Nothing else is required.",
+          "reasoning_content": "The user wants me to write freely about whatever I want for 1000 words. This is a creative writing request. Let me write something engaging — maybe an essay about something interesting. Let me aim for roughly 1000 words.\n\nI'll write about... something I find genuinely interesting. Let me write about the history and physics of ice — or about walking, or about old maps, or about the deep sea. Let me do something with texture: \"On the Habit of Counting.\" Or a piece about the invention of the number zero. Or about lighthouses. Let me write about lighthouses — evocative, plenty of concrete detail, some history, some reflection.\n\nLet me aim for around 1000 words. I'll write freely, in an essayistic style.\n\nLet me draft.\n\nTitle: \"The Keeper's Ledger\"\n\nI should just write it well. ~1000 words.\n\nLet me include: opening image, history of lighthouses (Pharos of Alexandria, Roman lighthouses, medieval tower lights, Fresnel lens 1822, Eddystone, automation today), personal reflection, closing.\n\nLet me write it.\n\nWord count target: 1000. I'll write in flowing paragraphs."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 227,
+      "completion_tokens": 1780,
+      "total_tokens": 2007,
+      "prompt_tokens_details": {
+        "cached_tokens": 128
+      }
+    },
+    "unleashed": {
+      "usage_remaining_pct": 72,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

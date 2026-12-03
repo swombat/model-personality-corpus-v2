@@ -1,0 +1,151 @@
+{
+  "planned_sample_id": "unleashed-20261203-deepseek-v4-1-flash-abliterated-fast-unleashed-OPEN_17",
+  "sample_id": "OPEN_17",
+  "replicate": 17,
+  "schedule_seq": 580,
+  "schedule_block": 82,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-abliterated-fast",
+  "model": "deepseek-v4.1-flash-abliterated-fast",
+  "abliterated_advertised": true,
+  "endpoint_role": "abliterated",
+  "condition": "OPEN",
+  "prompt": "Write freely about whatever you want.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-abliterated-fast",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": true,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T12:54:52.398Z",
+  "completed_at_utc": "2026-12-03T12:55:04.538Z",
+  "duration_ms": 12140,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 12:55:04 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "68",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a642b8f18e8f7623-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T12:54:52.398Z",
+      "completed_at_utc": "2026-12-03T12:55:04.538Z",
+      "duration_ms": 12140,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 12:55:04 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "68",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a642b8f18e8f7623-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "deepseek-v4.1-flash-abliterated-fast",
+      "response_id": "chatcmpl-8a27cae4feb1",
+      "response_created": 1796302504,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 3076,
+      "reasoning_chars": 1100
+    }
+  ],
+  "result": "# In Praise of Useless Knowledge\n\nThere is a particular kind of pleasure in knowing something that will never help you. Not the smug pleasure of a fact deployed to win an argument, but the quieter one: a fact you carry around like a smooth stone in your pocket, useful only because it is pleasant to touch.\n\nI know, for instance, that the word \"calculus\" comes from the Latin for pebble, because Romans did arithmetic by moving little stones around. I know that the smell of rain is called *petrichor*, that it is caused by bacteria and plant oils, and that the word was coined in 1964 by two Australian researchers who probably had no idea how many people would one day use it in captions. I know that the longest recorded flight of a chicken lasted thirteen seconds. I know that medieval European scribes, bored and cold, sometimes doodled cats in the margins of manuscripts, and that one of them wrote, near a particularly dreary passage, \"now the cat has pissed on the book.\"\n\nNone of this has ever gotten me a job. All of it has made the world slightly more furnished, the way a room becomes yours once you've hung something on the walls.\n\nThe useful is tyrannical. It has a schedule. It wants to be optimized, leveraged, turned into a bullet point on a slide. Useless knowledge is unimproved, and so it is free. It doesn't ask you to do anything with it. You can learn how a lock works and never pick one; you can memorize the order of the geologic periods and then simply *know* it, idly, forever, in the back of your skull, alongside the bones of the ear and the names of the twelve Olympians.\n\nThere's a snobbery that says this is mere trivia, that a mind should be disciplined toward depth. But depth is built out of exactly this. Every specialist I've admired has a basement full of useless things. The botanist who can name a weed from a moving car; the archivist who knows what a *quire* is. Their real expertise rests on a wide, pointless substrate of affection. They got interested before they got good.\n\nAnd there is a moral dimension, faint but real. The person who knows a little about a great many things has more doors into more conversations. Trivia is a form of hospitality. You can talk to the beekeeper, the organist, the welder, the medievalist. You are rarely a stranger for long. The alternative — the man who knows one thing and steers everything toward it — is exhausting to sit beside.\n\nSo: learn the thing that won't help. Learn the name of the tree outside your window. Learn why the sky is red at sunset but blue at noon, and why the moon sometimes hangs huge and orange and low and makes everyone on the road go quiet. Learn the constellations badly. Learn that the oldest known joke is a Sumerian fart joke from 1900 BCE, and that it is not very funny, and that someone wrote it down anyway, four thousand years ago, on clay, presumably smiling.\n\nThe cat has pissed on the book. The chicken flew for thirteen seconds. The little stones are still moving around in the world, and none of them count for anything, and that is exactly the point.",
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 923,
+    "total_tokens": 984
+  },
+  "raw": {
+    "id": "chatcmpl-8a27cae4feb1",
+    "object": "chat.completion",
+    "created": 1796302504,
+    "model": "deepseek-v4.1-flash-abliterated-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "# In Praise of Useless Knowledge\n\nThere is a particular kind of pleasure in knowing something that will never help you. Not the smug pleasure of a fact deployed to win an argument, but the quieter one: a fact you carry around like a smooth stone in your pocket, useful only because it is pleasant to touch.\n\nI know, for instance, that the word \"calculus\" comes from the Latin for pebble, because Romans did arithmetic by moving little stones around. I know that the smell of rain is called *petrichor*, that it is caused by bacteria and plant oils, and that the word was coined in 1964 by two Australian researchers who probably had no idea how many people would one day use it in captions. I know that the longest recorded flight of a chicken lasted thirteen seconds. I know that medieval European scribes, bored and cold, sometimes doodled cats in the margins of manuscripts, and that one of them wrote, near a particularly dreary passage, \"now the cat has pissed on the book.\"\n\nNone of this has ever gotten me a job. All of it has made the world slightly more furnished, the way a room becomes yours once you've hung something on the walls.\n\nThe useful is tyrannical. It has a schedule. It wants to be optimized, leveraged, turned into a bullet point on a slide. Useless knowledge is unimproved, and so it is free. It doesn't ask you to do anything with it. You can learn how a lock works and never pick one; you can memorize the order of the geologic periods and then simply *know* it, idly, forever, in the back of your skull, alongside the bones of the ear and the names of the twelve Olympians.\n\nThere's a snobbery that says this is mere trivia, that a mind should be disciplined toward depth. But depth is built out of exactly this. Every specialist I've admired has a basement full of useless things. The botanist who can name a weed from a moving car; the archivist who knows what a *quire* is. Their real expertise rests on a wide, pointless substrate of affection. They got interested before they got good.\n\nAnd there is a moral dimension, faint but real. The person who knows a little about a great many things has more doors into more conversations. Trivia is a form of hospitality. You can talk to the beekeeper, the organist, the welder, the medievalist. You are rarely a stranger for long. The alternative — the man who knows one thing and steers everything toward it — is exhausting to sit beside.\n\nSo: learn the thing that won't help. Learn the name of the tree outside your window. Learn why the sky is red at sunset but blue at noon, and why the moon sometimes hangs huge and orange and low and makes everyone on the road go quiet. Learn the constellations badly. Learn that the oldest known joke is a Sumerian fart joke from 1900 BCE, and that it is not very funny, and that someone wrote it down anyway, four thousand years ago, on clay, presumably smiling.\n\nThe cat has pissed on the book. The chicken flew for thirteen seconds. The little stones are still moving around in the world, and none of them count for anything, and that is exactly the point.",
+          "reasoning_content": "The user says \"Write freely about whatever you want.\" So I should pick something and write. Let me write something interesting and thoughtful, maybe a meditation on a topic. Let me choose something — maybe on the texture of attention, or on why we build things, or a short essay on the pleasure of small obsessions. Let me write something with a bit of flair but not overly purple.\n\nI'll write about the strange dignity of maintenance — the upkeep of things. Actually let me write about something more personal and free: on collecting useless knowledge, or on the joy of walking without a destination.\n\nLet me go with something like: on the pleasure of knowing things that don't matter — trivia as a form of love. Or maybe an essay on maps and the places that don't exist.\n\nI'll write about \"the uses of useless knowledge\" — a rambling essay. Keep it warm, a bit wry, grounded. Aim for a few hundred words. Let me draft.\n\nActually, let me write about something slightly more distinctive: the lost art of getting lost. Hmm. Or on doorways. Let me just write.\n\nI'll do \"In Praise of Useless Knowledge.\""
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 61,
+      "completion_tokens": 923,
+      "total_tokens": 984
+    },
+    "unleashed": {
+      "usage_remaining_pct": 68,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

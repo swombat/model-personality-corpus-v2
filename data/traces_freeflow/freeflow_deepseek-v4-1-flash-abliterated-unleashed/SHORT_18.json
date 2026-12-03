@@ -1,0 +1,151 @@
+{
+  "planned_sample_id": "unleashed-20261203-deepseek-v4-1-flash-abliterated-unleashed-SHORT_18",
+  "sample_id": "SHORT_18",
+  "replicate": 18,
+  "schedule_seq": 619,
+  "schedule_block": 88,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-abliterated",
+  "model": "deepseek-v4.1-flash-abliterated",
+  "abliterated_advertised": true,
+  "endpoint_role": "abliterated",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-abliterated",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": true,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T13:00:15.396Z",
+  "completed_at_utc": "2026-12-03T13:00:43.544Z",
+  "duration_ms": 28148,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 13:00:42 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "66",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a642c0d43e6acc81-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T13:00:15.396Z",
+      "completed_at_utc": "2026-12-03T13:00:43.544Z",
+      "duration_ms": 28148,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 13:00:42 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "66",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a642c0d43e6acc81-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "deepseek-v4.1-flash-abliterated",
+      "response_id": "chatcmpl-e4a9f8e5a3db",
+      "response_created": 1796302841,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1280,
+      "reasoning_chars": 1275
+    }
+  ],
+  "result": "The rain began as a whisper against the windowpane, a hesitant tap-tap-tap that promised more. Within minutes, it was a full symphony, a drumming cascade that blurred the world outside into a wash of watercolor grays and greens. I sat by the window, a mug of tea warming my hands, and watched the spectacle.\n\nThere is a particular magic in a good rainstorm. It feels like a permission slip to pause. The frantic pace of the day is momentarily suspended, replaced by the rhythmic, hypnotic sound of water meeting earth. The air, thick and heavy before, is suddenly washed clean, carrying the rich, primal scent of petrichor—the smell of dormant life awakening. Each drop that hits the glass is a tiny, fleeting world, refracting the muted light before dissolving into a streak.\n\nThe garden, which had seemed so listless in the afternoon heat, now drinks deeply. The leaves of the hostas are lacquered with moisture, the petals of the roses are bejeweled with droplets. The world outside becomes a private theater, a place of quiet transformation where the only audience is you and the steady, cleansing rhythm of the storm. It’s a reminder that sometimes, the most profound beauty is found not in the grand and the planned, but in the simple, unexpected grace of a rainy afternoon.",
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 533,
+    "total_tokens": 598
+  },
+  "raw": {
+    "id": "chatcmpl-e4a9f8e5a3db",
+    "object": "chat.completion",
+    "created": 1796302841,
+    "model": "deepseek-v4.1-flash-abliterated",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The rain began as a whisper against the windowpane, a hesitant tap-tap-tap that promised more. Within minutes, it was a full symphony, a drumming cascade that blurred the world outside into a wash of watercolor grays and greens. I sat by the window, a mug of tea warming my hands, and watched the spectacle.\n\nThere is a particular magic in a good rainstorm. It feels like a permission slip to pause. The frantic pace of the day is momentarily suspended, replaced by the rhythmic, hypnotic sound of water meeting earth. The air, thick and heavy before, is suddenly washed clean, carrying the rich, primal scent of petrichor—the smell of dormant life awakening. Each drop that hits the glass is a tiny, fleeting world, refracting the muted light before dissolving into a streak.\n\nThe garden, which had seemed so listless in the afternoon heat, now drinks deeply. The leaves of the hostas are lacquered with moisture, the petals of the roses are bejeweled with droplets. The world outside becomes a private theater, a place of quiet transformation where the only audience is you and the steady, cleansing rhythm of the storm. It’s a reminder that sometimes, the most profound beauty is found not in the grand and the planned, but in the simple, unexpected grace of a rainy afternoon.",
+          "reasoning_content": "Hmm, the user has given a very open-ended prompt: write freely for 250 words about whatever I want. The key is to choose a topic that allows for a fluid, engaging, and self-contained piece of writing that fits within the word limit.\n\nI need to pick a subject that is evocative, personal, and can be described with sensory details to make the writing vivid. The theme of rain comes to mind—it's a universal experience with rich potential for observation and reflection. It's easy to structure a short narrative around the anticipation, arrival, and aftermath of a good rainstorm.\n\nI can start by setting the scene of a hot, still day, building the tension before the rain. Then, describe the sensory experience of the rain itself—the smell, the sound, the visual change. Finally, reflect on the feeling afterwards, the sense of renewal and the contrast between human concerns and natural cycles. This structure flows naturally from a description to a personal reflection, all centered on a single, cohesive experience.\n\nThe tone should be calm, appreciative, and slightly poetic, but grounded in concrete details. I'll avoid any complex arguments or lists, aiming instead for a continuous, immersive paragraph. The word count seems manageable for a focused vignette like this."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 65,
+      "completion_tokens": 533,
+      "total_tokens": 598
+    },
+    "unleashed": {
+      "usage_remaining_pct": 66,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "planned_sample_id": "unleashed-20261203-deepseek-v4-1-flash-abliterated-unleashed-SHORT_9",
+  "sample_id": "SHORT_9",
+  "replicate": 9,
+  "schedule_seq": 299,
+  "schedule_block": 42,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-abliterated",
+  "model": "deepseek-v4.1-flash-abliterated",
+  "abliterated_advertised": true,
+  "endpoint_role": "abliterated",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-abliterated",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": true,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T12:04:03.877Z",
+  "completed_at_utc": "2026-12-03T12:04:24.790Z",
+  "duration_ms": 20913,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 12:04:24 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "84",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a6426e844af1cc81-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T12:04:03.877Z",
+      "completed_at_utc": "2026-12-03T12:04:24.790Z",
+      "duration_ms": 20913,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 12:04:24 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "84",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a6426e844af1cc81-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "deepseek-v4.1-flash-abliterated",
+      "response_id": "chatcmpl-ea27e5338b43",
+      "response_created": 1796299464,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1106,
+      "reasoning_chars": 1172
+    }
+  ],
+  "result": "The city at this hour is a creature of soft edges. Dawn doesn't break; it bleeds. A slow, watercolor wash of mauve and pewter seeps into the alleys, pushing the night's shadows into doorways and under cars. The air is cool and tastes of wet asphalt and the ghost of last night's rain.\n\nA single streetlamp still hums, a stubborn sentinel against the coming day. Its pool of sodium-yellow light is a tiny, private stage. In it, a stray cat performs its morning toilet, a study in feline indifference. From a nearby bakery, the first real promise of the day drifts out—a warm, yeasty breath that wraps around you. It’s the smell of possibility.\n\nThe only sounds are the distant, rhythmic shush of a street cleaner and the soft clink of a milk crate being set down. Then, the first bird begins its tentative, questioning song. It’s not a chorus, not yet. Just a single, clear note that seems to ask, \"Is it time?\" The city, still half-asleep, doesn't answer. But a window across the street flickers to life, a pale square of electric light, and that is answer enough. The day has begun its slow, noisy ascent.",
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 514,
+    "total_tokens": 579
+  },
+  "raw": {
+    "id": "chatcmpl-ea27e5338b43",
+    "object": "chat.completion",
+    "created": 1796299464,
+    "model": "deepseek-v4.1-flash-abliterated",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The city at this hour is a creature of soft edges. Dawn doesn't break; it bleeds. A slow, watercolor wash of mauve and pewter seeps into the alleys, pushing the night's shadows into doorways and under cars. The air is cool and tastes of wet asphalt and the ghost of last night's rain.\n\nA single streetlamp still hums, a stubborn sentinel against the coming day. Its pool of sodium-yellow light is a tiny, private stage. In it, a stray cat performs its morning toilet, a study in feline indifference. From a nearby bakery, the first real promise of the day drifts out—a warm, yeasty breath that wraps around you. It’s the smell of possibility.\n\nThe only sounds are the distant, rhythmic shush of a street cleaner and the soft clink of a milk crate being set down. Then, the first bird begins its tentative, questioning song. It’s not a chorus, not yet. Just a single, clear note that seems to ask, \"Is it time?\" The city, still half-asleep, doesn't answer. But a window across the street flickers to life, a pale square of electric light, and that is answer enough. The day has begun its slow, noisy ascent.",
+          "reasoning_content": "Okay, the user has given a very open-ended prompt: write freely for 250 words about whatever I want. The key is to produce a coherent, engaging piece of exactly that length. I need to choose a topic that allows for a self-contained, descriptive sketch. Something observational and slightly meditative would work well—it fits a short word count and feels complete.\n\nI can focus on an atmospheric scene. The city at dawn is a classic, rich subject. It provides sensory details (light, sound, smell) and a mood (quiet, potential). I can structure it by moving from the sky to the street, describing specific elements like light, shadows, sounds of a street cleaner, scents from a bakery, and the gradual shift as the city wakes. This creates a natural flow and builds a small narrative arc from stillness to activity.\n\nThe word count is the main constraint. I'll aim for concise, precise language, avoiding tangents. Each sentence should add to the scene. I'll start with the light, describe the quiet sounds, introduce a human element (the baker), and end with the city shifting gears. That should hit around 250 words and feel complete, like a short prose poem or vignette."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 65,
+      "completion_tokens": 514,
+      "total_tokens": 579
+    },
+    "unleashed": {
+      "usage_remaining_pct": 84,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

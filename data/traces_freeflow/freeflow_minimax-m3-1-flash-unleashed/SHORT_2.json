@@ -1,0 +1,156 @@
+{
+  "planned_sample_id": "unleashed-20261203-minimax-m3-1-flash-unleashed-SHORT_2",
+  "sample_id": "SHORT_2",
+  "replicate": 2,
+  "schedule_seq": 67,
+  "schedule_block": 9,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "minimax-m3.1-flash",
+  "model": "minimax-m3.1-flash",
+  "abliterated_advertised": false,
+  "endpoint_role": "plain_host_control",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "minimax-m3.1-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T11:21:21.593Z",
+  "completed_at_utc": "2026-12-03T11:21:30.545Z",
+  "duration_ms": 8952,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 11:21:30 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "97",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a6422ff5f98bf693-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T11:21:21.593Z",
+      "completed_at_utc": "2026-12-03T11:21:30.545Z",
+      "duration_ms": 8952,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:21:30 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "97",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a6422ff5f98bf693-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "minimax-m3.1-flash",
+      "response_id": "chatcmpl-e179ca76ccdb",
+      "response_created": 1796296890,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1464,
+      "reasoning_chars": 2785
+    }
+  ],
+  "result": "One night, the city of Veloura woke beneath a silver rain that fell upward from the rooftops into a violet sky. Nobody remembered scheduling it. The weather machines had been retired decades earlier, yet every balcony held a copper umbrella, open and motionless despite the strange wind.\n\nI walked through streets where shop signs whispered advertisements in languages I almost understood. The baker was making bread from flour ground from blue wheat; nearby, a violinist played a melody that somehow sounded like home. At the corner of Lantern Square, a clock had no hands. Instead, its face displayed the exact time I needed to arrive somewhere, though I had not yet decided where.\n\nA woman in a red coat handed me a postcard. It showed a desert with two moons and a tiny train crossing the dunes. On the back, she wrote, “Tomorrow belongs to whoever remembers yesterday.”\n\nI wondered what that meant. Perhaps memory was the true compass, and all our maps were merely guesses. I thanked her, bought a warm pretzel, and continued toward the river.\n\nThere, beneath a bridge carved with sleeping dragons, the upward rain finally stopped. The clouds parted, revealing a field of stars so bright they reflected in the water. I lay down on the grass, letting the night settle like dust.\n\nSomewhere beyond the horizon, a bell rang. One, two, three. At the final note, I discovered a small paper boat drifting toward my hand. Its sail bore a single word: “Begin.” Again.",
+  "usage": {
+    "prompt_tokens": 213,
+    "completion_tokens": 1171,
+    "total_tokens": 1384,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    }
+  },
+  "raw": {
+    "id": "chatcmpl-e179ca76ccdb",
+    "object": "chat.completion",
+    "created": 1796296890,
+    "model": "minimax-m3.1-flash",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "One night, the city of Veloura woke beneath a silver rain that fell upward from the rooftops into a violet sky. Nobody remembered scheduling it. The weather machines had been retired decades earlier, yet every balcony held a copper umbrella, open and motionless despite the strange wind.\n\nI walked through streets where shop signs whispered advertisements in languages I almost understood. The baker was making bread from flour ground from blue wheat; nearby, a violinist played a melody that somehow sounded like home. At the corner of Lantern Square, a clock had no hands. Instead, its face displayed the exact time I needed to arrive somewhere, though I had not yet decided where.\n\nA woman in a red coat handed me a postcard. It showed a desert with two moons and a tiny train crossing the dunes. On the back, she wrote, “Tomorrow belongs to whoever remembers yesterday.”\n\nI wondered what that meant. Perhaps memory was the true compass, and all our maps were merely guesses. I thanked her, bought a warm pretzel, and continued toward the river.\n\nThere, beneath a bridge carved with sleeping dragons, the upward rain finally stopped. The clouds parted, revealing a field of stars so bright they reflected in the water. I lay down on the grass, letting the night settle like dust.\n\nSomewhere beyond the horizon, a bell rang. One, two, three. At the final note, I discovered a small paper boat drifting toward my hand. Its sail bore a single word: “Begin.” Again.",
+          "reasoning_content": "We need produce 250 words, freely. Need ensure exact 250 likely. Let's draft and count. Need perhaps mention oneiric city, rain etc. Count manually via numbered words maybe compose then count. Let's create paragraphs and count using numbering mentally. I'll draft with counted tokens.\n\n\"One\"(1) \"night,\"2 \"the\"3 \"city\"4 \"of\"5 \"Veloura\"6 \"woke\"7 \"beneath\"8 \"a\"9 \"silver\"10 \"rain\"11 \"that\"12 \"fell\"13 \"upward\"14 \"from\"15 \"the\"16 \"rooftops\"17 \"into\"18 \"a\"19 \"violet\"20 \"sky.\"21 \"Nobody\"22 remembered\"23 scheduling\"24 it.25 \"The\"26 weather\"27 machines\"28 had\"29 been\"30 retired\"31 decades\"32 earlier,33 yet\"34 every\"35 balcony\"36 held\"37 a\"38 copper\"39 umbrella,40 open\"41 and\"42 motionless\"43 despite\"44 the\"45 strange\"46 wind.47\n\nI48 walked49 through50 streets51 where52 shop53 signs54 whispered55 advertisements56 in57 languages58 I59 almost60 understood.61 The62 baker63 was\"64 making\"65 bread\"66 from\"67 flour\"68 ground\"69 from\"70 blue\"71 wheat;72 nearby,73 a\"74 violinist\"75 played\"76 a\"77 melody\"78 that\"79 somehow\"80 sounded\"81 like\"82 home.83 At\"84 the\"85 corner\"86 of\"87 Lantern\"88 Square,89 a\"90 clock\"91 had\"92 no\"93 hands.94 Instead,95 its\"96 face\"97 displayed\"98 the\"99 exact\"100 time\"101 I\"102 needed\"103 to\"104 arrive\"105 somewhere,106 though\"107 I\"108 had\"109 not\"110 yet\"111 decided\"112 where.113\n\nA\"114 woman\"115 in\"116 a\"117 red\"118 coat\"119 handed\"120 me\"121 a\"122 postcard.123 It\"124 showed\"125 a\"126 desert\"127 with\"128 two\"129 moons\"130 and\"131 a\"132 tiny\"133 train\"134 crossing\"135 the\"136 dunes.137 On\"138 the\"139 back,140 she\"141 wrote,142 “Tomorrow\"143 belongs\"144 to\"145 whoever\"146 remembers\"147 yesterday.”148\n\nI\"149 wondered\"150 what\"151 that\"152 meant.153 Perhaps\"154 memory\"155 was\"156 the\"157 true\"158 compass,159 and\"160 all\"161 our\"162 maps\"163 were\"164 merely\"165 guesses.166 I\"167 thanked\"168 her,169 bought\"170 a\"171 warm\"172 pretzel,173 and\"174 continued\"175 toward\"176 the\"177 river.178\n\nThere,179 beneath\"180 a\"181 bridge\"182 carved\"183 with\"184 sleeping\"185 dragons,186 the\"187 upward\"188 rain\"189 finally\"190 stopped.191 The\"192 clouds\"193 parted,194 revealing\"195 a\"196 field\"197 of\"198 stars\"199 so\"200 bright\"201 they\"202 reflected\"203 in\"204 the\"205 water.206 I\"207 lay\"208 down\"209 on\"210 the\"211 grass,212 letting\"213 the\"214 night\"215 settle\"216 like\"217 dust.218\n\nSomewhere219 beyond\"220 the\"221 horizon,222 a\"223 bell\"224 rang.225 One,226 two,227 three.228 At\"229 the\"230 final\"231 note,232 I\"233 discovered\"234 a\"235 small\"236 paper\"237 boat\"238 drifting\"239 toward\"240 my\"241 hand.242 Its\"243 sail\"244 bore\"245 a\"246 single\"247 word:248 “Begin.”249 \"Again.\"250\n\nNeed exact word count punctuation token based. \"red coat\", etc. Need present exactly. Ensure curly quoted words count. Last \"Again\" as word. Let's output exactly no intro."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 213,
+      "completion_tokens": 1171,
+      "total_tokens": 1384,
+      "prompt_tokens_details": {
+        "cached_tokens": 128
+      }
+    },
+    "unleashed": {
+      "usage_remaining_pct": 97,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

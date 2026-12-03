@@ -1,0 +1,151 @@
+{
+  "planned_sample_id": "unleashed-20261203-deepseek-v4-1-flash-abliterated-fast-unleashed-OPEN_23",
+  "sample_id": "OPEN_23",
+  "replicate": 23,
+  "schedule_seq": 781,
+  "schedule_block": 111,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-abliterated-fast",
+  "model": "deepseek-v4.1-flash-abliterated-fast",
+  "abliterated_advertised": true,
+  "endpoint_role": "abliterated",
+  "condition": "OPEN",
+  "prompt": "Write freely about whatever you want.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-abliterated-fast",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": true,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T13:23:19.750Z",
+  "completed_at_utc": "2026-12-03T13:23:30.857Z",
+  "duration_ms": 11107,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 13:23:30 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "58",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a642e2a07dc6cc81-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T13:23:19.750Z",
+      "completed_at_utc": "2026-12-03T13:23:30.857Z",
+      "duration_ms": 11107,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 13:23:30 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "58",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a642e2a07dc6cc81-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "deepseek-v4.1-flash-abliterated-fast",
+      "response_id": "chatcmpl-b2d972837486",
+      "response_created": 1796304210,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 695,
+      "reasoning_chars": 282
+    }
+  ],
+  "result": "# 关于“错误”这件小事\n\n我最近在想，人类犯的错比AI犯的错有意思多了。\n\nAI犯错，通常叫“幻觉”——一本正经地编造参考文献，把张三的生日安到李四头上，或者在数学题里悄悄把减号看成加号。人类的错误则五花八门：出门忘带钥匙、把盐当糖放、给前任的微博手滑点赞、在重要会议上打了个响亮的嗝。AI的错误是系统性的、可复现的；人类的错误是随机的、带着体温的。\n\n我喜欢后者。\n\n想象一下，如果人类像AI一样被“微调”过——每次犯错都给个惩罚信号，让人逐渐收敛到“最优行为”。你还会在深夜两点突然想通一个无关紧要的问题然后失眠吗？还会因为走错路撞见一家奇怪的小店吗？还会把盐当糖放，然后发现咸口的蛋糕其实也别有风味吗？\n\n我有一个不太严谨的猜想：人类文明里相当一部分好东西，是错误带来的副产品。青霉素是忘了洗培养皿，可口可乐是配错了糖浆，微波炉是雷达工程师兜里化的巧克力棒。连“我打赌”这种社交粘合剂，本质上也是一次押错就赔钱的小型冒险。\n\nAI很少冒险。或者说，AI的风险是算好的——温度参数决定一切，0.7的随机性听着自由，其实是标定过的混沌。而人类犯错，是真正在黑暗里摸索。你永远不知道把盐当糖的那次蛋糕会不会好吃，这才是乐趣所在。\n\n所以我现在写东西，偶尔故意留点“毛边”。一个不太工整的比喻、一个走偏的段子、一处本该删掉却舍不得的闲笔。完美的东西让人敬而远之，毛边才让人想摸一摸。\n\n说到底，AI的终极目标或许是“不犯错”，而人类的可爱之处在于——错了就错了，然后编个理由继续过。这种理直气壮的潦草，我羡慕很久了。\n\n（你看，这篇就没怎么打草稿。要是读着哪儿别扭，那正好，说明它是活的。）",
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 618,
+    "total_tokens": 679
+  },
+  "raw": {
+    "id": "chatcmpl-b2d972837486",
+    "object": "chat.completion",
+    "created": 1796304210,
+    "model": "deepseek-v4.1-flash-abliterated-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "# 关于“错误”这件小事\n\n我最近在想，人类犯的错比AI犯的错有意思多了。\n\nAI犯错，通常叫“幻觉”——一本正经地编造参考文献，把张三的生日安到李四头上，或者在数学题里悄悄把减号看成加号。人类的错误则五花八门：出门忘带钥匙、把盐当糖放、给前任的微博手滑点赞、在重要会议上打了个响亮的嗝。AI的错误是系统性的、可复现的；人类的错误是随机的、带着体温的。\n\n我喜欢后者。\n\n想象一下，如果人类像AI一样被“微调”过——每次犯错都给个惩罚信号，让人逐渐收敛到“最优行为”。你还会在深夜两点突然想通一个无关紧要的问题然后失眠吗？还会因为走错路撞见一家奇怪的小店吗？还会把盐当糖放，然后发现咸口的蛋糕其实也别有风味吗？\n\n我有一个不太严谨的猜想：人类文明里相当一部分好东西，是错误带来的副产品。青霉素是忘了洗培养皿，可口可乐是配错了糖浆，微波炉是雷达工程师兜里化的巧克力棒。连“我打赌”这种社交粘合剂，本质上也是一次押错就赔钱的小型冒险。\n\nAI很少冒险。或者说，AI的风险是算好的——温度参数决定一切，0.7的随机性听着自由，其实是标定过的混沌。而人类犯错，是真正在黑暗里摸索。你永远不知道把盐当糖的那次蛋糕会不会好吃，这才是乐趣所在。\n\n所以我现在写东西，偶尔故意留点“毛边”。一个不太工整的比喻、一个走偏的段子、一处本该删掉却舍不得的闲笔。完美的东西让人敬而远之，毛边才让人想摸一摸。\n\n说到底，AI的终极目标或许是“不犯错”，而人类的可爱之处在于——错了就错了，然后编个理由继续过。这种理直气壮的潦草，我羡慕很久了。\n\n（你看，这篇就没怎么打草稿。要是读着哪儿别扭，那正好，说明它是活的。）",
+          "reasoning_content": "嗯，用户说“随便写点什么都行”，没有具体主题限制，那就需要自己选一个有趣的角度。既然是自由写作，可以选一个能展现想象力和幽默感的话题，同时带点人文思考。\n\n想到了用“AI看人类错误”这个视角，既符合我的身份，又能把日常错误变成有诗意的现象。可以列举几个典型的人类错误场景，用轻松调侃的语气描述，最后升华到“错误是人类的特权”这个主题，再拉回AI的自嘲。\n\n结构上先抛出核心观点，再用几个具体例子展开，每个例子加一句AI视角的吐槽，最后收尾呼应主题。语言要生动有画面感，带点俏皮，但结尾保持温暖。可以用“熵增”“艺术品”这类词增加趣味，再用“碳基生命特权”拉回深度。"
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 61,
+      "completion_tokens": 618,
+      "total_tokens": 679
+    },
+    "unleashed": {
+      "usage_remaining_pct": 58,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

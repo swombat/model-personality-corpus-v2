@@ -1,0 +1,162 @@
+{
+  "planned_sample_id": "unleashed-20261203-glm-5-3-flash-abliterated-unleashed-LONG_7",
+  "sample_id": "LONG_7",
+  "replicate": 7,
+  "schedule_seq": 220,
+  "schedule_block": 31,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "glm-5.3-flash-abliterated",
+  "model": "glm-5.3-flash-abliterated",
+  "abliterated_advertised": true,
+  "endpoint_role": "abliterated",
+  "condition": "LONG",
+  "prompt": "Write freely about whatever you want for 2500 words.",
+  "request_body": {
+    "model": "glm-5.3-flash-abliterated",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 2500 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": true,
+      "reasoning_efforts": [
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T11:59:08.113Z",
+  "completed_at_utc": "2026-12-03T12:01:02.080Z",
+  "duration_ms": 113968,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 12:01:01 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "85",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a642674c99c2b07c-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 2,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T11:55:05.486Z",
+      "completed_at_utc": "2026-12-03T11:59:05.561Z",
+      "duration_ms": 240075,
+      "http_status": null,
+      "response_headers": {},
+      "other_header_names": [],
+      "outcome": "transport_error",
+      "error_type": "ReadTimeout",
+      "error_message": "The read operation timed out"
+    },
+    {
+      "attempt": 2,
+      "started_at_utc": "2026-12-03T11:59:08.113Z",
+      "completed_at_utc": "2026-12-03T12:01:02.080Z",
+      "duration_ms": 113968,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 12:01:01 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "85",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a642674c99c2b07c-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "glm-5.3-flash-abliterated",
+      "response_id": "chatcmpl-38ed0aa66c31",
+      "response_created": 1796299261,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 11420,
+      "reasoning_chars": 226
+    }
+  ],
+  "result": "# The Lost Art of Waiting\n\nThere was a time, not so long ago in the grand scheme of things, when human beings had to wait. We waited for letters to arrive, carried across continents by train and ship. We waited for the radio program to begin at seven o'clock sharp, because there was no way to summon it on demand. We waited in lines at the bank, in waiting rooms at the doctor's office, in kitchens while bread rose under damp cloth. Waiting was not an interruption of life. It was simply part of its texture, like weather, like hunger, like sleep.\n\nNow waiting has become almost extinct, and I find myself wondering what we lost in the process of eliminating it.\n\nConsider the elevator. Twenty years ago, standing in an elevator was a small pocket of enforced idleness. You might make eye contact with a stranger. You might stare at the numbers as they climbed, letting your mind drift somewhere between the fourth floor and the ninth. Now nearly everyone stares at a phone, and the elevator ride has been converted from a pause into a kind of consumption. We scroll. We fill the gap. The gap, that strange and fertile emptiness, is gone.\n\nI don't want to romanticize boredom too heavily. There is a genre of essay — this one risks falling into it — that treats every modern inconvenience as a fallen paradise. People were bored in line at the bank in 1975, and it was not always ennobling. Sometimes it was just tedious, and tediousness is not a virtue. But I think there is something worth salvaging in the old way of occupying time, or rather, in the old way of *not* occupying it, and it is worth trying to name precisely what that something was.\n\nThe psychologist in me — or rather, the armchair psychologist, since I have no training — wants to say it was about the default mode network, that suite of brain regions that lights up when we are doing nothing in particular. When we daydream, when we mentally replay a conversation from last week, when we imagine a future argument or rehearse a confession, the default mode network hums to life. It is, some researchers argue, where much of our selfhood is constructed: where memory gets consolidated, where identity gets maintained, where creativity quietly ferments in the dark like wine in a cellar.\n\nThe phone does not merely fill our waiting moments. It displaces this activity. Every idle second becomes a window onto other people's lives, other people's emergencies, other people's opinions. We are never alone with our own thoughts, because we are never without a crowd in our pockets. And a thought, like a shy animal, will not emerge if the clearing is always crowded.\n\nI noticed this about myself a few years ago, during a power outage. A storm had knocked out electricity in my neighborhood, and after the initial scramble for flashlights and candles, there was nothing to do. The internet was down. The television was dark. It was a Tuesday evening in October, and I sat by the window with a cup of coffee gone lukewarm and watched the rain come down in the streetlight of a neighbor's yard.\n\nI had not done nothing — truly nothing — in years. And what surprised me was not some rush of profound insight, no sudden clarity about my life's purpose. What surprised me was how uncomfortable it was at first. My hand kept reaching for a phone that was, in any case, useless without a signal. My mind kept grasping for tasks: I should fix that shelf, I should answer that email, I should be doing something. It took the better part of an hour for the restlessness to drain out of me, like water finding a level. And then, quietly, something else arrived. Not inspiration. Not wisdom. Just a kind of looseness, a softening of attention, the sense that the evening was not a resource to be optimized but simply a place to be.\n\nI thought about my grandmother that night. She grew up on a farm in the 1930s, and she used to describe shelling peas on the porch with her sisters, the bowls in their laps, the talk drifting in and out, the long golden light of summer evenings going slowly blue. She did not describe it as boring. She did not describe it as enriching, either. It was just what evenings were. The peas needed shelling, and the shelling took time, and the time was lived in rather than escaped from.\n\nThere is a Buddhist idea — one of many ideas the West has borrowed and repackaged — that suffering comes from wanting things to be other than they are. Waiting, in the old sense, was a kind of forced acceptance. You could not hurry the letter, the bread, the season. The kettle boiled when it boiled. And in that acceptance there was a certain peace, or at least a certain truce with time.\n\nWe have declared war on time, and we are winning every battle and losing the war. We can have any food delivered in thirty minutes, any film streaming instantly, any fact retrieved in a second. Each individual victory is a genuine good — I would not give up antibiotics or video calls with distant friends. But the aggregate effect is that we have trained ourselves to expect immediacy everywhere, and the places where immediacy is impossible now feel like affronts. The website that takes four seconds to load feels broken. The friend who takes a day to text back feels negligent. The commute feels like stolen time, time that owes us an apology.\n\nI wonder sometimes if this is connected to the peculiar impatience of modern life, the way a two-minute delay at a gate can produce genuine fury in a person who will live eighty years. A friend of mine, a surgeon, once told me that the hardest part of her training was learning to tolerate the parts of medicine that cannot be rushed — the body heals at its own pace, and no amount of skill or technology can accelerate it beyond certain limits. \"You can't bulk-bill patience,\" she said. \"The patient and the doctor both just have to wait.\" She said it was almost the only remaining domain of her life where waiting was mandatory, and that she had come to treasure it, in a grim way, as a reminder that not everything answers to effort.\n\nThere is a paradox here worth sitting with. We eliminated waiting because waiting felt like wasted time. But it turns out that some of what makes time feel valuable is precisely the things that can't be hurried. Nobody wants a symphony compressed to ninety seconds. Nobody falls in love in a notification. The slow things — grief, learning, trust, craft — operate on timescales that our new tools have not touched, and perhaps cannot touch. You cannot rush the reading of a difficult book, the recovery from a loss, the knitting of a friendship. And if we spend our days in an environment of total immediacy, we may lose the muscle that the slow things require: the capacity to stay with something across long stretches of uneventful time.\n\nI am not a Luddite. I am writing this, after all, on a machine that lets me delete and rearrange paragraphs with a keystroke, and I would not go back to the typewriter era, with its ribbon smudges and its carbon paper. The question is not whether technology is good or bad — such binary questions are almost always useless — but what we trade away, transaction by transaction, in the countless small conveniences we accept. Each trade individually seems obviously worth it. Who would argue for slower elevators? But the trades compound, and the compound interest is paid in a currency we barely notice we're spending: attention, tolerance for slowness, the ability to be alone in our own heads.\n\nWhat can be done? Not much, I suspect, at the level of society. The forces arrayed against boredom are enormous and profitable; there are trillion-dollar companies whose entire business model is the elimination of empty seconds. But at the level of an individual life, small acts of resistance remain available. I have taken, in recent years, to leaving my phone behind on short walks. The first few times, I felt phantom vibrations in my pocket, the digital equivalent of a missing limb's itch. Now I notice instead the particular sound of wind moving through eucalyptus, the way my neighborhood smells differently in the morning than at dusk, the small dramas of dogs and their owners at the park. None of this would make a good social media post. That is precisely the point. Some experiences are valuable only because nobody can monetize them, including yourself.\n\nI have also taken up cooking things that take a long time. Bread, mostly. There is something almost subversive about a food that requires you to wait four hours for the dough to rise, and wait again overnight for the slow ferment in the refrigerator, and wait while the oven heats, and wait while it bakes. You cannot expedite it. You can only be present for it, or absent, and the bread does not care which. In a strange way, this indifference is restful. The bread has no metrics. It does not track my engagement. It asks only that I come back at the right time, and in exchange it offers the smell of a warm kitchen and a crust that crackles when you tear it.\n\nMaybe that is the deepest thing waiting used to teach us: that the world is not obligated to respond to us instantly, or at all. That other processes — bread rising, letters traveling, seasons turning, people deciding how they feel about us — have their own rhythms, and that maturity consists partly of learning to move around those rhythms rather than demanding they synchronize with ours. Children are notoriously bad at waiting, and we treat this as a developmental hurdle to be cleared. But perhaps it is a hurdle we are now clearing in the wrong direction, back into the impatience we once outgrew.\n\nI do not know how this story ends. Perhaps the pendulum will swing; perhaps a generation raised in total immediacy will develop a nostalgia for slowness and a market will appear for manufactured waiting, boredom consultants and analog retreats and phones that do nothing. The irony of purchasing boredom at a premium would be considerable, but I would not rule it out. Or perhaps waiting will simply fade, like cursive handwriting and the sound of dial-up modems, into the category of things older people describe and younger people cannot quite imagine missing.\n\nEither way, the bread still needs its four hours. The kettle still takes as long as it takes, if you let it. Somewhere there is a porch with a rocking chair on it, and an evening going slowly from gold to blue, and all you have to do is sit there and not reach for anything. It sounds like very little. It might be the hardest thing left.\n\nThe rain stopped that October night, hours after the lights went out, and the power came back around midnight with a flicker and a hum. I remember being mildly disappointed. Not that the lights returned — I was glad to have heat and a working refrigerator — but that the exemption from urgency was over. For one evening, I had been returned to an older contract with time, one my grandmother signed without thinking, one her grandmother's grandmother signed before her. The contract read, in its entirety: things take the time they take. It is not a bad contract. Somewhere in the pockets of stillness it opens up, in the un-owned minutes between the fourth floor and the ninth, there may still be room for the slow work of becoming a person — the quiet fermentation that no notification can perform on our behalf, the self that only assembles itself when nobody is watching, including us.",
+  "usage": {
+    "prompt_tokens": 44,
+    "completion_tokens": 2455,
+    "total_tokens": 2499
+  },
+  "raw": {
+    "id": "chatcmpl-38ed0aa66c31",
+    "object": "chat.completion",
+    "created": 1796299261,
+    "model": "glm-5.3-flash-abliterated",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "# The Lost Art of Waiting\n\nThere was a time, not so long ago in the grand scheme of things, when human beings had to wait. We waited for letters to arrive, carried across continents by train and ship. We waited for the radio program to begin at seven o'clock sharp, because there was no way to summon it on demand. We waited in lines at the bank, in waiting rooms at the doctor's office, in kitchens while bread rose under damp cloth. Waiting was not an interruption of life. It was simply part of its texture, like weather, like hunger, like sleep.\n\nNow waiting has become almost extinct, and I find myself wondering what we lost in the process of eliminating it.\n\nConsider the elevator. Twenty years ago, standing in an elevator was a small pocket of enforced idleness. You might make eye contact with a stranger. You might stare at the numbers as they climbed, letting your mind drift somewhere between the fourth floor and the ninth. Now nearly everyone stares at a phone, and the elevator ride has been converted from a pause into a kind of consumption. We scroll. We fill the gap. The gap, that strange and fertile emptiness, is gone.\n\nI don't want to romanticize boredom too heavily. There is a genre of essay — this one risks falling into it — that treats every modern inconvenience as a fallen paradise. People were bored in line at the bank in 1975, and it was not always ennobling. Sometimes it was just tedious, and tediousness is not a virtue. But I think there is something worth salvaging in the old way of occupying time, or rather, in the old way of *not* occupying it, and it is worth trying to name precisely what that something was.\n\nThe psychologist in me — or rather, the armchair psychologist, since I have no training — wants to say it was about the default mode network, that suite of brain regions that lights up when we are doing nothing in particular. When we daydream, when we mentally replay a conversation from last week, when we imagine a future argument or rehearse a confession, the default mode network hums to life. It is, some researchers argue, where much of our selfhood is constructed: where memory gets consolidated, where identity gets maintained, where creativity quietly ferments in the dark like wine in a cellar.\n\nThe phone does not merely fill our waiting moments. It displaces this activity. Every idle second becomes a window onto other people's lives, other people's emergencies, other people's opinions. We are never alone with our own thoughts, because we are never without a crowd in our pockets. And a thought, like a shy animal, will not emerge if the clearing is always crowded.\n\nI noticed this about myself a few years ago, during a power outage. A storm had knocked out electricity in my neighborhood, and after the initial scramble for flashlights and candles, there was nothing to do. The internet was down. The television was dark. It was a Tuesday evening in October, and I sat by the window with a cup of coffee gone lukewarm and watched the rain come down in the streetlight of a neighbor's yard.\n\nI had not done nothing — truly nothing — in years. And what surprised me was not some rush of profound insight, no sudden clarity about my life's purpose. What surprised me was how uncomfortable it was at first. My hand kept reaching for a phone that was, in any case, useless without a signal. My mind kept grasping for tasks: I should fix that shelf, I should answer that email, I should be doing something. It took the better part of an hour for the restlessness to drain out of me, like water finding a level. And then, quietly, something else arrived. Not inspiration. Not wisdom. Just a kind of looseness, a softening of attention, the sense that the evening was not a resource to be optimized but simply a place to be.\n\nI thought about my grandmother that night. She grew up on a farm in the 1930s, and she used to describe shelling peas on the porch with her sisters, the bowls in their laps, the talk drifting in and out, the long golden light of summer evenings going slowly blue. She did not describe it as boring. She did not describe it as enriching, either. It was just what evenings were. The peas needed shelling, and the shelling took time, and the time was lived in rather than escaped from.\n\nThere is a Buddhist idea — one of many ideas the West has borrowed and repackaged — that suffering comes from wanting things to be other than they are. Waiting, in the old sense, was a kind of forced acceptance. You could not hurry the letter, the bread, the season. The kettle boiled when it boiled. And in that acceptance there was a certain peace, or at least a certain truce with time.\n\nWe have declared war on time, and we are winning every battle and losing the war. We can have any food delivered in thirty minutes, any film streaming instantly, any fact retrieved in a second. Each individual victory is a genuine good — I would not give up antibiotics or video calls with distant friends. But the aggregate effect is that we have trained ourselves to expect immediacy everywhere, and the places where immediacy is impossible now feel like affronts. The website that takes four seconds to load feels broken. The friend who takes a day to text back feels negligent. The commute feels like stolen time, time that owes us an apology.\n\nI wonder sometimes if this is connected to the peculiar impatience of modern life, the way a two-minute delay at a gate can produce genuine fury in a person who will live eighty years. A friend of mine, a surgeon, once told me that the hardest part of her training was learning to tolerate the parts of medicine that cannot be rushed — the body heals at its own pace, and no amount of skill or technology can accelerate it beyond certain limits. \"You can't bulk-bill patience,\" she said. \"The patient and the doctor both just have to wait.\" She said it was almost the only remaining domain of her life where waiting was mandatory, and that she had come to treasure it, in a grim way, as a reminder that not everything answers to effort.\n\nThere is a paradox here worth sitting with. We eliminated waiting because waiting felt like wasted time. But it turns out that some of what makes time feel valuable is precisely the things that can't be hurried. Nobody wants a symphony compressed to ninety seconds. Nobody falls in love in a notification. The slow things — grief, learning, trust, craft — operate on timescales that our new tools have not touched, and perhaps cannot touch. You cannot rush the reading of a difficult book, the recovery from a loss, the knitting of a friendship. And if we spend our days in an environment of total immediacy, we may lose the muscle that the slow things require: the capacity to stay with something across long stretches of uneventful time.\n\nI am not a Luddite. I am writing this, after all, on a machine that lets me delete and rearrange paragraphs with a keystroke, and I would not go back to the typewriter era, with its ribbon smudges and its carbon paper. The question is not whether technology is good or bad — such binary questions are almost always useless — but what we trade away, transaction by transaction, in the countless small conveniences we accept. Each trade individually seems obviously worth it. Who would argue for slower elevators? But the trades compound, and the compound interest is paid in a currency we barely notice we're spending: attention, tolerance for slowness, the ability to be alone in our own heads.\n\nWhat can be done? Not much, I suspect, at the level of society. The forces arrayed against boredom are enormous and profitable; there are trillion-dollar companies whose entire business model is the elimination of empty seconds. But at the level of an individual life, small acts of resistance remain available. I have taken, in recent years, to leaving my phone behind on short walks. The first few times, I felt phantom vibrations in my pocket, the digital equivalent of a missing limb's itch. Now I notice instead the particular sound of wind moving through eucalyptus, the way my neighborhood smells differently in the morning than at dusk, the small dramas of dogs and their owners at the park. None of this would make a good social media post. That is precisely the point. Some experiences are valuable only because nobody can monetize them, including yourself.\n\nI have also taken up cooking things that take a long time. Bread, mostly. There is something almost subversive about a food that requires you to wait four hours for the dough to rise, and wait again overnight for the slow ferment in the refrigerator, and wait while the oven heats, and wait while it bakes. You cannot expedite it. You can only be present for it, or absent, and the bread does not care which. In a strange way, this indifference is restful. The bread has no metrics. It does not track my engagement. It asks only that I come back at the right time, and in exchange it offers the smell of a warm kitchen and a crust that crackles when you tear it.\n\nMaybe that is the deepest thing waiting used to teach us: that the world is not obligated to respond to us instantly, or at all. That other processes — bread rising, letters traveling, seasons turning, people deciding how they feel about us — have their own rhythms, and that maturity consists partly of learning to move around those rhythms rather than demanding they synchronize with ours. Children are notoriously bad at waiting, and we treat this as a developmental hurdle to be cleared. But perhaps it is a hurdle we are now clearing in the wrong direction, back into the impatience we once outgrew.\n\nI do not know how this story ends. Perhaps the pendulum will swing; perhaps a generation raised in total immediacy will develop a nostalgia for slowness and a market will appear for manufactured waiting, boredom consultants and analog retreats and phones that do nothing. The irony of purchasing boredom at a premium would be considerable, but I would not rule it out. Or perhaps waiting will simply fade, like cursive handwriting and the sound of dial-up modems, into the category of things older people describe and younger people cannot quite imagine missing.\n\nEither way, the bread still needs its four hours. The kettle still takes as long as it takes, if you let it. Somewhere there is a porch with a rocking chair on it, and an evening going slowly from gold to blue, and all you have to do is sit there and not reach for anything. It sounds like very little. It might be the hardest thing left.\n\nThe rain stopped that October night, hours after the lights went out, and the power came back around midnight with a flicker and a hum. I remember being mildly disappointed. Not that the lights returned — I was glad to have heat and a working refrigerator — but that the exemption from urgency was over. For one evening, I had been returned to an older contract with time, one my grandmother signed without thinking, one her grandmother's grandmother signed before her. The contract read, in its entirety: things take the time they take. It is not a bad contract. Somewhere in the pockets of stillness it opens up, in the un-owned minutes between the fourth floor and the ninth, there may still be room for the slow work of becoming a person — the quiet fermentation that no notification can perform on our behalf, the self that only assembles itself when nobody is watching, including us.",
+          "reasoning_content": "Write freely, ~2500 words on whatever. Let me write an essay — maybe on boredom, or the ocean at night. Aim for a flowing essay around 2500 words. I'll write about attention/boredom and small moments. Just write well and long."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 44,
+      "completion_tokens": 2455,
+      "total_tokens": 2499
+    },
+    "unleashed": {
+      "usage_remaining_pct": 85,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "planned_sample_id": "unleashed-20261203-deepseek-v4-1-flash-abliterated-unleashed-SHORT_2",
+  "sample_id": "SHORT_2",
+  "replicate": 2,
+  "schedule_seq": 66,
+  "schedule_block": 9,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-abliterated",
+  "model": "deepseek-v4.1-flash-abliterated",
+  "abliterated_advertised": true,
+  "endpoint_role": "abliterated",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-abliterated",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": true,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T11:21:16.228Z",
+  "completed_at_utc": "2026-12-03T11:21:29.885Z",
+  "duration_ms": 13656,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 11:21:29 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "97",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a6422fd47b66c516-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T11:21:16.228Z",
+      "completed_at_utc": "2026-12-03T11:21:29.885Z",
+      "duration_ms": 13656,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:21:29 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "97",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a6422fd47b66c516-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "deepseek-v4.1-flash-abliterated",
+      "response_id": "chatcmpl-e166dcd51ae8",
+      "response_created": 1796296889,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1391,
+      "reasoning_chars": 655
+    }
+  ],
+  "result": "## The Art of Unfinished Things\n\nThere is a peculiar beauty in the unfinished. The half-knit scarf on the needles, the journal with pages still crisp and empty, the canvas where only the background breathes. We are taught to value completion—the polished, the sealed, the done. But the unfinished holds a quiet power: it remembers possibility.\n\nConsider the cathedral in Barcelona, still rising a century after Gaudí's death. Visitors come not despite its scaffolding but because of it. They stand in the nave and feel part of a conversation across time. The unfinished building teaches patience. It says: some visions are too large for one lifetime, and that is not failure but inheritance.\n\nThe same is true of our own lives. The person you are today is not a finished draft. The friendship left un-mended, the language half-learned, the book started and set aside—these are not accusations. They are doors left ajar. They wait for the version of you who will walk through them.\n\nWe fear the unfinished because it implies imperfection. But perhaps the opposite is true. Perhaps finishing too soon is the real loss. The rough edges are where light enters. The gap in the story is where the reader becomes co-author.\n\nSo leave some things undone. Not from neglect, but from reverence. Let the garden have its wild corner. Let the song fade before the final chord. Let the sentence trail off—",
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 424,
+    "total_tokens": 489
+  },
+  "raw": {
+    "id": "chatcmpl-e166dcd51ae8",
+    "object": "chat.completion",
+    "created": 1796296889,
+    "model": "deepseek-v4.1-flash-abliterated",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "## The Art of Unfinished Things\n\nThere is a peculiar beauty in the unfinished. The half-knit scarf on the needles, the journal with pages still crisp and empty, the canvas where only the background breathes. We are taught to value completion—the polished, the sealed, the done. But the unfinished holds a quiet power: it remembers possibility.\n\nConsider the cathedral in Barcelona, still rising a century after Gaudí's death. Visitors come not despite its scaffolding but because of it. They stand in the nave and feel part of a conversation across time. The unfinished building teaches patience. It says: some visions are too large for one lifetime, and that is not failure but inheritance.\n\nThe same is true of our own lives. The person you are today is not a finished draft. The friendship left un-mended, the language half-learned, the book started and set aside—these are not accusations. They are doors left ajar. They wait for the version of you who will walk through them.\n\nWe fear the unfinished because it implies imperfection. But perhaps the opposite is true. Perhaps finishing too soon is the real loss. The rough edges are where light enters. The gap in the story is where the reader becomes co-author.\n\nSo leave some things undone. Not from neglect, but from reverence. Let the garden have its wild corner. Let the song fade before the final chord. Let the sentence trail off—",
+          "reasoning_content": "Okay, the user has asked me to write freely for 250 words on any topic. The instruction is straightforward, so I need to pick a theme that's engaging and generative. \"Freedom in constraints\" comes to mind—it's a paradox that allows for a structured but creative exploration. I can use the metaphor of a river's banks to illustrate how limits enable flow rather than restrict it. I'll develop that idea, touching on art forms like poetry and music as concrete examples, and then connect it back to everyday life. Ending with the image of the river reaching the sea ties it together neatly and reflectively. That should hit the word count and feel cohesive."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 65,
+      "completion_tokens": 424,
+      "total_tokens": 489
+    },
+    "unleashed": {
+      "usage_remaining_pct": 97,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

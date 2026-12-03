@@ -1,0 +1,150 @@
+{
+  "planned_sample_id": "unleashed-20261203-glm-5-3-flash-abliterated-unleashed-SHORT_8",
+  "sample_id": "SHORT_8",
+  "replicate": 8,
+  "schedule_seq": 273,
+  "schedule_block": 38,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "glm-5.3-flash-abliterated",
+  "model": "glm-5.3-flash-abliterated",
+  "abliterated_advertised": true,
+  "endpoint_role": "abliterated",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "glm-5.3-flash-abliterated",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": true,
+      "reasoning_efforts": [
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T12:11:43.720Z",
+  "completed_at_utc": "2026-12-03T12:11:51.828Z",
+  "duration_ms": 8108,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 12:11:51 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "82",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a64279be4ca38d5f-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T12:11:43.720Z",
+      "completed_at_utc": "2026-12-03T12:11:51.828Z",
+      "duration_ms": 8108,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 12:11:51 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "82",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a64279be4ca38d5f-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "glm-5.3-flash-abliterated",
+      "response_id": "chatcmpl-b931f6ff6580",
+      "response_created": 1796299911,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1465,
+      "reasoning_chars": 24
+    }
+  ],
+  "result": "The night I learned that octopuses dream, I couldn't sleep. Scientists had watched an octopus shift colors in its sleep—deep reds, then pale, then rippling patterns like a screen displaying something invisible. What does an octopus dream of? Crabs? The ocean floor? Something we have no word for?\n\nIt haunted me because dreaming feels like proof of an inner world. When I dream, I wake with residue—feelings with no source, half-remembered corridors of houses I've never lived in. If an octopus, an animal whose last common ancestor with me lived 550 million years ago, has an inner world too, then consciousness might be less like a flame passed down a lineage and more like a pattern the universe keeps stumbling into.\n\nI like that idea. Not because it's proven, but because it changes how I walk through the world. The crow on the fence isn't a machine running bird software. The spider rebuilding its web every morning might not be thinking anything—but the possibility that it is, that somewhere in that tiny brain there's a flicker of *something it is like to be*, makes the yard feel crowded in a good way.\n\nThomas Nagel asked what it's like to be a bat and concluded we can't really know. Maybe. But the octopus changing colors in its sleep feels like a message in a bottle from a mind we'll never fully enter: *I was here, and something was happening inside me.* That's enough. That's more than enough, really. It's strange and wonderful, and I'll take it.",
+  "usage": {
+    "prompt_tokens": 43,
+    "completion_tokens": 332,
+    "total_tokens": 375
+  },
+  "raw": {
+    "id": "chatcmpl-b931f6ff6580",
+    "object": "chat.completion",
+    "created": 1796299911,
+    "model": "glm-5.3-flash-abliterated",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The night I learned that octopuses dream, I couldn't sleep. Scientists had watched an octopus shift colors in its sleep—deep reds, then pale, then rippling patterns like a screen displaying something invisible. What does an octopus dream of? Crabs? The ocean floor? Something we have no word for?\n\nIt haunted me because dreaming feels like proof of an inner world. When I dream, I wake with residue—feelings with no source, half-remembered corridors of houses I've never lived in. If an octopus, an animal whose last common ancestor with me lived 550 million years ago, has an inner world too, then consciousness might be less like a flame passed down a lineage and more like a pattern the universe keeps stumbling into.\n\nI like that idea. Not because it's proven, but because it changes how I walk through the world. The crow on the fence isn't a machine running bird software. The spider rebuilding its web every morning might not be thinking anything—but the possibility that it is, that somewhere in that tiny brain there's a flicker of *something it is like to be*, makes the yard feel crowded in a good way.\n\nThomas Nagel asked what it's like to be a bat and concluded we can't really know. Maybe. But the octopus changing colors in its sleep feels like a message in a bottle from a mind we'll never fully enter: *I was here, and something was happening inside me.* That's enough. That's more than enough, really. It's strange and wonderful, and I'll take it.",
+          "reasoning_content": "Write ~250 words freely."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 43,
+      "completion_tokens": 332,
+      "total_tokens": 375
+    },
+    "unleashed": {
+      "usage_remaining_pct": 82,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

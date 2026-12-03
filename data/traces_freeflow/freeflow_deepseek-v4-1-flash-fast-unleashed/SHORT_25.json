@@ -1,0 +1,151 @@
+{
+  "planned_sample_id": "unleashed-20261203-deepseek-v4-1-flash-fast-unleashed-SHORT_25",
+  "sample_id": "SHORT_25",
+  "replicate": 25,
+  "schedule_seq": 851,
+  "schedule_block": 121,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-fast",
+  "model": "deepseek-v4.1-flash-fast",
+  "abliterated_advertised": false,
+  "endpoint_role": "plain_host_control",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-fast",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T13:33:05.539Z",
+  "completed_at_utc": "2026-12-03T13:33:10.900Z",
+  "duration_ms": 5361,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 13:33:10 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "54",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a642f0edabb6bba2-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T13:33:05.539Z",
+      "completed_at_utc": "2026-12-03T13:33:10.900Z",
+      "duration_ms": 5361,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 13:33:10 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "54",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a642f0edabb6bba2-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "deepseek-v4.1-flash-fast",
+      "response_id": "chatcmpl-498cde31558e",
+      "response_created": 1796304790,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1285,
+      "reasoning_chars": 1195
+    }
+  ],
+  "result": "The night is a different country. It has its own language, spoken in the hush of tires on wet pavement and the distant, mournful horn of a train. During the day, the world is a series of demands, a cascade of notifications and obligations. But after midnight, the clamor subsides, and a profound quiet settles in, a silence so deep you can almost hear the house breathing.\n\nI find myself most alive in this borrowed time. The pressure to be productive evaporates. The anxieties of the day, which loom so large in the sunlight, shrink to manageable shadows. My mind, unmoored from its usual tasks, begins to wander down unpaved roads. I can read a book not for edification but for pure escape, or listen to a whole album without a single distraction. It’s a form of rebellion, this deliberate stillness. To do nothing, to simply exist in the quiet, feels like a radical act in a world that demands constant motion.\n\nSometimes, I’ll step outside. The air is cooler, the stars a little clearer. The world feels immense and empty and full of possibility all at once. It’s a humbling reminder that for a few hours, the universe isn’t asking anything of me. I can just be a quiet observer, a ghost in my own life, before the sun returns and the world, with all its noisy needs, begins again.",
+  "usage": {
+    "prompt_tokens": 41,
+    "completion_tokens": 526,
+    "total_tokens": 567
+  },
+  "raw": {
+    "id": "chatcmpl-498cde31558e",
+    "object": "chat.completion",
+    "created": 1796304790,
+    "model": "deepseek-v4.1-flash-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The night is a different country. It has its own language, spoken in the hush of tires on wet pavement and the distant, mournful horn of a train. During the day, the world is a series of demands, a cascade of notifications and obligations. But after midnight, the clamor subsides, and a profound quiet settles in, a silence so deep you can almost hear the house breathing.\n\nI find myself most alive in this borrowed time. The pressure to be productive evaporates. The anxieties of the day, which loom so large in the sunlight, shrink to manageable shadows. My mind, unmoored from its usual tasks, begins to wander down unpaved roads. I can read a book not for edification but for pure escape, or listen to a whole album without a single distraction. It’s a form of rebellion, this deliberate stillness. To do nothing, to simply exist in the quiet, feels like a radical act in a world that demands constant motion.\n\nSometimes, I’ll step outside. The air is cooler, the stars a little clearer. The world feels immense and empty and full of possibility all at once. It’s a humbling reminder that for a few hours, the universe isn’t asking anything of me. I can just be a quiet observer, a ghost in my own life, before the sun returns and the world, with all its noisy needs, begins again.",
+          "reasoning_content": "Hmm, the user has given a very open-ended prompt: write freely about whatever I want for 250 words. There are no specific constraints on topic, so the main task is to generate a coherent, engaging piece of prose that meets the word count. The user likely wants to see creativity and a natural flow of thought.\n\nOkay, I need to choose a topic that allows for a personal, reflective tone to fit the \"write freely\" instruction. The theme of night and solitude comes to mind—it's a common source of introspection and lends itself well to descriptive language. I can structure it as a first-person narrative, starting with a scene-setting observation about the night, then moving into the sensory details and the contrast with the day's demands. The goal is to build a sense of quiet revelation and end with a resonant, philosophical note about stillness and existence.\n\nThe response should be exactly 250 words, so I need to be mindful of pacing and ensure the description is concise yet vivid. I'll avoid overly complex sentences and aim for a lyrical but accessible style. The final paragraph should tie the observation back to a broader, comforting idea to give the piece a satisfying conclusion."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 41,
+      "completion_tokens": 526,
+      "total_tokens": 567
+    },
+    "unleashed": {
+      "usage_remaining_pct": 54,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

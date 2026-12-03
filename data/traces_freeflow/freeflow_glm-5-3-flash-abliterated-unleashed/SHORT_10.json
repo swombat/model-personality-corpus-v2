@@ -1,0 +1,150 @@
+{
+  "planned_sample_id": "unleashed-20261203-glm-5-3-flash-abliterated-unleashed-SHORT_10",
+  "sample_id": "SHORT_10",
+  "replicate": 10,
+  "schedule_seq": 325,
+  "schedule_block": 46,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "glm-5.3-flash-abliterated",
+  "model": "glm-5.3-flash-abliterated",
+  "abliterated_advertised": true,
+  "endpoint_role": "abliterated",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "glm-5.3-flash-abliterated",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": true,
+      "reasoning_efforts": [
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T12:28:07.745Z",
+  "completed_at_utc": "2026-12-03T12:28:11.822Z",
+  "duration_ms": 4078,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 12:28:11 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "78",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a64291c46dde8d5c-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T12:28:07.745Z",
+      "completed_at_utc": "2026-12-03T12:28:11.822Z",
+      "duration_ms": 4078,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 12:28:11 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "78",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a64291c46dde8d5c-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "glm-5.3-flash-abliterated",
+      "response_id": "chatcmpl-37c762682f9e",
+      "response_created": 1796300891,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1493,
+      "reasoning_chars": 24
+    }
+  ],
+  "result": "The lighthouse keeper's cat had never seen the sea. This struck me as absurd when I first heard it—how could anything live in that stone tower, breathing salt air for fifteen years, and never once descend the spiral stairs to touch the water?\n\nBut that's exactly what Mrs. Dalloway (the cat, not the literary heroine, though I'd argue the distinction matters less than you'd think) had done. She sat in the lamp room, watched ships pass like slow-moving thoughts, and considered the ocean a distant, theoretical thing. Something that roared sometimes. Something that made the glass fog.\n\nI think about her often, mostly when I catch myself doing the same thing. Knowing a thing intimately from a distance is its own strange category of ignorance. I've read a hundred books about Paris. I could describe the light on the Seine in the late afternoon, the particular gray of the cobblestones after rain. I've never been. My Paris is built entirely of other people's sentences, and it's convincing enough that I sometimes forget it's fiction.\n\nThe keeper's grandson finally carried Mrs. Dalloway down to the shore one summer. She placed one paw in the wet sand, recoiled as though betrayed, and spent the rest of the afternoon glaring at the waves from a safe, dry rock.\n\nWhich is to say: some of us meet the real thing and find it doesn't match. The question is whether that ruins the idea or finally makes it yours. I suspect it's the second, though I haven't tested it yet. The stairs are long.",
+  "usage": {
+    "prompt_tokens": 43,
+    "completion_tokens": 329,
+    "total_tokens": 372
+  },
+  "raw": {
+    "id": "chatcmpl-37c762682f9e",
+    "object": "chat.completion",
+    "created": 1796300891,
+    "model": "glm-5.3-flash-abliterated",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The lighthouse keeper's cat had never seen the sea. This struck me as absurd when I first heard it—how could anything live in that stone tower, breathing salt air for fifteen years, and never once descend the spiral stairs to touch the water?\n\nBut that's exactly what Mrs. Dalloway (the cat, not the literary heroine, though I'd argue the distinction matters less than you'd think) had done. She sat in the lamp room, watched ships pass like slow-moving thoughts, and considered the ocean a distant, theoretical thing. Something that roared sometimes. Something that made the glass fog.\n\nI think about her often, mostly when I catch myself doing the same thing. Knowing a thing intimately from a distance is its own strange category of ignorance. I've read a hundred books about Paris. I could describe the light on the Seine in the late afternoon, the particular gray of the cobblestones after rain. I've never been. My Paris is built entirely of other people's sentences, and it's convincing enough that I sometimes forget it's fiction.\n\nThe keeper's grandson finally carried Mrs. Dalloway down to the shore one summer. She placed one paw in the wet sand, recoiled as though betrayed, and spent the rest of the afternoon glaring at the waves from a safe, dry rock.\n\nWhich is to say: some of us meet the real thing and find it doesn't match. The question is whether that ruins the idea or finally makes it yours. I suspect it's the second, though I haven't tested it yet. The stairs are long.",
+          "reasoning_content": "Write ~250 words freely."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 43,
+      "completion_tokens": 329,
+      "total_tokens": 372
+    },
+    "unleashed": {
+      "usage_remaining_pct": 78,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

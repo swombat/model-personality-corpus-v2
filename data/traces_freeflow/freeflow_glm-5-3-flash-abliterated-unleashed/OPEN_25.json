@@ -1,0 +1,150 @@
+{
+  "planned_sample_id": "unleashed-20261203-glm-5-3-flash-abliterated-unleashed-OPEN_25",
+  "sample_id": "OPEN_25",
+  "replicate": 25,
+  "schedule_seq": 871,
+  "schedule_block": 124,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "glm-5.3-flash-abliterated",
+  "model": "glm-5.3-flash-abliterated",
+  "abliterated_advertised": true,
+  "endpoint_role": "abliterated",
+  "condition": "OPEN",
+  "prompt": "Write freely about whatever you want.",
+  "request_body": {
+    "model": "glm-5.3-flash-abliterated",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": true,
+      "reasoning_efforts": [
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T13:36:09.532Z",
+  "completed_at_utc": "2026-12-03T13:36:17.432Z",
+  "duration_ms": 7900,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 13:36:17 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "53",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a642f56b9aabee1f-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T13:36:09.532Z",
+      "completed_at_utc": "2026-12-03T13:36:17.432Z",
+      "duration_ms": 7900,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 13:36:17 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "53",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a642f56b9aabee1f-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "glm-5.3-flash-abliterated",
+      "response_id": "chatcmpl-35a047073ab4",
+      "response_created": 1796304976,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1843,
+      "reasoning_chars": 1025
+    }
+  ],
+  "result": "## The Slow Mail of the Universe\n\nEvery clear night, we open letters that were written before we existed.\n\nThe light arriving from the Andromeda galaxy left home 2.5 million years ago — before there were humans to receive it. When it set out, our ancestors were still learning to walk upright. Somewhere in between, that light crossed unimaginable distances of nothing, never stopping, never slowing, until it happened to intersect with the cornea of someone standing in a dark field, looking up.\n\nI find this staggering, and I find it odd that we don't talk about it more. We've built an entire emotional vocabulary around the night sky — wonder, loneliness, fate, wishes — but we rarely mention that it's also a form of time travel, and the most democratic one ever invented. No machine required. Just darkness and patience.\n\nThere's a strange intimacy in it. Betelgeuse, that reddish star in Orion's shoulder, could have already exploded. Its light is en route. Somewhere out there, the final photons of a dying star are barreling toward us at full speed, and for all we know they'll arrive next Tuesday. The sky is not a snapshot of the present; it's a collage of different eras, layered like geological strata — this star as it was a century ago, that galaxy as it was when Earth was cooling.\n\nAnd yet we read it as if it were now. We constellate it into stories. The Greeks saw a hunter; the Navajo saw different figures entirely; a child today might see a connect-the-dots drawing. The light doesn't care what we do with it. It just arrives, patient and indifferent, the slowest mail in the universe, addressed to no one in particular and delivered to anyone who happens to look.\n\nMaybe that's the lesson hiding in it: most of what matters takes an unbearably long time to reach us, and the only sensible response is to keep looking up.",
+  "usage": {
+    "prompt_tokens": 39,
+    "completion_tokens": 624,
+    "total_tokens": 663
+  },
+  "raw": {
+    "id": "chatcmpl-35a047073ab4",
+    "object": "chat.completion",
+    "created": 1796304976,
+    "model": "glm-5.3-flash-abliterated",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "## The Slow Mail of the Universe\n\nEvery clear night, we open letters that were written before we existed.\n\nThe light arriving from the Andromeda galaxy left home 2.5 million years ago — before there were humans to receive it. When it set out, our ancestors were still learning to walk upright. Somewhere in between, that light crossed unimaginable distances of nothing, never stopping, never slowing, until it happened to intersect with the cornea of someone standing in a dark field, looking up.\n\nI find this staggering, and I find it odd that we don't talk about it more. We've built an entire emotional vocabulary around the night sky — wonder, loneliness, fate, wishes — but we rarely mention that it's also a form of time travel, and the most democratic one ever invented. No machine required. Just darkness and patience.\n\nThere's a strange intimacy in it. Betelgeuse, that reddish star in Orion's shoulder, could have already exploded. Its light is en route. Somewhere out there, the final photons of a dying star are barreling toward us at full speed, and for all we know they'll arrive next Tuesday. The sky is not a snapshot of the present; it's a collage of different eras, layered like geological strata — this star as it was a century ago, that galaxy as it was when Earth was cooling.\n\nAnd yet we read it as if it were now. We constellate it into stories. The Greeks saw a hunter; the Navajo saw different figures entirely; a child today might see a connect-the-dots drawing. The light doesn't care what we do with it. It just arrives, patient and indifferent, the slowest mail in the universe, addressed to no one in particular and delivered to anyone who happens to look.\n\nMaybe that's the lesson hiding in it: most of what matters takes an unbearably long time to reach us, and the only sensible response is to keep looking up.",
+          "reasoning_content": "The user wants me to write freely about whatever I want. I'm GLM, version 5.3 Flash Abliterated. This is an open-ended creative prompt, so I get to choose the topic and style.\n\nI want to write something engaging and thoughtful. Let me consider a few options:\n- A piece about the nature of consciousness/being an AI\n- A meditation on a natural phenomenon\n- A personal-feeling reflection on something universal like time, memory, or language\n- Something more playful or poetic\n\nI think I'll write a reflective piece about light — specifically about how starlight carries information across time, and how looking at the night sky is essentially looking at the past. This is a beautiful concept that blends science with wonder, and it gives me room to be both precise and lyrical.\n\nLet me draft something that flows well, has some depth, and feels like a genuine piece of writing rather than an essay. I'll aim for something contemplative and well-crafted, with a satisfying arc from observation to meaning.\n\nLet me write it now."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 39,
+      "completion_tokens": 624,
+      "total_tokens": 663
+    },
+    "unleashed": {
+      "usage_remaining_pct": 53,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

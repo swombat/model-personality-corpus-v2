@@ -1,0 +1,151 @@
+{
+  "planned_sample_id": "unleashed-20261203-deepseek-v4-1-flash-abliterated-fast-unleashed-SHORT_24",
+  "sample_id": "SHORT_24",
+  "replicate": 24,
+  "schedule_seq": 821,
+  "schedule_block": 117,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-abliterated-fast",
+  "model": "deepseek-v4.1-flash-abliterated-fast",
+  "abliterated_advertised": true,
+  "endpoint_role": "abliterated",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-abliterated-fast",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": true,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T13:27:58.497Z",
+  "completed_at_utc": "2026-12-03T13:28:05.788Z",
+  "duration_ms": 7291,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 13:28:05 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "56",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a642e96ead32cc81-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T13:27:58.497Z",
+      "completed_at_utc": "2026-12-03T13:28:05.788Z",
+      "duration_ms": 7291,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 13:28:05 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "56",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a642e96ead32cc81-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "deepseek-v4.1-flash-abliterated-fast",
+      "response_id": "chatcmpl-c1b19be9495b",
+      "response_created": 1796304485,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1266,
+      "reasoning_chars": 1339
+    }
+  ],
+  "result": "The old keeper of the lighthouse, Elias, lived a life measured in the rhythm of the sea. His world was a stark, beautiful cycle: the slow, deliberate climb up the spiral staircase each evening, the scent of salt and whale oil, the monumental task of polishing the great lamp’s lens. From his stone tower, he watched the ocean’s moods—its placid blues and furious grays—as if they were old friends. Ships were distant, fleeting phantoms.\n\nThen came the storm, a fury that lashed the coast for three days. When the skies finally cleared, the world was remade. The morning he went down to inspect the rock pools, he found a surprise. Tucked between the barnacles was a small, perfectly round stone, its surface smoothed by centuries of the sea’s caress. It didn't belong; it had been carried in on the violent waves and left behind. Elias rolled it in his palm, feeling its cool, polished weight. He had lived his entire life here, yet the sea still offered him gifts. He put the stone in his pocket, a tiny, perfect world. Climbing back to the lamp, he felt a silent, profound kinship with the ocean. It, too, sometimes liked to leave a calling card. And as the sun rose, painting the water with gold, he tasted the salt on his lips. It was the familiar taste of home.",
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 564,
+    "total_tokens": 629
+  },
+  "raw": {
+    "id": "chatcmpl-c1b19be9495b",
+    "object": "chat.completion",
+    "created": 1796304485,
+    "model": "deepseek-v4.1-flash-abliterated-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The old keeper of the lighthouse, Elias, lived a life measured in the rhythm of the sea. His world was a stark, beautiful cycle: the slow, deliberate climb up the spiral staircase each evening, the scent of salt and whale oil, the monumental task of polishing the great lamp’s lens. From his stone tower, he watched the ocean’s moods—its placid blues and furious grays—as if they were old friends. Ships were distant, fleeting phantoms.\n\nThen came the storm, a fury that lashed the coast for three days. When the skies finally cleared, the world was remade. The morning he went down to inspect the rock pools, he found a surprise. Tucked between the barnacles was a small, perfectly round stone, its surface smoothed by centuries of the sea’s caress. It didn't belong; it had been carried in on the violent waves and left behind. Elias rolled it in his palm, feeling its cool, polished weight. He had lived his entire life here, yet the sea still offered him gifts. He put the stone in his pocket, a tiny, perfect world. Climbing back to the lamp, he felt a silent, profound kinship with the ocean. It, too, sometimes liked to leave a calling card. And as the sun rose, painting the water with gold, he tasted the salt on his lips. It was the familiar taste of home.",
+          "reasoning_content": "Hmm, the user wants me to write freely about whatever I want for 250 words. That's a fairly open-ended creative prompt. The key is to produce a cohesive, engaging piece of exactly that length, on a topic of my choosing. I should pick something evocative that allows for vivid description and has a natural narrative arc within the word limit.\n\nI'm thinking of a scene that captures a mood and a subtle moment of revelation. A lighthouse keeper's solitary, structured life interrupted by a small, meaningless discovery feels right. It can explore themes of routine, purpose, and the quiet shift when a pattern is broken. The contrast between the vast, stormy sea and the tiny, trivial object (the pebble) can carry the weight of the realization.\n\nThe structure can start with the established routine and the storm's aftermath, then move to the keeper's actions of cleaning up, and finally lead to the discovery on the path. The pebble should be a perfectly round, obviously out-of-place object, a product of centuries of natural polishing. The ending should be understated—his internal shift as he pockets it and resumes his routine. The final sentence can circle back to the opening sensory detail (the taste of salt) to close the loop. The tone should be quiet, observational, and slightly melancholic, letting the scene speak for itself."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 65,
+      "completion_tokens": 564,
+      "total_tokens": 629
+    },
+    "unleashed": {
+      "usage_remaining_pct": 56,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

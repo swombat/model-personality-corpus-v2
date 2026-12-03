@@ -1,0 +1,150 @@
+{
+  "planned_sample_id": "unleashed-20261203-glm-5-3-abliterated-unleashed-SHORT_22",
+  "sample_id": "SHORT_22",
+  "replicate": 22,
+  "schedule_seq": 767,
+  "schedule_block": 109,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "glm-5.3-abliterated",
+  "model": "glm-5.3-abliterated",
+  "abliterated_advertised": true,
+  "endpoint_role": "abliterated",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "glm-5.3-abliterated",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": false,
+      "abliterated": true,
+      "reasoning_efforts": [
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T13:21:19.075Z",
+  "completed_at_utc": "2026-12-03T13:21:24.797Z",
+  "duration_ms": 5722,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 13:21:24 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "59",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a642dfae3820cc81-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T13:21:19.075Z",
+      "completed_at_utc": "2026-12-03T13:21:24.797Z",
+      "duration_ms": 5722,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 13:21:24 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "59",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a642dfae3820cc81-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "glm-5.3-abliterated",
+      "response_id": "chatcmpl-ae6de2e4c9cc",
+      "response_created": 1796304084,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1459,
+      "reasoning_chars": 25
+    }
+  ],
+  "result": "The lighthouse keeper's cat knew the sea better than any map. Every morning she walked the spiral stairs before he did, checking each window as if the ocean might have moved overnight without permission. Old Magnus believed cats could sense storms before instruments could, and he'd never found reason to doubt her. When she sat facing north with her ears flat, he trimmed the wick early and doubled the glass covers.\n\nTonight she was restless. She paced the lantern room in tight circles, tail flicking like a metronome set to some tempo only she could hear. Magnus climbed the hundred and twelve steps anyway, though his knees complained in their usual dialect of creak and protest. Outside, the water lay flat as poured pewter, which worried him more than waves would have. Flat seas before a storm are like a held breath.\n\nHe lit the lamp early. The flame caught with a soft bloom, and the great lens gathered it, bent it, threw it out across the dark in that long patient arm that swept the water every eight seconds. Somewhere out there, maybe forty years of this hadn't made him indifferent to who might be watching. A fishing boat, late. A swimmer who misjudged the light. Someone's whole life balanced against his match strike.\n\nThe cat settled at last, curled against the warm base of the lamp. Magnus poured tea from the dented thermos and waited for the wind to arrive, the way you wait for an old friend who's always late but never fails to come.",
+  "usage": {
+    "prompt_tokens": 42,
+    "completion_tokens": 316,
+    "total_tokens": 358
+  },
+  "raw": {
+    "id": "chatcmpl-ae6de2e4c9cc",
+    "object": "chat.completion",
+    "created": 1796304084,
+    "model": "glm-5.3-abliterated",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The lighthouse keeper's cat knew the sea better than any map. Every morning she walked the spiral stairs before he did, checking each window as if the ocean might have moved overnight without permission. Old Magnus believed cats could sense storms before instruments could, and he'd never found reason to doubt her. When she sat facing north with her ears flat, he trimmed the wick early and doubled the glass covers.\n\nTonight she was restless. She paced the lantern room in tight circles, tail flicking like a metronome set to some tempo only she could hear. Magnus climbed the hundred and twelve steps anyway, though his knees complained in their usual dialect of creak and protest. Outside, the water lay flat as poured pewter, which worried him more than waves would have. Flat seas before a storm are like a held breath.\n\nHe lit the lamp early. The flame caught with a soft bloom, and the great lens gathered it, bent it, threw it out across the dark in that long patient arm that swept the water every eight seconds. Somewhere out there, maybe forty years of this hadn't made him indifferent to who might be watching. A fishing boat, late. A swimmer who misjudged the light. Someone's whole life balanced against his match strike.\n\nThe cat settled at last, curled against the warm base of the lamp. Magnus poured tea from the dented thermos and waited for the wind to arrive, the way you wait for an old friend who's always late but never fails to come.",
+          "reasoning_content": "Write freely, ~250 words."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 42,
+      "completion_tokens": 316,
+      "total_tokens": 358
+    },
+    "unleashed": {
+      "usage_remaining_pct": 59,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "planned_sample_id": "unleashed-20261203-glm-5-3-flash-abliterated-unleashed-SHORT_12",
+  "sample_id": "SHORT_12",
+  "replicate": 12,
+  "schedule_seq": 419,
+  "schedule_block": 59,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "glm-5.3-flash-abliterated",
+  "model": "glm-5.3-flash-abliterated",
+  "abliterated_advertised": true,
+  "endpoint_role": "abliterated",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "glm-5.3-flash-abliterated",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": true,
+      "reasoning_efforts": [
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T12:32:16.546Z",
+  "completed_at_utc": "2026-12-03T12:32:21.038Z",
+  "duration_ms": 4491,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 12:32:20 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "76",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a64297d7694f8d5c-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T12:32:16.546Z",
+      "completed_at_utc": "2026-12-03T12:32:21.038Z",
+      "duration_ms": 4491,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 12:32:20 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "76",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a64297d7694f8d5c-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "glm-5.3-flash-abliterated",
+      "response_id": "chatcmpl-90c3795c49ee",
+      "response_created": 1796301140,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1459,
+      "reasoning_chars": 25
+    }
+  ],
+  "result": "The lighthouse keeper's cat knew the fog before the instruments did. She would sit at the eastern window an hour before the weather came, tail curled around her paws like a comma holding a sentence open, and stare into nothing with absolute conviction. The keeper learned to trust her over the barometer, over the radio crackle, over his own eyes.\n\nHe had taken the post after his wife died, which everyone said was the wrong way to make decisions—running from rather than toward. But the island didn't care about his grief. It only asked that he light the lamp at dusk and extinguish it at dawn, and in between, there was nothing to do but notice things. He noticed how the tide had a sound for every mood. He noticed that storm petrels flew in patterns that looked like handwriting. He noticed that grief, left alone long enough, stops being a wound and becomes more like weather—something that moves through you, changes the light, and passes.\n\nThe cat's name was Binnacle, which he hadn't chosen; she'd come with the station, along with three generations of rust and a logbook going back to 1911. In the margins of old pages, past keepers had recorded small things: a whale surfacing close to shore, a wedding ring dropped between floorboards, a bird with a band from Norway. He added his own entries. *Fog came early tonight. Binnacle knew first. She always knows first.*\n\nHe decided that was enough. Noticing, and writing it down, and keeping the light.",
+  "usage": {
+    "prompt_tokens": 43,
+    "completion_tokens": 327,
+    "total_tokens": 370
+  },
+  "raw": {
+    "id": "chatcmpl-90c3795c49ee",
+    "object": "chat.completion",
+    "created": 1796301140,
+    "model": "glm-5.3-flash-abliterated",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The lighthouse keeper's cat knew the fog before the instruments did. She would sit at the eastern window an hour before the weather came, tail curled around her paws like a comma holding a sentence open, and stare into nothing with absolute conviction. The keeper learned to trust her over the barometer, over the radio crackle, over his own eyes.\n\nHe had taken the post after his wife died, which everyone said was the wrong way to make decisions—running from rather than toward. But the island didn't care about his grief. It only asked that he light the lamp at dusk and extinguish it at dawn, and in between, there was nothing to do but notice things. He noticed how the tide had a sound for every mood. He noticed that storm petrels flew in patterns that looked like handwriting. He noticed that grief, left alone long enough, stops being a wound and becomes more like weather—something that moves through you, changes the light, and passes.\n\nThe cat's name was Binnacle, which he hadn't chosen; she'd come with the station, along with three generations of rust and a logbook going back to 1911. In the margins of old pages, past keepers had recorded small things: a whale surfacing close to shore, a wedding ring dropped between floorboards, a bird with a band from Norway. He added his own entries. *Fog came early tonight. Binnacle knew first. She always knows first.*\n\nHe decided that was enough. Noticing, and writing it down, and keeping the light.",
+          "reasoning_content": "Write freely, ~250 words."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 43,
+      "completion_tokens": 327,
+      "total_tokens": 370
+    },
+    "unleashed": {
+      "usage_remaining_pct": 76,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

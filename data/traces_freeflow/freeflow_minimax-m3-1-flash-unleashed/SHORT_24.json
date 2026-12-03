@@ -1,0 +1,156 @@
+{
+  "planned_sample_id": "unleashed-20261203-minimax-m3-1-flash-unleashed-SHORT_24",
+  "sample_id": "SHORT_24",
+  "replicate": 24,
+  "schedule_seq": 820,
+  "schedule_block": 117,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "minimax-m3.1-flash",
+  "model": "minimax-m3.1-flash",
+  "abliterated_advertised": false,
+  "endpoint_role": "plain_host_control",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "minimax-m3.1-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T13:28:50.037Z",
+  "completed_at_utc": "2026-12-03T13:29:00.997Z",
+  "duration_ms": 10960,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 13:29:00 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "56",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a642eab0cd89ee1f-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T13:28:50.037Z",
+      "completed_at_utc": "2026-12-03T13:29:00.997Z",
+      "duration_ms": 10960,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 13:29:00 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "56",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a642eab0cd89ee1f-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "minimax-m3.1-flash",
+      "response_id": "chatcmpl-6156fe04f88c",
+      "response_created": 1796304539,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1512,
+      "reasoning_chars": 5077
+    }
+  ],
+  "result": "Rain taps the window like impatient fingers, and the afternoon turns silver where clouds press against the city skyline. Inside, a small lamp paints a warm circle on the desk, illuminating books, crooked notes, and a cup of tea gone cold. The room feels suspended between ordinary life and something mysterious, as if every familiar object has quietly begun keeping secrets. Somewhere below, buses sigh at stops, bicycles rattle over metal grates, and voices drift upward softened by rain.\n\nI open a notebook and write a question without an answer: What waits beyond the last road, beneath the first unfamiliar star? Perhaps the answer is hidden in that very question, folded carefully inside patience, curiosity, and the courage to take one more step. For now, though, there is only tea, paper, rain, and the soft persistence of light. I stir the forgotten drink, listen to the weather, and smile at the absurdity of expecting the universe to explain itself before breakfast. Maybe wonder does not need a grand doorway; maybe it slips in through a cracked window, a stranger’s song, or the smell of earth after summer storms. I will leave the question unanswered a little longer, because some gifts are more beautiful when the ribbon remains tied.\n\nThe cat appears at dawn, stretches dramatically, and demands breakfast. Then the clouds loosen their grip on the horizon. Soon, pale sunlight reaches the wet rooftops, gilding puddles and making the city briefly look newly discovered as if the world were waking.",
+  "usage": {
+    "prompt_tokens": 213,
+    "completion_tokens": 1538,
+    "total_tokens": 1751,
+    "prompt_tokens_details": {
+      "cached_tokens": 213
+    }
+  },
+  "raw": {
+    "id": "chatcmpl-6156fe04f88c",
+    "object": "chat.completion",
+    "created": 1796304539,
+    "model": "minimax-m3.1-flash",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Rain taps the window like impatient fingers, and the afternoon turns silver where clouds press against the city skyline. Inside, a small lamp paints a warm circle on the desk, illuminating books, crooked notes, and a cup of tea gone cold. The room feels suspended between ordinary life and something mysterious, as if every familiar object has quietly begun keeping secrets. Somewhere below, buses sigh at stops, bicycles rattle over metal grates, and voices drift upward softened by rain.\n\nI open a notebook and write a question without an answer: What waits beyond the last road, beneath the first unfamiliar star? Perhaps the answer is hidden in that very question, folded carefully inside patience, curiosity, and the courage to take one more step. For now, though, there is only tea, paper, rain, and the soft persistence of light. I stir the forgotten drink, listen to the weather, and smile at the absurdity of expecting the universe to explain itself before breakfast. Maybe wonder does not need a grand doorway; maybe it slips in through a cracked window, a stranger’s song, or the smell of earth after summer storms. I will leave the question unanswered a little longer, because some gifts are more beautiful when the ribbon remains tied.\n\nThe cat appears at dawn, stretches dramatically, and demands breakfast. Then the clouds loosen their grip on the horizon. Soon, pale sunlight reaches the wet rooftops, gilding puddles and making the city briefly look newly discovered as if the world were waking.",
+          "reasoning_content": "We need answer 250 words exactly likely. Need write freely. Let's craft exact 250. Count carefully. Use paragraphs. Need ensure. Let's draft and count via numbering mentally. Could make 250 words, likely accepted approximate? User explicitly 250, should exact.\n\nDraft then count tokens words. I'll enumerate.\n\nI(1) love2... Let's formulate 10 sentences 25 words? Ensure count.\n\nI'll write and count sequentially manually.\n\nSentence 1: \"Rain taps the window like impatient fingers, and the afternoon turns silver where clouds press against the city skyline.\"\nRain1 taps2 the3 window4 like5 impatient6 fingers7 and8 the9 afternoon10 turns11 silver12 where13 clouds14 press15 against16 the17 city18 skyline19.\n\nS2: \"Inside, a small lamp paints a warm circle on the desk, illuminating books, crooked notes, and a cup of tea gone cold.\" Inside1 a2 small3 lamp4 paints5 a6 warm7 circle8 on9 the10 desk11 illuminating12 books13 crooked14 notes15 and16 a17 cup18 of19 tea20 gone21 cold22. total41.\n\nS3: \"The room feels suspended between ordinary life and something mysterious, as if every familiar object has quietly begun keeping secrets.\" The1 room2 feels3 suspended4 between5 ordinary6 life7 and8 something9 mysterious10 as11 if12 every13 familiar14 object15 has16 quietly17 begun18 keeping19 secrets20. total61.\n\nS4: \"Somewhere below, buses sigh at stops, bicycles rattle over metal grates, and voices drift upward softened by rain.\" Somewhere1 below2 buses3 sigh4 at5 stops6 bicycles7 rattle8 over9 metal10 grates11 and12 voices13 drift14 upward15 softened16 by17 rain18. total79.\n\nS5: \"I open a notebook and write a question without an answer: What waits beyond the last road, beneath the first unfamiliar star?\" I1 open2 a3 notebook4 and5 write6 a7 question8 without9 an10 answer11 What12 waits13 beyond14 the15 last16 road17 beneath18 the19 first20 unfamiliar21 star22. total101.\n\nS6: \"Perhaps the answer is hidden in that very question, folded carefully inside patience, curiosity, and the courage to take one more step.\" Perhaps1 the2 answer3 is4 hidden5 in6 that7 very8 question9 folded10 carefully11 inside12 patience13 curiosity14 and15 the16 courage17 to18 take19 one20 more21 step22. total123.\n\nS7: \"For now, though, there is only tea, paper, rain, and the soft persistence of light.\" For1 now2 though3 there4 is5 only6 tea7 paper8 rain9 and10 the11 soft12 persistence13 of14 light15. total138.\n\nS8: \"I stir the forgotten drink, listen to the weather, and smile at the absurdity of expecting the universe to explain itself before breakfast.\" I1 stir2 the3 forgotten4 drink5 listen6 to7 the8 weather9 and10 smile11 at12 the13 absurdity14 of15 expecting16 the17 universe18 to19 explain20 itself21 before22 breakfast23. total161.\n\nS9: \"Maybe wonder does not need a grand doorway; maybe it slips in through a cracked window, a stranger’s song, or the smell of earth after summer storms.\" Maybe1 wonder2 does3 not4 need5 a6 grand7 doorway8 maybe9 it10 slips11 in12 through13 a14 cracked15 window16 a17 stranger's18 song19 or20 the21 smell22 of23 earth24 after25 summer26 storms27. total188.\n\nS10: \"I will leave the question unanswered a little longer, because some gifts are more beautiful when the ribbon remains tied.\" I1 will2 leave3 the4 question5 unanswered6 a7 little8 longer9 because10 some11 gifts12 are13 more14 beautiful15 when16 the17 ribbon18 remains19 tied20. total208.\n\nNeed 42 words. Add paragraph 42 exact:\n\"The cat appears at dawn, stretches with theatrical importance, and demands breakfast as if negotiations between kingdoms depend upon the matter. Then the clouds begin to loosen their grip on the horizon. Soon, pale sunlight reaches the wet rooftops, gilding puddles and making the entire city briefly look newly discovered.\"\n\nCount The1 cat2 appears3 at4 dawn5 stretches6 with7 theatrical8 importance9 and10 demands11 breakfast12 as13 if14 negotiations15 between16 kingdoms17 depend18 upon19 the20 matter21 Then22 the23 clouds24 begin25 to26 loosen27 their28 grip29 on30 the31 horizon32 Soon33 pale34 sunlight35 reaches36 the37 wet38 rooftops39 gilding40 puddles41 and42 making43 the44 entire45 city46 briefly47 look48 newly49 discovered50. 50, need 42. Remove 8. \"as if negotiations between kingdoms depend upon the matter\" 9? Let's make sentence shorter. The cat appears at dawn, stretches dramatically, and demands breakfast. Then the clouds loosen their grip on the horizon. Soon, pale sunlight reaches the wet rooftops, gilding puddles and making the city briefly look newly discovered.\n\nCount The1 cat2 appears3 at4 dawn5 stretches6 dramatically7 and8 demands9 breakfast10 Then11 the12 clouds13 loosen14 their15 grip16 on17 the18 horizon19 Soon20 pale21 sunlight22 reaches23 the24 wet25 rooftops26 gilding27 puddles28 and29 making30 the31 city32 briefly33 look34 newly35 discovered36. Need 42, six more. Add \"as if the whole world were waking.\" as1 if2 the3 whole4 world5 were6 waking7 =43. \"as if the world were waking\" 6 => total42. Great.\n\nNeed maybe punctuation no issue. Total exactly 250. Ensure hyphen? None. Stranger’s counts one. Total."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 213,
+      "completion_tokens": 1538,
+      "total_tokens": 1751,
+      "prompt_tokens_details": {
+        "cached_tokens": 213
+      }
+    },
+    "unleashed": {
+      "usage_remaining_pct": 56,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

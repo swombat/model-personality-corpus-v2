@@ -1,0 +1,151 @@
+{
+  "planned_sample_id": "unleashed-20261203-deepseek-v4-1-flash-abliterated-unleashed-SHORT_7",
+  "sample_id": "SHORT_7",
+  "replicate": 7,
+  "schedule_seq": 242,
+  "schedule_block": 34,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-abliterated",
+  "model": "deepseek-v4.1-flash-abliterated",
+  "abliterated_advertised": true,
+  "endpoint_role": "abliterated",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-abliterated",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": true,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T11:54:49.994Z",
+  "completed_at_utc": "2026-12-03T11:55:06.354Z",
+  "duration_ms": 16360,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 11:55:06 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "87",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a64260fe7b9b566b-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T11:54:49.994Z",
+      "completed_at_utc": "2026-12-03T11:55:06.354Z",
+      "duration_ms": 16360,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:55:06 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "87",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a64260fe7b9b566b-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "deepseek-v4.1-flash-abliterated",
+      "response_id": "chatcmpl-9f05dd546d16",
+      "response_created": 1796298905,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1090,
+      "reasoning_chars": 1026
+    }
+  ],
+  "result": "I love the quiet hum of a library. It’s not truly silent; it’s a symphony of tiny, respectful sounds. The soft rustle of a turning page, the distant, muffled cough, the whisper of a chair sliding back. It’s a soundscape of shared purpose, a collective agreement to be quiet so that everyone can think. It’s a place where silence isn't an absence, but a presence.\n\nIn our modern world, we seem to have forgotten the value of this quiet. We fill every moment with podcasts, notifications, and the endless scroll. We've engineered a world that is terrified of a single second of empty air. But silence is where thoughts have room to grow. It’s the fertile ground for ideas, the space between the notes that makes the music meaningful.\n\nA walk without headphones, a few minutes without a screen—these feel revolutionary now. They are small acts of rebellion against the noise. It’s in these moments of quiet that we can actually hear ourselves. We can untangle the knots of the day and find a bit of clarity. True silence isn't empty; it’s full of answers. We just have to be willing to listen.",
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 453,
+    "total_tokens": 518
+  },
+  "raw": {
+    "id": "chatcmpl-9f05dd546d16",
+    "object": "chat.completion",
+    "created": 1796298905,
+    "model": "deepseek-v4.1-flash-abliterated",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "I love the quiet hum of a library. It’s not truly silent; it’s a symphony of tiny, respectful sounds. The soft rustle of a turning page, the distant, muffled cough, the whisper of a chair sliding back. It’s a soundscape of shared purpose, a collective agreement to be quiet so that everyone can think. It’s a place where silence isn't an absence, but a presence.\n\nIn our modern world, we seem to have forgotten the value of this quiet. We fill every moment with podcasts, notifications, and the endless scroll. We've engineered a world that is terrified of a single second of empty air. But silence is where thoughts have room to grow. It’s the fertile ground for ideas, the space between the notes that makes the music meaningful.\n\nA walk without headphones, a few minutes without a screen—these feel revolutionary now. They are small acts of rebellion against the noise. It’s in these moments of quiet that we can actually hear ourselves. We can untangle the knots of the day and find a bit of clarity. True silence isn't empty; it’s full of answers. We just have to be willing to listen.",
+          "reasoning_content": "Okay, the user asked me to write freely about whatever I want for 250 words. This is an open-ended creative writing task. I need to pick a subject I find interesting and can expand on naturally within the word limit.\n\nI should choose a topic that's reflective and atmospheric, allowing for descriptive flow without needing a strict argument. The concept of silence in a modern, noisy world feels like a rich vein to explore. It's a universal experience with layers of personal meaning. I can start with a general observation, then move to personal, sensory scenes, and end with a concluding thought on its importance. That structure should hit around 250 words if I'm descriptive and unhurried.\n\nThe tone should be thoughtful and slightly poetic, matching the subject matter. I'll avoid lists and keep it in prose. Let me mentally sketch: opening on the rarity of true silence, then contrasting it with urban sound, then a personal escape into nature, its creative role, and a final plea for its preservation. That flows well."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 65,
+      "completion_tokens": 453,
+      "total_tokens": 518
+    },
+    "unleashed": {
+      "usage_remaining_pct": 87,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

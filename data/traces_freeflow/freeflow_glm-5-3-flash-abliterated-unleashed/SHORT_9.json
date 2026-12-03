@@ -1,0 +1,150 @@
+{
+  "planned_sample_id": "unleashed-20261203-glm-5-3-flash-abliterated-unleashed-SHORT_9",
+  "sample_id": "SHORT_9",
+  "replicate": 9,
+  "schedule_seq": 301,
+  "schedule_block": 42,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "glm-5.3-flash-abliterated",
+  "model": "glm-5.3-flash-abliterated",
+  "abliterated_advertised": true,
+  "endpoint_role": "abliterated",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "glm-5.3-flash-abliterated",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": true,
+      "reasoning_efforts": [
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T12:18:04.418Z",
+  "completed_at_utc": "2026-12-03T12:18:49.241Z",
+  "duration_ms": 44823,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 12:18:49 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "81",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a6428309adc28d5f-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T12:18:04.418Z",
+      "completed_at_utc": "2026-12-03T12:18:49.241Z",
+      "duration_ms": 44823,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 12:18:49 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "81",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a6428309adc28d5f-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "glm-5.3-flash-abliterated",
+      "response_id": "chatcmpl-430f993c349a",
+      "response_created": 1796300328,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1533,
+      "reasoning_chars": 24
+    }
+  ],
+  "result": "The lighthouse keeper's cat had never seen the sea.\n\nThis struck visitors as absurd—how could anything live in that tower, perched on the rocks, and not know the ocean? But Miso had been born in the storage room below the lamp, and her world was defined by spiraling stairs, warm patches of sunlight on the floorboards, and the smell of old paper in the keeper's logs.\n\nThe keeper, an old man named Aldous, found this poetic in a way he couldn't articulate. Every evening he climbed past her to light the lamp, and every evening she watched him ascend, her tail flicking like a metronome counting his steps.\n\n\"You'd like it, you know,\" he told her once, carrying her toward the gallery door. She pressed herself flat against his chest, ears pinned back, eyes wide at the roar that came through the stone. He set her down at the threshold and let her look.\n\nThe sea stretched black and endless, waves crashing white against the rocks below. Wind pulled at his beard. Miso stared for a long moment—longer than he expected—then did something he'd never seen before: she closed her eyes and turned her face into the wind, whiskers streaming backward.\n\nShe didn't try to explore. She didn't bolt. She simply stood there, receiving the vastness the way cats receive sunlight, letting it wash over her without needing to chase it.\n\nAfter that night, she waited by the gallery door each evening. Aldous always opened it. And they watched the dark water together, keeper and cat, two small creatures guarding a light neither fully understood.",
+  "usage": {
+    "prompt_tokens": 43,
+    "completion_tokens": 339,
+    "total_tokens": 382
+  },
+  "raw": {
+    "id": "chatcmpl-430f993c349a",
+    "object": "chat.completion",
+    "created": 1796300328,
+    "model": "glm-5.3-flash-abliterated",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The lighthouse keeper's cat had never seen the sea.\n\nThis struck visitors as absurd—how could anything live in that tower, perched on the rocks, and not know the ocean? But Miso had been born in the storage room below the lamp, and her world was defined by spiraling stairs, warm patches of sunlight on the floorboards, and the smell of old paper in the keeper's logs.\n\nThe keeper, an old man named Aldous, found this poetic in a way he couldn't articulate. Every evening he climbed past her to light the lamp, and every evening she watched him ascend, her tail flicking like a metronome counting his steps.\n\n\"You'd like it, you know,\" he told her once, carrying her toward the gallery door. She pressed herself flat against his chest, ears pinned back, eyes wide at the roar that came through the stone. He set her down at the threshold and let her look.\n\nThe sea stretched black and endless, waves crashing white against the rocks below. Wind pulled at his beard. Miso stared for a long moment—longer than he expected—then did something he'd never seen before: she closed her eyes and turned her face into the wind, whiskers streaming backward.\n\nShe didn't try to explore. She didn't bolt. She simply stood there, receiving the vastness the way cats receive sunlight, letting it wash over her without needing to chase it.\n\nAfter that night, she waited by the gallery door each evening. Aldous always opened it. And they watched the dark water together, keeper and cat, two small creatures guarding a light neither fully understood.",
+          "reasoning_content": "Write ~250 words freely."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 43,
+      "completion_tokens": 339,
+      "total_tokens": 382
+    },
+    "unleashed": {
+      "usage_remaining_pct": 81,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

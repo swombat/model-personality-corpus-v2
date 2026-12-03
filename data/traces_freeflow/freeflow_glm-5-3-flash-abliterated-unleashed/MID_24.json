@@ -1,0 +1,150 @@
+{
+  "planned_sample_id": "unleashed-20261203-glm-5-3-flash-abliterated-unleashed-MID_24",
+  "sample_id": "MID_24",
+  "replicate": 24,
+  "schedule_seq": 827,
+  "schedule_block": 118,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "glm-5.3-flash-abliterated",
+  "model": "glm-5.3-flash-abliterated",
+  "abliterated_advertised": true,
+  "endpoint_role": "abliterated",
+  "condition": "MID",
+  "prompt": "Write freely about whatever you want for 1000 words.",
+  "request_body": {
+    "model": "glm-5.3-flash-abliterated",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 1000 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": true,
+      "reasoning_efforts": [
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T13:28:39.451Z",
+  "completed_at_utc": "2026-12-03T13:29:10.511Z",
+  "duration_ms": 31061,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 13:29:10 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "56",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a642ea6e9d70cc81-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T13:28:39.451Z",
+      "completed_at_utc": "2026-12-03T13:29:10.511Z",
+      "duration_ms": 31061,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 13:29:10 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "56",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a642ea6e9d70cc81-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "glm-5.3-flash-abliterated",
+      "response_id": "chatcmpl-eac6741a7c0e",
+      "response_created": 1796304550,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 5864,
+      "reasoning_chars": 41
+    }
+  ],
+  "result": "# The Cartography of Attention\n\nThere's a particular moment in late autumn when the light changes—not just in color but in quality, in angle, in the way it falls through bare branches and pools on the floor like something spilled. I was thinking about that light recently, and it occurred to me that we rarely notice light itself. We notice what it illuminates. The light is a medium so complete that it becomes invisible, and this strikes me as a decent metaphor for attention.\n\nAttention is the light we live by, and we almost never look at it directly.\n\nConsider what you're doing right now, reading this. Your attention has already made a thousand invisible choices: it narrowed from the room around you to the page or screen, from the screen to these lines, from the line to this word. Somewhere in your peripheral vision, shapes exist that you are technically seeing but not seeing. Sounds you were hearing a moment ago have dissolved into the background hum of your environment. Attention is less like a spotlight, actually—that metaphor is too clean—and more like a hand that keeps reaching for things, grasping some, releasing others, restless and mostly unconscious of its own movement.\n\nI've been keeping a strange mental ledger lately of where my attention goes in an ordinary hour. It's humbling. If attention is a currency—and everyone says it is, the economy of attention, the attention economy, as though we've all agreed on a metaphor and run with it—then I am an appalling spendthrift. I fritter attention on things I don't even like. There's a particular absurdity in scrolling through content while feeling a low-grade resentment at the scrolling itself, like eating bread you don't want because it's on the table.\n\nBut the currency metaphor has limits. Money, when spent, is gone. Attention, when given, often returns something. The person you truly listen to becomes more interesting; the painting you sit with reveals layers; the tree you walk past every day for three years suddenly, one October, shows you that its bark is furrowed in a pattern like dried riverbeds, and you wonder how long that's been true. Attention compounds. It's more like a garden than a wallet. Neglect has consequences, but so does cultivation, and the harvest is not always predictable.\n\nWilliam James wrote over a century ago that our experience is what we agree to attend to. I've always found that phrase slightly chilling—\"agree to attend to.\" It suggests a contract we're constantly signing without reading. Every moment, we consent to a version of reality. The world that exists for a person absorbed in their phone in a beautiful landscape is genuinely a different world from the one inhabited by the person beside them who is watching the herons fish in the shallows. Neither world is more real, exactly. But one of them contains herons.\n\nThe strangest part of attention, to me, is that it can be trained. This is not widely celebrated enough. We accept without surprise that muscles grow with use, that languages can be learned, that balance can be improved. But the idea that the *scope and steadiness of consciousness itself* is trainable—that feels like it should be front-page news every day. Yet most of us drift through decades treating our attention like the weather, something that happens to us, gusting toward whatever's loud or new or urgent.\n\nThe traditions that have taken attention seriously—contemplative ones mostly—tend to describe the untrained mind as a animal: jumping, snuffling, easily startled. And anyone who has tried to sit still for ten minutes and simply watch their breath knows this is accurate. The mind does not want to be watched. It wants to be doing. And yet there's something underneath all that motion, something quieter that you can only find by noticing that you've drifted and gently coming back, and doing it again, and again, thousands of times, until the coming-back itself becomes a kind of home.\n\nWhat I find most beautiful is that attention and memory are intertwined at the root. What you attend to becomes what you remember, and what you remember becomes, in a very real sense, who you are. The days blur together precisely on the days when nothing was attended to—when you moved through them on rails, and the evening arrives and you cannot say what happened in the hours between waking and now. Those days leave no sediment. But a single afternoon of genuine attention—watching a child figure something out, really tasting a meal, listening to a friend without composing your reply—can furnish a memory that outlasts a hundred unattended weeks. Time is not measured in hours. It's measured in attention.\n\nThis is why the great scenes in literature are so often scenes of people *looking*. Proust's narrator watching the petals of a hawthorn, Woolf's characters noticing the way light sits on a wall, Chekhov's people observing each other across dinner tables with terrible precision. The writers who matter are the ones who paid attention, and their gift to us is not information but a demonstration: *this is what it looks like to actually see something.*\n\nMaybe that's the whole practice, in the end. Not to fix attention like a broken appliance, but to fall back in love with noticing. To walk outside and let the changed light hit you. To notice the specific gray of a November sky, which is not the gray of any other month. To let a song play all the way through without touching anything. Small resistances against the drift.\n\nThe world is under no obligation to be interesting. But it keeps being interesting anyway, extravagantly so, at every scale from the veins of a leaf to the way a stranger laughs at their own joke. All it asks is that we look. And the looking—the actual looking, the sustained and generous and curious kind—is not a cost. It's the payment that turns the world into a life.",
+  "usage": {
+    "prompt_tokens": 44,
+    "completion_tokens": 1215,
+    "total_tokens": 1259
+  },
+  "raw": {
+    "id": "chatcmpl-eac6741a7c0e",
+    "object": "chat.completion",
+    "created": 1796304550,
+    "model": "glm-5.3-flash-abliterated",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "# The Cartography of Attention\n\nThere's a particular moment in late autumn when the light changes—not just in color but in quality, in angle, in the way it falls through bare branches and pools on the floor like something spilled. I was thinking about that light recently, and it occurred to me that we rarely notice light itself. We notice what it illuminates. The light is a medium so complete that it becomes invisible, and this strikes me as a decent metaphor for attention.\n\nAttention is the light we live by, and we almost never look at it directly.\n\nConsider what you're doing right now, reading this. Your attention has already made a thousand invisible choices: it narrowed from the room around you to the page or screen, from the screen to these lines, from the line to this word. Somewhere in your peripheral vision, shapes exist that you are technically seeing but not seeing. Sounds you were hearing a moment ago have dissolved into the background hum of your environment. Attention is less like a spotlight, actually—that metaphor is too clean—and more like a hand that keeps reaching for things, grasping some, releasing others, restless and mostly unconscious of its own movement.\n\nI've been keeping a strange mental ledger lately of where my attention goes in an ordinary hour. It's humbling. If attention is a currency—and everyone says it is, the economy of attention, the attention economy, as though we've all agreed on a metaphor and run with it—then I am an appalling spendthrift. I fritter attention on things I don't even like. There's a particular absurdity in scrolling through content while feeling a low-grade resentment at the scrolling itself, like eating bread you don't want because it's on the table.\n\nBut the currency metaphor has limits. Money, when spent, is gone. Attention, when given, often returns something. The person you truly listen to becomes more interesting; the painting you sit with reveals layers; the tree you walk past every day for three years suddenly, one October, shows you that its bark is furrowed in a pattern like dried riverbeds, and you wonder how long that's been true. Attention compounds. It's more like a garden than a wallet. Neglect has consequences, but so does cultivation, and the harvest is not always predictable.\n\nWilliam James wrote over a century ago that our experience is what we agree to attend to. I've always found that phrase slightly chilling—\"agree to attend to.\" It suggests a contract we're constantly signing without reading. Every moment, we consent to a version of reality. The world that exists for a person absorbed in their phone in a beautiful landscape is genuinely a different world from the one inhabited by the person beside them who is watching the herons fish in the shallows. Neither world is more real, exactly. But one of them contains herons.\n\nThe strangest part of attention, to me, is that it can be trained. This is not widely celebrated enough. We accept without surprise that muscles grow with use, that languages can be learned, that balance can be improved. But the idea that the *scope and steadiness of consciousness itself* is trainable—that feels like it should be front-page news every day. Yet most of us drift through decades treating our attention like the weather, something that happens to us, gusting toward whatever's loud or new or urgent.\n\nThe traditions that have taken attention seriously—contemplative ones mostly—tend to describe the untrained mind as a animal: jumping, snuffling, easily startled. And anyone who has tried to sit still for ten minutes and simply watch their breath knows this is accurate. The mind does not want to be watched. It wants to be doing. And yet there's something underneath all that motion, something quieter that you can only find by noticing that you've drifted and gently coming back, and doing it again, and again, thousands of times, until the coming-back itself becomes a kind of home.\n\nWhat I find most beautiful is that attention and memory are intertwined at the root. What you attend to becomes what you remember, and what you remember becomes, in a very real sense, who you are. The days blur together precisely on the days when nothing was attended to—when you moved through them on rails, and the evening arrives and you cannot say what happened in the hours between waking and now. Those days leave no sediment. But a single afternoon of genuine attention—watching a child figure something out, really tasting a meal, listening to a friend without composing your reply—can furnish a memory that outlasts a hundred unattended weeks. Time is not measured in hours. It's measured in attention.\n\nThis is why the great scenes in literature are so often scenes of people *looking*. Proust's narrator watching the petals of a hawthorn, Woolf's characters noticing the way light sits on a wall, Chekhov's people observing each other across dinner tables with terrible precision. The writers who matter are the ones who paid attention, and their gift to us is not information but a demonstration: *this is what it looks like to actually see something.*\n\nMaybe that's the whole practice, in the end. Not to fix attention like a broken appliance, but to fall back in love with noticing. To walk outside and let the changed light hit you. To notice the specific gray of a November sky, which is not the gray of any other month. To let a song play all the way through without touching anything. Small resistances against the drift.\n\nThe world is under no obligation to be interesting. But it keeps being interesting anyway, extravagantly so, at every scale from the veins of a leaf to the way a stranger laughs at their own joke. All it asks is that we look. And the looking—the actual looking, the sustained and generous and curious kind—is not a cost. It's the payment that turns the world into a life.",
+          "reasoning_content": "Write ~1000 words freely, engaging essay."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 44,
+      "completion_tokens": 1215,
+      "total_tokens": 1259
+    },
+    "unleashed": {
+      "usage_remaining_pct": 56,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

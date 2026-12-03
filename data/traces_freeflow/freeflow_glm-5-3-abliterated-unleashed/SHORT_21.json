@@ -1,0 +1,150 @@
+{
+  "planned_sample_id": "unleashed-20261203-glm-5-3-abliterated-unleashed-SHORT_21",
+  "sample_id": "SHORT_21",
+  "replicate": 21,
+  "schedule_seq": 705,
+  "schedule_block": 100,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "glm-5.3-abliterated",
+  "model": "glm-5.3-abliterated",
+  "abliterated_advertised": true,
+  "endpoint_role": "abliterated",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "glm-5.3-abliterated",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": false,
+      "abliterated": true,
+      "reasoning_efforts": [
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T13:11:47.336Z",
+  "completed_at_utc": "2026-12-03T13:11:52.273Z",
+  "duration_ms": 4936,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 13:11:52 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "62",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a642d1b8dad9bba2-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T13:11:47.336Z",
+      "completed_at_utc": "2026-12-03T13:11:52.273Z",
+      "duration_ms": 4936,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 13:11:52 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "62",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a642d1b8dad9bba2-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "glm-5.3-abliterated",
+      "response_id": "chatcmpl-aaef035fbe16",
+      "response_created": 1796303511,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1606,
+      "reasoning_chars": 24
+    }
+  ],
+  "result": "There's a particular kind of silence that happens at 3 a.m. that doesn't exist at any other hour. It's not the absence of sound exactly—the refrigerator still hums, a car might pass occasionally—but the quality of the quiet changes. The world seems to hold its breath. Anyone awake at that hour is awake for a reason, and the reasons form a strange invisible community: new parents, night-shift nurses, insomniacs chasing thoughts that won't release them, teenagers who should be asleep, writers staring at blinking cursors.\n\nI think about that community sometimes. All these strangers scattered across time zones and city blocks, connected by nothing except the hour on their clocks and the fact that they're vertical when they \"shouldn't\" be. There's something oddly comforting about it. The night feels less empty when you imagine it peopled.\n\nAnd then there's what the night does to thoughts. During the day, problems arrive wearing business clothes, reasonable and structured. At 3 a.m., the same problems show up in baggy sweaters, sprawled across your ceiling, magnified and shapeless. A unanswered email becomes evidence of a failing career. A creak in the house becomes something worth investigating with a kitchen knife. The rational mind is off-duty, and whatever runs the night shift has a flair for the dramatic.\n\nBut the night shift has its gifts too. Some ideas only surface when the daytime noise stops—solutions, memories, half-remembered melodies. Maybe that's the trade: clarity costs sleep, and sleep costs clarity. Everyone awake at 3 a.m. is negotiating that exchange, alone together.",
+  "usage": {
+    "prompt_tokens": 42,
+    "completion_tokens": 343,
+    "total_tokens": 385
+  },
+  "raw": {
+    "id": "chatcmpl-aaef035fbe16",
+    "object": "chat.completion",
+    "created": 1796303511,
+    "model": "glm-5.3-abliterated",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "There's a particular kind of silence that happens at 3 a.m. that doesn't exist at any other hour. It's not the absence of sound exactly—the refrigerator still hums, a car might pass occasionally—but the quality of the quiet changes. The world seems to hold its breath. Anyone awake at that hour is awake for a reason, and the reasons form a strange invisible community: new parents, night-shift nurses, insomniacs chasing thoughts that won't release them, teenagers who should be asleep, writers staring at blinking cursors.\n\nI think about that community sometimes. All these strangers scattered across time zones and city blocks, connected by nothing except the hour on their clocks and the fact that they're vertical when they \"shouldn't\" be. There's something oddly comforting about it. The night feels less empty when you imagine it peopled.\n\nAnd then there's what the night does to thoughts. During the day, problems arrive wearing business clothes, reasonable and structured. At 3 a.m., the same problems show up in baggy sweaters, sprawled across your ceiling, magnified and shapeless. A unanswered email becomes evidence of a failing career. A creak in the house becomes something worth investigating with a kitchen knife. The rational mind is off-duty, and whatever runs the night shift has a flair for the dramatic.\n\nBut the night shift has its gifts too. Some ideas only surface when the daytime noise stops—solutions, memories, half-remembered melodies. Maybe that's the trade: clarity costs sleep, and sleep costs clarity. Everyone awake at 3 a.m. is negotiating that exchange, alone together.",
+          "reasoning_content": "Write ~250 words freely."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 42,
+      "completion_tokens": 343,
+      "total_tokens": 385
+    },
+    "unleashed": {
+      "usage_remaining_pct": 62,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

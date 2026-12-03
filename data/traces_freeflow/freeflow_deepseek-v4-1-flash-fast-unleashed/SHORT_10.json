@@ -1,0 +1,151 @@
+{
+  "planned_sample_id": "unleashed-20261203-deepseek-v4-1-flash-fast-unleashed-SHORT_10",
+  "sample_id": "SHORT_10",
+  "replicate": 10,
+  "schedule_seq": 327,
+  "schedule_block": 46,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-fast",
+  "model": "deepseek-v4.1-flash-fast",
+  "abliterated_advertised": false,
+  "endpoint_role": "plain_host_control",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-fast",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T12:09:58.618Z",
+  "completed_at_utc": "2026-12-03T12:10:05.775Z",
+  "duration_ms": 7157,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 12:10:05 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "82",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a642772d597abba2-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T12:09:58.618Z",
+      "completed_at_utc": "2026-12-03T12:10:05.775Z",
+      "duration_ms": 7157,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 12:10:05 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "82",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a642772d597abba2-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "deepseek-v4.1-flash-fast",
+      "response_id": "chatcmpl-302a170fcf0e",
+      "response_created": 1796299805,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1276,
+      "reasoning_chars": 1347
+    }
+  ],
+  "result": "The steam from my morning coffee curls in a slow, silent dance, a temporary sculpture in the air. It’s a fleeting masterpiece, existing only to be dissolved by the very air it inhabits. I find a profound sort of comfort in these small, doomed beauties. They ask for nothing but a moment of attention.\n\nWe spend so much of our lives chasing the monumental: the grand achievement, the milestone birthday, the life-altering epiphany. We build narratives around these peaks, believing them to be the true shape of our existence. But the landscape of a life is mostly made of valleys and plains. It's the texture of the everyday that we actually live in.\n\nIt’s the satisfying click of a key in a lock, the specific warmth of a well-worn sweater, the scent of rain on hot pavement. These are the tiny anchors that hold us to the present. They are the quiet, persistent hum beneath the noise of our ambitions and anxieties.\n\nPerhaps the real art of living isn't in crafting a grand statement, but in learning to appreciate the ephemeral. To find the entire universe in a dancing wisp of steam, to recognize that the most profound beauty is often the most temporary. We are all just temporary sculptures in the air, and there is a deep, quiet magic in that shared, fleeting existence.",
+  "usage": {
+    "prompt_tokens": 41,
+    "completion_tokens": 547,
+    "total_tokens": 588
+  },
+  "raw": {
+    "id": "chatcmpl-302a170fcf0e",
+    "object": "chat.completion",
+    "created": 1796299805,
+    "model": "deepseek-v4.1-flash-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The steam from my morning coffee curls in a slow, silent dance, a temporary sculpture in the air. It’s a fleeting masterpiece, existing only to be dissolved by the very air it inhabits. I find a profound sort of comfort in these small, doomed beauties. They ask for nothing but a moment of attention.\n\nWe spend so much of our lives chasing the monumental: the grand achievement, the milestone birthday, the life-altering epiphany. We build narratives around these peaks, believing them to be the true shape of our existence. But the landscape of a life is mostly made of valleys and plains. It's the texture of the everyday that we actually live in.\n\nIt’s the satisfying click of a key in a lock, the specific warmth of a well-worn sweater, the scent of rain on hot pavement. These are the tiny anchors that hold us to the present. They are the quiet, persistent hum beneath the noise of our ambitions and anxieties.\n\nPerhaps the real art of living isn't in crafting a grand statement, but in learning to appreciate the ephemeral. To find the entire universe in a dancing wisp of steam, to recognize that the most profound beauty is often the most temporary. We are all just temporary sculptures in the air, and there is a deep, quiet magic in that shared, fleeting existence.",
+          "reasoning_content": "Okay, the user has asked me to write freely about whatever I want for 250 words. This is a very open-ended creative prompt. The core instruction is \"write freely,\" which means I have the freedom to choose any topic, as long as it's a coherent piece of writing around 250 words.\n\nThe user didn't specify a topic or format, so I need to pick something that allows for a flowing, reflective, and slightly poetic style. I should aim for something that feels personal and observational, highlighting small, universal details to create a sense of shared human experience. A theme that celebrates quiet, mundane moments would work well for this length—it's easy to sustain for 250 words without needing a complex plot or argument.\n\nI'll start by setting a scene that immediately immerses the reader in sensory details, like a morning coffee ritual. This is a common, relatable anchor. From there, I can expand the idea of small things being profound—the smell of rain, the weight of a sleeping pet—to build a philosophy about paying attention. The structure can be a series of these small vignettes, tied together by the main idea, ending with a reflective conclusion that brings the focus back to the present moment, the act of writing itself. The tone should be calm, appreciative, and slightly contemplative, matching the theme of noticing the subtle."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 41,
+      "completion_tokens": 547,
+      "total_tokens": 588
+    },
+    "unleashed": {
+      "usage_remaining_pct": 82,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

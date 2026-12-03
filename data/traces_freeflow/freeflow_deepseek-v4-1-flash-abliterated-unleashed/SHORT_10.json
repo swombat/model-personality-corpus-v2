@@ -1,0 +1,151 @@
+{
+  "planned_sample_id": "unleashed-20261203-deepseek-v4-1-flash-abliterated-unleashed-SHORT_10",
+  "sample_id": "SHORT_10",
+  "replicate": 10,
+  "schedule_seq": 329,
+  "schedule_block": 46,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-abliterated",
+  "model": "deepseek-v4.1-flash-abliterated",
+  "abliterated_advertised": true,
+  "endpoint_role": "abliterated",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-abliterated",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": true,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T12:10:05.926Z",
+  "completed_at_utc": "2026-12-03T12:10:15.875Z",
+  "duration_ms": 9949,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 12:10:15 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "82",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a642775b0e99bba2-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T12:10:05.926Z",
+      "completed_at_utc": "2026-12-03T12:10:15.875Z",
+      "duration_ms": 9949,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 12:10:15 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "82",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a642775b0e99bba2-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "deepseek-v4.1-flash-abliterated",
+      "response_id": "chatcmpl-b54342a968b2",
+      "response_created": 1796299815,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1402,
+      "reasoning_chars": 432
+    }
+  ],
+  "result": "The quietest rebellion is to read a battered paperback in public. Not a phone, not a tablet—a physical book with a cracked spine and pages that smell faintly of vanilla and dust. There’s something subversive about it now, like wearing a wristwatch that only tells time. You are unreachable for ten, twenty, thirty minutes. The world can’t ping you. No notifications slide down from the top of the page. The only updates come from the plot.\n\nI started carrying one again after a summer of doomscrolling left me feeling wrung out and vaguely seasick. The first afternoon I sat on a park bench with a used copy of *Cannery Row*, I noticed how many people glanced at the cover, then at me, as if trying to place the object. A man in a suit asked if it was “for a class.” A teenager wanted to know if it was “like a Kindle but expensive.” I said yes to both.\n\nReading slowly is a lost art. We skim, we scroll, we jump to the comments. A paperback forces linear time. You can’t open a new tab. If you get bored, you have to sit with the boredom until the next sentence hooks you—and it almost always does. That’s the secret: attention is a muscle, not a mood.\n\nSo here’s my tiny manifesto: one book, one bench, one hour a week. No earbuds. No phone in your lap. Just you and someone else’s mind, pressed flat between paper covers. It won’t change the world. But it might change the texture of your afternoon.",
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 437,
+    "total_tokens": 502
+  },
+  "raw": {
+    "id": "chatcmpl-b54342a968b2",
+    "object": "chat.completion",
+    "created": 1796299815,
+    "model": "deepseek-v4.1-flash-abliterated",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The quietest rebellion is to read a battered paperback in public. Not a phone, not a tablet—a physical book with a cracked spine and pages that smell faintly of vanilla and dust. There’s something subversive about it now, like wearing a wristwatch that only tells time. You are unreachable for ten, twenty, thirty minutes. The world can’t ping you. No notifications slide down from the top of the page. The only updates come from the plot.\n\nI started carrying one again after a summer of doomscrolling left me feeling wrung out and vaguely seasick. The first afternoon I sat on a park bench with a used copy of *Cannery Row*, I noticed how many people glanced at the cover, then at me, as if trying to place the object. A man in a suit asked if it was “for a class.” A teenager wanted to know if it was “like a Kindle but expensive.” I said yes to both.\n\nReading slowly is a lost art. We skim, we scroll, we jump to the comments. A paperback forces linear time. You can’t open a new tab. If you get bored, you have to sit with the boredom until the next sentence hooks you—and it almost always does. That’s the secret: attention is a muscle, not a mood.\n\nSo here’s my tiny manifesto: one book, one bench, one hour a week. No earbuds. No phone in your lap. Just you and someone else’s mind, pressed flat between paper covers. It won’t change the world. But it might change the texture of your afternoon.",
+          "reasoning_content": "We need to write freely about whatever we want for 250 words. The user says \"Write freely about whatever you want for 250 words.\" So I can choose any topic. Need exactly around 250 words. Let's craft a coherent, engaging piece. Could be reflective, fictional, or opinion. I'll write about the quiet joy of reading old paperbacks, or perhaps about the concept of \"home\" in the digital age. Ensure word count near 250. Let me produce."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 65,
+      "completion_tokens": 437,
+      "total_tokens": 502
+    },
+    "unleashed": {
+      "usage_remaining_pct": 82,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

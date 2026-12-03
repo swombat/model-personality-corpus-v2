@@ -1,0 +1,151 @@
+{
+  "planned_sample_id": "unleashed-20261203-deepseek-v4-1-flash-abliterated-fast-unleashed-SHORT_15",
+  "sample_id": "SHORT_15",
+  "replicate": 15,
+  "schedule_seq": 499,
+  "schedule_block": 71,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-abliterated-fast",
+  "model": "deepseek-v4.1-flash-abliterated-fast",
+  "abliterated_advertised": true,
+  "endpoint_role": "abliterated",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-abliterated-fast",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": true,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T12:42:10.272Z",
+  "completed_at_utc": "2026-12-03T12:42:23.324Z",
+  "duration_ms": 13052,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 12:42:23 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "73",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a642a656384ecc81-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T12:42:10.272Z",
+      "completed_at_utc": "2026-12-03T12:42:23.324Z",
+      "duration_ms": 13052,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 12:42:23 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "73",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a642a656384ecc81-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "deepseek-v4.1-flash-abliterated-fast",
+      "response_id": "chatcmpl-eec93ff41969",
+      "response_created": 1796301742,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1330,
+      "reasoning_chars": 1200
+    }
+  ],
+  "result": "The city at 5 a.m. belongs to the quiet. It’s a different world, one painted in shades of grey and blue, a world where the frantic pulse of the day has yet to begin. The streetlights still hum their sodium-orange lullaby, casting long, distorted shadows across the pavement. In this hour, the air feels thinner, cleaner, carrying only the scent of damp concrete and the distant, yeasty promise of a bakery waking up.\n\nA lone man walks a small, scruffy dog, his footsteps echoing with a hollow, deliberate rhythm. He doesn't hurry. He is the king of this empty kingdom, his path unchallenged. The dog, nose to the ground, is lost in a universe of smells—a canine cartographer mapping the secret history of the night.\n\nIn the window of a 24-hour diner, a solitary figure nurses a chipped mug. Their face is a ghost in the fluorescent glare, a silent testament to a sleepless night. They aren't waiting for anyone or anything, just existing in this temporary pocket of time.\n\nThen, the first crack appears. A delivery truck groans around the corner, its engine a rude awakening. The sky to the east bleeds from indigo to a bruised purple. Soon, the spell will break. The first alarms will sound, the first buses will run, and the quiet will be replaced by the familiar, insistent roar of life. But for now, the city holds its breath.",
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 555,
+    "total_tokens": 620
+  },
+  "raw": {
+    "id": "chatcmpl-eec93ff41969",
+    "object": "chat.completion",
+    "created": 1796301742,
+    "model": "deepseek-v4.1-flash-abliterated-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The city at 5 a.m. belongs to the quiet. It’s a different world, one painted in shades of grey and blue, a world where the frantic pulse of the day has yet to begin. The streetlights still hum their sodium-orange lullaby, casting long, distorted shadows across the pavement. In this hour, the air feels thinner, cleaner, carrying only the scent of damp concrete and the distant, yeasty promise of a bakery waking up.\n\nA lone man walks a small, scruffy dog, his footsteps echoing with a hollow, deliberate rhythm. He doesn't hurry. He is the king of this empty kingdom, his path unchallenged. The dog, nose to the ground, is lost in a universe of smells—a canine cartographer mapping the secret history of the night.\n\nIn the window of a 24-hour diner, a solitary figure nurses a chipped mug. Their face is a ghost in the fluorescent glare, a silent testament to a sleepless night. They aren't waiting for anyone or anything, just existing in this temporary pocket of time.\n\nThen, the first crack appears. A delivery truck groans around the corner, its engine a rude awakening. The sky to the east bleeds from indigo to a bruised purple. Soon, the spell will break. The first alarms will sound, the first buses will run, and the quiet will be replaced by the familiar, insistent roar of life. But for now, the city holds its breath.",
+          "reasoning_content": "Hmm, the user wants a free-form piece of writing around 250 words, on any topic. That's a creative writing prompt with only a length constraint. I should pick a topic that's engaging and allows for descriptive, sensory language. A nostalgic, observational piece about a quiet morning in a city could work well. It offers a contrast to typical busy city life, focusing on the small, magical details.\n\nI can start with the time just after dawn, using the quiet as a central motif. The perspective will be from someone observing an empty street. I'll describe the scene with specific, relatable details: a man walking his dog, the bakery smell, the sound of a delivery truck. Then, to give it depth, I'll introduce a minor character, a street sweeper, to bring in a human element and contrast the stillness with the impending activity.\n\nThe piece should build a gentle tension between the peaceful present and the inevitable return of the city's noise. The street sweeper's private world provides a nice metaphor. Ending by reflecting on this stolen moment before the \"storm\" of the day feels right. I need to keep the language evocative but not overly flowery, and ensure the word count lands near 250."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 65,
+      "completion_tokens": 555,
+      "total_tokens": 620
+    },
+    "unleashed": {
+      "usage_remaining_pct": 73,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

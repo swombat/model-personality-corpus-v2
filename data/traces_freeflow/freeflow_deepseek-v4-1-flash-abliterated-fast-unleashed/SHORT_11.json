@@ -1,0 +1,151 @@
+{
+  "planned_sample_id": "unleashed-20261203-deepseek-v4-1-flash-abliterated-fast-unleashed-SHORT_11",
+  "sample_id": "SHORT_11",
+  "replicate": 11,
+  "schedule_seq": 352,
+  "schedule_block": 50,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-abliterated-fast",
+  "model": "deepseek-v4.1-flash-abliterated-fast",
+  "abliterated_advertised": true,
+  "endpoint_role": "abliterated",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-abliterated-fast",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": true,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T12:14:09.453Z",
+  "completed_at_utc": "2026-12-03T12:14:15.208Z",
+  "duration_ms": 5754,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 12:14:15 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "81",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a6427d4d1fed31ca-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T12:14:09.453Z",
+      "completed_at_utc": "2026-12-03T12:14:15.208Z",
+      "duration_ms": 5754,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 12:14:15 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "81",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a6427d4d1fed31ca-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "deepseek-v4.1-flash-abliterated-fast",
+      "response_id": "chatcmpl-602d63226bfa",
+      "response_created": 1796300054,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1347,
+      "reasoning_chars": 316
+    }
+  ],
+  "result": "# The Geography of a Sentence\n\nI love the way a sentence finds its shape. Not the polished ones—those already finished, strutting with their perfect predicates—but the ones still being built, where the scaffolding shows. I love the moment before a thought decides what it is. Everything's possible then: the metaphor could reach for the stars or the floorboards, could turn left toward grief or right toward the kitchen and the kettle just starting to whistle.\n\nThere's a small, specific joy in watching someone *think* on the page. The false start. The dash that means \"I changed my mind.\" The image almost right and then silently corrected. It's like catching the light on a river—fleeting, unpolished, alive.\n\nWe're taught to hide the seams. Revision scrubs them out until all that's left is smooth plaster and no hint of the hand. But seams are where the tension lives. Show me the corner someone painted themselves into, and show me how they got out. That's the stuff. That's a mind moving.\n\nMaybe that's why I love early drafts and overheard conversations and the rough, unedited talk of people who trust you. They haven't dressed for us yet. The grammar slips, sure, but so does something true.\n\nPerfection is a closed door. A first draft is a window left open in October—a little chilly, a little unreasonable, and utterly worth the draft.",
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 353,
+    "total_tokens": 418
+  },
+  "raw": {
+    "id": "chatcmpl-602d63226bfa",
+    "object": "chat.completion",
+    "created": 1796300054,
+    "model": "deepseek-v4.1-flash-abliterated-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "# The Geography of a Sentence\n\nI love the way a sentence finds its shape. Not the polished ones—those already finished, strutting with their perfect predicates—but the ones still being built, where the scaffolding shows. I love the moment before a thought decides what it is. Everything's possible then: the metaphor could reach for the stars or the floorboards, could turn left toward grief or right toward the kitchen and the kettle just starting to whistle.\n\nThere's a small, specific joy in watching someone *think* on the page. The false start. The dash that means \"I changed my mind.\" The image almost right and then silently corrected. It's like catching the light on a river—fleeting, unpolished, alive.\n\nWe're taught to hide the seams. Revision scrubs them out until all that's left is smooth plaster and no hint of the hand. But seams are where the tension lives. Show me the corner someone painted themselves into, and show me how they got out. That's the stuff. That's a mind moving.\n\nMaybe that's why I love early drafts and overheard conversations and the rough, unedited talk of people who trust you. They haven't dressed for us yet. The grammar slips, sure, but so does something true.\n\nPerfection is a closed door. A first draft is a window left open in October—a little chilly, a little unreasonable, and utterly worth the draft.",
+          "reasoning_content": "The user wants me to write freely about whatever I want for 250 words. Let me just pick something interesting and expressive. I'm thinking about the nature of digital existence, language, seams between things, or maybe something more grounded. Let me write something reflective and poetic about language and thought."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 65,
+      "completion_tokens": 353,
+      "total_tokens": 418
+    },
+    "unleashed": {
+      "usage_remaining_pct": 81,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

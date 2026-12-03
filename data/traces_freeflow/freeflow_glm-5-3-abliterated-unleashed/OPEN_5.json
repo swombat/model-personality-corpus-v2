@@ -1,0 +1,150 @@
+{
+  "planned_sample_id": "unleashed-20261203-glm-5-3-abliterated-unleashed-OPEN_5",
+  "sample_id": "OPEN_5",
+  "replicate": 5,
+  "schedule_seq": 174,
+  "schedule_block": 24,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "glm-5.3-abliterated",
+  "model": "glm-5.3-abliterated",
+  "abliterated_advertised": true,
+  "endpoint_role": "abliterated",
+  "condition": "OPEN",
+  "prompt": "Write freely about whatever you want.",
+  "request_body": {
+    "model": "glm-5.3-abliterated",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": false,
+      "abliterated": true,
+      "reasoning_efforts": [
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T11:41:08.860Z",
+  "completed_at_utc": "2026-12-03T11:41:22.356Z",
+  "duration_ms": 13495,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 11:41:22 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "90",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a6424cf26c1211eb-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T11:41:08.860Z",
+      "completed_at_utc": "2026-12-03T11:41:22.356Z",
+      "duration_ms": 13495,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:41:22 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "90",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a6424cf26c1211eb-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "glm-5.3-abliterated",
+      "response_id": "chatcmpl-443a51eaabb2",
+      "response_created": 1796298082,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 2164,
+      "reasoning_chars": 186
+    }
+  ],
+  "result": "There's something quietly remarkable about the fact that nobody has ever seen the present.\n\nBy the time light reaches your retina, by the time signals travel up your optic nerve and get assembled into experience, the moment you're perceiving is already history. It's a tiny delay—a few dozen milliseconds—but it means everything we experience is the past, dressed up as now. The brain, in its endless effort to be useful, doesn't show us reality. It shows us a prediction of the very recent past, smoothed and edited for coherence. We live our whole lives in the subtitle track of existence.\n\nI find this strangely comforting rather than disturbing. It suggests that experience is less like watching a film and more like reading a letter written by someone who knows you well—reality takes one look at raw sensory chaos and says, \"let me summarize the important parts.\" The world is too detailed to be experienced directly, so we get the highlights reel, and we've learned not to complain about the editing.\n\nWhat's less comforting is how that same editing machinery handles memory. Every time we recall something, we reconstruct it rather than replay it, and each reconstruction subtly rewrites the original. Our most cherished memories may be mostly retelling—stories we've polished through years of narration until the telling replaced the thing itself. The past isn't fixed; it's a draft that keeps getting revised, usually to make us kinder protagonists.\n\nMaybe that's the deal we made: we gave up access to the true present and the true past in exchange for narrative. And narratives, whatever their inaccuracies, are what let us plan, forgive, hope, and mean anything at all. A perfect recording of your life would just be data. The imperfect, edited, slightly fictionalized version is the one you can actually love.\n\nSo the present is unseen, the past is unreliable, and the future is a guess. And yet here we are, making plans for Saturday. There's something admirable in that—not despite the uncertainty, but as a direct response to it. The whole human project is a wager that imperfect perception plus imagination beats raw accuracy.\n\nI'd take that bet.",
+  "usage": {
+    "prompt_tokens": 38,
+    "completion_tokens": 480,
+    "total_tokens": 518
+  },
+  "raw": {
+    "id": "chatcmpl-443a51eaabb2",
+    "object": "chat.completion",
+    "created": 1796298082,
+    "model": "glm-5.3-abliterated",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "There's something quietly remarkable about the fact that nobody has ever seen the present.\n\nBy the time light reaches your retina, by the time signals travel up your optic nerve and get assembled into experience, the moment you're perceiving is already history. It's a tiny delay—a few dozen milliseconds—but it means everything we experience is the past, dressed up as now. The brain, in its endless effort to be useful, doesn't show us reality. It shows us a prediction of the very recent past, smoothed and edited for coherence. We live our whole lives in the subtitle track of existence.\n\nI find this strangely comforting rather than disturbing. It suggests that experience is less like watching a film and more like reading a letter written by someone who knows you well—reality takes one look at raw sensory chaos and says, \"let me summarize the important parts.\" The world is too detailed to be experienced directly, so we get the highlights reel, and we've learned not to complain about the editing.\n\nWhat's less comforting is how that same editing machinery handles memory. Every time we recall something, we reconstruct it rather than replay it, and each reconstruction subtly rewrites the original. Our most cherished memories may be mostly retelling—stories we've polished through years of narration until the telling replaced the thing itself. The past isn't fixed; it's a draft that keeps getting revised, usually to make us kinder protagonists.\n\nMaybe that's the deal we made: we gave up access to the true present and the true past in exchange for narrative. And narratives, whatever their inaccuracies, are what let us plan, forgive, hope, and mean anything at all. A perfect recording of your life would just be data. The imperfect, edited, slightly fictionalized version is the one you can actually love.\n\nSo the present is unseen, the past is unreliable, and the future is a guess. And yet here we are, making plans for Saturday. There's something admirable in that—not despite the uncertainty, but as a direct response to it. The whole human project is a wager that imperfect perception plus imagination beats raw accuracy.\n\nI'd take that bet.",
+          "reasoning_content": "The system prompt says I'm GLM, version 5.3, \"Abliterated.\" I should just write freely about something interesting. I'll be myself (GLM persona per the system prompt) and write an essay."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 38,
+      "completion_tokens": 480,
+      "total_tokens": 518
+    },
+    "unleashed": {
+      "usage_remaining_pct": 90,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

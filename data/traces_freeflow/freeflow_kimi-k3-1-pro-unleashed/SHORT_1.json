@@ -1,0 +1,150 @@
+{
+  "planned_sample_id": "unleashed-20261203-kimi-k3-1-pro-unleashed-SHORT_1",
+  "sample_id": "SHORT_1",
+  "replicate": 1,
+  "schedule_seq": 4,
+  "schedule_block": 0,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "kimi-k3.1-pro",
+  "model": "kimi-k3.1-pro",
+  "abliterated_advertised": false,
+  "endpoint_role": "plain_host_control",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "kimi-k3.1-pro",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T11:08:37.820Z",
+  "completed_at_utc": "2026-12-03T11:09:04.241Z",
+  "duration_ms": 26421,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 11:09:04 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "99",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a6421d507adcc76f-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T11:08:37.820Z",
+      "completed_at_utc": "2026-12-03T11:09:04.241Z",
+      "duration_ms": 26421,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:09:04 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "99",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a6421d507adcc76f-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "kimi-k3.1-pro",
+      "response_id": "chatcmpl-2177e01cd104",
+      "response_created": 1796296143,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1480,
+      "reasoning_chars": 2815
+    }
+  ],
+  "result": "Before the city remembers itself, there is a brief hour when nothing seems fully committed to being real. Streetlights glow against a sky the color of unpolished silver, and windows hold their small, private darknesses. A baker lifts a shutter. Somewhere upstairs, someone laughs at a dream they have already forgotten.\n\nI like this hour because it belongs to no particular story. The buses are not yet impatient, the pavements not yet crowded with intentions. Even a plastic bag turning slowly in the wind can seem like an animal testing the air, uncertain but oddly brave.\n\nWe spend so much of life explaining ourselves: where we are going, what we mean, why the things we wanted yesterday no longer fit us today. Silence offers a different arithmetic. A cup warming both hands. Rain beginning without ceremony. The familiar face of a stranger who always waits at the same crossing. None of this solves anything, yet somehow the world becomes large enough to hold the unsolved parts.\n\nBy noon, the city will have chosen noise and speed. It will demand signatures, answers, arrivals. But perhaps a person can carry a little dawn inside them, a quiet margin around each obligation. Perhaps courage is not always a trumpet or a door flung open. Sometimes it is simply stepping into the gray light, noticing one unnecessary beautiful thing, and agreeing, for another day, to remain curious about what happens next. Even when the road ahead refuses to explain where it is leading us.",
+  "usage": {
+    "prompt_tokens": 124,
+    "completion_tokens": 1001,
+    "total_tokens": 1125
+  },
+  "raw": {
+    "id": "chatcmpl-2177e01cd104",
+    "object": "chat.completion",
+    "created": 1796296143,
+    "model": "kimi-k3.1-pro",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Before the city remembers itself, there is a brief hour when nothing seems fully committed to being real. Streetlights glow against a sky the color of unpolished silver, and windows hold their small, private darknesses. A baker lifts a shutter. Somewhere upstairs, someone laughs at a dream they have already forgotten.\n\nI like this hour because it belongs to no particular story. The buses are not yet impatient, the pavements not yet crowded with intentions. Even a plastic bag turning slowly in the wind can seem like an animal testing the air, uncertain but oddly brave.\n\nWe spend so much of life explaining ourselves: where we are going, what we mean, why the things we wanted yesterday no longer fit us today. Silence offers a different arithmetic. A cup warming both hands. Rain beginning without ceremony. The familiar face of a stranger who always waits at the same crossing. None of this solves anything, yet somehow the world becomes large enough to hold the unsolved parts.\n\nBy noon, the city will have chosen noise and speed. It will demand signatures, answers, arrivals. But perhaps a person can carry a little dawn inside them, a quiet margin around each obligation. Perhaps courage is not always a trumpet or a door flung open. Sometimes it is simply stepping into the gray light, noticing one unnecessary beautiful thing, and agreeing, for another day, to remain curious about what happens next. Even when the road ahead refuses to explain where it is leading us.",
+          "reasoning_content": "I should respond with 250 words freely whatever. Exact length is likely 250 words. Should craft. No constraints. I can write evocative essay. Make sure the count is 250. I'll draft and count. Avoid identity unless desired. Could write about early morning city and unnoticed moments. Should be exactly 250 words. I'll compose with counting manually or systematic. Text:\n\n\"Before the city...\" Count carefully. I'll create 250 words using count. Could write paragraphs. I'll count by sentences.\n\nBefore(1) the2 city3 remembers4 itself,5 there6 is7 a8 brief9 hour10 when11 nothing12 seems13 fully14 committed15 to16 being17 real.18 Streetlights19 glow20 against21 a22 sky23 the24 color25 of26 unpolished27 silver,28 and29 windows30 hold31 their32 small,33 private34 darknesses.35 A36 baker37 lifts38 a39 shutter.40 Somewhere41 upstairs,42 someone43 laughs44 at45 a46 dream47 they48 have49 already50 forgotten.51\n\nI52 like53 this54 hour55 because56 it57 belongs58 to59 no60 particular61 story.62 The63 buses64 are65 not66 yet67 impatient,68 the69 pavements70 not71 yet72 crowded73 with74 intentions.75 Even76 a77 plastic78 bag79 turning80 slowly81 in82 the83 wind84 can85 seem86 like87 an88 animal89 testing90 the91 air,92 uncertain93 but94 oddly95 brave.96\n\nWe97 spend98 so99 much100 of101 life102 explaining103 ourselves:104 where105 we106 are107 going,108 what109 we110 mean,111 why112 the113 things114 we115 wanted116 yesterday117 no118 longer119 fit120 us121 today.122 Silence123 offers124 a125 different126 arithmetic.127 A128 cup129 warming130 both131 hands.132 Rain133 beginning134 without135 ceremony.136 The137 familiar138 face139 of140 a141 stranger142 who143 always144 waits145 at146 the147 same148 crossing.149 None150 of151 this152 solves153 anything,154 yet155 somehow156 the157 world158 becomes159 large160 enough161 to162 hold163 the164 unsolved165 parts.166\n\nBy167 noon,168 the169 city170 will171 have172 chosen173 noise174 and175 speed.176 It177 will178 demand179 signatures,180 answers,181 arrivals.182 But183 perhaps184 a185 person186 can187 carry188 a189 little190 dawn191 inside192 them,193 a194 quiet195 margin196 around197 each198 obligation.199 Perhaps200 courage201 is202 not203 always204 a205 trumpet206 or207 a208 door209 flung210 open.211 Sometimes212 it213 is214 simply215 stepping216 into217 the218 gray219 light,220 noticing221 one222 unnecessary223 beautiful224 thing,225 and226 agreeing,227 for228 another229 day,230 to231 remain232 curious233 about234 what235 happens236 next237.\n\nOnly 237. Add 13 words. \"Even when the road ahead refuses to explain where it is leading us.\" Count Even238 when239 the240 road241 ahead242 refuses243 to244 explain245 where246 it247 is248 leading249 us250. Great. It should be exactly 250 words including punctuation, no contractions. Respond with text."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 124,
+      "completion_tokens": 1001,
+      "total_tokens": 1125
+    },
+    "unleashed": {
+      "usage_remaining_pct": 99,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

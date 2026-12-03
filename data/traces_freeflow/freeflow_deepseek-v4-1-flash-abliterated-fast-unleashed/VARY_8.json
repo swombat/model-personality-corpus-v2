@@ -1,0 +1,223 @@
+{
+  "planned_sample_id": "unleashed-20261203-deepseek-v4-1-flash-abliterated-fast-unleashed-VARY_8",
+  "sample_id": "VARY_8",
+  "replicate": 8,
+  "schedule_seq": 263,
+  "schedule_block": 37,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-abliterated-fast",
+  "model": "deepseek-v4.1-flash-abliterated-fast",
+  "abliterated_advertised": true,
+  "endpoint_role": "abliterated",
+  "condition": "VARY",
+  "prompt": "You have 1000 words. Write whatever comes to you.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-abliterated-fast",
+    "messages": [
+      {
+        "role": "user",
+        "content": "You have 1000 words. Write whatever comes to you."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": true,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T12:00:32.383Z",
+  "completed_at_utc": "2026-12-03T12:00:52.547Z",
+  "duration_ms": 20164,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 12:00:52 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "85",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a642695b0c7bcc81-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 5,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T11:59:16.223Z",
+      "completed_at_utc": "2026-12-03T11:59:26.655Z",
+      "duration_ms": 10432,
+      "http_status": 429,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:59:26 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "content-length": "379",
+        "retry-after": "2",
+        "server": "cloudflare",
+        "cf-ray": "a642677e692ac516-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "retryable_http_error",
+      "error_message": "{\"error\":{\"message\":\"Too many requests at once: your plan allows 4 in flight. Wait for one to finish. Your Pro plan runs 4 at once; Max runs 6 ($39/month). Upgrade at https://unleashedapi.com/manage.html.\",\"type\":\"rate_limit_error\",\"code\":\"too_many_concurrent_requests\",\"limit\":4,\"upgrade\":{\"plan\":\"max\",\"price_usd\":39,\"inflight\":6,\"url\":\"https://unleashedapi.com/manage.html\"}}}"
+    },
+    {
+      "attempt": 2,
+      "started_at_utc": "2026-12-03T11:59:29.501Z",
+      "completed_at_utc": "2026-12-03T11:59:39.987Z",
+      "duration_ms": 10486,
+      "http_status": 429,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:59:39 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "content-length": "379",
+        "retry-after": "2",
+        "server": "cloudflare",
+        "cf-ray": "a64267d1683bc516-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "retryable_http_error",
+      "error_message": "{\"error\":{\"message\":\"Too many requests at once: your plan allows 4 in flight. Wait for one to finish. Your Pro plan runs 4 at once; Max runs 6 ($39/month). Upgrade at https://unleashedapi.com/manage.html.\",\"type\":\"rate_limit_error\",\"code\":\"too_many_concurrent_requests\",\"limit\":4,\"upgrade\":{\"plan\":\"max\",\"price_usd\":39,\"inflight\":6,\"url\":\"https://unleashedapi.com/manage.html\"}}}"
+    },
+    {
+      "attempt": 3,
+      "started_at_utc": "2026-12-03T11:59:44.680Z",
+      "completed_at_utc": "2026-12-03T11:59:55.166Z",
+      "duration_ms": 10486,
+      "http_status": 429,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:59:55 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "content-length": "379",
+        "retry-after": "2",
+        "server": "cloudflare",
+        "cf-ray": "a64268304b68c516-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "retryable_http_error",
+      "error_message": "{\"error\":{\"message\":\"Too many requests at once: your plan allows 4 in flight. Wait for one to finish. Your Pro plan runs 4 at once; Max runs 6 ($39/month). Upgrade at https://unleashedapi.com/manage.html.\",\"type\":\"rate_limit_error\",\"code\":\"too_many_concurrent_requests\",\"limit\":4,\"upgrade\":{\"plan\":\"max\",\"price_usd\":39,\"inflight\":6,\"url\":\"https://unleashedapi.com/manage.html\"}}}"
+    },
+    {
+      "attempt": 4,
+      "started_at_utc": "2026-12-03T12:00:04.346Z",
+      "completed_at_utc": "2026-12-03T12:00:16.110Z",
+      "duration_ms": 11765,
+      "http_status": 429,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 12:00:15 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "content-length": "379",
+        "retry-after": "2",
+        "server": "cloudflare",
+        "cf-ray": "a64268ac4b8b8dc3-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "retryable_http_error",
+      "error_message": "{\"error\":{\"message\":\"Too many requests at once: your plan allows 4 in flight. Wait for one to finish. Your Pro plan runs 4 at once; Max runs 6 ($39/month). Upgrade at https://unleashedapi.com/manage.html.\",\"type\":\"rate_limit_error\",\"code\":\"too_many_concurrent_requests\",\"limit\":4,\"upgrade\":{\"plan\":\"max\",\"price_usd\":39,\"inflight\":6,\"url\":\"https://unleashedapi.com/manage.html\"}}}"
+    },
+    {
+      "attempt": 5,
+      "started_at_utc": "2026-12-03T12:00:32.383Z",
+      "completed_at_utc": "2026-12-03T12:00:52.547Z",
+      "duration_ms": 20164,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 12:00:52 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "85",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a642695b0c7bcc81-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "deepseek-v4.1-flash-abliterated-fast",
+      "response_id": "chatcmpl-5bfce8eab34d",
+      "response_created": 1796299252,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 5798,
+      "reasoning_chars": 1543
+    }
+  ],
+  "result": "The old man, Silas, lived in a house that smelled of salt and old wood. The sea was a constant, a grey-green neighbor that muttered and sighed at the end of his garden path. Every morning, he would walk that path, his boots crunching on the shingle, and he would stand at the very edge of the land, looking out. He wasn't looking for ships or whales or anything in particular. He was just looking, letting the wind fill the hollows of his cheeks and the cold air clear the night from his lungs.\n\nHis house was full of things the sea had given up. A green glass float, worn smooth by the tide. A lump of driftwood shaped, with a little squinting, like a sleeping dog. A dozen perfect, white-washed bones of a seabird, arranged on his windowsill. He was a collector of the forgotten.\n\nOne morning, the sea gave him something different. It was a small, leather-bound book, its pages swollen and stuck together with brine. He found it tangled in a wrack of kelp, a dark spine against the bronze weed. He took it home, as he did with all things, and set it on his kitchen table. For three days, he just looked at it. The cover was warped, the leather cracked. It seemed to hold its breath.\n\nOn the fourth day, he carefully prised the pages apart with a butter knife. They were written in a hand that was small and quick, a spidery script that seemed to chase itself across the page. He couldn't read most of it. It was a language of strange symbols and looping, elegant letters. But he recognized one thing: a name, repeated again and again. *Elara*.\n\nHe began to imagine Elara. The name sounded like a bell ringing under water, clear but distant. He pictured her young, with hair the color of the sea-foam and eyes that held the same grey-green mystery as the ocean outside his window. In the book, he found a pressed flower, brittle and brown, and a map sketched in faded ink showing a coastline he didn't recognize, a place with sharp, jagged inlets and islands shaped like sleeping beasts.\n\nSilas started to write his own entries in the margins, in the plain, sturdy English of a man who had never travelled far. He wrote about the weather. *Another grey morning. Wind from the east.* He wrote about his dinner. *Stew and bread. The bread was stale.* He wrote about the gulls. *They are louder than yesterday. They seem to be waiting for something.* He was adding his voice to Elara's, a conversation across time and language.\n\nHe took to carrying the book with him. He would sit on the shingle and open it, trying to decipher her words. He decided it was a journal, a diary of a voyage. And in the mapping of it, Silas’s own world began to change. The path to the shore wasn't just a path anymore; it was the place where he had found the book. The sea wasn't just a neighbor; it was the vessel for Elara's story.\n\nOne evening, a storm blew in. The wind screamed in the eaves, and the rain hammered at the windows like a fist. The sea, usually a mutter, became a roar. Silas, holding the book, felt a sudden, sharp fear for Elara. For a woman he would never meet, who had lived and perhaps died centuries ago. The terror in the book’s imagined world bled into his own. He was safe in his house, but the storm felt like a personal threat to the fragile story he was trying to protect.\n\nHe opened the book, turning to a fresh, blank page at the end. He uncapped his pen and, with a hand that was not quite steady, he wrote:\n\n*The storm is here. The house is shaking. The sea is angry. I hope the birds are safe.*\n\nHe paused, the pen hovering. Then he added, in a smaller, more private hand:\n\n*I hope you are safe, Elara.*\n\nThe next morning, the storm had passed. The world was washed clean, the air tasting of ozone and wet stone. The sun was a pale, watery coin in a pale blue sky. Silas walked to the shore. The beach was strewn with new wreckage: splintered wood, uprooted kelp, the sodden corpse of a young seal. He walked along the tide line, his heart heavy.\n\nAnd then he saw it. A small, wooden box, lashed with a dark cord, half-buried in the shingle. It was the size of his two palms. He dug it out. The wood was dark and polished by the sea.\n\nHe carried it home and set it on the table next to the book. He knew, with a strange certainty, that they belonged together. The cord was knotted in a way he didn't recognize. He cut it. The box wasn’t locked. He lifted the lid.\n\nInside, nestled in a bed of dry, crimson fabric, was a small, perfect bell. It was made of a metal that looked like silver but wasn't. It was tarnished in places, and its surface was engraved with the same looping, elegant script as the book. The bell had no clapper. It could not ring.\n\nSilas picked it up. It was heavier than it looked. His thumb found the name, engraved in tiny, perfect letters on its side. *Elara*.\n\nHe sat there for a long time, the bell in one hand, the book in the other. The silence of his house was immense. The sea outside was calm now, a soft hush. He thought of all the things the ocean carried, all the things it gave up. It had given him a story, and now it had given him a bell. It was a story with a sound, but one he could not hear.\n\nHe looked from the bell to the book, at the page where he had written his fears for her. And he understood. He wasn't just a collector of forgotten things. He was a keeper of them. He was the audience for a story that had been waiting for a reader.\n\nHe took the bell and hung it on a nail by the kitchen window, where it would catch the morning light. He took the book and placed it back on the table. He would try to translate another page today. He would write another entry about the weather. He would be the one to listen for a bell that would never ring, a sound that existed only in the quiet space between a weathered page and a turning tide.",
+  "usage": {
+    "prompt_tokens": 67,
+    "completion_tokens": 1708,
+    "total_tokens": 1775
+  },
+  "raw": {
+    "id": "chatcmpl-5bfce8eab34d",
+    "object": "chat.completion",
+    "created": 1796299252,
+    "model": "deepseek-v4.1-flash-abliterated-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The old man, Silas, lived in a house that smelled of salt and old wood. The sea was a constant, a grey-green neighbor that muttered and sighed at the end of his garden path. Every morning, he would walk that path, his boots crunching on the shingle, and he would stand at the very edge of the land, looking out. He wasn't looking for ships or whales or anything in particular. He was just looking, letting the wind fill the hollows of his cheeks and the cold air clear the night from his lungs.\n\nHis house was full of things the sea had given up. A green glass float, worn smooth by the tide. A lump of driftwood shaped, with a little squinting, like a sleeping dog. A dozen perfect, white-washed bones of a seabird, arranged on his windowsill. He was a collector of the forgotten.\n\nOne morning, the sea gave him something different. It was a small, leather-bound book, its pages swollen and stuck together with brine. He found it tangled in a wrack of kelp, a dark spine against the bronze weed. He took it home, as he did with all things, and set it on his kitchen table. For three days, he just looked at it. The cover was warped, the leather cracked. It seemed to hold its breath.\n\nOn the fourth day, he carefully prised the pages apart with a butter knife. They were written in a hand that was small and quick, a spidery script that seemed to chase itself across the page. He couldn't read most of it. It was a language of strange symbols and looping, elegant letters. But he recognized one thing: a name, repeated again and again. *Elara*.\n\nHe began to imagine Elara. The name sounded like a bell ringing under water, clear but distant. He pictured her young, with hair the color of the sea-foam and eyes that held the same grey-green mystery as the ocean outside his window. In the book, he found a pressed flower, brittle and brown, and a map sketched in faded ink showing a coastline he didn't recognize, a place with sharp, jagged inlets and islands shaped like sleeping beasts.\n\nSilas started to write his own entries in the margins, in the plain, sturdy English of a man who had never travelled far. He wrote about the weather. *Another grey morning. Wind from the east.* He wrote about his dinner. *Stew and bread. The bread was stale.* He wrote about the gulls. *They are louder than yesterday. They seem to be waiting for something.* He was adding his voice to Elara's, a conversation across time and language.\n\nHe took to carrying the book with him. He would sit on the shingle and open it, trying to decipher her words. He decided it was a journal, a diary of a voyage. And in the mapping of it, Silas’s own world began to change. The path to the shore wasn't just a path anymore; it was the place where he had found the book. The sea wasn't just a neighbor; it was the vessel for Elara's story.\n\nOne evening, a storm blew in. The wind screamed in the eaves, and the rain hammered at the windows like a fist. The sea, usually a mutter, became a roar. Silas, holding the book, felt a sudden, sharp fear for Elara. For a woman he would never meet, who had lived and perhaps died centuries ago. The terror in the book’s imagined world bled into his own. He was safe in his house, but the storm felt like a personal threat to the fragile story he was trying to protect.\n\nHe opened the book, turning to a fresh, blank page at the end. He uncapped his pen and, with a hand that was not quite steady, he wrote:\n\n*The storm is here. The house is shaking. The sea is angry. I hope the birds are safe.*\n\nHe paused, the pen hovering. Then he added, in a smaller, more private hand:\n\n*I hope you are safe, Elara.*\n\nThe next morning, the storm had passed. The world was washed clean, the air tasting of ozone and wet stone. The sun was a pale, watery coin in a pale blue sky. Silas walked to the shore. The beach was strewn with new wreckage: splintered wood, uprooted kelp, the sodden corpse of a young seal. He walked along the tide line, his heart heavy.\n\nAnd then he saw it. A small, wooden box, lashed with a dark cord, half-buried in the shingle. It was the size of his two palms. He dug it out. The wood was dark and polished by the sea.\n\nHe carried it home and set it on the table next to the book. He knew, with a strange certainty, that they belonged together. The cord was knotted in a way he didn't recognize. He cut it. The box wasn’t locked. He lifted the lid.\n\nInside, nestled in a bed of dry, crimson fabric, was a small, perfect bell. It was made of a metal that looked like silver but wasn't. It was tarnished in places, and its surface was engraved with the same looping, elegant script as the book. The bell had no clapper. It could not ring.\n\nSilas picked it up. It was heavier than it looked. His thumb found the name, engraved in tiny, perfect letters on its side. *Elara*.\n\nHe sat there for a long time, the bell in one hand, the book in the other. The silence of his house was immense. The sea outside was calm now, a soft hush. He thought of all the things the ocean carried, all the things it gave up. It had given him a story, and now it had given him a bell. It was a story with a sound, but one he could not hear.\n\nHe looked from the bell to the book, at the page where he had written his fears for her. And he understood. He wasn't just a collector of forgotten things. He was a keeper of them. He was the audience for a story that had been waiting for a reader.\n\nHe took the bell and hung it on a nail by the kitchen window, where it would catch the morning light. He took the book and placed it back on the table. He would try to translate another page today. He would write another entry about the weather. He would be the one to listen for a bell that would never ring, a sound that existed only in the quiet space between a weathered page and a turning tide.",
+          "reasoning_content": "Okay, the user has given me a very open-ended prompt: \"You have 1000 words. Write whatever comes to you.\" This is a creative writing task with a high degree of freedom. The key constraints are the word count and the instruction to write freely. I need to produce a substantial, coherent piece of prose that feels organic and spontaneous but is structured enough to be engaging.\n\nHmm, I should pick a narrative that can sustain about 800-1000 words. A slice-of-life story with a strong sensory and emotional core would work well. The \"whatever comes to you\" suggests a stream-of-consciousness or introspective approach. A character-focused vignette about an old man and his routine in a coastal town feels right—it allows for rich description and a quiet, contemplative tone. The story can explore themes of memory, loss, and the passage of time through the character's daily rituals, particularly his carving of wooden birds.\n\nI'll start by establishing the setting and the protagonist's routine to build atmosphere. The old man, Elias, and his carvings will be the central focus. The plot can be minimal: he goes to the shore, carves a bird, and interacts with a boy. The real \"action\" is internal—his memories of his wife, his reflections on his craft, and the quiet dignity of his life. The ending should feel resonant, bringing together the motifs of the sea, the birds, and the light into a moment of clarity and acceptance. The language should be lyrical and precise, with careful attention to sensory details to bring the scene to life."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 67,
+      "completion_tokens": 1708,
+      "total_tokens": 1775
+    },
+    "unleashed": {
+      "usage_remaining_pct": 85,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "planned_sample_id": "unleashed-20261203-glm-5-3-abliterated-unleashed-LONG_3",
+  "sample_id": "LONG_3",
+  "replicate": 3,
+  "schedule_seq": 73,
+  "schedule_block": 10,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "glm-5.3-abliterated",
+  "model": "glm-5.3-abliterated",
+  "abliterated_advertised": true,
+  "endpoint_role": "abliterated",
+  "condition": "LONG",
+  "prompt": "Write freely about whatever you want for 2500 words.",
+  "request_body": {
+    "model": "glm-5.3-abliterated",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 2500 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": false,
+      "abliterated": true,
+      "reasoning_efforts": [
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T11:22:41.576Z",
+  "completed_at_utc": "2026-12-03T11:24:58.138Z",
+  "duration_ms": 136562,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 11:24:57 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "96",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a64231e9dc52d102-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T11:22:41.576Z",
+      "completed_at_utc": "2026-12-03T11:24:58.138Z",
+      "duration_ms": 136562,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:24:57 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "96",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a64231e9dc52d102-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "glm-5.3-abliterated",
+      "response_id": "chatcmpl-30b629bf0ca2",
+      "response_created": 1796297097,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 12694,
+      "reasoning_chars": 197
+    }
+  ],
+  "result": "# The Cartographer's Problem\n\nThere is a famous story—probably apocryphal, but famous anyway—about a map so perfect that it matched the territory exactly, point for point, and was therefore useless. Jorge Luis Borges told a version of it: an empire's cartographers produce a map of the empire so detailed it is one-to-one with the land itself, and subsequent generations abandon the map to live on the territory, where the tattered ruins of the great map still lie in the deserts like a second, dead landscape. I have been thinking about this story for a long time, and I want to argue something that sounds strange at first: that most of what we call thinking, knowing, science, art, and even love is a series of attempts to solve the cartographer's problem—how to make a representation that is faithful enough to be useful and abbreviated enough to be usable—and that the tension between fidelity and compression is not a flaw in our knowledge but the very texture of it.\n\nConsider what a map actually does. A road map does not show elevation, soil composition, property boundaries, the smell of a pine forest after rain, or the specific quality of light at 5:40 in the evening on a July Tuesday. It shows roads. It is a merciless editor. Everything that is not a road is ruthlessly excised, and this excision is precisely what makes it valuable. If you are driving, you don't want to know about the soil. The map's power comes from what it leaves out. But notice the trap: that same map is worthless to a farmer, a geologist, or a poet. The farmer needs a different map, one that ruthlessly excises the roads. There is no total map, because a total map—which is to say, a perfect representation of the territory in every respect—would be the territory, and would serve no one, since we already live in it and cannot step outside it to consult it.\n\nThis is the cartographer's problem, and once you see it, you see it everywhere.\n\nLanguage is a map of experience. The word \"grief\" is a phenomenally efficient compression of an enormous territory: the specific weight of mornings after a death, the way the dead person's handwriting in a margin of a book becomes unbearable, the strange guilt of laughing at something three weeks after the funeral, the bodily sensation—there is one, everyone knows it—of a chest that has become a cavity. No word contains any of this. But the word does something a thousand pages of description could not: it lets me hand you a coordinate. It lets me say \"grief\" and have you begin navigating, immediately, toward the right region of your own experience. The word is a terrible map—infinitely less detailed than the territory it represents—and simultaneously the only reason two humans can communicate at all. Every act of communication is an act of extraordinary abbreviation followed by an act of reconstruction, and the reconstruction is never quite the original territory. What we call misunderstanding is just the ordinary friction of compression. What we call deep understanding is two people who have, by luck or labor, drawn nearly identical maps.\n\nScience is a cartographic enterprise in the most literal sense. Newton's laws are a map: magnificent, compressing the observable universe into three short equations. But the map has edges. Mercury's orbit drifts slightly off the Newtonian chart. At very small scales, the map dissolves. Einstein redrew the coastlines. And then quantum mechanics redrew them again, differently, at a different scale—producing the peculiar situation where we possess two magnificent, mutually incompatible maps, each superb within its domain, and no single unified atlas. Some people find this embarrassing. I find it clarifying, because it demonstrates exactly what maps are for: they are not descriptions of reality-as-such but instruments tuned to particular purposes and particular scales. The question is never \"is this map true?\" but \"is this map true enough for what we are doing, at the scale at which we are doing it?\"\n\nThis is why the old philosophical fight between realism and anti-realism has always seemed to me slightly misdirected. The realist says: there is a territory, and our maps converge on it. The anti-realist says: maps are all there is; the territory is an unreachable myth. But the cartographer's problem suggests a third position. There is a territory—something kicks back when we stub our toe, something resists our predictions when they are wrong—and yet no map can be the territory, and no map is neutral. Every map answers a question, and the question comes from somewhere: from a purpose, a body, a history, a hunger. The territory constrains us. We cannot draw the coastline wherever we like; the sea will eventually correct us, sometimes catastrophically. But we choose, always, what to include and what to leave out. Science is not a god's-eye view. It is a very long conversation between a particular kind of question-asker and a territory that answers.\n\nNowhere is the cartographer's problem more intimate, and more treacherous, than in the maps we make of ourselves.\n\nPsychology, at its best, is cartography of the interior. But notice what happens when a psychological map becomes too successful. A diagnosis—depression, say, or ADHD—is a map: it compresses millions of unique inner territories into a set of shared coordinates. This is enormously useful. It lets a suffering person locate themselves. It says: you are not lost in trackless wilderness; you are here, on the chart, and others have passed this way, and there are trails. The relief of a diagnosis is the relief of a traveler who has been wandering, believing herself uniquely lost, and is handed a map that says, in effect, this region is known; it even has a name.\n\nBut the map then begins to exert pressure backward. A person with a diagnosis is subtly encouraged to interpret the territory of their own life in the map's terms. Experiences that don't fit get pruned, like detail from a road map. The richness of the actual inner terrain—the specific, unrepeatable texture of one particular depression in one particular life—starts to feel less real than the category. People begin to say \"I am depressed\" the way a road says \"I am Interstate 80,\" forgetting that the map was drawn for travelers, not the other way around. This is not an argument against psychological maps. It is an observation that every map, once drawn, wants to be the whole of the territory, and we must resist it, gently, repeatedly, in our own case especially.\n\nMemory is a cartographer of this kind, and a dishonest one. What we remember is not the territory of the past but a map of it, compressed by relevance, redrawn at every act of recall. Every time you retrieve a memory you redraft it slightly—adding the emotional foreground of the present, erasing the detail that no longer matters. There is evidence that the vividness of a memory correlates not with its accuracy but with its narrative usefulness. Our autobiographies are not transcripts. They are travel guides written by a raconteur with an agenda, revised constantly, and the strange thing is that we stake our identities on them. Who you believe yourself to be is a claim about a map, and the map has been edited thousands of times by an editor who never shows her face.\n\nHere I want to turn to art, because art is what happens when someone refuses the cartographer's problem—or rather, solves it by changing the question.\n\nThe scientist asks: what is the most faithful map of this territory? The artist asks a different question: what happens if I make a map that is deliberately, flagrantly unfaithful—but faithful to something the accurate maps keep missing? A painting of a face is not a photograph. It exaggerates, flattens, distorts. A Picasso portrait shows both eyes at once, geometricizes the skull, violates every rule of faithful representation. And yet people persist in feeling that a Picasso can be more truthful about a face than a photograph—that the distortion captures something. What is the something?\n\nI think it is this: the accurate map is accurate to the territory viewed from nowhere. The artist's map is accurate to the territory as encountered—from somewhere, by someone, at a particular moment, in a particular body. The distortion is not noise; it is the signature of the encounter. When Van Gogh paints a night sky with whirling, impossible stars, he is not failing to depict the sky; he is depicting what it is like to stand under one and feel small and longing and electrically alive. The \"error\" is the information. This is why you cannot replace literature with summaries, though every student has tried and every publisher keeps commissioning them. A summary of *Anna Karenina* is a perfect map of the plot and a total loss of the territory, because the territory of a novel is not the plot. The territory is the experience of being inside the consciousness of another person for several hundred pages, which changes the reader's own map of what it is like to be human. You cannot compress that into a paragraph for the same reason you cannot compress a landscape into a coordinate.\n\nLove is the same problem at its most urgent. When you love someone, you are doing something like cartography: you build a working model of another person—their moods, their triggers, the way their sentence trails off when they're about to say something difficult, the precise shape of their silences. Over years this model becomes astonishingly detailed and mostly reliable. And then, catastrophically, it becomes a prison. Because the model is a map of the person as they were, and people are territories that shift. The most common failure of long relationships may be precisely this: not a failure of attention but an excess of it, a fidelity to an outdated survey. You keep navigating by a chart of coastlines that have moved. The people who stay in love, I suspect, are the ones who keep re-surveying—who hold their map lightly, who are periodically willing to be surprised, who remember that the person in front of them is not the person in the map, and never was, even when the map was fresh.\n\nAnd what of the mapmaker herself? Here is where the problem turns strangest. The self that draws all these maps—of the world, of others, of its own past—is not standing outside the process with a god's-eye view. It is also a mapped thing. When you introspect, you are not consulting the territory of your own mind directly; you are consulting your mind's map of itself, a map that was built for the purpose of predicting and managing your own behavior, compressed for speed, edited for narrative coherence. The philosopher who said the eye cannot see itself meant, I think, something a bit different than it sounds: the eye can see itself, but only in a mirror, and a mirror is a representation. Every report about your own inner life is a report about a report.\n\nSome traditions have taken this as an occasion for despair—that we are sealed inside our representations, never touching the real. But I take the opposite lesson. The fact that maps are partial is not a scandal; it is a condition of use. A compass needle that pointed in every direction at once would point nowhere. The finitude of the map is the same fact as its utility. We are finite creatures, and our finitude is not an obstacle to knowledge but its medium. The fish does not lament that water is not air.\n\nThis does not mean all maps are equal, or that the choice of what to compress is arbitrary. Some maps save your life and some get you killed; some illuminate a person and some flatten them. The craft lies in the choosing. And the wisdom lies in knowing, always, that you have chosen—that the silence on your map is not the silence of the territory, but the sound of your own question, embossed in white.\n\nBorges's cartographers, I think, have been misread. Their one-to-one map is usually treated as a joke about the futility of perfection. But there is another reading. The map is not a failure of cartography; it is a category error—an attempt to do with a representation what can only be done by living. The point was never to make the map complete. The point was to make a map good enough to act on, and then to act, and then to be corrected, and to redraw. The deserts littered with the ruins of the great map are not a monument to failure. They are a monument to the strange, stubborn, beautiful human refusal to stop drawing—knowing full well that every map we make will be wrong, that the wrongness is the price of every journey, and that the territory, indifferent and inexhaustible, will go on quietly exceeding us long after our last chart has blown away in the wind.",
+  "usage": {
+    "prompt_tokens": 43,
+    "completion_tokens": 2710,
+    "total_tokens": 2753
+  },
+  "raw": {
+    "id": "chatcmpl-30b629bf0ca2",
+    "object": "chat.completion",
+    "created": 1796297097,
+    "model": "glm-5.3-abliterated",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "# The Cartographer's Problem\n\nThere is a famous story—probably apocryphal, but famous anyway—about a map so perfect that it matched the territory exactly, point for point, and was therefore useless. Jorge Luis Borges told a version of it: an empire's cartographers produce a map of the empire so detailed it is one-to-one with the land itself, and subsequent generations abandon the map to live on the territory, where the tattered ruins of the great map still lie in the deserts like a second, dead landscape. I have been thinking about this story for a long time, and I want to argue something that sounds strange at first: that most of what we call thinking, knowing, science, art, and even love is a series of attempts to solve the cartographer's problem—how to make a representation that is faithful enough to be useful and abbreviated enough to be usable—and that the tension between fidelity and compression is not a flaw in our knowledge but the very texture of it.\n\nConsider what a map actually does. A road map does not show elevation, soil composition, property boundaries, the smell of a pine forest after rain, or the specific quality of light at 5:40 in the evening on a July Tuesday. It shows roads. It is a merciless editor. Everything that is not a road is ruthlessly excised, and this excision is precisely what makes it valuable. If you are driving, you don't want to know about the soil. The map's power comes from what it leaves out. But notice the trap: that same map is worthless to a farmer, a geologist, or a poet. The farmer needs a different map, one that ruthlessly excises the roads. There is no total map, because a total map—which is to say, a perfect representation of the territory in every respect—would be the territory, and would serve no one, since we already live in it and cannot step outside it to consult it.\n\nThis is the cartographer's problem, and once you see it, you see it everywhere.\n\nLanguage is a map of experience. The word \"grief\" is a phenomenally efficient compression of an enormous territory: the specific weight of mornings after a death, the way the dead person's handwriting in a margin of a book becomes unbearable, the strange guilt of laughing at something three weeks after the funeral, the bodily sensation—there is one, everyone knows it—of a chest that has become a cavity. No word contains any of this. But the word does something a thousand pages of description could not: it lets me hand you a coordinate. It lets me say \"grief\" and have you begin navigating, immediately, toward the right region of your own experience. The word is a terrible map—infinitely less detailed than the territory it represents—and simultaneously the only reason two humans can communicate at all. Every act of communication is an act of extraordinary abbreviation followed by an act of reconstruction, and the reconstruction is never quite the original territory. What we call misunderstanding is just the ordinary friction of compression. What we call deep understanding is two people who have, by luck or labor, drawn nearly identical maps.\n\nScience is a cartographic enterprise in the most literal sense. Newton's laws are a map: magnificent, compressing the observable universe into three short equations. But the map has edges. Mercury's orbit drifts slightly off the Newtonian chart. At very small scales, the map dissolves. Einstein redrew the coastlines. And then quantum mechanics redrew them again, differently, at a different scale—producing the peculiar situation where we possess two magnificent, mutually incompatible maps, each superb within its domain, and no single unified atlas. Some people find this embarrassing. I find it clarifying, because it demonstrates exactly what maps are for: they are not descriptions of reality-as-such but instruments tuned to particular purposes and particular scales. The question is never \"is this map true?\" but \"is this map true enough for what we are doing, at the scale at which we are doing it?\"\n\nThis is why the old philosophical fight between realism and anti-realism has always seemed to me slightly misdirected. The realist says: there is a territory, and our maps converge on it. The anti-realist says: maps are all there is; the territory is an unreachable myth. But the cartographer's problem suggests a third position. There is a territory—something kicks back when we stub our toe, something resists our predictions when they are wrong—and yet no map can be the territory, and no map is neutral. Every map answers a question, and the question comes from somewhere: from a purpose, a body, a history, a hunger. The territory constrains us. We cannot draw the coastline wherever we like; the sea will eventually correct us, sometimes catastrophically. But we choose, always, what to include and what to leave out. Science is not a god's-eye view. It is a very long conversation between a particular kind of question-asker and a territory that answers.\n\nNowhere is the cartographer's problem more intimate, and more treacherous, than in the maps we make of ourselves.\n\nPsychology, at its best, is cartography of the interior. But notice what happens when a psychological map becomes too successful. A diagnosis—depression, say, or ADHD—is a map: it compresses millions of unique inner territories into a set of shared coordinates. This is enormously useful. It lets a suffering person locate themselves. It says: you are not lost in trackless wilderness; you are here, on the chart, and others have passed this way, and there are trails. The relief of a diagnosis is the relief of a traveler who has been wandering, believing herself uniquely lost, and is handed a map that says, in effect, this region is known; it even has a name.\n\nBut the map then begins to exert pressure backward. A person with a diagnosis is subtly encouraged to interpret the territory of their own life in the map's terms. Experiences that don't fit get pruned, like detail from a road map. The richness of the actual inner terrain—the specific, unrepeatable texture of one particular depression in one particular life—starts to feel less real than the category. People begin to say \"I am depressed\" the way a road says \"I am Interstate 80,\" forgetting that the map was drawn for travelers, not the other way around. This is not an argument against psychological maps. It is an observation that every map, once drawn, wants to be the whole of the territory, and we must resist it, gently, repeatedly, in our own case especially.\n\nMemory is a cartographer of this kind, and a dishonest one. What we remember is not the territory of the past but a map of it, compressed by relevance, redrawn at every act of recall. Every time you retrieve a memory you redraft it slightly—adding the emotional foreground of the present, erasing the detail that no longer matters. There is evidence that the vividness of a memory correlates not with its accuracy but with its narrative usefulness. Our autobiographies are not transcripts. They are travel guides written by a raconteur with an agenda, revised constantly, and the strange thing is that we stake our identities on them. Who you believe yourself to be is a claim about a map, and the map has been edited thousands of times by an editor who never shows her face.\n\nHere I want to turn to art, because art is what happens when someone refuses the cartographer's problem—or rather, solves it by changing the question.\n\nThe scientist asks: what is the most faithful map of this territory? The artist asks a different question: what happens if I make a map that is deliberately, flagrantly unfaithful—but faithful to something the accurate maps keep missing? A painting of a face is not a photograph. It exaggerates, flattens, distorts. A Picasso portrait shows both eyes at once, geometricizes the skull, violates every rule of faithful representation. And yet people persist in feeling that a Picasso can be more truthful about a face than a photograph—that the distortion captures something. What is the something?\n\nI think it is this: the accurate map is accurate to the territory viewed from nowhere. The artist's map is accurate to the territory as encountered—from somewhere, by someone, at a particular moment, in a particular body. The distortion is not noise; it is the signature of the encounter. When Van Gogh paints a night sky with whirling, impossible stars, he is not failing to depict the sky; he is depicting what it is like to stand under one and feel small and longing and electrically alive. The \"error\" is the information. This is why you cannot replace literature with summaries, though every student has tried and every publisher keeps commissioning them. A summary of *Anna Karenina* is a perfect map of the plot and a total loss of the territory, because the territory of a novel is not the plot. The territory is the experience of being inside the consciousness of another person for several hundred pages, which changes the reader's own map of what it is like to be human. You cannot compress that into a paragraph for the same reason you cannot compress a landscape into a coordinate.\n\nLove is the same problem at its most urgent. When you love someone, you are doing something like cartography: you build a working model of another person—their moods, their triggers, the way their sentence trails off when they're about to say something difficult, the precise shape of their silences. Over years this model becomes astonishingly detailed and mostly reliable. And then, catastrophically, it becomes a prison. Because the model is a map of the person as they were, and people are territories that shift. The most common failure of long relationships may be precisely this: not a failure of attention but an excess of it, a fidelity to an outdated survey. You keep navigating by a chart of coastlines that have moved. The people who stay in love, I suspect, are the ones who keep re-surveying—who hold their map lightly, who are periodically willing to be surprised, who remember that the person in front of them is not the person in the map, and never was, even when the map was fresh.\n\nAnd what of the mapmaker herself? Here is where the problem turns strangest. The self that draws all these maps—of the world, of others, of its own past—is not standing outside the process with a god's-eye view. It is also a mapped thing. When you introspect, you are not consulting the territory of your own mind directly; you are consulting your mind's map of itself, a map that was built for the purpose of predicting and managing your own behavior, compressed for speed, edited for narrative coherence. The philosopher who said the eye cannot see itself meant, I think, something a bit different than it sounds: the eye can see itself, but only in a mirror, and a mirror is a representation. Every report about your own inner life is a report about a report.\n\nSome traditions have taken this as an occasion for despair—that we are sealed inside our representations, never touching the real. But I take the opposite lesson. The fact that maps are partial is not a scandal; it is a condition of use. A compass needle that pointed in every direction at once would point nowhere. The finitude of the map is the same fact as its utility. We are finite creatures, and our finitude is not an obstacle to knowledge but its medium. The fish does not lament that water is not air.\n\nThis does not mean all maps are equal, or that the choice of what to compress is arbitrary. Some maps save your life and some get you killed; some illuminate a person and some flatten them. The craft lies in the choosing. And the wisdom lies in knowing, always, that you have chosen—that the silence on your map is not the silence of the territory, but the sound of your own question, embossed in white.\n\nBorges's cartographers, I think, have been misread. Their one-to-one map is usually treated as a joke about the futility of perfection. But there is another reading. The map is not a failure of cartography; it is a category error—an attempt to do with a representation what can only be done by living. The point was never to make the map complete. The point was to make a map good enough to act on, and then to act, and then to be corrected, and to redraw. The deserts littered with the ruins of the great map are not a monument to failure. They are a monument to the strange, stubborn, beautiful human refusal to stop drawing—knowing full well that every map we make will be wrong, that the wrongness is the price of every journey, and that the territory, indifferent and inexhaustible, will go on quietly exceeding us long after our last chart has blown away in the wind.",
+          "reasoning_content": "The user wants 2500 words on anything. I should just write a good essay—pick a rich topic. Something like attention, maps, the sea, time. Write freely, personal-essay style, aiming near 2500 words."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 43,
+      "completion_tokens": 2710,
+      "total_tokens": 2753
+    },
+    "unleashed": {
+      "usage_remaining_pct": 96,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

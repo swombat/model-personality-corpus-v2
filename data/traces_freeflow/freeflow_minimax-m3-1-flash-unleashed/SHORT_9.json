@@ -1,0 +1,156 @@
+{
+  "planned_sample_id": "unleashed-20261203-minimax-m3-1-flash-unleashed-SHORT_9",
+  "sample_id": "SHORT_9",
+  "replicate": 9,
+  "schedule_seq": 295,
+  "schedule_block": 42,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "minimax-m3.1-flash",
+  "model": "minimax-m3.1-flash",
+  "abliterated_advertised": false,
+  "endpoint_role": "plain_host_control",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "minimax-m3.1-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T12:03:45.628Z",
+  "completed_at_utc": "2026-12-03T12:03:54.495Z",
+  "duration_ms": 8867,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 12:03:54 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "84",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a6426e1239edcc81-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T12:03:45.628Z",
+      "completed_at_utc": "2026-12-03T12:03:54.495Z",
+      "duration_ms": 8867,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 12:03:54 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "84",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a6426e1239edcc81-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "minimax-m3.1-flash",
+      "response_id": "chatcmpl-a51f193bc14e",
+      "response_created": 1796299433,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1415,
+      "reasoning_chars": 2895
+    }
+  ],
+  "result": "Yesterday afternoon, I found an old wooden box beneath the attic stairs. It was covered in dust, marked with the initials A.V., and surprisingly light when I lifted it. Inside lay a yellowed letter, several dried flowers, and a brass key with no visible lock nearby.\n\nThe letter was dated 1934 and described a train journey made during a winter storm. The writer had missed their home, found shelter in a roadside station, and met a stranger who offered tea, dry socks, and an unexpectedly long conversation about books, courage, and the meaning of a second chance. At the bottom, in faded ink, someone had written: “Perhaps the journeys that seem lost are only waiting to become stories.”\n\nI read it twice. Then I went downstairs, made a pot of coffee, and sat by the window while rain traced slow lines across the glass. The attic felt less like a place of forgotten things and more like the beginning of a story.\n\nLater, I researched the initials online. They belonged to Ada Vale, a librarian whose name appeared in several newspaper archives. No photographs survived, but there was a brief notice about her habit of helping stranded travelers. Perhaps she kept that box as a reminder of how small kindnesses can become enormous memories. By the time I finished the letter, I had decided to use the brass key after all. It opened a narrow cupboard behind the kitchen shelves, containing old journals, notebooks.",
+  "usage": {
+    "prompt_tokens": 213,
+    "completion_tokens": 1014,
+    "total_tokens": 1227,
+    "prompt_tokens_details": {
+      "cached_tokens": 213
+    }
+  },
+  "raw": {
+    "id": "chatcmpl-a51f193bc14e",
+    "object": "chat.completion",
+    "created": 1796299433,
+    "model": "minimax-m3.1-flash",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Yesterday afternoon, I found an old wooden box beneath the attic stairs. It was covered in dust, marked with the initials A.V., and surprisingly light when I lifted it. Inside lay a yellowed letter, several dried flowers, and a brass key with no visible lock nearby.\n\nThe letter was dated 1934 and described a train journey made during a winter storm. The writer had missed their home, found shelter in a roadside station, and met a stranger who offered tea, dry socks, and an unexpectedly long conversation about books, courage, and the meaning of a second chance. At the bottom, in faded ink, someone had written: “Perhaps the journeys that seem lost are only waiting to become stories.”\n\nI read it twice. Then I went downstairs, made a pot of coffee, and sat by the window while rain traced slow lines across the glass. The attic felt less like a place of forgotten things and more like the beginning of a story.\n\nLater, I researched the initials online. They belonged to Ada Vale, a librarian whose name appeared in several newspaper archives. No photographs survived, but there was a brief notice about her habit of helping stranded travelers. Perhaps she kept that box as a reminder of how small kindnesses can become enormous memories. By the time I finished the letter, I had decided to use the brass key after all. It opened a narrow cupboard behind the kitchen shelves, containing old journals, notebooks.",
+          "reasoning_content": "We need produce 250 words freely. Need exactly 250 likely. Let's draft count carefully. Need count words. I'll compose and count via numbering internally.\n\n\"Yesterday\"1 etc. Let's make paragraphs, count manually tokenized.\n\nDraft:\nYesterday1 afternoon2,3 I4 found5 an6 old7 wooden8 box9 beneath10 the11 attic12 stairs13. It14 was15 covered16 in17 dust18, marked19 with20 the21 initials22 A.V.,23 and24 surprisingly25 light26 when27 I28 lifted29 it30. Inside31 lay32 a33 yellowed34 letter35, several36 dried37 flowers38, and39 a40 brass41 key42 with43 no44 visible45 lock46 nearby47.\n\nThe48 letter49 was50 dated51 1934 52? Token as one. \"and\"53 described54 a55 train56 journey57 made58 during59 a60 winter61 storm62. The63 writer64 had65 missed66 their67 home68,69 found70 shelter71 in72 a73 roadside74 station75,76 and77 met78 a79 stranger80 who81 offered82 tea83, dry84 socks85, and86 an87 unexpectedly88 long89 conversation90 about91 books92, courage93, and94 the95 meaning96 of97 a98 second99 chance100. At101 the102 bottom103, in104 faded105 ink106, someone107 had108 written109: “Perhaps110 the111 journeys112 that113 seem114 lost115 are116 only117 waiting118 to119 become120 stories121.”\n\nI122 read123 it124 twice125. Then126 I127 went128 downstairs129, made130 a131 pot132 of133 coffee134, and135 sat136 by137 the138 window139 while140 rain141 traced142 slow143 lines144 across145 the146 glass147. The148 attic149 felt150 less151 like152 a153 place154 of155 forgotten156 things157 and158 more159 like160 the161 beginning162 of163 a164 story165.\n\nLater166, I167 researched168 the169 initials170 online171. They172 belonged173 to174 Ada175 Vale176, a177 librarian178 whose179 name180 appeared181 in182 several183 newspaper184 archives185. No186 photographs187 survived188,189 but190 there191 was192 a193 brief194 notice195 about196 her197 habit198 of199 helping200 stranded201 travelers202. Perhaps203 she204 kept205 that206 box207 as208 a209 reminder210 of211 how212 small211 kindnesses? Need count. \"small212 kindnesses213 can214 become215 enormous216 memories217.\" Then maybe end.\n\nLet's construct exact 250 with continuation. Count from 203:\nPerhaps203 she204 kept205 that206 box207 as208 a209 reminder210 of211 how212 small213 kindnesses214 can215 become216 enormous217 memories218. By219 the220 time221 I222 finished223 the224 letter225, I226 had227 decided228 to229 use230 the231 brass232 key233 after234 all235. It236 opened237 a238 narrow239 cupboard240 behind241 the242 kitchen243 shelves244,245 containing246 old247 journals248,249 notebooks250.\n\nGreat exact by standard whitespace, but punctuation quote attached counts. 250 words. Ensure no weird em dash. Need output exactly text. Check quoted sentence punctuation no issue. The quoted sentence punctuation no issue. Need maybe \"1934\" word. Fine. \"A.V.,\" one word. Let's deliver only prose, no intro because would alter count."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 213,
+      "completion_tokens": 1014,
+      "total_tokens": 1227,
+      "prompt_tokens_details": {
+        "cached_tokens": 213
+      }
+    },
+    "unleashed": {
+      "usage_remaining_pct": 84,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

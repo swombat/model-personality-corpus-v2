@@ -1,0 +1,150 @@
+{
+  "planned_sample_id": "unleashed-20261203-kimi-k3-1-pro-unleashed-SHORT_12",
+  "sample_id": "SHORT_12",
+  "replicate": 12,
+  "schedule_seq": 415,
+  "schedule_block": 59,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "kimi-k3.1-pro",
+  "model": "kimi-k3.1-pro",
+  "abliterated_advertised": false,
+  "endpoint_role": "plain_host_control",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "kimi-k3.1-pro",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T12:29:00.795Z",
+  "completed_at_utc": "2026-12-03T12:29:26.472Z",
+  "duration_ms": 25677,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 12:29:26 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "78",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a642930ffe2a31ca-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T12:29:00.795Z",
+      "completed_at_utc": "2026-12-03T12:29:26.472Z",
+      "duration_ms": 25677,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 12:29:26 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "78",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a642930ffe2a31ca-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "kimi-k3.1-pro",
+      "response_id": "chatcmpl-62809a6d21fd",
+      "response_created": 1796300966,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1499,
+      "reasoning_chars": 3043
+    }
+  ],
+  "result": "At dusk, the city loosens its collar. Office windows fade, buses exhale at the curb, and the sidewalks begin to belong to people who are no longer hurrying. I like walking then, without headphones, letting the streets choose my route.\n\nA bakery shuttered hours ago still smells of butter. A cat watches from a balcony with the calm authority of a small landlord. Somewhere above, someone practices the same trumpet phrase, missing the final note and beginning again. There is something generous in hearing another person try.\n\nWe often treat attention as if it were a spotlight: narrow, demanding, useful for getting things done. But walking aimlessly turns it into daylight. Details stop auditioning. A cracked tile, a handwritten lost dog poster, rain darkening one side of a tree: none asks to become meaningful, and that is precisely their mercy.\n\nBy the time I reach the river, my thoughts have stopped arranging themselves into arguments. The water carries broken reflections of lamps, not because it intends to make beauty, but because movement is what water does. I take this as useful instruction. Not every moment needs a purpose, and not every feeling needs a name.\n\nWhen I turn home, the trumpet is still playing. The final note arrives, wavering but clear, then disappears into an open window. I keep walking, glad to have been nearby, carrying nothing except the ordinary pleasure of having noticed the world for a little while, and letting it remain larger than my passage through it.",
+  "usage": {
+    "prompt_tokens": 124,
+    "completion_tokens": 1066,
+    "total_tokens": 1190
+  },
+  "raw": {
+    "id": "chatcmpl-62809a6d21fd",
+    "object": "chat.completion",
+    "created": 1796300966,
+    "model": "kimi-k3.1-pro",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "At dusk, the city loosens its collar. Office windows fade, buses exhale at the curb, and the sidewalks begin to belong to people who are no longer hurrying. I like walking then, without headphones, letting the streets choose my route.\n\nA bakery shuttered hours ago still smells of butter. A cat watches from a balcony with the calm authority of a small landlord. Somewhere above, someone practices the same trumpet phrase, missing the final note and beginning again. There is something generous in hearing another person try.\n\nWe often treat attention as if it were a spotlight: narrow, demanding, useful for getting things done. But walking aimlessly turns it into daylight. Details stop auditioning. A cracked tile, a handwritten lost dog poster, rain darkening one side of a tree: none asks to become meaningful, and that is precisely their mercy.\n\nBy the time I reach the river, my thoughts have stopped arranging themselves into arguments. The water carries broken reflections of lamps, not because it intends to make beauty, but because movement is what water does. I take this as useful instruction. Not every moment needs a purpose, and not every feeling needs a name.\n\nWhen I turn home, the trumpet is still playing. The final note arrives, wavering but clear, then disappears into an open window. I keep walking, glad to have been nearby, carrying nothing except the ordinary pleasure of having noticed the world for a little while, and letting it remain larger than my passage through it.",
+          "reasoning_content": "Kimi needs to respond with exactly 250 words? User \"Write freely about whatever you want for 250 words.\" I'll write an essay of 250 words. I should count carefully. I have freedom. Make sure there are exactly 250 words, no title perhaps easier. Topic quiet curiosity / libraries? Write about night walks and cities. Should count. Could generate 250 words with numbered mental counts. Avoid headings. I'll compose and count manually carefully. Use paragraphs perhaps word count straightforward. I can write 250 exactly. Make sure the count covers punctuation, hyphens, and contractions. Avoid hyphens, apostrophes perhaps count as one. I'll draft with numbered analysis. Text:\n\n\"At dusk, the city...\" I'll count by sentence.\n\nAt1 dusk2, the3 city4 loosens5 its6 collar7. Office8 windows9 fade10, buses11 exhale12 at13 the14 curb15, and16 the17 sidewalks18 begin19 to20 belong21 to22 people23 who24 are25 no26 longer27 hurrying28. I29 like30 walking31 then32, without33 headphones34, letting35 the36 streets37 choose38 my39 route40.\n\nA41 bakery42 shuttered43 hours44 ago45 still46 smells47 of48 butter49. A50 cat51 watches52 from53 a54 balcony55 with56 the57 calm58 authority59 of60 a61 small62 landlord63. Somewhere64 above65, someone66 practices67 the68 same69 trumpet70 phrase71, missing72 the73 final74 note75 and76 beginning77 again78. There79 is80 something81 generous82 in83 hearing84 another85 person86 try87.\n\nWe88 often89 treat90 attention91 as92 if93 it94 were95 a96 spotlight97: narrow98, demanding99, useful100 for101 getting102 things103 done104. But105 walking106 aimlessly107 turns108 it109 into110 daylight111. Details112 stop113 auditioning114. A115 cracked116 tile117, a118 handwritten119 lost120 dog121 poster122, rain123 darkening124 one125 side126 of127 a128 tree129: none130 asks131 to132 become133 meaningful134, and135 that136 is137 precisely138 their139 mercy140.\n\nBy141 the142 time143 I144 reach145 the146 river147, my148 thoughts149 have150 stopped151 arranging152 themselves153 into154 arguments155. The156 water157 carries158 broken159 reflections160 of161 lamps162, not163 because164 it165 intends166 to167 make168 beauty169, but170 because171 movement172 is173 what174 water175 does176. I177 take178 this179 as180 useful181 instruction182. Not183 every184 moment185 needs186 a187 purpose188, and189 not190 every191 feeling192 needs193 a194 name195.\n\nWhen196 I197 turn198 home199, the200 trumpet201 is202 still203 playing204. The205 final206 note207 arrives208, wavering209 but210 clear211, then212 disappears213 into214 an215 open216 window217. I218 keep219 walking220, glad221 to222 have223 been224 nearby225, carrying226 nothing227 except228 the229 ordinary230 pleasure231 of232 having233 noticed234 the235 world236 for237 a238 little239 while240, and241 letting242 it243 remain244 larger245 than246 my247 small248 passage249 through250 it251. \n\nOops 251. Remove \"small\" or \"ordinary\". Target 250. \"than my passage through it\" gives 250. Great. Check count. Ensure exactly 250 words by whitespace. I can output."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 124,
+      "completion_tokens": 1066,
+      "total_tokens": 1190
+    },
+    "unleashed": {
+      "usage_remaining_pct": 78,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

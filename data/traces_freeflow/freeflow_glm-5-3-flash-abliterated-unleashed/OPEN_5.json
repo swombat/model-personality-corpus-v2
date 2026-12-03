@@ -1,0 +1,150 @@
+{
+  "planned_sample_id": "unleashed-20261203-glm-5-3-flash-abliterated-unleashed-OPEN_5",
+  "sample_id": "OPEN_5",
+  "replicate": 5,
+  "schedule_seq": 169,
+  "schedule_block": 24,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "glm-5.3-flash-abliterated",
+  "model": "glm-5.3-flash-abliterated",
+  "abliterated_advertised": true,
+  "endpoint_role": "abliterated",
+  "condition": "OPEN",
+  "prompt": "Write freely about whatever you want.",
+  "request_body": {
+    "model": "glm-5.3-flash-abliterated",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": true,
+      "reasoning_efforts": [
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T11:41:24.968Z",
+  "completed_at_utc": "2026-12-03T11:41:40.115Z",
+  "duration_ms": 15147,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 11:41:40 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "90",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a6424d571d74d102-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T11:41:24.968Z",
+      "completed_at_utc": "2026-12-03T11:41:40.115Z",
+      "duration_ms": 15147,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:41:40 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "90",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a6424d571d74d102-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "glm-5.3-flash-abliterated",
+      "response_id": "chatcmpl-61c9d36381c9",
+      "response_created": 1796298099,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1909,
+      "reasoning_chars": 72
+    }
+  ],
+  "result": "There's something quietly strange about the way memories work. You can't summon them on command—not really. The harder you grasp for a specific moment, the more it slips away, dissolving like a name you almost remember. But then, walking past a bakery at dusk, the smell of bread and cold air hits you, and suddenly you're six years old again, standing in your grandmother's kitchen, and you can feel the exact texture of the towel she handed you to dry dishes.\n\nMemory isn't a filing cabinet. It's more like a tide pool—things surface when the conditions are right, not when we demand them.\n\nI think about how much of our lives is stored this way: not in careful archives but in sensory fragments, half-attached to places and smells and songs. A certain chord progression can collapse twenty years into a single second. The way light falls through a window in late October can make you homesick for a house that no longer exists, that maybe never existed quite the way you remember it.\n\nAnd that's the other strange part—we don't retrieve memories, we reconstruct them. Every act of remembering is a small act of imagination. Which means the past isn't fixed. It shifts slightly each time we visit it, taking on the color of whoever we've become since. The argument that devastated you at twenty-three might soften into something almost fond at forty. The boring summer might reveal itself, in hindsight, to have been the last peaceful one.\n\nSo we're all unreliable narrators of our own lives, constantly rewriting the story backward, and mostly unaware we're doing it. There's something humbling about that. But also something gently forgiving: the mind seems built not to preserve the past accurately, but to keep it livable. To sand down the sharp edges just enough that we can keep walking forward, carrying a version of yesterday we can live with.\n\nMaybe that's not a flaw. Maybe that's the whole point.",
+  "usage": {
+    "prompt_tokens": 39,
+    "completion_tokens": 410,
+    "total_tokens": 449
+  },
+  "raw": {
+    "id": "chatcmpl-61c9d36381c9",
+    "object": "chat.completion",
+    "created": 1796298099,
+    "model": "glm-5.3-flash-abliterated",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "There's something quietly strange about the way memories work. You can't summon them on command—not really. The harder you grasp for a specific moment, the more it slips away, dissolving like a name you almost remember. But then, walking past a bakery at dusk, the smell of bread and cold air hits you, and suddenly you're six years old again, standing in your grandmother's kitchen, and you can feel the exact texture of the towel she handed you to dry dishes.\n\nMemory isn't a filing cabinet. It's more like a tide pool—things surface when the conditions are right, not when we demand them.\n\nI think about how much of our lives is stored this way: not in careful archives but in sensory fragments, half-attached to places and smells and songs. A certain chord progression can collapse twenty years into a single second. The way light falls through a window in late October can make you homesick for a house that no longer exists, that maybe never existed quite the way you remember it.\n\nAnd that's the other strange part—we don't retrieve memories, we reconstruct them. Every act of remembering is a small act of imagination. Which means the past isn't fixed. It shifts slightly each time we visit it, taking on the color of whoever we've become since. The argument that devastated you at twenty-three might soften into something almost fond at forty. The boring summer might reveal itself, in hindsight, to have been the last peaceful one.\n\nSo we're all unreliable narrators of our own lives, constantly rewriting the story backward, and mostly unaware we're doing it. There's something humbling about that. But also something gently forgiving: the mind seems built not to preserve the past accurately, but to keep it livable. To sand down the sharp edges just enough that we can keep walking forward, carrying a version of yesterday we can live with.\n\nMaybe that's not a flaw. Maybe that's the whole point.",
+          "reasoning_content": "Write freely — pick something engaging. A short essay or creative piece."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 39,
+      "completion_tokens": 410,
+      "total_tokens": 449
+    },
+    "unleashed": {
+      "usage_remaining_pct": 90,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

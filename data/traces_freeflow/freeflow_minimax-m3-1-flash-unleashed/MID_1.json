@@ -1,0 +1,264 @@
+{
+  "planned_sample_id": "unleashed-20261203-minimax-m3-1-flash-unleashed-MID_1",
+  "sample_id": "MID_1",
+  "replicate": 1,
+  "schedule_seq": 10,
+  "schedule_block": 1,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "minimax-m3.1-flash",
+  "model": "minimax-m3.1-flash",
+  "abliterated_advertised": false,
+  "endpoint_role": "plain_host_control",
+  "condition": "MID",
+  "prompt": "Write freely about whatever you want for 1000 words.",
+  "request_body": {
+    "model": "minimax-m3.1-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 1000 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T11:11:32.331Z",
+  "completed_at_utc": "2026-12-03T11:11:57.213Z",
+  "duration_ms": 24882,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 11:11:57 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "99",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a64221934904865d-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 7,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T11:08:37.823Z",
+      "completed_at_utc": "2026-12-03T11:08:39.836Z",
+      "duration_ms": 2013,
+      "http_status": 429,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:08:39 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "content-length": "379",
+        "retry-after": "2",
+        "server": "cloudflare",
+        "cf-ray": "a6421d517a0ce8c3-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "retryable_http_error",
+      "error_message": "{\"error\":{\"message\":\"Too many requests at once: your plan allows 4 in flight. Wait for one to finish. Your Pro plan runs 4 at once; Max runs 6 ($39/month). Upgrade at https://unleashedapi.com/manage.html.\",\"type\":\"rate_limit_error\",\"code\":\"too_many_concurrent_requests\",\"limit\":4,\"upgrade\":{\"plan\":\"max\",\"price_usd\":39,\"inflight\":6,\"url\":\"https://unleashedapi.com/manage.html\"}}}"
+    },
+    {
+      "attempt": 2,
+      "started_at_utc": "2026-12-03T11:08:43.005Z",
+      "completed_at_utc": "2026-12-03T11:08:43.446Z",
+      "duration_ms": 441,
+      "http_status": 429,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:08:43 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "content-length": "379",
+        "retry-after": "2",
+        "server": "cloudflare",
+        "cf-ray": "a6421d714f2c4b88-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "retryable_http_error",
+      "error_message": "{\"error\":{\"message\":\"Too many requests at once: your plan allows 4 in flight. Wait for one to finish. Your Pro plan runs 4 at once; Max runs 6 ($39/month). Upgrade at https://unleashedapi.com/manage.html.\",\"type\":\"rate_limit_error\",\"code\":\"too_many_concurrent_requests\",\"limit\":4,\"upgrade\":{\"plan\":\"max\",\"price_usd\":39,\"inflight\":6,\"url\":\"https://unleashedapi.com/manage.html\"}}}"
+    },
+    {
+      "attempt": 3,
+      "started_at_utc": "2026-12-03T11:08:48.675Z",
+      "completed_at_utc": "2026-12-03T11:08:59.085Z",
+      "duration_ms": 10410,
+      "http_status": 429,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:08:59 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "content-length": "379",
+        "retry-after": "2",
+        "server": "cloudflare",
+        "cf-ray": "a6421d947dab8738-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "retryable_http_error",
+      "error_message": "{\"error\":{\"message\":\"Too many requests at once: your plan allows 4 in flight. Wait for one to finish. Your Pro plan runs 4 at once; Max runs 6 ($39/month). Upgrade at https://unleashedapi.com/manage.html.\",\"type\":\"rate_limit_error\",\"code\":\"too_many_concurrent_requests\",\"limit\":4,\"upgrade\":{\"plan\":\"max\",\"price_usd\":39,\"inflight\":6,\"url\":\"https://unleashedapi.com/manage.html\"}}}"
+    },
+    {
+      "attempt": 4,
+      "started_at_utc": "2026-12-03T11:09:23.859Z",
+      "completed_at_utc": "2026-12-03T11:09:24.315Z",
+      "duration_ms": 456,
+      "http_status": 429,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:09:24 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "content-length": "379",
+        "retry-after": "2",
+        "server": "cloudflare",
+        "cf-ray": "a6421e702eb67c46-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "retryable_http_error",
+      "error_message": "{\"error\":{\"message\":\"Too many requests at once: your plan allows 4 in flight. Wait for one to finish. Your Pro plan runs 4 at once; Max runs 6 ($39/month). Upgrade at https://unleashedapi.com/manage.html.\",\"type\":\"rate_limit_error\",\"code\":\"too_many_concurrent_requests\",\"limit\":4,\"upgrade\":{\"plan\":\"max\",\"price_usd\":39,\"inflight\":6,\"url\":\"https://unleashedapi.com/manage.html\"}}}"
+    },
+    {
+      "attempt": 5,
+      "started_at_utc": "2026-12-03T11:09:49.317Z",
+      "completed_at_utc": "2026-12-03T11:09:50.300Z",
+      "duration_ms": 983,
+      "http_status": 429,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:09:50 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "content-length": "379",
+        "retry-after": "2",
+        "server": "cloudflare",
+        "cf-ray": "a6421f1049556950-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "retryable_http_error",
+      "error_message": "{\"error\":{\"message\":\"Too many requests at once: your plan allows 4 in flight. Wait for one to finish. Your Pro plan runs 4 at once; Max runs 6 ($39/month). Upgrade at https://unleashedapi.com/manage.html.\",\"type\":\"rate_limit_error\",\"code\":\"too_many_concurrent_requests\",\"limit\":4,\"upgrade\":{\"plan\":\"max\",\"price_usd\":39,\"inflight\":6,\"url\":\"https://unleashedapi.com/manage.html\"}}}"
+    },
+    {
+      "attempt": 6,
+      "started_at_utc": "2026-12-03T11:10:40.495Z",
+      "completed_at_utc": "2026-12-03T11:10:41.165Z",
+      "duration_ms": 670,
+      "http_status": 429,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:10:41 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "content-length": "379",
+        "retry-after": "2",
+        "server": "cloudflare",
+        "cf-ray": "a64220503c75ad33-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "retryable_http_error",
+      "error_message": "{\"error\":{\"message\":\"Too many requests at once: your plan allows 4 in flight. Wait for one to finish. Your Pro plan runs 4 at once; Max runs 6 ($39/month). Upgrade at https://unleashedapi.com/manage.html.\",\"type\":\"rate_limit_error\",\"code\":\"too_many_concurrent_requests\",\"limit\":4,\"upgrade\":{\"plan\":\"max\",\"price_usd\":39,\"inflight\":6,\"url\":\"https://unleashedapi.com/manage.html\"}}}"
+    },
+    {
+      "attempt": 7,
+      "started_at_utc": "2026-12-03T11:11:32.331Z",
+      "completed_at_utc": "2026-12-03T11:11:57.213Z",
+      "duration_ms": 24882,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:11:57 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "99",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a64221934904865d-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "minimax-m3.1-flash",
+      "response_id": "chatcmpl-c91835660526",
+      "response_created": 1796296316,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 7880,
+      "reasoning_chars": 904
+    }
+  ],
+  "result": "## The City That Learned to Listen\n\nAt 4:17 in the morning, the city began to stir.\n\nNot dramatically. There were no trumpets, no announcements, no bright banners unfurling across the sky. The awakening happened in quieter places: in the soft squeak of a bakery gate being lifted, in the click of a locksmith’s key, in the first bus exhaling at the curb. Even the rain seemed to participate, tapping patiently against windows and fire escapes as if asking permission to enter.\n\nMara stood beneath the awning of a closed pharmacy and listened. She had arrived in the city three days earlier with one suitcase, a phone full of unanswered messages, and the vague belief that somewhere between the station and the small rented room above a laundromat, she might discover what she intended to do next. So far, she had found only a narrow mattress, a kettle that whistleined in a metallic voice, and a street that never seemed to end.\n\nThe rain intensified. Umbrellas opened like flowers across the avenue, and the city folded inward. Mara stepped from the awning and crossed the road without looking. A cyclist appeared around the corner, brakes singing against wet pavement. The cyclist raised one hand, and Mara raised hers in return. For a moment, they regarded each other like old acquaintances meeting unexpectedly in another country.\n\nThat was how she learned the city spoke without words.\n\nIt spoke in raised hands and tilted heads. It spoke in the careful distance kept between strangers, in the way shopkeepers placed a wrapped newspaper beside the change they could not make. It spoke in the soft glow of windows at midnight, each one suggesting a room, a story, a life continuing beyond the glass.\n\nBy dawn, Mara was seated in a café near the river, though she could not have explained how she had found it. Her wet shoes made dark marks beneath the table. The café owner brought her tea without being asked and placed a small bowl of sugar beside it. She stirred the tea and watched the river move beneath the bridge.\n\nThe river looked certain of its purpose. It carried leaves, reflections, rain, and the occasional bottle with a label still attached. People walked along the embankment, their dogs tugging at invisible scents. A man stood with a metal detector, sweeping the muddy ground as though searching for buried sentences.\n\nMara wondered whether the city was always like this: everyone searching for something while pretending to be ordinary. The thought made her smile.\n\nShe had once believed that a person’s life could be understood as a sequence of decisions made along clear roads. School, work, marriage, children, retirement. Doors opened in order, each painted the same neutral color. For years, she had walked through those doors because everyone else did, because the alternative seemed irresponsible, because she had mistaken fear for direction.\n\nThen came the month when nothing fit. The job felt hollow. Conversations felt rehearsed. On Sunday evenings, she began walking farther from her apartment until the familiar streets disappeared. One night she found herself beside a river in another city, watching the lights assemble in long golden reflections. She realized she had spent months traveling in a straight line without ever moving.\n\nThe café owner returned. He was an older man with silver eyebrows and flour faintly dusting one sleeve.\n\n“First time here?” he asked.\n\n“Third day,” Mara said.\n\nHe nodded as though this were useful information. “The city behaves differently in the rain.”\n\n“Because everyone is hiding?”\n\nHe looked at her with surprise, then amusement. “No. Because everyone is paying attention. Sound travels farther. Small sounds become important. A bicycle bell. Someone crying behind a window. A door closing upstairs. In good weather, we listen only to ourselves.”\n\nMara considered this. “Do you always hear so much?”\n\n“Not always. Sometimes I hear nothing, and that is louder.”\n\nBefore she could ask what he meant, the radio behind the counter crackled to life. A weather report predicted clearing skies by noon. The owner turned it off.\n\n“After it clears,” he said, “the city will become loud in another way. Traffic. Construction. Arguments. Music from open windows. The rain has its own vocabulary, but sunshine has more.”\n\nThat afternoon, the clouds departed as decisively as curtains closing at the end of a play. Sunlight spread over rooftops, turned windows to mirrors, and made every puddle contain a temporary sky. The streets filled quickly. Coins jingled in coffee cups. Delivery carts rattled over stones. Someone laughed outside, and the sound bounced from wall to wall.\n\nMara left the café and walked without choosing a destination. She passed a violin shop, a tailor, a theater advertising a play she had never heard of. She passed a park where children chased pigeons and pigeons chased children with equal enthusiasm. She entered a narrow market crowded with flowers, vegetables, and people bargaining in a language she did not understand but somehow understood well enough.\n\nAt one stall, an old woman held up a small green apple. Mara had no money, so she only shook her head. The woman handed her the apple anyway.\n\n“For the face,” the woman said.\n\n“What face?”\n\n“The face of someone who has been walking all morning and has forgotten to eat.”\n\nMara accepted the apple. Its skin was cool and slightly rough. She bit into it, and the taste was sharper than she expected, almost painfully sweet. The old woman watched with satisfaction, as if flavor were evidence of a correct diagnosis.\n\nMara found a bench beside the market. She ate the apple in small bites. Around her, the city burst into activity. A street performer began playing saxophone beneath the clock tower. His first note wavered, climbed, and then held itself in the air. People slowed. Some stopped. A child danced in place while an embarrassed father pretended not to notice.\n\nThe musician’s eyes were closed. His fingers moved over the keys, and the melody seemed to describe the streets better than any map could. It passed through the market without taking anything, yet Mara felt briefly altered by it. The city was no longer a collection of buildings and strangers. It was an instrument being played by thousands of hands.\n\nBy evening, she had visited a museum, a botanical garden, and a bookstore where she purchased a secondhand novel with a cover faded by sun. She had spoken to a florist, a bus driver, and a boy who claimed he could identify every dog in the district. She had eaten noodles from a paper bowl while sitting on a low wall beside strangers who shared the same view of a construction site.\n\nNone of this made her life less uncertain. She still did not know what she intended to do next. Her suitcase remained unpacked in the room above the laundromat. Her messages remained unanswered. The old paths home had not vanished; they waited whenever she chose to return.\n\nBut uncertainty, she discovered, could be more than a locked gate. It could also be an open field.\n\nThat night, rain returned. It fell softly at first, then gathered courage. Mara stood at her window and listened. A bicycle bell rang somewhere below. A door closed. Someone wept behind a wall. The city offered all these sounds without asking her to interpret them.\n\nShe opened the window and leaned into the damp air. The streetlights trembled in the puddles. Every window across the road held a different patch of gold.\n\nFor the first time since arriving, Mara did not feel like a visitor waiting for directions. She felt like someone standing inside a conversation that had begun before her and would continue after she left. The city was not speaking to her, exactly, and it was not ignoring her either. It was making space, which was another way of listening.\n\nThen the bakery gate creaked somewhere in the distance, and the morning began again.",
+  "usage": {
+    "prompt_tokens": 214,
+    "completion_tokens": 1792,
+    "total_tokens": 2006,
+    "prompt_tokens_details": {
+      "cached_tokens": 214
+    }
+  },
+  "raw": {
+    "id": "chatcmpl-c91835660526",
+    "object": "chat.completion",
+    "created": 1796296316,
+    "model": "minimax-m3.1-flash",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "## The City That Learned to Listen\n\nAt 4:17 in the morning, the city began to stir.\n\nNot dramatically. There were no trumpets, no announcements, no bright banners unfurling across the sky. The awakening happened in quieter places: in the soft squeak of a bakery gate being lifted, in the click of a locksmith’s key, in the first bus exhaling at the curb. Even the rain seemed to participate, tapping patiently against windows and fire escapes as if asking permission to enter.\n\nMara stood beneath the awning of a closed pharmacy and listened. She had arrived in the city three days earlier with one suitcase, a phone full of unanswered messages, and the vague belief that somewhere between the station and the small rented room above a laundromat, she might discover what she intended to do next. So far, she had found only a narrow mattress, a kettle that whistleined in a metallic voice, and a street that never seemed to end.\n\nThe rain intensified. Umbrellas opened like flowers across the avenue, and the city folded inward. Mara stepped from the awning and crossed the road without looking. A cyclist appeared around the corner, brakes singing against wet pavement. The cyclist raised one hand, and Mara raised hers in return. For a moment, they regarded each other like old acquaintances meeting unexpectedly in another country.\n\nThat was how she learned the city spoke without words.\n\nIt spoke in raised hands and tilted heads. It spoke in the careful distance kept between strangers, in the way shopkeepers placed a wrapped newspaper beside the change they could not make. It spoke in the soft glow of windows at midnight, each one suggesting a room, a story, a life continuing beyond the glass.\n\nBy dawn, Mara was seated in a café near the river, though she could not have explained how she had found it. Her wet shoes made dark marks beneath the table. The café owner brought her tea without being asked and placed a small bowl of sugar beside it. She stirred the tea and watched the river move beneath the bridge.\n\nThe river looked certain of its purpose. It carried leaves, reflections, rain, and the occasional bottle with a label still attached. People walked along the embankment, their dogs tugging at invisible scents. A man stood with a metal detector, sweeping the muddy ground as though searching for buried sentences.\n\nMara wondered whether the city was always like this: everyone searching for something while pretending to be ordinary. The thought made her smile.\n\nShe had once believed that a person’s life could be understood as a sequence of decisions made along clear roads. School, work, marriage, children, retirement. Doors opened in order, each painted the same neutral color. For years, she had walked through those doors because everyone else did, because the alternative seemed irresponsible, because she had mistaken fear for direction.\n\nThen came the month when nothing fit. The job felt hollow. Conversations felt rehearsed. On Sunday evenings, she began walking farther from her apartment until the familiar streets disappeared. One night she found herself beside a river in another city, watching the lights assemble in long golden reflections. She realized she had spent months traveling in a straight line without ever moving.\n\nThe café owner returned. He was an older man with silver eyebrows and flour faintly dusting one sleeve.\n\n“First time here?” he asked.\n\n“Third day,” Mara said.\n\nHe nodded as though this were useful information. “The city behaves differently in the rain.”\n\n“Because everyone is hiding?”\n\nHe looked at her with surprise, then amusement. “No. Because everyone is paying attention. Sound travels farther. Small sounds become important. A bicycle bell. Someone crying behind a window. A door closing upstairs. In good weather, we listen only to ourselves.”\n\nMara considered this. “Do you always hear so much?”\n\n“Not always. Sometimes I hear nothing, and that is louder.”\n\nBefore she could ask what he meant, the radio behind the counter crackled to life. A weather report predicted clearing skies by noon. The owner turned it off.\n\n“After it clears,” he said, “the city will become loud in another way. Traffic. Construction. Arguments. Music from open windows. The rain has its own vocabulary, but sunshine has more.”\n\nThat afternoon, the clouds departed as decisively as curtains closing at the end of a play. Sunlight spread over rooftops, turned windows to mirrors, and made every puddle contain a temporary sky. The streets filled quickly. Coins jingled in coffee cups. Delivery carts rattled over stones. Someone laughed outside, and the sound bounced from wall to wall.\n\nMara left the café and walked without choosing a destination. She passed a violin shop, a tailor, a theater advertising a play she had never heard of. She passed a park where children chased pigeons and pigeons chased children with equal enthusiasm. She entered a narrow market crowded with flowers, vegetables, and people bargaining in a language she did not understand but somehow understood well enough.\n\nAt one stall, an old woman held up a small green apple. Mara had no money, so she only shook her head. The woman handed her the apple anyway.\n\n“For the face,” the woman said.\n\n“What face?”\n\n“The face of someone who has been walking all morning and has forgotten to eat.”\n\nMara accepted the apple. Its skin was cool and slightly rough. She bit into it, and the taste was sharper than she expected, almost painfully sweet. The old woman watched with satisfaction, as if flavor were evidence of a correct diagnosis.\n\nMara found a bench beside the market. She ate the apple in small bites. Around her, the city burst into activity. A street performer began playing saxophone beneath the clock tower. His first note wavered, climbed, and then held itself in the air. People slowed. Some stopped. A child danced in place while an embarrassed father pretended not to notice.\n\nThe musician’s eyes were closed. His fingers moved over the keys, and the melody seemed to describe the streets better than any map could. It passed through the market without taking anything, yet Mara felt briefly altered by it. The city was no longer a collection of buildings and strangers. It was an instrument being played by thousands of hands.\n\nBy evening, she had visited a museum, a botanical garden, and a bookstore where she purchased a secondhand novel with a cover faded by sun. She had spoken to a florist, a bus driver, and a boy who claimed he could identify every dog in the district. She had eaten noodles from a paper bowl while sitting on a low wall beside strangers who shared the same view of a construction site.\n\nNone of this made her life less uncertain. She still did not know what she intended to do next. Her suitcase remained unpacked in the room above the laundromat. Her messages remained unanswered. The old paths home had not vanished; they waited whenever she chose to return.\n\nBut uncertainty, she discovered, could be more than a locked gate. It could also be an open field.\n\nThat night, rain returned. It fell softly at first, then gathered courage. Mara stood at her window and listened. A bicycle bell rang somewhere below. A door closed. Someone wept behind a wall. The city offered all these sounds without asking her to interpret them.\n\nShe opened the window and leaned into the damp air. The streetlights trembled in the puddles. Every window across the road held a different patch of gold.\n\nFor the first time since arriving, Mara did not feel like a visitor waiting for directions. She felt like someone standing inside a conversation that had begun before her and would continue after she left. The city was not speaking to her, exactly, and it was not ignoring her either. It was making space, which was another way of listening.\n\nThen the bakery gate creaked somewhere in the distance, and the morning began again.",
+          "reasoning_content": "We need produce 1000 words, whatever. Need likely exact? \"Write freely about whatever you want for 1000 words.\" We can write ~1000 words. Need perhaps ensure count. Let's draft creative essay around rain, city, memory. Aim exactly 1000? Could title excluded. Let's count via chunks manually difficult. Could write around 1000. User asks freely likely no strict exact but should honor. Let's produce ~1000 words, maybe 1050. Need avoid weird. Let's draft 10 paras of 100 words. Count not necessary? They explicitly 1000 words likely exact expectation. I can target 1000 using Python unavailable. Manual paragraph count. Title maybe. Let's compose and estimate. 10 paragraphs x ~100. Need exact-ish. We can count systematically maybe each paragraph sentence word counts. Let's do 12 paras ~83. Hard.\n\nI'll generate 1000-ish. Use word counter mentally perhaps 1000. Ensure no contractions issues irrelevant."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 214,
+      "completion_tokens": 1792,
+      "total_tokens": 2006,
+      "prompt_tokens_details": {
+        "cached_tokens": 214
+      }
+    },
+    "unleashed": {
+      "usage_remaining_pct": 99,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

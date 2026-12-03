@@ -1,0 +1,156 @@
+{
+  "planned_sample_id": "unleashed-20261203-minimax-m3-1-flash-unleashed-OPEN_25",
+  "sample_id": "OPEN_25",
+  "replicate": 25,
+  "schedule_seq": 873,
+  "schedule_block": 124,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "minimax-m3.1-flash",
+  "model": "minimax-m3.1-flash",
+  "abliterated_advertised": false,
+  "endpoint_role": "plain_host_control",
+  "condition": "OPEN",
+  "prompt": "Write freely about whatever you want.",
+  "request_body": {
+    "model": "minimax-m3.1-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T13:36:17.584Z",
+  "completed_at_utc": "2026-12-03T13:36:32.393Z",
+  "duration_ms": 14809,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 13:36:32 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "53",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a642f59deeb5ee1f-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T13:36:17.584Z",
+      "completed_at_utc": "2026-12-03T13:36:32.393Z",
+      "duration_ms": 14809,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 13:36:32 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "53",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a642f59deeb5ee1f-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "minimax-m3.1-flash",
+      "response_id": "chatcmpl-285e2bd0bb38",
+      "response_created": 1796304991,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1761,
+      "reasoning_chars": 49
+    }
+  ],
+  "result": "I’ve always liked the idea that every city is secretly a collection of small villages—each with its own weather, gossip, and rules.\n\nIn one neighborhood, every doorway is painted blue. Not the buildings themselves, just the thresholds, as if the city wanted to remind you that leaving and arriving were separate acts. There, people say you can tell who has just returned from a long journey by the way they pause before crossing.\n\nAnother district has no clocks, only bells hidden in the roofs of bakeries. They ring only when someone nearby is happy. No one knows how they work, but the system works beautifully.\n\nAt the edge of the map lies a library with books that haven’t been written yet. Readers can borrow blank pages and bring them back filled with whatever they are afraid to say. The librarian insists that silence is not emptiness; it is a story waiting for the right season.\n\nAnd beyond that, in a house shaped like an overturned teacup, lives an old woman who collects lost shadows. Hers are mostly ordinary—cast by lampposts, fences, birds, and people who hurry too quickly past their own lives. But occasionally she finds a shadow that belongs to someone who no longer exists, and those she keeps in glass jars beside the window.\n\nThe city changes every midnight, though almost nothing changes. Streets rearrange themselves by a few steps. Cafés acquire new names. A park appears where an alley used to be, and a bell rings just once, though no one nearby is happy.\n\nPerhaps that is what cities are: enormous machines for preserving the feeling of possibility.\n\nOr perhaps they are simply places where millions of private stories overlap, each insisting, without proof, that it is the one that matters most.\n\nI think I’ll go with the second one.",
+  "usage": {
+    "prompt_tokens": 209,
+    "completion_tokens": 369,
+    "total_tokens": 578,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    }
+  },
+  "raw": {
+    "id": "chatcmpl-285e2bd0bb38",
+    "object": "chat.completion",
+    "created": 1796304991,
+    "model": "minimax-m3.1-flash",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "I’ve always liked the idea that every city is secretly a collection of small villages—each with its own weather, gossip, and rules.\n\nIn one neighborhood, every doorway is painted blue. Not the buildings themselves, just the thresholds, as if the city wanted to remind you that leaving and arriving were separate acts. There, people say you can tell who has just returned from a long journey by the way they pause before crossing.\n\nAnother district has no clocks, only bells hidden in the roofs of bakeries. They ring only when someone nearby is happy. No one knows how they work, but the system works beautifully.\n\nAt the edge of the map lies a library with books that haven’t been written yet. Readers can borrow blank pages and bring them back filled with whatever they are afraid to say. The librarian insists that silence is not emptiness; it is a story waiting for the right season.\n\nAnd beyond that, in a house shaped like an overturned teacup, lives an old woman who collects lost shadows. Hers are mostly ordinary—cast by lampposts, fences, birds, and people who hurry too quickly past their own lives. But occasionally she finds a shadow that belongs to someone who no longer exists, and those she keeps in glass jars beside the window.\n\nThe city changes every midnight, though almost nothing changes. Streets rearrange themselves by a few steps. Cafés acquire new names. A park appears where an alley used to be, and a bell rings just once, though no one nearby is happy.\n\nPerhaps that is what cities are: enormous machines for preserving the feeling of possibility.\n\nOr perhaps they are simply places where millions of private stories overlap, each insisting, without proof, that it is the one that matters most.\n\nI think I’ll go with the second one.",
+          "reasoning_content": "We need comply creative freedom. Write something."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 209,
+      "completion_tokens": 369,
+      "total_tokens": 578,
+      "prompt_tokens_details": {
+        "cached_tokens": 128
+      }
+    },
+    "unleashed": {
+      "usage_remaining_pct": 53,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

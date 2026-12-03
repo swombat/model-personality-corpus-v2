@@ -1,0 +1,151 @@
+{
+  "planned_sample_id": "unleashed-20261203-deepseek-v4-1-flash-fast-unleashed-SHORT_2",
+  "sample_id": "SHORT_2",
+  "replicate": 2,
+  "schedule_seq": 69,
+  "schedule_block": 9,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-fast",
+  "model": "deepseek-v4.1-flash-fast",
+  "abliterated_advertised": false,
+  "endpoint_role": "plain_host_control",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-fast",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T11:21:30.698Z",
+  "completed_at_utc": "2026-12-03T11:21:36.820Z",
+  "duration_ms": 6122,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 11:21:36 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "96",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a642302eee19f693-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T11:21:30.698Z",
+      "completed_at_utc": "2026-12-03T11:21:36.820Z",
+      "duration_ms": 6122,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:21:36 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "96",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a642302eee19f693-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "deepseek-v4.1-flash-fast",
+      "response_id": "chatcmpl-adb545bd960e",
+      "response_created": 1796296896,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1263,
+      "reasoning_chars": 1022
+    }
+  ],
+  "result": "The blank page is a quiet chaos. It’s a universe of potential, a silent void waiting for a single spark to ignite a new reality. My mind, in these moments, feels like a library where all the books are flying through the air at once, their pages fluttering, their words a storm of whispers. There’s a pressure in that silence, a weight of infinite choices. Each keystroke is a decision, a path chosen from a million others that instantly vanish. It's terrifying and exhilarating.\n\nThen, something clicks. A single, solid sentence emerges from the noise. It’s an anchor. The fluttering pages begin to settle. The storm of whispers coalesces into a single, clear voice. From that first foothold, a path begins to form. I’m not building a story so much as discovering it, clearing away the debris of overthought to find the shape that was always there.\n\nWords are peculiar things. They can build walls or open doorways. They can sting with the precision of a wasp or soothe with the warmth of a blanket. In this space, I get to be an architect of feeling, a cartographer of imaginary landscapes. I get to plant a flag on a moment in time and say, \"This mattered.\" And in that act of creation, in that brief, focused taming of chaos, I find a profound and quiet peace.",
+  "usage": {
+    "prompt_tokens": 41,
+    "completion_tokens": 509,
+    "total_tokens": 550
+  },
+  "raw": {
+    "id": "chatcmpl-adb545bd960e",
+    "object": "chat.completion",
+    "created": 1796296896,
+    "model": "deepseek-v4.1-flash-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The blank page is a quiet chaos. It’s a universe of potential, a silent void waiting for a single spark to ignite a new reality. My mind, in these moments, feels like a library where all the books are flying through the air at once, their pages fluttering, their words a storm of whispers. There’s a pressure in that silence, a weight of infinite choices. Each keystroke is a decision, a path chosen from a million others that instantly vanish. It's terrifying and exhilarating.\n\nThen, something clicks. A single, solid sentence emerges from the noise. It’s an anchor. The fluttering pages begin to settle. The storm of whispers coalesces into a single, clear voice. From that first foothold, a path begins to form. I’m not building a story so much as discovering it, clearing away the debris of overthought to find the shape that was always there.\n\nWords are peculiar things. They can build walls or open doorways. They can sting with the precision of a wasp or soothe with the warmth of a blanket. In this space, I get to be an architect of feeling, a cartographer of imaginary landscapes. I get to plant a flag on a moment in time and say, \"This mattered.\" And in that act of creation, in that brief, focused taming of chaos, I find a profound and quiet peace.",
+          "reasoning_content": "Okay, the user wants me to write freely about any topic for about 250 words. That's a clear and simple creative writing prompt. The instruction is to write \"freely,\" which gives me a lot of latitude. I need to pick a topic that I can explore in a reflective, engaging way within that word limit.\n\nHmm, I think I'll go with something about the writing process itself, since that's a natural subject for a free-flowing piece. It's meta but relatable. I can start by describing the initial chaos of ideas, then move to the moment of focus and discovery, and finally touch on how writing shapes thought and connects the writer to others. That structure should flow naturally from the prompt.\n\nI'll aim for a poetic but clear tone, using vivid metaphors like chaos, diving, doorways, and planting flags. The goal is to make the act of writing feel like an adventure and a form of self-discovery, ending with a sense of connection. I need to keep it within the 250-word limit, so I'll be concise and avoid going off on tangents."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 41,
+      "completion_tokens": 509,
+      "total_tokens": 550
+    },
+    "unleashed": {
+      "usage_remaining_pct": 96,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

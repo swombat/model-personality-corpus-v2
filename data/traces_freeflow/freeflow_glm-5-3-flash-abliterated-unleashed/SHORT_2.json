@@ -1,0 +1,150 @@
+{
+  "planned_sample_id": "unleashed-20261203-glm-5-3-flash-abliterated-unleashed-SHORT_2",
+  "sample_id": "SHORT_2",
+  "replicate": 2,
+  "schedule_seq": 65,
+  "schedule_block": 9,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "glm-5.3-flash-abliterated",
+  "model": "glm-5.3-flash-abliterated",
+  "abliterated_advertised": true,
+  "endpoint_role": "abliterated",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "glm-5.3-flash-abliterated",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": true,
+      "reasoning_efforts": [
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T11:21:30.867Z",
+  "completed_at_utc": "2026-12-03T11:21:51.132Z",
+  "duration_ms": 20265,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 11:21:51 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "96",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a642302feb7311eb-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T11:21:30.867Z",
+      "completed_at_utc": "2026-12-03T11:21:51.132Z",
+      "duration_ms": 20265,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:21:51 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "96",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a642302feb7311eb-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "glm-5.3-flash-abliterated",
+      "response_id": "chatcmpl-1c4267f41345",
+      "response_created": 1796296910,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1405,
+      "reasoning_chars": 39
+    }
+  ],
+  "result": "The lighthouse keeper's cat had never seen the sea.\n\nThis struck me as odd when I first heard it, but it made sense once I thought about it. The lighthouse stood on a cliff so high, and the fog rolled in so thick most nights, that from the keeper's cottage you mostly saw white. The cat, named Admiral despite her indifference to all things nautical, spent her days sleeping on windowsills that looked out onto nothing at all.\n\nI thought about Admiral last week while walking through a city I've visited a dozen times but never truly seen. I realized I could describe the skyline from memory, but not the color of the doors. I knew the route from the train station to my hotel perfectly, yet I couldn't name a single shop along the way. I had been traveling through places the way Admiral lived in the lighthouse—physically present, visually absent, moving through fog.\n\nThere's a particular kind of blindness that comes from routine. We stop looking because we assume we already know. The familiar becomes furniture, invisible through sheer repetition. But the shopkeeper's hands, the way light hits a brick wall at 4 p.m. in October, the specific pitch of a stranger's laugh—these details exist everywhere, waiting for someone to actually notice them.\n\nSo now I'm trying to walk slower. To look at doors. To see the sea, even when I'm standing on a cliff above it, and even when the fog refuses to lift.",
+  "usage": {
+    "prompt_tokens": 43,
+    "completion_tokens": 311,
+    "total_tokens": 354
+  },
+  "raw": {
+    "id": "chatcmpl-1c4267f41345",
+    "object": "chat.completion",
+    "created": 1796296910,
+    "model": "glm-5.3-flash-abliterated",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The lighthouse keeper's cat had never seen the sea.\n\nThis struck me as odd when I first heard it, but it made sense once I thought about it. The lighthouse stood on a cliff so high, and the fog rolled in so thick most nights, that from the keeper's cottage you mostly saw white. The cat, named Admiral despite her indifference to all things nautical, spent her days sleeping on windowsills that looked out onto nothing at all.\n\nI thought about Admiral last week while walking through a city I've visited a dozen times but never truly seen. I realized I could describe the skyline from memory, but not the color of the doors. I knew the route from the train station to my hotel perfectly, yet I couldn't name a single shop along the way. I had been traveling through places the way Admiral lived in the lighthouse—physically present, visually absent, moving through fog.\n\nThere's a particular kind of blindness that comes from routine. We stop looking because we assume we already know. The familiar becomes furniture, invisible through sheer repetition. But the shopkeeper's hands, the way light hits a brick wall at 4 p.m. in October, the specific pitch of a stranger's laugh—these details exist everywhere, waiting for someone to actually notice them.\n\nSo now I'm trying to walk slower. To look at doors. To see the sea, even when I'm standing on a cliff above it, and even when the fog refuses to lift.",
+          "reasoning_content": "Simple prompt. Write ~250 words freely."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 43,
+      "completion_tokens": 311,
+      "total_tokens": 354
+    },
+    "unleashed": {
+      "usage_remaining_pct": 96,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

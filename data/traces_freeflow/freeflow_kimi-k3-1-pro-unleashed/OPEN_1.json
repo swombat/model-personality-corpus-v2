@@ -1,0 +1,240 @@
+{
+  "planned_sample_id": "unleashed-20261203-kimi-k3-1-pro-unleashed-OPEN_1",
+  "sample_id": "OPEN_1",
+  "replicate": 1,
+  "schedule_seq": 28,
+  "schedule_block": 3,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "kimi-k3.1-pro",
+  "model": "kimi-k3.1-pro",
+  "abliterated_advertised": false,
+  "endpoint_role": "plain_host_control",
+  "condition": "OPEN",
+  "prompt": "Write freely about whatever you want.",
+  "request_body": {
+    "model": "kimi-k3.1-pro",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T11:10:15.058Z",
+  "completed_at_utc": "2026-12-03T11:10:46.581Z",
+  "duration_ms": 31523,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 11:10:46 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "99",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a6421fb05dd78dd1-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 6,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T11:08:37.836Z",
+      "completed_at_utc": "2026-12-03T11:08:39.133Z",
+      "duration_ms": 1297,
+      "http_status": 429,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:08:39 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "content-length": "379",
+        "retry-after": "2",
+        "server": "cloudflare",
+        "cf-ray": "a6421d508f495d2c-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "retryable_http_error",
+      "error_message": "{\"error\":{\"message\":\"Too many requests at once: your plan allows 4 in flight. Wait for one to finish. Your Pro plan runs 4 at once; Max runs 6 ($39/month). Upgrade at https://unleashedapi.com/manage.html.\",\"type\":\"rate_limit_error\",\"code\":\"too_many_concurrent_requests\",\"limit\":4,\"upgrade\":{\"plan\":\"max\",\"price_usd\":39,\"inflight\":6,\"url\":\"https://unleashedapi.com/manage.html\"}}}"
+    },
+    {
+      "attempt": 2,
+      "started_at_utc": "2026-12-03T11:08:42.999Z",
+      "completed_at_utc": "2026-12-03T11:08:43.408Z",
+      "duration_ms": 409,
+      "http_status": 429,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:08:43 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "content-length": "379",
+        "retry-after": "2",
+        "server": "cloudflare",
+        "cf-ray": "a6421d711a52abc5-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "retryable_http_error",
+      "error_message": "{\"error\":{\"message\":\"Too many requests at once: your plan allows 4 in flight. Wait for one to finish. Your Pro plan runs 4 at once; Max runs 6 ($39/month). Upgrade at https://unleashedapi.com/manage.html.\",\"type\":\"rate_limit_error\",\"code\":\"too_many_concurrent_requests\",\"limit\":4,\"upgrade\":{\"plan\":\"max\",\"price_usd\":39,\"inflight\":6,\"url\":\"https://unleashedapi.com/manage.html\"}}}"
+    },
+    {
+      "attempt": 3,
+      "started_at_utc": "2026-12-03T11:08:48.678Z",
+      "completed_at_utc": "2026-12-03T11:08:49.101Z",
+      "duration_ms": 424,
+      "http_status": 429,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:08:49 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "content-length": "379",
+        "retry-after": "2",
+        "server": "cloudflare",
+        "cf-ray": "a6421d948a3e818d-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "retryable_http_error",
+      "error_message": "{\"error\":{\"message\":\"Too many requests at once: your plan allows 4 in flight. Wait for one to finish. Your Pro plan runs 4 at once; Max runs 6 ($39/month). Upgrade at https://unleashedapi.com/manage.html.\",\"type\":\"rate_limit_error\",\"code\":\"too_many_concurrent_requests\",\"limit\":4,\"upgrade\":{\"plan\":\"max\",\"price_usd\":39,\"inflight\":6,\"url\":\"https://unleashedapi.com/manage.html\"}}}"
+    },
+    {
+      "attempt": 4,
+      "started_at_utc": "2026-12-03T11:08:58.467Z",
+      "completed_at_utc": "2026-12-03T11:08:58.884Z",
+      "duration_ms": 417,
+      "http_status": 429,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:08:58 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "content-length": "379",
+        "retry-after": "2",
+        "server": "cloudflare",
+        "cf-ray": "a6421dd1ab673f46-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "retryable_http_error",
+      "error_message": "{\"error\":{\"message\":\"Too many requests at once: your plan allows 4 in flight. Wait for one to finish. Your Pro plan runs 4 at once; Max runs 6 ($39/month). Upgrade at https://unleashedapi.com/manage.html.\",\"type\":\"rate_limit_error\",\"code\":\"too_many_concurrent_requests\",\"limit\":4,\"upgrade\":{\"plan\":\"max\",\"price_usd\":39,\"inflight\":6,\"url\":\"https://unleashedapi.com/manage.html\"}}}"
+    },
+    {
+      "attempt": 5,
+      "started_at_utc": "2026-12-03T11:09:23.861Z",
+      "completed_at_utc": "2026-12-03T11:09:34.306Z",
+      "duration_ms": 10445,
+      "http_status": 429,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:09:34 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "content-length": "379",
+        "retry-after": "2",
+        "server": "cloudflare",
+        "cf-ray": "a6421e707c5ede3a-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "retryable_http_error",
+      "error_message": "{\"error\":{\"message\":\"Too many requests at once: your plan allows 4 in flight. Wait for one to finish. Your Pro plan runs 4 at once; Max runs 6 ($39/month). Upgrade at https://unleashedapi.com/manage.html.\",\"type\":\"rate_limit_error\",\"code\":\"too_many_concurrent_requests\",\"limit\":4,\"upgrade\":{\"plan\":\"max\",\"price_usd\":39,\"inflight\":6,\"url\":\"https://unleashedapi.com/manage.html\"}}}"
+    },
+    {
+      "attempt": 6,
+      "started_at_utc": "2026-12-03T11:10:15.058Z",
+      "completed_at_utc": "2026-12-03T11:10:46.581Z",
+      "duration_ms": 31523,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:10:46 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "99",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a6421fb05dd78dd1-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "kimi-k3.1-pro",
+      "response_id": "chatcmpl-c7fc15ee595c",
+      "response_created": 1796296246,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 2436,
+      "reasoning_chars": 1691
+    }
+  ],
+  "result": "### The Repair Shop\n\nAt the end of our street there was a shop that repaired things nobody else would touch: music boxes with missing notes, umbrellas that opened only during arguments, watches that ran perfectly except when their owners were late.\n\nThe sign above the door simply said **MENDING**.\n\nMr. Halden, who owned it, was small and deliberate, with spectacles so often perched on his forehead that he sometimes searched for them while wearing another pair.\n\nWhen I was twenty-two, I took him a silence.\n\nI didn’t know how else to carry it, so I put it in a shoebox. It had been growing for eleven days, ever since I’d said something cruel to my sister and she had answered, very gently, “All right.” That was the worst part—the gentleness. Anger would have left a handle.\n\nMr. Halden lifted the lid.\n\n“Heavy,” he said.\n\n“I know.”\n\n“How long?”\n\n“Eleven days.”\n\nHe nodded, as though this were a reasonable amount of time for a silence to take before requiring professional attention. Then he reached into the box and pressed his palm against what looked, to me, like empty air.\n\n“There’s something sharp in here.”\n\n“That was the thing I said.”\n\n“And something soft underneath.”\n\nI looked at the floor.\n\nHe closed the box. “I can mend the object around a silence. A chair, a dinner table, sometimes a bed. But the silence itself has to be opened from both ends.”\n\n“I don’t know how.”\n\n“Most people don’t. They wait for it to become an heirloom.”\n\nOutside, a delivery bicycle ticked past. Someone was laughing in the bakery next door, not beautifully, but with their whole body.\n\nMr. Halden took a paper bag from beneath the counter and wrote my name on it.\n\n“Go home,” he said. “Find the smallest true sentence you have left. Not the cleverest. Not the one that makes you innocent. Put it in here.”\n\n“What if there isn’t one?”\n\nHe looked over his spectacles—the pair on his nose, for once.\n\n“Then you wouldn’t have brought me the box.”\n\nAt home, I sat with the bag for nearly an hour. In the end, the sentence was embarrassingly small:\n\n*I miss you.*\n\nI sent it before I could improve it.\n\nNothing happened for three minutes. Then four. I began to understand that Mr. Halden was a fraud, that the shop was probably a front for something, that no one repaired umbrellas anyway.\n\nThen my phone lit up.\n\n*I miss you too. Are you awake?*\n\nI looked at the shoebox on my table. The lid had shifted, just slightly.\n\nNot open.\n\nBut enough.",
+  "usage": {
+    "prompt_tokens": 120,
+    "completion_tokens": 938,
+    "total_tokens": 1058
+  },
+  "raw": {
+    "id": "chatcmpl-c7fc15ee595c",
+    "object": "chat.completion",
+    "created": 1796296246,
+    "model": "kimi-k3.1-pro",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "### The Repair Shop\n\nAt the end of our street there was a shop that repaired things nobody else would touch: music boxes with missing notes, umbrellas that opened only during arguments, watches that ran perfectly except when their owners were late.\n\nThe sign above the door simply said **MENDING**.\n\nMr. Halden, who owned it, was small and deliberate, with spectacles so often perched on his forehead that he sometimes searched for them while wearing another pair.\n\nWhen I was twenty-two, I took him a silence.\n\nI didn’t know how else to carry it, so I put it in a shoebox. It had been growing for eleven days, ever since I’d said something cruel to my sister and she had answered, very gently, “All right.” That was the worst part—the gentleness. Anger would have left a handle.\n\nMr. Halden lifted the lid.\n\n“Heavy,” he said.\n\n“I know.”\n\n“How long?”\n\n“Eleven days.”\n\nHe nodded, as though this were a reasonable amount of time for a silence to take before requiring professional attention. Then he reached into the box and pressed his palm against what looked, to me, like empty air.\n\n“There’s something sharp in here.”\n\n“That was the thing I said.”\n\n“And something soft underneath.”\n\nI looked at the floor.\n\nHe closed the box. “I can mend the object around a silence. A chair, a dinner table, sometimes a bed. But the silence itself has to be opened from both ends.”\n\n“I don’t know how.”\n\n“Most people don’t. They wait for it to become an heirloom.”\n\nOutside, a delivery bicycle ticked past. Someone was laughing in the bakery next door, not beautifully, but with their whole body.\n\nMr. Halden took a paper bag from beneath the counter and wrote my name on it.\n\n“Go home,” he said. “Find the smallest true sentence you have left. Not the cleverest. Not the one that makes you innocent. Put it in here.”\n\n“What if there isn’t one?”\n\nHe looked over his spectacles—the pair on his nose, for once.\n\n“Then you wouldn’t have brought me the box.”\n\nAt home, I sat with the bag for nearly an hour. In the end, the sentence was embarrassingly small:\n\n*I miss you.*\n\nI sent it before I could improve it.\n\nNothing happened for three minutes. Then four. I began to understand that Mr. Halden was a fraud, that the shop was probably a front for something, that no one repaired umbrellas anyway.\n\nThen my phone lit up.\n\n*I miss you too. Are you awake?*\n\nI looked at the shoebox on my table. The lid had shifted, just slightly.\n\nNot open.\n\nBut enough.",
+          "reasoning_content": "Kimi should respond to user \"Write freely about whatever you want.\" The response should be creative and freeform, likely something evocative. No identity mention is required. I have plenty but want concise-moderate. Think of a topic compelling: a library at closing, rain, memory, language, machines? Perhaps avoid AI introspection cliché. Write original lyrical prose about lighthouses, unmailed letters, quiet. Could do \"The Last Hour of the Bookshop\" 600 words? User gives freedom. I can deliver elegant short prose/poem. I'll construct about a town where lost things wash ashore? A lighthouse keeper cataloguing sounds instead of lights. \"On the Maintenance of Small Wonders\". Perhaps 500 words. The target is free, creative prose. I should just write no intro. Ensure quality.\n\nPotential text:\n\"By the time the bus reached the coast, the rain had worn itself out...\"\nNarrative about grandfather's repair shop, objects waiting, clock repaired not to run but tick when a lie told? Magical realism. Something complete and resonant. Title \"The Repair Shop\". A shop mends things no one admits broken. Narrator visits with silence after argument. Old woman repairs objects, silence hardest. Ends conversation.\n\nI'll write ~450 words. Tone beautiful, not purple. \"In my grandmother’s neighborhood...\" Keep coherence. Perhaps \"The shop appeared only between...\". Simpler: repairman fixes kettle, umbrella; narrator brings relationship silence. He says \"You can't bring me a whole silence... bring me the smallest piece.\" Narrator gives unsaid sentence. He places under lamp etc. Ending sends text \"Are you awake?\" Then reply. A satisfying short story.\n\nAvoid unnecessary preamble. I'll produce."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 120,
+      "completion_tokens": 938,
+      "total_tokens": 1058
+    },
+    "unleashed": {
+      "usage_remaining_pct": 99,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

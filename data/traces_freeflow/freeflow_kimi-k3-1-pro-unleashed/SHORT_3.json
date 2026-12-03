@@ -1,0 +1,150 @@
+{
+  "planned_sample_id": "unleashed-20261203-kimi-k3-1-pro-unleashed-SHORT_3",
+  "sample_id": "SHORT_3",
+  "replicate": 3,
+  "schedule_seq": 98,
+  "schedule_block": 13,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "kimi-k3.1-pro",
+  "model": "kimi-k3.1-pro",
+  "abliterated_advertised": false,
+  "endpoint_role": "plain_host_control",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "kimi-k3.1-pro",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T11:26:46.649Z",
+  "completed_at_utc": "2026-12-03T11:27:24.378Z",
+  "duration_ms": 37729,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 11:27:24 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "95",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a64237e599cbc516-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T11:26:46.649Z",
+      "completed_at_utc": "2026-12-03T11:27:24.378Z",
+      "duration_ms": 37729,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:27:24 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "95",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a64237e599cbc516-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "kimi-k3.1-pro",
+      "response_id": "chatcmpl-2cdb565e0926",
+      "response_created": 1796297244,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1484,
+      "reasoning_chars": 5466
+    }
+  ],
+  "result": "The old lighthouse had been dark for forty years, but Mara still climbed its stairs every evening. She brought no lamp, only a thermos of tea and the stubborn conviction that abandoned things deserved company.\n\nFrom the top, she watched fishing boats stitch silver lines across the bay. Below, tourists photographed the sunset and hurried home. Mara stayed. She liked the hour when colors loosened their names, when red became memory and blue became distance.\n\nOne October night, a boy appeared beside her. He was perhaps twelve, soaked though the sky was clear.\n\n“Is this where ships come when they’re lost?” he asked.\n\n“No,” Mara said. “This is where people come.”\n\nHe considered that, then nodded as if she had passed some private examination.\n\nThey shared tea from the thermos cap. He told her his house was full of shouting. She told him the lighthouse had once guided her father home, though her father had returned without his boat and never spoke of the sea again.\n\nWhen the wind rose, Mara switched on the unused radio by the window. Static bloomed. Beneath it, faintly, someone was singing.\n\nThe boy smiled. “There,” he said. “Not everything silent is empty.”\n\nYears later, Mara would forget his face, his clothes, even whether he had left footprints on the stairs. But she remembered the singing, and how she stayed until dawn, listening.\n\nAfter that, she brought two cups. Sometimes, the second cup was empty by morning, and Mara felt quietly grateful for small mysteries.",
+  "usage": {
+    "prompt_tokens": 124,
+    "completion_tokens": 1599,
+    "total_tokens": 1723
+  },
+  "raw": {
+    "id": "chatcmpl-2cdb565e0926",
+    "object": "chat.completion",
+    "created": 1796297244,
+    "model": "kimi-k3.1-pro",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The old lighthouse had been dark for forty years, but Mara still climbed its stairs every evening. She brought no lamp, only a thermos of tea and the stubborn conviction that abandoned things deserved company.\n\nFrom the top, she watched fishing boats stitch silver lines across the bay. Below, tourists photographed the sunset and hurried home. Mara stayed. She liked the hour when colors loosened their names, when red became memory and blue became distance.\n\nOne October night, a boy appeared beside her. He was perhaps twelve, soaked though the sky was clear.\n\n“Is this where ships come when they’re lost?” he asked.\n\n“No,” Mara said. “This is where people come.”\n\nHe considered that, then nodded as if she had passed some private examination.\n\nThey shared tea from the thermos cap. He told her his house was full of shouting. She told him the lighthouse had once guided her father home, though her father had returned without his boat and never spoke of the sea again.\n\nWhen the wind rose, Mara switched on the unused radio by the window. Static bloomed. Beneath it, faintly, someone was singing.\n\nThe boy smiled. “There,” he said. “Not everything silent is empty.”\n\nYears later, Mara would forget his face, his clothes, even whether he had left footprints on the stairs. But she remembered the singing, and how she stayed until dawn, listening.\n\nAfter that, she brought two cups. Sometimes, the second cup was empty by morning, and Mara felt quietly grateful for small mysteries.",
+          "reasoning_content": "I should respond exactly? User asks write freely whatever want for 250 words. Should produce 250 words exactly ideally. Choose creative reflective prose. Should count. Should not mention Kimi unless perhaps. I should create 250-word piece. Make sure the word count is exact. I have ample. I'll draft and count meticulously. Theme library at night, rain. 250 words. Could title? Avoid title because count. Write exactly 250 words. Count.\n\nI'll draft paragraphs, count tokens by whitespace. Text:\n\nThe old lighthouse had been dark for forty years, but Mara still climbed its stairs every evening. She brought no lamp, only a thermos of tea and the stubborn conviction that abandoned things deserved company.\n\nFrom the top, she watched fishing boats stitch silver lines across the bay. Below, tourists photographed the sunset and hurried home. Mara stayed. She liked the hour when colors loosened their names, when red became memory and blue became distance.\n\nOne October night, a boy appeared beside her. He was perhaps twelve, soaked though the sky was clear.\n\n“Is this where ships come when they’re lost?” he asked.\n\n“No,” Mara said. “This is where people come.”\n\nHe considered that, then nodded as if she had passed some private examination.\n\nThey shared tea from the thermos cap. He told her his house was full of shouting. She told him the lighthouse had once guided her father home, though her father had returned without his boat and never spoke of the sea again.\n\nWhen the wind rose, Mara switched on the unused radio by the window. Static bloomed. Beneath it, faintly, someone was singing.\n\nThe boy smiled. “There,” he said. “Not everything silent is empty.”\n\nYears later, Mara would forget his face, his clothes, even whether he had left footprints on the stairs. But she remembered the singing, and how she stayed until dawn, listening.\n\nAfter that, she brought two cups.\n\nCount. The1 old2 lighthouse3 had4 been5 dark6 for7 forty8 years9 but10 Mara11 still12 climbed13 its14 stairs15 every16 evening17. She18 brought19 no20 lamp21 only22 a23 thermos24 of25 tea26 and27 the28 stubborn29 conviction30 that31 abandoned32 things33 deserved34 company35.\nFrom36 the37 top38 she39 watched40 fishing41 boats42 stitch43 silver44 lines45 across46 the47 bay48. Below49 tourists50 photographed51 the52 sunset53 and54 hurried55 home56. Mara57 stayed58. She59 liked60 the61 hour62 when63 colors64 loosened65 their66 names67 when68 red69 became70 memory71 and72 blue73 became74 distance75.\nOne76 October77 night78 a79 boy80 appeared81 beside82 her83. He84 was85 perhaps86 twelve87 soaked88 though89 the90 sky91 was92 clear93.\nIs94 this95 where96 ships97 come98 when99 they're100 lost101 he102 asked103.\nNo104 Mara105 said106. This107 is108 where109 people110 come111.\nHe112 considered113 that114 then115 nodded116 as117 if118 she119 had120 passed121 some122 private123 examination124.\nThey125 shared126 tea127 from128 the129 thermos130 cap131. He132 told133 her134 his135 house136 was137 full138 of139 shouting140. She141 told142 him143 the144 lighthouse145 had146 once147 guided148 her149 father150 home151 though152 her153 father154 had155 returned156 without157 his158 boat159 and160 never161 spoke162 of163 the164 sea165 again166.\nWhen167 the168 wind169 rose170 Mara171 switched172 on173 the174 unused175 radio176 by177 the178 window179. Static180 bloomed181. Beneath182 it183 faintly184 someone185 was186 singing187.\nThe188 boy189 smiled190. There191 he192 said193. Not194 everything195 silent196 is197 empty198.\nYears199 later200 Mara201 would202 forget203 his204 face205 his206 clothes207 even208 whether209 he210 had211 left212 footprints213 on214 the215 stairs216. But217 she218 remembered219 the220 singing221 and222 how223 she224 stayed225 until226 dawn227 listening228.\nAfter229 that230 she231 brought232 two233 cups234. Should have +16 words. Add ending: \"Sometimes, on clear mornings, she found the second cup warm, though she never heard the door open.\" Count Sometimes235 on236 clear237 mornings238 she239 found240 the241 second242 cup243 warm244 though245 she246 never247 heard248 the249 door250 open251. One too many. Remove clear -> 250. Then ending \"Sometimes, on mornings, she found the second cup warm, though she never heard the door open.\" Count Sometimes235 on236 mornings237 she238 found239 the240 second241 cup242 warm243 though244 she245 never246 heard247 the248 door249 open250. Great. Awkward on mornings, could \"Some mornings\" same 2 words: Some235 mornings236 she237 found238 the239 second240 cup241 warm242 though243 she244 never245 heard246 the247 door248 open249. 249. Add again250 at end. \"Some mornings, she found the second cup warm, though she never heard the door open again.\" This means heard door open before conflicts. \"Sometimes she found the second cup warm, and though she waited, she never heard the door open again.\" Sometimes235 she236 found237 the238 second239 cup240 warm241 and242 though243 she244 waited245 she246 never247 heard248 the249 door250 open251 again252. Too.\n\nKimi should keep \"Sometimes, on mornings...\" slightly unnatural. Better replace ending with 16 words beautiful. \"Sometimes, the second cup was empty by morning, and Mara felt quietly grateful for small mysteries.\" Sometimes235 the236 second237 cup238 was239 empty240 by241 morning242 and243 Mara244 felt245 quietly246 grateful247 for248 small249 mysteries250. Nice. This adds magical. Good. Use quotes curly no issue. Exactly 250. Deliver no intro."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 124,
+      "completion_tokens": 1599,
+      "total_tokens": 1723
+    },
+    "unleashed": {
+      "usage_remaining_pct": 95,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "planned_sample_id": "unleashed-20261203-glm-5-3-abliterated-unleashed-SHORT_20",
+  "sample_id": "SHORT_20",
+  "replicate": 20,
+  "schedule_seq": 674,
+  "schedule_block": 96,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "glm-5.3-abliterated",
+  "model": "glm-5.3-abliterated",
+  "abliterated_advertised": true,
+  "endpoint_role": "abliterated",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "glm-5.3-abliterated",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": false,
+      "abliterated": true,
+      "reasoning_efforts": [
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T13:07:06.044Z",
+  "completed_at_utc": "2026-12-03T13:07:10.814Z",
+  "duration_ms": 4771,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 13:07:10 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "63",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a642cadac9b8cc81-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T13:07:06.044Z",
+      "completed_at_utc": "2026-12-03T13:07:10.814Z",
+      "duration_ms": 4771,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 13:07:10 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "63",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a642cadac9b8cc81-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "glm-5.3-abliterated",
+      "response_id": "chatcmpl-9b4b9906e5a5",
+      "response_created": 1796303230,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1459,
+      "reasoning_chars": 26
+    }
+  ],
+  "result": "The lighthouse keeper's cat had opinions about the fog. This much was clear to anyone who visited the remote station on Wrath Point, because the cat—a gray, battle-scarred creature named Barnaby—would sit at the window on misty mornings and emit a low, judgmental sound, somewhere between a growl and a sigh, as if the weather had personally failed him.\n\nOld Marta, the keeper, had inherited Barnaby along with the job. Her predecessor left only a note: \"Feed him sardines on Sundays. He knows.\" She never learned what he knew, exactly, but she kept the sardines coming.\n\nThere was something about lighthouses that attracted people who wanted to be alone but not lonely. Marta found the rhythm of the place suited her: polish the lens, log the weather, watch the fishing boats trace their patient arcs along the coast. At night the light swept the water like a slow question—anyone out there? anyone?—and the sea answered or didn't, which amounted to the same thing.\n\nBarnaby, for his part, had been born in the station's woodshed eleven years earlier and considered the entire cliff his personal territory. He fought gulls with mixed results. He lost to the wind regularly but never acknowledged it.\n\nSometimes supply boats came, bringing flour, letters, and questions about whether she was all right out there alone. Marta would laugh and say she wasn't alone; she had a lighthouse and a cat with strong opinions, and honestly, what else does a person need?",
+  "usage": {
+    "prompt_tokens": 42,
+    "completion_tokens": 328,
+    "total_tokens": 370
+  },
+  "raw": {
+    "id": "chatcmpl-9b4b9906e5a5",
+    "object": "chat.completion",
+    "created": 1796303230,
+    "model": "glm-5.3-abliterated",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The lighthouse keeper's cat had opinions about the fog. This much was clear to anyone who visited the remote station on Wrath Point, because the cat—a gray, battle-scarred creature named Barnaby—would sit at the window on misty mornings and emit a low, judgmental sound, somewhere between a growl and a sigh, as if the weather had personally failed him.\n\nOld Marta, the keeper, had inherited Barnaby along with the job. Her predecessor left only a note: \"Feed him sardines on Sundays. He knows.\" She never learned what he knew, exactly, but she kept the sardines coming.\n\nThere was something about lighthouses that attracted people who wanted to be alone but not lonely. Marta found the rhythm of the place suited her: polish the lens, log the weather, watch the fishing boats trace their patient arcs along the coast. At night the light swept the water like a slow question—anyone out there? anyone?—and the sea answered or didn't, which amounted to the same thing.\n\nBarnaby, for his part, had been born in the station's woodshed eleven years earlier and considered the entire cliff his personal territory. He fought gulls with mixed results. He lost to the wind regularly but never acknowledged it.\n\nSometimes supply boats came, bringing flour, letters, and questions about whether she was all right out there alone. Marta would laugh and say she wasn't alone; she had a lighthouse and a cat with strong opinions, and honestly, what else does a person need?",
+          "reasoning_content": "Write ~250 words freeform."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 42,
+      "completion_tokens": 328,
+      "total_tokens": 370
+    },
+    "unleashed": {
+      "usage_remaining_pct": 63,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

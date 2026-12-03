@@ -1,0 +1,151 @@
+{
+  "planned_sample_id": "unleashed-20261203-deepseek-v4-1-flash-fast-unleashed-SHORT_5",
+  "sample_id": "SHORT_5",
+  "replicate": 5,
+  "schedule_seq": 152,
+  "schedule_block": 21,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-fast",
+  "model": "deepseek-v4.1-flash-fast",
+  "abliterated_advertised": false,
+  "endpoint_role": "plain_host_control",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-fast",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T11:36:21.085Z",
+  "completed_at_utc": "2026-12-03T11:36:30.077Z",
+  "duration_ms": 8991,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 11:36:30 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "92",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a64245ebc923c516-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T11:36:21.085Z",
+      "completed_at_utc": "2026-12-03T11:36:30.077Z",
+      "duration_ms": 8991,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:36:30 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "92",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a64245ebc923c516-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "deepseek-v4.1-flash-fast",
+      "response_id": "chatcmpl-71867445109e",
+      "response_created": 1796297789,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1315,
+      "reasoning_chars": 1352
+    }
+  ],
+  "result": "The smell of rain on hot pavement is one of the most honest things in the world. It arrives before the first drop, a sharp, mineral scent that promises relief. It’s a smell that doesn’t ask for anything. It just is. I think we’re all chasing that feeling, in one way or another. A state of being that’s pure and uncomplicated.\n\nI find the same honesty in the ritual of making coffee. Not the frantic, pod-driven kind, but the deliberate, slow process. The grind of the beans is a small, satisfying violence, a prelude to the main event. The water heats, not to a rolling boil, but to that precise moment just before, when it’s still and holds the promise of the perfect pour. It’s a meditation in miniature. For those few minutes, the world shrinks to the size of a cup. The chaotic noise of the day—the emails, the news, the endless internal monologue—fades into a low hum. There is only the task at hand: the bloom, the slow spiral of the pour, the dark, fragrant liquid collecting below. This small act of creation is a quiet act of defiance. It’s a way of carving out a space for yourself, a deliberate pause in the frantic rush. It’s a reminder that even in a world of instant gratifications, the best things still take a little time. They ask for your attention, and in return, they give you back to yourself.",
+  "usage": {
+    "prompt_tokens": 41,
+    "completion_tokens": 595,
+    "total_tokens": 636
+  },
+  "raw": {
+    "id": "chatcmpl-71867445109e",
+    "object": "chat.completion",
+    "created": 1796297789,
+    "model": "deepseek-v4.1-flash-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The smell of rain on hot pavement is one of the most honest things in the world. It arrives before the first drop, a sharp, mineral scent that promises relief. It’s a smell that doesn’t ask for anything. It just is. I think we’re all chasing that feeling, in one way or another. A state of being that’s pure and uncomplicated.\n\nI find the same honesty in the ritual of making coffee. Not the frantic, pod-driven kind, but the deliberate, slow process. The grind of the beans is a small, satisfying violence, a prelude to the main event. The water heats, not to a rolling boil, but to that precise moment just before, when it’s still and holds the promise of the perfect pour. It’s a meditation in miniature. For those few minutes, the world shrinks to the size of a cup. The chaotic noise of the day—the emails, the news, the endless internal monologue—fades into a low hum. There is only the task at hand: the bloom, the slow spiral of the pour, the dark, fragrant liquid collecting below. This small act of creation is a quiet act of defiance. It’s a way of carving out a space for yourself, a deliberate pause in the frantic rush. It’s a reminder that even in a world of instant gratifications, the best things still take a little time. They ask for your attention, and in return, they give you back to yourself.",
+          "reasoning_content": "Hmm, the user has given a very open-ended prompt: to write freely about anything for 250 words. The key here is \"freely\" and \"whatever you want,\" which gives me a lot of latitude but also requires a cohesive and engaging piece. I need to pick a topic that feels personal, reflective, and allows for a flowing narrative within the word limit.\n\nOkay, I'll go with a reflective, sensory piece about a simple daily ritual—making coffee. It's a universal experience that can evoke calm and mindfulness. The structure can start with the sensory details of the process (smell, sound), then expand into the meditative act itself, contrasting it with the chaos of daily life. I should describe the specific steps to ground it: grinding beans, boiling water, the pour-over method. The goal is to use this small, deliberate action as a metaphor for creating a moment of control and presence in a busy world.\n\nI'll aim for a descriptive, slightly poetic tone that feels personal and observational. The conclusion should tie it back to the larger idea: this short ritual is a small rebellion or a way to reclaim one's own attention. I need to keep the language tight and vivid to stay within the 250-word target, focusing on nouns and verbs that paint a clear picture—like \"bitter richness,\" \"deepest breath,\" \"stream of consciousness\"—to make the feeling tangible."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 41,
+      "completion_tokens": 595,
+      "total_tokens": 636
+    },
+    "unleashed": {
+      "usage_remaining_pct": 92,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

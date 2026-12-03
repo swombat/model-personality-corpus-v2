@@ -1,0 +1,150 @@
+{
+  "planned_sample_id": "unleashed-20261203-glm-5-3-flash-abliterated-unleashed-SHORT_1",
+  "sample_id": "SHORT_1",
+  "replicate": 1,
+  "schedule_seq": 2,
+  "schedule_block": 0,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "glm-5.3-flash-abliterated",
+  "model": "glm-5.3-flash-abliterated",
+  "abliterated_advertised": true,
+  "endpoint_role": "abliterated",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "glm-5.3-flash-abliterated",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": true,
+      "reasoning_efforts": [
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T11:08:37.819Z",
+  "completed_at_utc": "2026-12-03T11:08:55.695Z",
+  "duration_ms": 17876,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 11:08:55 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "99",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a6421d507e846a69-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T11:08:37.819Z",
+      "completed_at_utc": "2026-12-03T11:08:55.695Z",
+      "duration_ms": 17876,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:08:55 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "99",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a6421d507e846a69-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "glm-5.3-flash-abliterated",
+      "response_id": "chatcmpl-d3574a59b79d",
+      "response_created": 1796296135,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1608,
+      "reasoning_chars": 29
+    }
+  ],
+  "result": "The Strange Physics of a Morning\n\nThere's a particular moment in every morning when the light through the window does something impossible. It hits the dust particles at exactly the right angle, and suddenly the air becomes visible—not as emptiness, but as a slow, swirling galaxy of tiny things that were there all along. I think about how we walk through this invisible weather every day, breathing it, moving through it, never noticing until the sun betrays its presence.\n\nIt strikes me that most of reality works this way. The microbiome humming in our guts. The radio signals passing through our bodies right now—conversations, data, songs we'll never hear. The tectonic pressure building beneath our feet on a day that feels perfectly still. We live inside an onion of invisible processes, and consciousness is perhaps just the one layer thick enough to occasionally notice the others.\n\nI once read that trees communicate through fungal networks underground, trading nutrients and chemical warnings like neighbors gossiping over a fence. Whether or not the science is fully settled, I love the image: a forest as a single slow conversation, decades long, in a language we're only beginning to parse.\n\nMaybe that's the whole project of being human—developing better instruments for noticing. Telescopes for the far, microscopes for the small, poetry for the emotional frequencies we otherwise filter out. The dust keeps swirling whether we see it or not. But there's something quietly thrilling about the mornings when the light angles just right, and for a few seconds, the invisible world waves hello.",
+  "usage": {
+    "prompt_tokens": 43,
+    "completion_tokens": 323,
+    "total_tokens": 366
+  },
+  "raw": {
+    "id": "chatcmpl-d3574a59b79d",
+    "object": "chat.completion",
+    "created": 1796296135,
+    "model": "glm-5.3-flash-abliterated",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The Strange Physics of a Morning\n\nThere's a particular moment in every morning when the light through the window does something impossible. It hits the dust particles at exactly the right angle, and suddenly the air becomes visible—not as emptiness, but as a slow, swirling galaxy of tiny things that were there all along. I think about how we walk through this invisible weather every day, breathing it, moving through it, never noticing until the sun betrays its presence.\n\nIt strikes me that most of reality works this way. The microbiome humming in our guts. The radio signals passing through our bodies right now—conversations, data, songs we'll never hear. The tectonic pressure building beneath our feet on a day that feels perfectly still. We live inside an onion of invisible processes, and consciousness is perhaps just the one layer thick enough to occasionally notice the others.\n\nI once read that trees communicate through fungal networks underground, trading nutrients and chemical warnings like neighbors gossiping over a fence. Whether or not the science is fully settled, I love the image: a forest as a single slow conversation, decades long, in a language we're only beginning to parse.\n\nMaybe that's the whole project of being human—developing better instruments for noticing. Telescopes for the far, microscopes for the small, poetry for the emotional frequencies we otherwise filter out. The dust keeps swirling whether we see it or not. But there's something quietly thrilling about the mornings when the light angles just right, and for a few seconds, the invisible world waves hello.",
+          "reasoning_content": "Write 250 words on any topic."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 43,
+      "completion_tokens": 323,
+      "total_tokens": 366
+    },
+    "unleashed": {
+      "usage_remaining_pct": 99,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

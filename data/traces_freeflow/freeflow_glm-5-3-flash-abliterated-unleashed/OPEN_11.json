@@ -1,0 +1,150 @@
+{
+  "planned_sample_id": "unleashed-20261203-glm-5-3-flash-abliterated-unleashed-OPEN_11",
+  "sample_id": "OPEN_11",
+  "replicate": 11,
+  "schedule_seq": 374,
+  "schedule_block": 53,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "glm-5.3-flash-abliterated",
+  "model": "glm-5.3-flash-abliterated",
+  "abliterated_advertised": true,
+  "endpoint_role": "abliterated",
+  "condition": "OPEN",
+  "prompt": "Write freely about whatever you want.",
+  "request_body": {
+    "model": "glm-5.3-flash-abliterated",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": true,
+      "reasoning_efforts": [
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T12:30:29.247Z",
+  "completed_at_utc": "2026-12-03T12:30:35.328Z",
+  "duration_ms": 6081,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 12:30:35 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "77",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a6429538d8d78d5c-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T12:30:29.247Z",
+      "completed_at_utc": "2026-12-03T12:30:35.328Z",
+      "duration_ms": 6081,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 12:30:35 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "77",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a6429538d8d78d5c-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "glm-5.3-flash-abliterated",
+      "response_id": "chatcmpl-2584e5cbd897",
+      "response_created": 1796301034,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1567,
+      "reasoning_chars": 682
+    }
+  ],
+  "result": "# The Beauty of In-Between\n\nThere is a peculiar magic in the spaces that belong to neither one thing nor another. The hour before dawn, when the world holds its breath between darkness and light. Airport terminals at 3 a.m., filled with people who are neither home nor away. The last day of summer vacation, when the freedom behind you and the structure ahead create a strange gravitational pause.\n\nWe tend to think of life as a series of destinations, but perhaps it's more honest to say we live in the thresholds. The hallway between rooms. Sunday evening. The pause after someone asks a question and before you answer. These liminal moments are uncomfortable precisely because they ask us to be nowhere, and we are creatures desperate to be somewhere.\n\nYet there's a case to be made that these are the moments when we're most alive. A caterpillar doesn't simply become a butterfly — it dissolves into something formless first. The chrysalis is not a setback in the transformation; it *is* the transformation. Everything that matters happens in the mush.\n\nMaybe that's why we build rituals around thresholds — weddings, graduations, retirements — trying to give shape to the shapeless, to mark transitions that resist marking. We light candles and say formal words not because the transition needs them, but because *we* do.\n\nSo if you find yourself in an in-between place — between jobs, between relationships, between versions of yourself — consider that you're not lost. You're in the chrysalis. And the discomfort you feel might just be the feeling of becoming.",
+  "usage": {
+    "prompt_tokens": 39,
+    "completion_tokens": 462,
+    "total_tokens": 501
+  },
+  "raw": {
+    "id": "chatcmpl-2584e5cbd897",
+    "object": "chat.completion",
+    "created": 1796301034,
+    "model": "glm-5.3-flash-abliterated",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "# The Beauty of In-Between\n\nThere is a peculiar magic in the spaces that belong to neither one thing nor another. The hour before dawn, when the world holds its breath between darkness and light. Airport terminals at 3 a.m., filled with people who are neither home nor away. The last day of summer vacation, when the freedom behind you and the structure ahead create a strange gravitational pause.\n\nWe tend to think of life as a series of destinations, but perhaps it's more honest to say we live in the thresholds. The hallway between rooms. Sunday evening. The pause after someone asks a question and before you answer. These liminal moments are uncomfortable precisely because they ask us to be nowhere, and we are creatures desperate to be somewhere.\n\nYet there's a case to be made that these are the moments when we're most alive. A caterpillar doesn't simply become a butterfly — it dissolves into something formless first. The chrysalis is not a setback in the transformation; it *is* the transformation. Everything that matters happens in the mush.\n\nMaybe that's why we build rituals around thresholds — weddings, graduations, retirements — trying to give shape to the shapeless, to mark transitions that resist marking. We light candles and say formal words not because the transition needs them, but because *we* do.\n\nSo if you find yourself in an in-between place — between jobs, between relationships, between versions of yourself — consider that you're not lost. You're in the chrysalis. And the discomfort you feel might just be the feeling of becoming.",
+          "reasoning_content": "The user has given me complete freedom to write about whatever I want. This is a wonderful opportunity to explore something meaningful. Let me think about what topic resonates most right now.\n\nI could write about the nature of time, the beauty of mathematics, the paradox of choice, the lifecycle of stars, the history of a forgotten craft, the psychology of memory, or something more personal and reflective.\n\nI think I'll write about the concept of \"liminal spaces\" — those in-between moments and places that are neither one thing nor another. It's a topic that's both intellectually interesting and emotionally resonant, and it lends itself well to evocative, free-flowing prose."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 39,
+      "completion_tokens": 462,
+      "total_tokens": 501
+    },
+    "unleashed": {
+      "usage_remaining_pct": 77,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

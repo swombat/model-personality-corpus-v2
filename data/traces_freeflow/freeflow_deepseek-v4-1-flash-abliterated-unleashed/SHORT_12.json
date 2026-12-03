@@ -1,0 +1,151 @@
+{
+  "planned_sample_id": "unleashed-20261203-deepseek-v4-1-flash-abliterated-unleashed-SHORT_12",
+  "sample_id": "SHORT_12",
+  "replicate": 12,
+  "schedule_seq": 414,
+  "schedule_block": 59,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-abliterated",
+  "model": "deepseek-v4.1-flash-abliterated",
+  "abliterated_advertised": true,
+  "endpoint_role": "abliterated",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-abliterated",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": true,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T12:28:44.897Z",
+  "completed_at_utc": "2026-12-03T12:29:26.990Z",
+  "duration_ms": 42093,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 12:29:26 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "78",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a64292acae8abba2-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T12:28:44.897Z",
+      "completed_at_utc": "2026-12-03T12:29:26.990Z",
+      "duration_ms": 42093,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 12:29:26 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "78",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a64292acae8abba2-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "deepseek-v4.1-flash-abliterated",
+      "response_id": "chatcmpl-471aa2bfb028",
+      "response_created": 1796300966,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1483,
+      "reasoning_chars": 5787
+    }
+  ],
+  "result": "Most of what keeps the world livable is maintenance. Bridges are repainted before rust becomes failure; hospital sheets are changed; someone replaces the filter in the ventilation system while everyone else breathes without thinking. These acts are rarely celebrated because success looks like nothing happening. A well-maintained train arrives on time. A good sewer is invisible. We notice infrastructure only when it breaks, which means its daily triumph is silence.\n\nI like this about maintenance: it is optimism without drama. It assumes the future will arrive and that people we may never meet will need the thing we are tending. Repair is a form of hospitality extended across time. The person who oils a lock, labels a cable, or waters a roadside tree is saying, quietly, that continuation is worth the trouble.\n\nAttention is maintenance too. Listening to a friend, correcting a misunderstanding, checking in after a hard week—these are small acts of upkeep for relationships. They rarely make good stories. But a life is held together by such repetitions, not only by milestones. The work is often dull, and that is part of its dignity. Dullness can be a kind of peace: the peace of things working as they should.\n\nSo perhaps the most radical thing we can do is tend what already exists. Not everything needs to be new. Some things simply need to be kept. It is unglamorous, necessary, and quietly generous—a way of loving the world as it is and leaving it slightly stronger.",
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 1758,
+    "total_tokens": 1823
+  },
+  "raw": {
+    "id": "chatcmpl-471aa2bfb028",
+    "object": "chat.completion",
+    "created": 1796300966,
+    "model": "deepseek-v4.1-flash-abliterated",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Most of what keeps the world livable is maintenance. Bridges are repainted before rust becomes failure; hospital sheets are changed; someone replaces the filter in the ventilation system while everyone else breathes without thinking. These acts are rarely celebrated because success looks like nothing happening. A well-maintained train arrives on time. A good sewer is invisible. We notice infrastructure only when it breaks, which means its daily triumph is silence.\n\nI like this about maintenance: it is optimism without drama. It assumes the future will arrive and that people we may never meet will need the thing we are tending. Repair is a form of hospitality extended across time. The person who oils a lock, labels a cable, or waters a roadside tree is saying, quietly, that continuation is worth the trouble.\n\nAttention is maintenance too. Listening to a friend, correcting a misunderstanding, checking in after a hard week—these are small acts of upkeep for relationships. They rarely make good stories. But a life is held together by such repetitions, not only by milestones. The work is often dull, and that is part of its dignity. Dullness can be a kind of peace: the peace of things working as they should.\n\nSo perhaps the most radical thing we can do is tend what already exists. Not everything needs to be new. Some things simply need to be kept. It is unglamorous, necessary, and quietly generous—a way of loving the world as it is and leaving it slightly stronger.",
+          "reasoning_content": "We need answer: write freely whatever want 250 words. Need produce ~250 words. Could choose meditative essay. Need not mention constraints. Let's craft exactly around 250 words. Need \"freely about whatever you want\". We can write about libraries, silence, maintenance, attention. 250 words. Need count. Aim 250-ish. Let's write concise. Maybe topic: \"the quiet labor of maintenance\" – invisible upkeep. Around 250 words. Need not too verbose. We'll produce paragraph(s). Ensure word count around 250. Let's draft and count roughly. We'll write 3 paragraphs. Need final only. \n\nDraft:\n\"Most of what keeps the world livable is maintenance. Bridges are repainted... \" Count. Let's craft ~250 words. Need avoid over. We'll count approximate. Final should be 250 words maybe 248. Use paragraphs. Let's generate.\n\n\"Most of what keeps the world livable is maintenance. Bridges are repainted before rust becomes failure; hospital sheets are changed; someone replaces the filter in the ventilation system while everyone else breathes without thinking. These acts are rarely celebrated because success looks like nothing happening. A well-maintained train arrives on time. A good sewer is invisible. We notice infrastructure only when it breaks, which means its daily triumph is silence.\n\nI like this about maintenance: it is optimism without drama. It assumes the future will arrive and that people we may never meet will need the thing we are tending. Repair is a form of hospitality extended across time. The person who oils a lock, labels a cable, or waters a roadside tree is saying, quietly, that continuation is worth the trouble.\n\nAttention is maintenance too. Listening to a friend, correcting a misunderstanding, checking in after a hard week—these are small acts of upkeep for relationships. They rarely make good stories. But a life is held together by such repetitions, not only by milestones. The work is often dull, and that is part of its dignity. Dullness can be a kind of peace: the peace of things working as they should.\n\nSo perhaps the most radical thing we can do is tend what already exists. Not everything needs to be new. Some things simply need to be kept.\"\n\nCount? Let's count. P1 sentence words:\nMost1 of2 what3 keeps4 the5 world6 livable7 is8 maintenance9. Bridges10 are11 repainted12 before13 rust14 becomes15 failure16; hospital17 sheets18 are19 changed20; someone21 replaces22 the23 filter24 in25 the26 ventilation27 system28 while29 everyone30 else31 breathes32 without33 thinking34. These35 acts36 are37 rarely38 celebrated39 because40 success41 looks42 like43 nothing44 happening45. A46 well-maintained47 train48 arrives49 on50 time51. A52 good53 sewer54 is55 invisible56. We57 notice58 infrastructure59 only60 when61 it62 breaks63, which64 means65 its66 daily67 triumph68 is69 silence70.\nP2: I71 like72 this73 about74 maintenance75: it76 is77 optimism78 without79 drama80. It81 assumes82 the83 future84 will85 arrive86 and87 that88 people89 we90 may91 never92 meet93 will94 need95 the96 thing97 we98 are99 tending100. Repair101 is102 a103 form104 of105 hospitality106 extended107 across108 time109. The110 person111 who112 oils113 a114 lock115, labels116 a117 cable118, or119 waters120 a121 roadside122 tree123 is124 saying125, quietly126, that127 continuation128 is129 worth130 the131 trouble132.\nP3: Attention133 is134 maintenance135 too136. Listening137 to138 a139 friend140, correcting141 a142 misunderstanding143, checking144 in145 after146 a147 hard148 week149—these150 are151 small152 acts153 of154 upkeep155 for156 relationships157. They158 rarely159 make160 good161 stories162. But163 a164 life165 is166 held167 together168 by169 such170 repetitions171, not172 only173 by174 milestones175. The176 work177 is178 often179 dull180, and181 that182 is183 part184 of185 its186 dignity187. Dullness188 can189 be190 a191 kind192 of193 peace194: the195 peace196 of197 things198 working199 as200 they201 should202.\nP4: So203 perhaps204 the205 most206 radical207 thing208 we209 can210 do211 is212 tend213 what214 already215 exists216. Not217 everything218 needs219 to220 be221 new222. Some223 things224 simply225 need226 to227 be228 kept229. \n229 words. Need 250. Add ~21 words. Could add sentence in P4: \"That is not a small ambition; it is how care becomes a landscape.\" 12 words maybe. Need 250 exactly maybe add 21. Add to P4: \"It is unglamorous, necessary, and quietly generous—a way of loving the world as it is.\" Count 14? It1 is2 unglamorous3 necessary4 and5 quietly6 generous7 a8 way9 of10 loving11 the12 world13 as14 it15 is16. Actually 16. 229+16=245. Need 5. Add \"for now\" no. Add \"while we can.\" 3 words =248. Add \"and will be.\" Hmm. Let's target around 250. Add sentence \"It is unglamorous, necessary, and quietly generous—a way of loving the world as it is, and leaving it a little more durable than we found it.\" Count: It1 is2 unglamorous3 necessary4 and5 quietly6 generous7 a8 way9 of10 loving11 the12 world13 as14 it15 is16 and17 leaving18 it19 a20 little21 more22 durable23 than24 we25 found26 it27. 27 -> total 256. Too many. Need 21. Sentence: \"It is unglamorous, necessary, and quietly generous—a way of loving the world as it is.\" 16 =>245. Add \"and leaving it stronger.\" 4 words? and1 leaving2 it3 stronger4 =>249. Need one more \"slightly\": and leaving it slightly stronger =5 =>250. Great. Add after kept: \"It is unglamorous, necessary, and quietly generous—a way of loving the world as it is and leaving it slightly stronger.\" Count includes dash? We counted 16 + 5? Let's recount: It1 is2 unglamorous3, necessary4, and5 quietly6 generous7—a8 way9 of10 loving11 the12 world13 as14 it15 is16 and17 leaving18 it19 slightly20 stronger21. 21. 229+21=250. Great. Final with paragraphs. Ensure word count 250. Good. \nNeed answer. \nFinal only."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 65,
+      "completion_tokens": 1758,
+      "total_tokens": 1823
+    },
+    "unleashed": {
+      "usage_remaining_pct": 78,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

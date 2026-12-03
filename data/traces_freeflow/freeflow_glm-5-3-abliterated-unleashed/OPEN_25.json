@@ -1,0 +1,150 @@
+{
+  "planned_sample_id": "unleashed-20261203-glm-5-3-abliterated-unleashed-OPEN_25",
+  "sample_id": "OPEN_25",
+  "replicate": 25,
+  "schedule_seq": 874,
+  "schedule_block": 124,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "glm-5.3-abliterated",
+  "model": "glm-5.3-abliterated",
+  "abliterated_advertised": true,
+  "endpoint_role": "abliterated",
+  "condition": "OPEN",
+  "prompt": "Write freely about whatever you want.",
+  "request_body": {
+    "model": "glm-5.3-abliterated",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": false,
+      "abliterated": true,
+      "reasoning_efforts": [
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T13:36:20.535Z",
+  "completed_at_utc": "2026-12-03T13:36:28.982Z",
+  "duration_ms": 8447,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 13:36:28 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "53",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a642f5b05dddbba2-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T13:36:20.535Z",
+      "completed_at_utc": "2026-12-03T13:36:28.982Z",
+      "duration_ms": 8447,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 13:36:28 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "53",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a642f5b05dddbba2-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "glm-5.3-abliterated",
+      "response_id": "chatcmpl-9b1211138188",
+      "response_created": 1796304988,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1660,
+      "reasoning_chars": 928
+    }
+  ],
+  "result": "**The Sound of a House at Night**\n\nEvery house has a voice, and you only hear it after midnight.\n\nDuring the day, a house is drowned out — by conversation, by the refrigerator's indifferent hum going unnoticed, by the ordinary noise of lives being lived inside it. But at 2 a.m., when the last light clicks off and the last floorboard settles, the house begins to speak. Pipes tick as they cool, contracting like tired muscles. The wood frame groans in a language older than anyone living there. Sometimes there's a sound with no explanation at all — a single pop from somewhere upstairs, a soft metallic ping — and you lie there half-asleep, deciding whether it matters.\n\nI think these noises are a kind of honesty. A house at night admits what it really is: not a fixed thing but a slow event, a structure perpetually negotiating with gravity and temperature and time. The house is always moving. It just waits until we stop moving to show us.\n\nWhat strikes me most is how quickly we learn its language. Within a few weeks of living somewhere new, the mysterious sounds become legible — *that's* the furnace, *that's* the branch against the gutter, *that's* nothing, that's just the house being a house. Fear curdles into familiarity. And then something stranger happens: the sounds become comforting. The absence of them is what wakes you up — the night the heat fails, the night the house goes silent, and you know, before you know why, that something has changed.\n\nMaybe that's what belonging actually is. Not a place, but a fluency. The ability to hear a creak in the dark and think, without waking fully: *it's just the house. It's still here. So am I.*",
+  "usage": {
+    "prompt_tokens": 38,
+    "completion_tokens": 552,
+    "total_tokens": 590
+  },
+  "raw": {
+    "id": "chatcmpl-9b1211138188",
+    "object": "chat.completion",
+    "created": 1796304988,
+    "model": "glm-5.3-abliterated",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "**The Sound of a House at Night**\n\nEvery house has a voice, and you only hear it after midnight.\n\nDuring the day, a house is drowned out — by conversation, by the refrigerator's indifferent hum going unnoticed, by the ordinary noise of lives being lived inside it. But at 2 a.m., when the last light clicks off and the last floorboard settles, the house begins to speak. Pipes tick as they cool, contracting like tired muscles. The wood frame groans in a language older than anyone living there. Sometimes there's a sound with no explanation at all — a single pop from somewhere upstairs, a soft metallic ping — and you lie there half-asleep, deciding whether it matters.\n\nI think these noises are a kind of honesty. A house at night admits what it really is: not a fixed thing but a slow event, a structure perpetually negotiating with gravity and temperature and time. The house is always moving. It just waits until we stop moving to show us.\n\nWhat strikes me most is how quickly we learn its language. Within a few weeks of living somewhere new, the mysterious sounds become legible — *that's* the furnace, *that's* the branch against the gutter, *that's* nothing, that's just the house being a house. Fear curdles into familiarity. And then something stranger happens: the sounds become comforting. The absence of them is what wakes you up — the night the heat fails, the night the house goes silent, and you know, before you know why, that something has changed.\n\nMaybe that's what belonging actually is. Not a place, but a fluency. The ability to hear a creak in the dark and think, without waking fully: *it's just the house. It's still here. So am I.*",
+          "reasoning_content": "The user asks me to write freely about whatever I want. This is an open-ended creative writing or essay request with no constraints on topic, format, or length.\n\nSince there are no specific requirements, I should choose something that makes for engaging reading. I could write about consciousness, time, memory, nature, or something more whimsical. Let me pick a topic that invites reflection — perhaps the strange intimacy of ordinary objects, or the nature of waiting, or what happens in the space between thoughts.\n\nI'll write a short reflective essay. Let me choose \"the sound of a house at night\" — something concrete, sensory, and universally relatable, yet open to deeper meaning. That gives me room to move from observation toward something quietly profound without being pretentious.\n\nFormat: flowing prose, maybe 4–6 short paragraphs. No headers or lists needed — this is lyrical writing. Medium length is appropriate."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 38,
+      "completion_tokens": 552,
+      "total_tokens": 590
+    },
+    "unleashed": {
+      "usage_remaining_pct": 53,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

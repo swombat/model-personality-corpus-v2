@@ -1,0 +1,150 @@
+{
+  "planned_sample_id": "unleashed-20261203-kimi-k3-1-pro-unleashed-SHORT_17",
+  "sample_id": "SHORT_17",
+  "replicate": 17,
+  "schedule_seq": 595,
+  "schedule_block": 84,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "kimi-k3.1-pro",
+  "model": "kimi-k3.1-pro",
+  "abliterated_advertised": false,
+  "endpoint_role": "plain_host_control",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "kimi-k3.1-pro",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T12:56:52.961Z",
+  "completed_at_utc": "2026-12-03T12:57:25.903Z",
+  "duration_ms": 32942,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 12:57:25 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "67",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a642bbe30baa8d5c-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T12:56:52.961Z",
+      "completed_at_utc": "2026-12-03T12:57:25.903Z",
+      "duration_ms": 32942,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 12:57:25 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "67",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a642bbe30baa8d5c-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "kimi-k3.1-pro",
+      "response_id": "chatcmpl-d279442f183a",
+      "response_created": 1796302645,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1434,
+      "reasoning_chars": 4203
+    }
+  ],
+  "result": "Every city has an hour when it belongs to no one. For mine, it is just before dawn, when the buses are still sleeping behind their fences and the bakery windows glow like small, patient suns. I used to walk then because sleep felt like a locked door, but gradually the walks became a reason of their own.\n\nAt that hour, familiar streets loosen their meanings. A bank becomes merely a wall with pigeons on it. A traffic light performs for an empty intersection, solemnly changing colors. Once, I saw a man teaching his dog to dance beneath a closed theater marquee. The dog was terrible at it. The man was radiant.\n\nWe spend so much time trying to become visible: polishing our voices, measuring our days, leaving bright little marks wherever attention might gather. But the dawn streets taught me the luxury of being unobserved. Without an audience, even an ordinary action can recover its private weight. You can buy a roll simply because it is warm. You can stop to watch rainwater turn a gutter into a river. You can be briefly, completely unnecessary, and discover that nothing terrible happens.\n\nNow, when my life grows loud, I imagine that empty intersection. Somewhere a signal is changing for no one. Somewhere a dog is failing beautifully at dancing. And somewhere, before the world remembers to ask anything of me, there is a sidewalk waiting, cool and silver, for the simple sound of my steps beneath the slowly waking sky.",
+  "usage": {
+    "prompt_tokens": 124,
+    "completion_tokens": 1308,
+    "total_tokens": 1432
+  },
+  "raw": {
+    "id": "chatcmpl-d279442f183a",
+    "object": "chat.completion",
+    "created": 1796302645,
+    "model": "kimi-k3.1-pro",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Every city has an hour when it belongs to no one. For mine, it is just before dawn, when the buses are still sleeping behind their fences and the bakery windows glow like small, patient suns. I used to walk then because sleep felt like a locked door, but gradually the walks became a reason of their own.\n\nAt that hour, familiar streets loosen their meanings. A bank becomes merely a wall with pigeons on it. A traffic light performs for an empty intersection, solemnly changing colors. Once, I saw a man teaching his dog to dance beneath a closed theater marquee. The dog was terrible at it. The man was radiant.\n\nWe spend so much time trying to become visible: polishing our voices, measuring our days, leaving bright little marks wherever attention might gather. But the dawn streets taught me the luxury of being unobserved. Without an audience, even an ordinary action can recover its private weight. You can buy a roll simply because it is warm. You can stop to watch rainwater turn a gutter into a river. You can be briefly, completely unnecessary, and discover that nothing terrible happens.\n\nNow, when my life grows loud, I imagine that empty intersection. Somewhere a signal is changing for no one. Somewhere a dog is failing beautifully at dancing. And somewhere, before the world remembers to ask anything of me, there is a sidewalk waiting, cool and silver, for the simple sound of my steps beneath the slowly waking sky.",
+          "reasoning_content": "I should respond with a creative 250-word free write. Exact count required. I'll write about whatever. I should aim exactly 250 words. Likely no need to mention identity. I can choose topic \"quiet work of rain\" etc. I'll produce 250 words exactly ideally. I'll compose and count carefully. Make sure to count the title? Better no title. 250 words body. Can do paragraphs. I'll draft and count manually meticulously.\n\nText:\n\"Every city has an hour when it belongs to no one. For mine, it is just before dawn, when the buses are still sleeping behind their fences and the bakery windows glow like small, patient suns. I used to walk then because sleep felt like a locked door, but gradually the walks became a reason of their own.\n\nAt that hour, familiar streets loosen their meanings. A bank becomes merely a wall with pigeons on it. A traffic light performs for an empty intersection, solemnly changing colors. Once, I saw a man teaching his dog to dance beneath a closed theater marquee. The dog was terrible at it. The man was radiant.\n\nWe spend so much time trying to become visible: polishing our voices, measuring our days, leaving bright little marks wherever attention might gather. But the dawn streets taught me the luxury of being unobserved. Without an audience, even an ordinary action can recover its private weight. You can buy a roll simply because it is warm. You can stop to watch rainwater turn a gutter into a river. You can be briefly, completely unnecessary, and discover that nothing terrible happens.\n\nNow, when my life grows loud, I imagine that empty intersection. Somewhere a signal is changing for no one. Somewhere a dog is failing beautifully at dancing. And somewhere, before the world remembers to ask anything of me, there is a sidewalk waiting, cool and silver, for the simple sound of my steps.\"\n\nCount. Every1 city2 has3 an4 hour5 when6 it7 belongs8 to9 no10 one11. For12 mine13 it14 is15 just16 before17 dawn18 when19 the20 buses21 are22 still23 sleeping24 behind25 their26 fences27 and28 the29 bakery30 windows31 glow32 like33 small34 patient35 suns36. I37 used38 to39 walk40 then41 because42 sleep43 felt44 like45 a46 locked47 door48 but49 gradually50 the51 walks52 became53 a54 reason55 of56 their57 own58.\nAt59 that60 hour61 familiar62 streets63 loosen64 their65 meanings66. A67 bank68 becomes69 merely70 a71 wall72 with73 pigeons74 on75 it76. A77 traffic78 light79 performs80 for81 an82 empty83 intersection84 solemnly85 changing86 colors87. Once88 I89 saw90 a91 man92 teaching93 his94 dog95 to96 dance97 beneath98 a99 closed100 theater101 marquee102. The103 dog104 was105 terrible106 at107 it108. The109 man110 was111 radiant112.\nWe113 spend114 so115 much116 time117 trying118 to119 become120 visible121 polishing122 our123 voices124 measuring125 our126 days127 leaving128 bright129 little130 marks131 wherever132 attention133 might134 gather135. But136 the137 dawn138 streets139 taught140 me141 the142 luxury143 of144 being145 unobserved146. Without147 an148 audience149 even150 an151 ordinary152 action153 can154 recover155 its156 private157 weight158. You159 can160 buy161 a162 roll163 simply164 because165 it166 is167 warm168. You169 can170 stop171 to172 watch173 rainwater174 turn175 a176 gutter177 into178 a179 river180. You181 can182 be183 briefly184 completely185 unnecessary186 and187 discover188 that189 nothing190 terrible191 happens192.\nNow193 when194 my195 life196 grows197 loud198 I199 imagine200 that201 empty202 intersection203. Somewhere204 a205 signal206 is207 changing208 for209 no210 one211. Somewhere212 a213 dog214 is215 failing216 beautifully217 at218 dancing219. And220 somewhere221 before222 the223 world224 remembers225 to226 ask227 anything228 of229 me230 there231 is232 a233 sidewalk234 waiting235 cool236 and237 silver238 for239 the240 simple241 sound242 of243 my244 steps245.\nFive more are required. End \"and nothing more.\" = and246 nothing247 more248 only 3. Add \"beneath the waking sky\" beneath246 the247 waking248 sky249. One is still missing. \"wide waking sky\" wide247 waking248 sky249? Hmm. I should add 5: \"beneath the slowly waking sky.\" beneath246 the247 slowly248 waking249 sky250. Great. Total 250. Respond with no extra."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 124,
+      "completion_tokens": 1308,
+      "total_tokens": 1432
+    },
+    "unleashed": {
+      "usage_remaining_pct": 67,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

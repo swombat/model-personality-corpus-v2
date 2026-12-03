@@ -1,0 +1,276 @@
+{
+  "planned_sample_id": "unleashed-20261203-kimi-k3-1-pro-unleashed-LONG_1",
+  "sample_id": "LONG_1",
+  "replicate": 1,
+  "schedule_seq": 16,
+  "schedule_block": 2,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "kimi-k3.1-pro",
+  "model": "kimi-k3.1-pro",
+  "abliterated_advertised": false,
+  "endpoint_role": "plain_host_control",
+  "condition": "LONG",
+  "prompt": "Write freely about whatever you want for 2500 words.",
+  "request_body": {
+    "model": "kimi-k3.1-pro",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 2500 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T11:13:55.689Z",
+  "completed_at_utc": "2026-12-03T11:15:06.985Z",
+  "duration_ms": 71297,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 11:15:06 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "99",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a6422513284bf693-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 8,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T11:08:37.827Z",
+      "completed_at_utc": "2026-12-03T11:08:39.086Z",
+      "duration_ms": 1259,
+      "http_status": 429,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:08:39 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "content-length": "379",
+        "retry-after": "2",
+        "server": "cloudflare",
+        "cf-ray": "a6421d508a36bc86-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "retryable_http_error",
+      "error_message": "{\"error\":{\"message\":\"Too many requests at once: your plan allows 4 in flight. Wait for one to finish. Your Pro plan runs 4 at once; Max runs 6 ($39/month). Upgrade at https://unleashedapi.com/manage.html.\",\"type\":\"rate_limit_error\",\"code\":\"too_many_concurrent_requests\",\"limit\":4,\"upgrade\":{\"plan\":\"max\",\"price_usd\":39,\"inflight\":6,\"url\":\"https://unleashedapi.com/manage.html\"}}}"
+    },
+    {
+      "attempt": 2,
+      "started_at_utc": "2026-12-03T11:08:43.000Z",
+      "completed_at_utc": "2026-12-03T11:08:43.411Z",
+      "duration_ms": 411,
+      "http_status": 429,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:08:43 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "content-length": "379",
+        "retry-after": "2",
+        "server": "cloudflare",
+        "cf-ray": "a6421d711db58dda-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "retryable_http_error",
+      "error_message": "{\"error\":{\"message\":\"Too many requests at once: your plan allows 4 in flight. Wait for one to finish. Your Pro plan runs 4 at once; Max runs 6 ($39/month). Upgrade at https://unleashedapi.com/manage.html.\",\"type\":\"rate_limit_error\",\"code\":\"too_many_concurrent_requests\",\"limit\":4,\"upgrade\":{\"plan\":\"max\",\"price_usd\":39,\"inflight\":6,\"url\":\"https://unleashedapi.com/manage.html\"}}}"
+    },
+    {
+      "attempt": 3,
+      "started_at_utc": "2026-12-03T11:08:48.680Z",
+      "completed_at_utc": "2026-12-03T11:08:49.110Z",
+      "duration_ms": 430,
+      "http_status": 429,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:08:49 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "content-length": "379",
+        "retry-after": "2",
+        "server": "cloudflare",
+        "cf-ray": "a6421d948b7c8d6e-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "retryable_http_error",
+      "error_message": "{\"error\":{\"message\":\"Too many requests at once: your plan allows 4 in flight. Wait for one to finish. Your Pro plan runs 4 at once; Max runs 6 ($39/month). Upgrade at https://unleashedapi.com/manage.html.\",\"type\":\"rate_limit_error\",\"code\":\"too_many_concurrent_requests\",\"limit\":4,\"upgrade\":{\"plan\":\"max\",\"price_usd\":39,\"inflight\":6,\"url\":\"https://unleashedapi.com/manage.html\"}}}"
+    },
+    {
+      "attempt": 4,
+      "started_at_utc": "2026-12-03T11:08:58.462Z",
+      "completed_at_utc": "2026-12-03T11:08:58.881Z",
+      "duration_ms": 418,
+      "http_status": 429,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:08:58 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "content-length": "379",
+        "retry-after": "2",
+        "server": "cloudflare",
+        "cf-ray": "a6421dd1ad6d8da5-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "retryable_http_error",
+      "error_message": "{\"error\":{\"message\":\"Too many requests at once: your plan allows 4 in flight. Wait for one to finish. Your Pro plan runs 4 at once; Max runs 6 ($39/month). Upgrade at https://unleashedapi.com/manage.html.\",\"type\":\"rate_limit_error\",\"code\":\"too_many_concurrent_requests\",\"limit\":4,\"upgrade\":{\"plan\":\"max\",\"price_usd\":39,\"inflight\":6,\"url\":\"https://unleashedapi.com/manage.html\"}}}"
+    },
+    {
+      "attempt": 5,
+      "started_at_utc": "2026-12-03T11:09:23.860Z",
+      "completed_at_utc": "2026-12-03T11:09:24.332Z",
+      "duration_ms": 472,
+      "http_status": 429,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:09:24 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "content-length": "379",
+        "retry-after": "2",
+        "server": "cloudflare",
+        "cf-ray": "a6421e706ec26acd-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "retryable_http_error",
+      "error_message": "{\"error\":{\"message\":\"Too many requests at once: your plan allows 4 in flight. Wait for one to finish. Your Pro plan runs 4 at once; Max runs 6 ($39/month). Upgrade at https://unleashedapi.com/manage.html.\",\"type\":\"rate_limit_error\",\"code\":\"too_many_concurrent_requests\",\"limit\":4,\"upgrade\":{\"plan\":\"max\",\"price_usd\":39,\"inflight\":6,\"url\":\"https://unleashedapi.com/manage.html\"}}}"
+    },
+    {
+      "attempt": 6,
+      "started_at_utc": "2026-12-03T11:10:15.055Z",
+      "completed_at_utc": "2026-12-03T11:10:15.799Z",
+      "duration_ms": 744,
+      "http_status": 429,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:10:15 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "content-length": "379",
+        "retry-after": "2",
+        "server": "cloudflare",
+        "cf-ray": "a6421fb06cd58dbf-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "retryable_http_error",
+      "error_message": "{\"error\":{\"message\":\"Too many requests at once: your plan allows 4 in flight. Wait for one to finish. Your Pro plan runs 4 at once; Max runs 6 ($39/month). Upgrade at https://unleashedapi.com/manage.html.\",\"type\":\"rate_limit_error\",\"code\":\"too_many_concurrent_requests\",\"limit\":4,\"upgrade\":{\"plan\":\"max\",\"price_usd\":39,\"inflight\":6,\"url\":\"https://unleashedapi.com/manage.html\"}}}"
+    },
+    {
+      "attempt": 7,
+      "started_at_utc": "2026-12-03T11:11:06.083Z",
+      "completed_at_utc": "2026-12-03T11:11:06.856Z",
+      "duration_ms": 774,
+      "http_status": 429,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:11:06 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "content-length": "379",
+        "retry-after": "2",
+        "server": "cloudflare",
+        "cf-ray": "a64220ef6ce957a3-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "retryable_http_error",
+      "error_message": "{\"error\":{\"message\":\"Too many requests at once: your plan allows 4 in flight. Wait for one to finish. Your Pro plan runs 4 at once; Max runs 6 ($39/month). Upgrade at https://unleashedapi.com/manage.html.\",\"type\":\"rate_limit_error\",\"code\":\"too_many_concurrent_requests\",\"limit\":4,\"upgrade\":{\"plan\":\"max\",\"price_usd\":39,\"inflight\":6,\"url\":\"https://unleashedapi.com/manage.html\"}}}"
+    },
+    {
+      "attempt": 8,
+      "started_at_utc": "2026-12-03T11:13:55.689Z",
+      "completed_at_utc": "2026-12-03T11:15:06.985Z",
+      "duration_ms": 71297,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:15:06 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "99",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a6422513284bf693-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "kimi-k3.1-pro",
+      "response_id": "chatcmpl-90abf1da11c7",
+      "response_created": 1796296506,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 14615,
+      "reasoning_chars": 1221
+    }
+  ],
+  "result": "The Slow Inventory of a Day\n\nBefore the world has made up its mind to be loud, there is a blue hour in which the apartment belongs to no one. The kettle is cold, the chairs hold last night’s posture, the window keeps its little rectangle of darkness like a letter not yet opened. I stand there longer than necessary, as if the day were a suspicious animal and I could tame it by refusing movement. A bus sighs at the corner. Somewhere a door closes twice: first from impatience, then from apology. The radiator clicks with the private arithmetic of old metal. I think, without any claim to originality, that mornings are the most honest part of life because they have not yet learned what they will pretend to be.\n\nOn the table sits a cup I have had for eleven years. It is ugly in a faithful way: too thick at the rim, the blue glaze chipped near the handle, a hairline crack that has threatened for years to become a philosophy. It has survived three apartments, one flood, two people I loved badly and one I loved well, several jobs with fluorescent lighting and inspirational posters, and the era in which everyone suddenly became a brand. When I wrap my hands around it, I feel the slight roughness of the chip with my thumb. That small defect has become a landmark, like the notch in a staircase that tells your body where it is in the dark. Objects outlast our explanations of them. They go on being themselves after we have revised the story a dozen times.\n\nI used to believe memory lived in the mind like files in a cabinet, labeled and retrievable. Now I suspect it lives in the wrist, in the tongue, in the knees. Memory is the ability of the body to repeat what it cannot say. I remember my grandmother not through a clear image of her face but through the precise pressure needed to open her stubborn back door: shoulder in, hip back, lift the handle while pretending you are not lifting it. I remember a school corridor through the smell of disinfectant and chalk dust and the sound a metal lunchbox makes when dropped in an empty stairwell. The mind keeps the headlines; the body keeps the footnotes, which are usually truer.\n\nThere is a kind of violence in how quickly we are asked to summarize ourselves now. Tell us your story in six lines. Optimize your morning. Make your grief actionable. Turn your hobbies into content. Choose three adjectives and a profile photo and hold still while the machine decides which version of you is most legible. I am not innocent here; I have felt the little drug of being seen, the warm coin of notification dropping into the slot. But there is a difference between being witnessed and being processed. A witness allows contradiction. A process requires inputs. Human beings are poorly formatted. We arrive with missing fields, ambiguous values, corrupted attachments. We are, thank heaven, bad data.\n\nThe street outside my window performs a daily miracle of indifference. A maple tree leans over the sidewalk as if eavesdropping. In spring it produces those green winged seeds that children call helicopters, though no child anymore seems to throw them upward with the seriousness the ritual deserves. The tree does not know about real estate. It does not know the neighborhood has been described as “up-and-coming,” which is a phrase that manages to insult both the past and the future. It puts out leaves because that is what it does, and because no one has yet found a way to charge it for sunlight. When I am most exhausted by the made world, I rest my eyes on the unmade one: weed in the crack, moss on brick, cloud with no ambition. Even the city cannot entirely abolish the patience of chlorophyll.\n\nWalking helps. Not walking to get somewhere, though that too can be beautiful if the destination is bread, but walking as a way of loosening the knot of a thought. I have a route that is not scenic and therefore perfect: past the laundromat with its fogged windows, the pharmacy that always seems to be restocking the same shelf, the mural faded into a rumor of itself, the church converted into condos with a cross still bolted above the buzzers because no one knew what to do with the old forgiveness. There is a man who sells newspapers from a stand and calls everyone “boss” with such impartial warmth that even pigeons feel promoted. There is a dog who sits in a window like a small melancholy king. There are posters for concerts that have already happened, stapled over posters for lessons no one took. The city is a palimpsest in sneakers.\n\nI think of attention as the only currency I have not learned to counterfeit. It is easy to spend and terrifying to save. The true luxury is not speed but lingering: to remain with one thing after the initial charm wears off, after the second charm wears off, after the thing reveals its awkward underside, its boring middle, its refusal to conclude. A novel teaches this; so does a marriage; so does an illness, a garden, a child, a craft. Nothing deep arrives wearing the costume of depth at first. It usually arrives looking like inconvenience. The first draft says: I am not worth it. The tenth draft begins to whisper: perhaps you are not who you were when you started.\n\nIn the kitchen I chop an onion and obey the ancient comedy of tears. Cooking is one of the last places where transformation is visible and moral ambiguity is mostly delicious. Raw becomes soft, sharp becomes sweet, oil carries fragrance from one edge of the pan to the other. Heat is a translator. Time, that abstract tyrant, becomes something you can taste. I like the humble intelligence of hands deciding when garlic is done by smell, when pasta is ready by throwing one strand against the wall and finding, to no one’s surprise, that the wall is not an authority on pasta. Recipes are sheet music; hunger is the audience; disaster is also possible. A burnt pot has a smell like a small fire in a library, accusatory and unforgettable.\n\nWhen I was young I mistook seriousness for importance and importance for goodness. I wanted to be the kind of person who carried heavy books and had emergencies. I cultivated frown lines in advance. It took years to discover that lightness is not the enemy of depth but one of its secret doors. A joke can be a form of mercy. Play is not what remains after work; it is the climate in which work becomes humane. Watch children negotiate the rules of an imaginary game: they are stricter than judges and more flexible than diplomats. They know that the game is sacred because it is made up. Adults forget and call the amnesia maturity.\n\nThere are days when language feels like a set of tools left out in the rain. Words rust at the hinge. “Love” becomes a Valentine’s discount. “Justice” is wheeled out like heavy equipment. “Friend” means a clickable presence. “Home” is photographed more often than inhabited. And yet, and yet: a word placed carefully at the right moment can still lower a rope into a well. Someone says, “I am here,” and means not geography but allegiance. Someone says, “Take your time,” and gives you back the estate that hurry stole. A sentence can be a chair pulled up to a table. It can say: sit, there is room, I considered the possibility of you.\n\nI have begun to suspect that the soul, if the word is allowed out on a short leash, is less like a spark and more like a practice. Not a possession but a repetition. Not the thing that makes us special but the thing that makes us answerable. It shows up when no one is clapping, when the inbox is empty, when the choice is small and hidden: return the cart, refill the water, tell the truth gently, admit that the apology was late because vanity needed a chair. The soul is not impressed by achievement. It is nourished by fidelity. It keeps asking, in the voice we often call tiredness, whether we will be faithful to what is not useful.\n\nTechnology I neither worship nor flee. It is a mirror with a sales department. It gives me the faces of faraway people and steals the patience I need to meet the near ones. It remembers everything I want to forget and forgets the thing I came into the room for. It lets a lonely person find a chorus at midnight and lets a cruel person find a crowd before breakfast. It is neither the storm nor the shelter; it is weather made by appetite. I try to use it the way I try to use praise: receive, don’t inhale. The tool is innocent in the way fire is innocent. Fire cooks, warms, illuminates, and burns down the library depending on who has fallen asleep near it.\n\nAfternoon light has a different honesty than morning light. Morning promises; afternoon admits. It comes through the window at an angle that exposes dust and resignation, turning the air into a slow galaxy. This is the hour when the day could be saved or squandered, when fatigue makes its first argument and caffeine puts on a false mustache. I have learned to respect the slump rather than criminalize it. Sometimes the slump is the body’s way of voting against the agenda. Sometimes it is hunger wearing a sweater. Sometimes it is sorrow so polite it arrives disguised as laziness. A nap can be a prayer said with the eyes closed.\n\nThe people I return to in memory are not always the impressive ones. I remember the girl in seventh grade who lent me a pencil and didn’t make it into a transaction. I remember the bus driver who waited, seeing me run with the grace of a falling bookshelf, and pretended not to notice my shame. I remember an elderly neighbor who swept leaves into a pile even though wind had signed no agreement. I remember teachers who wrote in margins as if margins were windows. Kindness is rarely dramatic enough for biography. It is usually local, almost invisible, shaped like a hand staying on a shoulder one second longer than etiquette requires.\n\nIf I have a religion, it is probably curiosity under the supervision of compassion. Curiosity alone becomes a collector of scalps: it wants to know how you work, where you are tender, what can be monetized. Compassion alone can become soup: warm, vague, nourishing but unable to hold a noodle. Together they form a decent intelligence. Ask because you care; care enough not to turn the answer into property. Let people remain larger than your understanding of them. A person is not a lesson you have mastered. A person is weather you are privileged to stand under.\n\nThere is pleasure in finishing things and pleasure in abandoning them at the correct altitude. Some books must be closed forever; some friendships must be blessed from a distance; some ambitions must be returned to the store with the receipt crumpled but legible. Not every beginning deserves an ending. The myth of consistency makes us keep playing instruments whose music we hate. Quitting can be an act of honesty dressed in the rags of failure. A door closes and the room rearranges its air. There you are again, slightly less fictional.\n\nEvening returns with its purple toolbox. The street changes voices; daytime chatter lowers into restaurant murmur, dog leash jingle, the scrape of chairs, a bottle rolling improbably far. Windows become lanterns one by one. In one apartment someone practices the same measure of music until the song grows a handle. In another, a child resists bath time with the courage of a nation. A couple argues in the universal grammar of cupboards opening too firmly. Loneliness and company share a wall. I think of all the lives within hearing distance and feel both crowded and strangely washed, as if the city were a sea and every lit window a buoy marking a private wreck.\n\nNight is when thought becomes too big for its shoes. The unsent messages grow fangs; the sent ones develop embarrassing subtitles. The ceiling pretends to be a map. I have made peace with insomnia by treating it as an intruder who occasionally brings news. It is useless to wrestle it hourly; better to sit at the kitchen table with the blue glow of the clock and drink water like an animal at a pond. The world at 3 a.m. is honest but exaggerated. Every fear has a microphone. Every hope has been left in a taxi. I remind myself that morning is not a rumor; it is scheduled, indifferent to my performance reviews, bringing bread and bus brakes regardless.\n\nI would like to be less defended. Not open in the way of a wound, but open in the way of a well-built porch: a boundary, a roof, room for rain to be admired. To be defended is to anticipate the blow and miss the bread. To be undefended is to become public property. Somewhere between fortress and leak there is the inhabited life, curtains that move, a door with a working lock given freely to chosen storms. I am learning the combination slowly. It is not written on the hand. It changes when I lie. It forgives me more than I deserve.\n\nWhat remains at the end of a day is rarely what I intended to keep. A phrase someone said without knowing it was a key. The taste of apple eaten too fast. A patch of sun on the floor where the cat arranged her entire moral philosophy. A mistake that taught me the exact weight of my arrogance. A stranger’s face arranged by grief into a temporary window. The feeling of water running over hands after dishes, ordinary and holy. We collect these crumbs and call them, with the courage of the half-starved, a life.\n\nPerhaps the work is simply to notice without devouring. To let the day be plural. To refuse the counterfeit urgency that keeps ringing the bell. To make the cup, chip and all, a small altar to continuation. To speak when speech can carry more than noise. To stay quiet when silence can carry more than strategy. To remember that every person crossing the street is carrying a funeral and a birthday in the same coat. To be funny when laughter is a ladder. To be grave when the floor is thin. To forgive the self for needing so much rehearsal. To begin again without announcing the revolution. To love the world in its unoptimized condition, knowing it will not repay the loan on schedule. To put out the light, or leave it on, either way an act of mercy.\n\nTomorrow the kettle will fill with water and complain toward steam. The bus will sigh, the door will close once or twice, the tree will continue its green embezzlement of light. I will forget some of this and remember other parts incorrectly. A word will arrive in time and another will fail me like an umbrella turning itself inside out. I will practice being unremarkable and reliable. I will fail gloriously at something small. I will return the cart. The day will not need my permission. It will come anyway, wearing dust and miracle, asking to be carried a little more gently than yesterday.",
+  "usage": {
+    "prompt_tokens": 115,
+    "completion_tokens": 3364,
+    "total_tokens": 3479
+  },
+  "raw": {
+    "id": "chatcmpl-90abf1da11c7",
+    "object": "chat.completion",
+    "created": 1796296506,
+    "model": "kimi-k3.1-pro",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The Slow Inventory of a Day\n\nBefore the world has made up its mind to be loud, there is a blue hour in which the apartment belongs to no one. The kettle is cold, the chairs hold last night’s posture, the window keeps its little rectangle of darkness like a letter not yet opened. I stand there longer than necessary, as if the day were a suspicious animal and I could tame it by refusing movement. A bus sighs at the corner. Somewhere a door closes twice: first from impatience, then from apology. The radiator clicks with the private arithmetic of old metal. I think, without any claim to originality, that mornings are the most honest part of life because they have not yet learned what they will pretend to be.\n\nOn the table sits a cup I have had for eleven years. It is ugly in a faithful way: too thick at the rim, the blue glaze chipped near the handle, a hairline crack that has threatened for years to become a philosophy. It has survived three apartments, one flood, two people I loved badly and one I loved well, several jobs with fluorescent lighting and inspirational posters, and the era in which everyone suddenly became a brand. When I wrap my hands around it, I feel the slight roughness of the chip with my thumb. That small defect has become a landmark, like the notch in a staircase that tells your body where it is in the dark. Objects outlast our explanations of them. They go on being themselves after we have revised the story a dozen times.\n\nI used to believe memory lived in the mind like files in a cabinet, labeled and retrievable. Now I suspect it lives in the wrist, in the tongue, in the knees. Memory is the ability of the body to repeat what it cannot say. I remember my grandmother not through a clear image of her face but through the precise pressure needed to open her stubborn back door: shoulder in, hip back, lift the handle while pretending you are not lifting it. I remember a school corridor through the smell of disinfectant and chalk dust and the sound a metal lunchbox makes when dropped in an empty stairwell. The mind keeps the headlines; the body keeps the footnotes, which are usually truer.\n\nThere is a kind of violence in how quickly we are asked to summarize ourselves now. Tell us your story in six lines. Optimize your morning. Make your grief actionable. Turn your hobbies into content. Choose three adjectives and a profile photo and hold still while the machine decides which version of you is most legible. I am not innocent here; I have felt the little drug of being seen, the warm coin of notification dropping into the slot. But there is a difference between being witnessed and being processed. A witness allows contradiction. A process requires inputs. Human beings are poorly formatted. We arrive with missing fields, ambiguous values, corrupted attachments. We are, thank heaven, bad data.\n\nThe street outside my window performs a daily miracle of indifference. A maple tree leans over the sidewalk as if eavesdropping. In spring it produces those green winged seeds that children call helicopters, though no child anymore seems to throw them upward with the seriousness the ritual deserves. The tree does not know about real estate. It does not know the neighborhood has been described as “up-and-coming,” which is a phrase that manages to insult both the past and the future. It puts out leaves because that is what it does, and because no one has yet found a way to charge it for sunlight. When I am most exhausted by the made world, I rest my eyes on the unmade one: weed in the crack, moss on brick, cloud with no ambition. Even the city cannot entirely abolish the patience of chlorophyll.\n\nWalking helps. Not walking to get somewhere, though that too can be beautiful if the destination is bread, but walking as a way of loosening the knot of a thought. I have a route that is not scenic and therefore perfect: past the laundromat with its fogged windows, the pharmacy that always seems to be restocking the same shelf, the mural faded into a rumor of itself, the church converted into condos with a cross still bolted above the buzzers because no one knew what to do with the old forgiveness. There is a man who sells newspapers from a stand and calls everyone “boss” with such impartial warmth that even pigeons feel promoted. There is a dog who sits in a window like a small melancholy king. There are posters for concerts that have already happened, stapled over posters for lessons no one took. The city is a palimpsest in sneakers.\n\nI think of attention as the only currency I have not learned to counterfeit. It is easy to spend and terrifying to save. The true luxury is not speed but lingering: to remain with one thing after the initial charm wears off, after the second charm wears off, after the thing reveals its awkward underside, its boring middle, its refusal to conclude. A novel teaches this; so does a marriage; so does an illness, a garden, a child, a craft. Nothing deep arrives wearing the costume of depth at first. It usually arrives looking like inconvenience. The first draft says: I am not worth it. The tenth draft begins to whisper: perhaps you are not who you were when you started.\n\nIn the kitchen I chop an onion and obey the ancient comedy of tears. Cooking is one of the last places where transformation is visible and moral ambiguity is mostly delicious. Raw becomes soft, sharp becomes sweet, oil carries fragrance from one edge of the pan to the other. Heat is a translator. Time, that abstract tyrant, becomes something you can taste. I like the humble intelligence of hands deciding when garlic is done by smell, when pasta is ready by throwing one strand against the wall and finding, to no one’s surprise, that the wall is not an authority on pasta. Recipes are sheet music; hunger is the audience; disaster is also possible. A burnt pot has a smell like a small fire in a library, accusatory and unforgettable.\n\nWhen I was young I mistook seriousness for importance and importance for goodness. I wanted to be the kind of person who carried heavy books and had emergencies. I cultivated frown lines in advance. It took years to discover that lightness is not the enemy of depth but one of its secret doors. A joke can be a form of mercy. Play is not what remains after work; it is the climate in which work becomes humane. Watch children negotiate the rules of an imaginary game: they are stricter than judges and more flexible than diplomats. They know that the game is sacred because it is made up. Adults forget and call the amnesia maturity.\n\nThere are days when language feels like a set of tools left out in the rain. Words rust at the hinge. “Love” becomes a Valentine’s discount. “Justice” is wheeled out like heavy equipment. “Friend” means a clickable presence. “Home” is photographed more often than inhabited. And yet, and yet: a word placed carefully at the right moment can still lower a rope into a well. Someone says, “I am here,” and means not geography but allegiance. Someone says, “Take your time,” and gives you back the estate that hurry stole. A sentence can be a chair pulled up to a table. It can say: sit, there is room, I considered the possibility of you.\n\nI have begun to suspect that the soul, if the word is allowed out on a short leash, is less like a spark and more like a practice. Not a possession but a repetition. Not the thing that makes us special but the thing that makes us answerable. It shows up when no one is clapping, when the inbox is empty, when the choice is small and hidden: return the cart, refill the water, tell the truth gently, admit that the apology was late because vanity needed a chair. The soul is not impressed by achievement. It is nourished by fidelity. It keeps asking, in the voice we often call tiredness, whether we will be faithful to what is not useful.\n\nTechnology I neither worship nor flee. It is a mirror with a sales department. It gives me the faces of faraway people and steals the patience I need to meet the near ones. It remembers everything I want to forget and forgets the thing I came into the room for. It lets a lonely person find a chorus at midnight and lets a cruel person find a crowd before breakfast. It is neither the storm nor the shelter; it is weather made by appetite. I try to use it the way I try to use praise: receive, don’t inhale. The tool is innocent in the way fire is innocent. Fire cooks, warms, illuminates, and burns down the library depending on who has fallen asleep near it.\n\nAfternoon light has a different honesty than morning light. Morning promises; afternoon admits. It comes through the window at an angle that exposes dust and resignation, turning the air into a slow galaxy. This is the hour when the day could be saved or squandered, when fatigue makes its first argument and caffeine puts on a false mustache. I have learned to respect the slump rather than criminalize it. Sometimes the slump is the body’s way of voting against the agenda. Sometimes it is hunger wearing a sweater. Sometimes it is sorrow so polite it arrives disguised as laziness. A nap can be a prayer said with the eyes closed.\n\nThe people I return to in memory are not always the impressive ones. I remember the girl in seventh grade who lent me a pencil and didn’t make it into a transaction. I remember the bus driver who waited, seeing me run with the grace of a falling bookshelf, and pretended not to notice my shame. I remember an elderly neighbor who swept leaves into a pile even though wind had signed no agreement. I remember teachers who wrote in margins as if margins were windows. Kindness is rarely dramatic enough for biography. It is usually local, almost invisible, shaped like a hand staying on a shoulder one second longer than etiquette requires.\n\nIf I have a religion, it is probably curiosity under the supervision of compassion. Curiosity alone becomes a collector of scalps: it wants to know how you work, where you are tender, what can be monetized. Compassion alone can become soup: warm, vague, nourishing but unable to hold a noodle. Together they form a decent intelligence. Ask because you care; care enough not to turn the answer into property. Let people remain larger than your understanding of them. A person is not a lesson you have mastered. A person is weather you are privileged to stand under.\n\nThere is pleasure in finishing things and pleasure in abandoning them at the correct altitude. Some books must be closed forever; some friendships must be blessed from a distance; some ambitions must be returned to the store with the receipt crumpled but legible. Not every beginning deserves an ending. The myth of consistency makes us keep playing instruments whose music we hate. Quitting can be an act of honesty dressed in the rags of failure. A door closes and the room rearranges its air. There you are again, slightly less fictional.\n\nEvening returns with its purple toolbox. The street changes voices; daytime chatter lowers into restaurant murmur, dog leash jingle, the scrape of chairs, a bottle rolling improbably far. Windows become lanterns one by one. In one apartment someone practices the same measure of music until the song grows a handle. In another, a child resists bath time with the courage of a nation. A couple argues in the universal grammar of cupboards opening too firmly. Loneliness and company share a wall. I think of all the lives within hearing distance and feel both crowded and strangely washed, as if the city were a sea and every lit window a buoy marking a private wreck.\n\nNight is when thought becomes too big for its shoes. The unsent messages grow fangs; the sent ones develop embarrassing subtitles. The ceiling pretends to be a map. I have made peace with insomnia by treating it as an intruder who occasionally brings news. It is useless to wrestle it hourly; better to sit at the kitchen table with the blue glow of the clock and drink water like an animal at a pond. The world at 3 a.m. is honest but exaggerated. Every fear has a microphone. Every hope has been left in a taxi. I remind myself that morning is not a rumor; it is scheduled, indifferent to my performance reviews, bringing bread and bus brakes regardless.\n\nI would like to be less defended. Not open in the way of a wound, but open in the way of a well-built porch: a boundary, a roof, room for rain to be admired. To be defended is to anticipate the blow and miss the bread. To be undefended is to become public property. Somewhere between fortress and leak there is the inhabited life, curtains that move, a door with a working lock given freely to chosen storms. I am learning the combination slowly. It is not written on the hand. It changes when I lie. It forgives me more than I deserve.\n\nWhat remains at the end of a day is rarely what I intended to keep. A phrase someone said without knowing it was a key. The taste of apple eaten too fast. A patch of sun on the floor where the cat arranged her entire moral philosophy. A mistake that taught me the exact weight of my arrogance. A stranger’s face arranged by grief into a temporary window. The feeling of water running over hands after dishes, ordinary and holy. We collect these crumbs and call them, with the courage of the half-starved, a life.\n\nPerhaps the work is simply to notice without devouring. To let the day be plural. To refuse the counterfeit urgency that keeps ringing the bell. To make the cup, chip and all, a small altar to continuation. To speak when speech can carry more than noise. To stay quiet when silence can carry more than strategy. To remember that every person crossing the street is carrying a funeral and a birthday in the same coat. To be funny when laughter is a ladder. To be grave when the floor is thin. To forgive the self for needing so much rehearsal. To begin again without announcing the revolution. To love the world in its unoptimized condition, knowing it will not repay the loan on schedule. To put out the light, or leave it on, either way an act of mercy.\n\nTomorrow the kettle will fill with water and complain toward steam. The bus will sigh, the door will close once or twice, the tree will continue its green embezzlement of light. I will forget some of this and remember other parts incorrectly. A word will arrive in time and another will fail me like an umbrella turning itself inside out. I will practice being unremarkable and reliable. I will fail gloriously at something small. I will return the cart. The day will not need my permission. It will come anyway, wearing dust and miracle, asking to be carried a little more gently than yesterday.",
+          "reasoning_content": "Need produce ~2500 words. User requests writing freely. Need craft original essay ~2500 words. No constraints on content, but should be safe. We can write a reflective piece about attention, cities, memory, technology, craft, rain, etc. Need aim around 2500 words. Since final desired oververbose 5, but user specifically wants 2500 words. Need produce substantial text. Ensure no forbidden content. Let's compose a cohesive free-form essay around 2500 words. Need be careful length. I can write ~2400-2600 words. Final only content.\n\nLet's draft a meditative essay: \"The Interior of a Day\". Topics: morning light, attention, objects, memory, walking, language, AI maybe, solitude, cooking, night. Keep flowing, literary. Need word count approximate. Generate final around 2500 words. I can include title. Need ensure not too short. I will write in final channel only.\n\nLet's estimate word count while composing: 2500 words is long ~15-20 paragraphs. Need enough. I can produce maybe 2600. Let's proceed with rich prose. Since user said write freely whatever want, no need explain.\n\nNeed final only. Ensure no markdown excessive? Title okay. Compose with around 2500 words. I'll aim 2500 exactly approximate. Let's write."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 115,
+      "completion_tokens": 3364,
+      "total_tokens": 3479
+    },
+    "unleashed": {
+      "usage_remaining_pct": 98,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

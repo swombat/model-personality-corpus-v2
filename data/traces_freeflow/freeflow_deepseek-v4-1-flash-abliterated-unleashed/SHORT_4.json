@@ -1,0 +1,151 @@
+{
+  "planned_sample_id": "unleashed-20261203-deepseek-v4-1-flash-abliterated-unleashed-SHORT_4",
+  "sample_id": "SHORT_4",
+  "replicate": 4,
+  "schedule_seq": 126,
+  "schedule_block": 17,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-abliterated",
+  "model": "deepseek-v4.1-flash-abliterated",
+  "abliterated_advertised": true,
+  "endpoint_role": "abliterated",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-abliterated",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": true,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T11:30:18.968Z",
+  "completed_at_utc": "2026-12-03T11:30:33.167Z",
+  "duration_ms": 14199,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 11:30:33 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "94",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a6423d149a86d102-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T11:30:18.968Z",
+      "completed_at_utc": "2026-12-03T11:30:33.167Z",
+      "duration_ms": 14199,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:30:33 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "94",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a6423d149a86d102-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "deepseek-v4.1-flash-abliterated",
+      "response_id": "chatcmpl-c93da195bcf2",
+      "response_created": 1796297432,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1196,
+      "reasoning_chars": 953
+    }
+  ],
+  "result": "The house is quietest just before dawn. It’s a specific, fragile kind of silence, broken only by the low hum of the refrigerator and the occasional tick of the heating system. In this hour, the world feels suspended, a photograph not yet fully developed. The messy details of yesterday—a stack of unread mail, a forgotten coffee cup—are softened by the dim, grey light. They are not problems to be solved yet, just shadows.\n\nI’ve always loved thresholds. The moment between sleeping and waking, the pause between the inhale and the exhale, the space between a question and its answer. These are the places where possibility lives. Once you cross over, the day begins, with its demands and its rigid schedules. But in the pre-dawn quiet, you can pretend you have all the time in the world. You can hold a warm mug and watch the sky slowly bruise from black to purple to a pale, promising blue.\n\nThere’s a comfort in this daily, predictable miracle. The world, for all its chaos, still turns. The sun still rises. It’s a small, profound truth. It doesn’t solve anything, but it offers a clean slate, a moment of stillness before the noise begins again. And sometimes, that’s all the magic you need.",
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 474,
+    "total_tokens": 539
+  },
+  "raw": {
+    "id": "chatcmpl-c93da195bcf2",
+    "object": "chat.completion",
+    "created": 1796297432,
+    "model": "deepseek-v4.1-flash-abliterated",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The house is quietest just before dawn. It’s a specific, fragile kind of silence, broken only by the low hum of the refrigerator and the occasional tick of the heating system. In this hour, the world feels suspended, a photograph not yet fully developed. The messy details of yesterday—a stack of unread mail, a forgotten coffee cup—are softened by the dim, grey light. They are not problems to be solved yet, just shadows.\n\nI’ve always loved thresholds. The moment between sleeping and waking, the pause between the inhale and the exhale, the space between a question and its answer. These are the places where possibility lives. Once you cross over, the day begins, with its demands and its rigid schedules. But in the pre-dawn quiet, you can pretend you have all the time in the world. You can hold a warm mug and watch the sky slowly bruise from black to purple to a pale, promising blue.\n\nThere’s a comfort in this daily, predictable miracle. The world, for all its chaos, still turns. The sun still rises. It’s a small, profound truth. It doesn’t solve anything, but it offers a clean slate, a moment of stillness before the noise begins again. And sometimes, that’s all the magic you need.",
+          "reasoning_content": "Okay, the user has asked me to write freely for 250 words about whatever I want. This is an open-ended creative writing prompt. The key is to pick a theme that feels organic and allows for flow. I should avoid overthinking it and just start with an image or idea that comes to mind.\n\nThe word \"threshold\" comes to mind—it's a useful metaphor for transitions, pauses, and potential. I can build a short, reflective passage around that. The tone should be calm and observational, almost like a personal essay. I'll describe a specific moment, like being awake early, to ground the abstract idea of a threshold in a concrete scene.\n\nI need to ensure the writing feels natural and unforced, staying within the word limit. I'll start with the quiet morning image, then expand to the broader concept of thresholds in life—between seasons, people, versions of ourselves—and end on the value of pausing in that liminal space. That should give it a cohesive arc."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 65,
+      "completion_tokens": 474,
+      "total_tokens": 539
+    },
+    "unleashed": {
+      "usage_remaining_pct": 94,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

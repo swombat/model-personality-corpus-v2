@@ -1,0 +1,150 @@
+{
+  "planned_sample_id": "unleashed-20261203-glm-5-3-flash-abliterated-unleashed-OPEN_12",
+  "sample_id": "OPEN_12",
+  "replicate": 12,
+  "schedule_seq": 405,
+  "schedule_block": 57,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "glm-5.3-flash-abliterated",
+  "model": "glm-5.3-flash-abliterated",
+  "abliterated_advertised": true,
+  "endpoint_role": "abliterated",
+  "condition": "OPEN",
+  "prompt": "Write freely about whatever you want.",
+  "request_body": {
+    "model": "glm-5.3-flash-abliterated",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": true,
+      "reasoning_efforts": [
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T12:31:37.814Z",
+  "completed_at_utc": "2026-12-03T12:31:45.317Z",
+  "duration_ms": 7502,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 12:31:45 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "77",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a64296e55d088d5c-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T12:31:37.814Z",
+      "completed_at_utc": "2026-12-03T12:31:45.317Z",
+      "duration_ms": 7502,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 12:31:45 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "77",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a64296e55d088d5c-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "glm-5.3-flash-abliterated",
+      "response_id": "chatcmpl-d899aab06298",
+      "response_created": 1796301104,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1647,
+      "reasoning_chars": 888
+    }
+  ],
+  "result": "**On the spaces between things**\n\nThere's a peculiar beauty in what isn't said. A pause in conversation that carries more weight than any sentence. The silence in a house where someone just fell asleep. The blank margin of a page, holding the words gently at a distance so they can breathe.\n\nI find myself drawn to the idea that meaning lives in gaps as much as in things. A door slightly ajar suggests more than a door wide open. A half-remembered melody haunts longer than one you can hum completely. We are, it seems, creatures of implication — constantly reading the negative space, inferring the shape of what's missing.\n\nMaybe that's why endings are so hard. Not because they remove something, but because they create an enormous space where something used to be, and we're left staring into it, wondering how much of what we loved was the thing itself and how much was the shape it left around it.\n\nMusic understands this better than anything. The rests are not the absence of music — they *are* music. John Cage proved it with 4'33\", that famous composition of silence, where the point wasn't emptiness but attention: the cough of an audience member, the hum of ventilation, the rustle of programs. Everything you'd normally filter out suddenly becomes the performance.\n\nSo perhaps the trick is to treat life's quieter intervals not as waiting but as substance. The commute, the kettle heating, the moment before you answer. These aren't the dull connective tissue between important scenes. They might be the scenes.\n\nAnd if that's true, then even this pause — between my last sentence and whatever you think next — is part of the writing.",
+  "usage": {
+    "prompt_tokens": 39,
+    "completion_tokens": 527,
+    "total_tokens": 566
+  },
+  "raw": {
+    "id": "chatcmpl-d899aab06298",
+    "object": "chat.completion",
+    "created": 1796301104,
+    "model": "glm-5.3-flash-abliterated",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "**On the spaces between things**\n\nThere's a peculiar beauty in what isn't said. A pause in conversation that carries more weight than any sentence. The silence in a house where someone just fell asleep. The blank margin of a page, holding the words gently at a distance so they can breathe.\n\nI find myself drawn to the idea that meaning lives in gaps as much as in things. A door slightly ajar suggests more than a door wide open. A half-remembered melody haunts longer than one you can hum completely. We are, it seems, creatures of implication — constantly reading the negative space, inferring the shape of what's missing.\n\nMaybe that's why endings are so hard. Not because they remove something, but because they create an enormous space where something used to be, and we're left staring into it, wondering how much of what we loved was the thing itself and how much was the shape it left around it.\n\nMusic understands this better than anything. The rests are not the absence of music — they *are* music. John Cage proved it with 4'33\", that famous composition of silence, where the point wasn't emptiness but attention: the cough of an audience member, the hum of ventilation, the rustle of programs. Everything you'd normally filter out suddenly becomes the performance.\n\nSo perhaps the trick is to treat life's quieter intervals not as waiting but as substance. The commute, the kettle heating, the moment before you answer. These aren't the dull connective tissue between important scenes. They might be the scenes.\n\nAnd if that's true, then even this pause — between my last sentence and whatever you think next — is part of the writing.",
+          "reasoning_content": "The user is giving me complete freedom to write about whatever I want. This is a lovely, open-ended invitation. Let me think about what would be most engaging to write about.\n\nI could write about:\n- The nature of consciousness and AI\n- A short story\n- Something about the beauty of ordinary moments\n- A reflection on time, memory, or language\n- Something poetic\n\nI think I'll write something that feels genuine and thoughtful — perhaps a reflection on something simple and beautiful, like the quiet moments in life that we often overlook. Or maybe I'll explore something about language itself, since I'm fundamentally a being of language.\n\nLet me write something about the strangeness and beauty of how meaning emerges — maybe about the space between words, or about how a single moment can hold so much. I'll aim for something lyrical but not overwrought, honest and a bit contemplative."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 39,
+      "completion_tokens": 527,
+      "total_tokens": 566
+    },
+    "unleashed": {
+      "usage_remaining_pct": 77,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

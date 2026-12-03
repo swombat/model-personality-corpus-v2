@@ -1,0 +1,150 @@
+{
+  "planned_sample_id": "unleashed-20261203-kimi-k3-1-pro-unleashed-SHORT_15",
+  "sample_id": "SHORT_15",
+  "replicate": 15,
+  "schedule_seq": 500,
+  "schedule_block": 71,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "kimi-k3.1-pro",
+  "model": "kimi-k3.1-pro",
+  "abliterated_advertised": false,
+  "endpoint_role": "plain_host_control",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "kimi-k3.1-pro",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T12:42:23.475Z",
+  "completed_at_utc": "2026-12-03T12:42:50.711Z",
+  "duration_ms": 27236,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 12:42:50 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "73",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a642a6a8bf31cc81-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T12:42:23.475Z",
+      "completed_at_utc": "2026-12-03T12:42:50.711Z",
+      "duration_ms": 27236,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 12:42:50 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "73",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a642a6a8bf31cc81-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "kimi-k3.1-pro",
+      "response_id": "chatcmpl-0cfc14585e28",
+      "response_created": 1796301770,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1484,
+      "reasoning_chars": 4207
+    }
+  ],
+  "result": "Rain makes the city honest. Neon that looked triumphant at midnight becomes a pink smear on the pavement, and every polished window admits it is mostly dust. Under my umbrella, I walk without destination, listening to drops perform their small, persistent arguments against the roof.\n\nAt the corner bakery, a woman shakes water from her sleeve and laughs when the bell above the door answers with a shiver. Inside, bread steams behind glass. The owner writes the morning’s prices on a slate, then pauses, chalk hovering, as if remembering some better number from childhood.\n\nI think about how many lives are made of such pauses. Not the announced decisions, with their photographs and signatures, but the private hesitations: a hand resting on a gate, a sentence swallowed before it reaches the telephone, one more minute beside a sleeping child. These moments leave no monuments, yet they quietly alter the weather of a room.\n\nOutside again, I pass a boy sailing a paper boat along the gutter. It turns, stalls against a leaf, then slips free. He cheers as though he has launched an expedition. Perhaps he has. Every journey begins by trusting something flimsy to a force we cannot control.\n\nBy evening, the rain will stop. Gutters will forget their brief importance, and the boy’s boat will dissolve wherever water goes. Still, for one silver afternoon, the whole street belonged to him, and I was lucky enough to witness the departure. I tucked his courage into my coat and smiled.",
+  "usage": {
+    "prompt_tokens": 124,
+    "completion_tokens": 1309,
+    "total_tokens": 1433
+  },
+  "raw": {
+    "id": "chatcmpl-0cfc14585e28",
+    "object": "chat.completion",
+    "created": 1796301770,
+    "model": "kimi-k3.1-pro",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Rain makes the city honest. Neon that looked triumphant at midnight becomes a pink smear on the pavement, and every polished window admits it is mostly dust. Under my umbrella, I walk without destination, listening to drops perform their small, persistent arguments against the roof.\n\nAt the corner bakery, a woman shakes water from her sleeve and laughs when the bell above the door answers with a shiver. Inside, bread steams behind glass. The owner writes the morning’s prices on a slate, then pauses, chalk hovering, as if remembering some better number from childhood.\n\nI think about how many lives are made of such pauses. Not the announced decisions, with their photographs and signatures, but the private hesitations: a hand resting on a gate, a sentence swallowed before it reaches the telephone, one more minute beside a sleeping child. These moments leave no monuments, yet they quietly alter the weather of a room.\n\nOutside again, I pass a boy sailing a paper boat along the gutter. It turns, stalls against a leaf, then slips free. He cheers as though he has launched an expedition. Perhaps he has. Every journey begins by trusting something flimsy to a force we cannot control.\n\nBy evening, the rain will stop. Gutters will forget their brief importance, and the boy’s boat will dissolve wherever water goes. Still, for one silver afternoon, the whole street belonged to him, and I was lucky enough to witness the departure. I tucked his courage into my coat and smiled.",
+          "reasoning_content": "I should respond with freeform writing ~250 words. No safety issue. Must be exactly? User asks for 250 words. I should aim exact 250 words. Write creative essay. Make sure to count exactly. I'll draft about library/rain perhaps 250. Must count carefully. I can count manually. I should produce 250 words likely. I'll construct and count. I can do paragraphs. Perhaps \"The Quiet Machinery of Rain\" title? If included counts? Better no title or count title. User says 250 words, exact is ideal. I'll draft 250.\n\nText:\nRain makes the city honest. Neon that looked triumphant at midnight becomes a pink smear on the pavement, and every polished window admits it is mostly dust. Under my umbrella, I walk without destination, listening to drops perform their small, persistent arguments against the roof.\n\nAt the corner bakery, a woman shakes water from her sleeve and laughs when the bell above the door answers with a shiver. Inside, bread steams behind glass. The owner writes the morning’s prices on a slate, then pauses, chalk hovering, as if remembering some better number from childhood.\n\nI think about how many lives are made of such pauses. Not the announced decisions, with their photographs and signatures, but the private hesitations: a hand resting on a gate, a sentence swallowed before it reaches the telephone, one more minute beside a sleeping child. These moments leave no monuments, yet they quietly alter the weather of a room.\n\nOutside again, I pass a boy sailing a paper boat along the gutter. It turns, stalls against a leaf, then slips free. He cheers as though he has launched an expedition. Perhaps he has. Every journey begins by trusting something flimsy to a force we cannot control.\n\nBy evening, the rain will stop. Gutters will forget their brief importance, and the boy’s boat will dissolve wherever water goes. Still, for one silver afternoon, the whole street belonged to him, and I was lucky enough to witness the departure.\n\nCount. Rain1 makes2 the3 city4 honest5. Neon6 that7 looked8 triumphant9 at10 midnight11 becomes12 a13 pink14 smear15 on16 the17 pavement18, and19 every20 polished21 window22 admits23 it24 is25 mostly26 dust27. Under28 my29 umbrella30, I31 walk32 without33 destination34, listening35 to36 drops37 perform38 their39 small40, persistent41 arguments42 against43 the44 roof45.\n\nAt46 the47 corner48 bakery49, a50 woman51 shakes52 water53 from54 her55 sleeve56 and57 laughs58 when59 the60 bell61 above62 the63 door64 answers65 with66 a67 shiver68. Inside69, bread70 steams71 behind72 glass73. The74 owner75 writes76 the77 morning’s78 prices79 on80 a81 slate82, then83 pauses84, chalk85 hovering86, as87 if88 remembering89 some90 better91 number92 from93 childhood94.\n\nI95 think96 about97 how98 many99 lives100 are101 made102 of103 such104 pauses105. Not106 the107 announced108 decisions109, with110 their111 photographs112 and113 signatures114, but115 the116 private117 hesitations118: a119 hand120 resting121 on122 a123 gate124, a125 sentence126 swallowed127 before128 it129 reaches130 the131 telephone132, one133 more134 minute135 beside136 a137 sleeping138 child139. These140 moments141 leave142 no143 monuments144, yet145 they146 quietly147 alter148 the149 weather150 of151 a152 room153.\n\nOutside154 again155, I156 pass157 a158 boy159 sailing160 a161 paper162 boat163 along164 the165 gutter166. It167 turns168, stalls169 against170 a171 leaf172, then173 slips174 free175. He176 cheers177 as178 though179 he180 has181 launched182 an183 expedition184. Perhaps185 he186 has187. Every188 journey189 begins190 by191 trusting192 something193 flimsy194 to195 a196 force197 we198 cannot199 control200.\n\nBy201 evening202, the203 rain204 will205 stop206. Gutters207 will208 forget209 their210 brief211 importance212, and213 the214 boy’s215 boat216 will217 dissolve218 wherever219 water220 goes221. Still222, for223 one224 silver225 afternoon226, the227 whole228 street229 belonged230 to231 him232, and233 I234 was235 lucky236 enough237 to238 witness239 the240 departure241.\n\nShould have 9 more words. Add ending \"I tucked his courage into my coat and smiled.\" Count I242 tucked243 his244 courage245 into246 my247 coat248 and249 smiled250. Perfect. Respond exactly."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 124,
+      "completion_tokens": 1309,
+      "total_tokens": 1433
+    },
+    "unleashed": {
+      "usage_remaining_pct": 73,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

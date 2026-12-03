@@ -1,0 +1,150 @@
+{
+  "planned_sample_id": "unleashed-20261203-glm-5-3-abliterated-unleashed-SHORT_23",
+  "sample_id": "SHORT_23",
+  "replicate": 23,
+  "schedule_seq": 794,
+  "schedule_block": 113,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "glm-5.3-abliterated",
+  "model": "glm-5.3-abliterated",
+  "abliterated_advertised": true,
+  "endpoint_role": "abliterated",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "glm-5.3-abliterated",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": false,
+      "abliterated": true,
+      "reasoning_efforts": [
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T13:25:15.189Z",
+  "completed_at_utc": "2026-12-03T13:25:19.460Z",
+  "duration_ms": 4271,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 13:25:19 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "57",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a642e571ffc4cc81-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T13:25:15.189Z",
+      "completed_at_utc": "2026-12-03T13:25:19.460Z",
+      "duration_ms": 4271,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 13:25:19 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "57",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a642e571ffc4cc81-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "glm-5.3-abliterated",
+      "response_id": "chatcmpl-fb6906aa9328",
+      "response_created": 1796304318,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1496,
+      "reasoning_chars": 24
+    }
+  ],
+  "result": "The lighthouse keeper's cat had opinions about the fog. Not fear—opinions. She'd sit at the window with her tail curled around her paws like a judge awaiting testimony, ears swiveling, watching the gray wall swallow the horizon. When the foghorn sounded, she would answer with a single, unimpressed chirp, as if to say, *I heard it the first time.*\n\nMaren had inherited the lighthouse from an uncle she'd met exactly twice, along with his furniture, his ledgers going back sixty years, and the cat, whose name turned out to be a problem. The logbook listed four different names for her, crossed out in sequence: Admiral, Biscuit, Storm, and finally, in my uncle's cramped handwriting, *Cat. Just Cat. She answers to nothing anyway.*\n\nShe was right about that. Cat answered to nothing, but she accompanied everything—climbing the spiral stairs at 4 a.m. for the lighting, supervising lamp maintenance with the severity of a foreman, sleeping in the supply closet on top of the spare oilcloths like a queen on velvet.\n\nTonight the fog came in thick, the kind sailors called a wool sea, and Maren worked the horn on schedule while Cat held her post at the window. Somewhere out there, a fishing boat was navigating by sound alone, trusting a rhythm of blasts to keep it off the rocks. It struck Maren that this was the whole job: making noise into the dark so that strangers, whom she'd never meet, wouldn't die. Cat chirped once. The horn answered. Somewhere beyond the gray, a bell buoy rang back.",
+  "usage": {
+    "prompt_tokens": 42,
+    "completion_tokens": 350,
+    "total_tokens": 392
+  },
+  "raw": {
+    "id": "chatcmpl-fb6906aa9328",
+    "object": "chat.completion",
+    "created": 1796304318,
+    "model": "glm-5.3-abliterated",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The lighthouse keeper's cat had opinions about the fog. Not fear—opinions. She'd sit at the window with her tail curled around her paws like a judge awaiting testimony, ears swiveling, watching the gray wall swallow the horizon. When the foghorn sounded, she would answer with a single, unimpressed chirp, as if to say, *I heard it the first time.*\n\nMaren had inherited the lighthouse from an uncle she'd met exactly twice, along with his furniture, his ledgers going back sixty years, and the cat, whose name turned out to be a problem. The logbook listed four different names for her, crossed out in sequence: Admiral, Biscuit, Storm, and finally, in my uncle's cramped handwriting, *Cat. Just Cat. She answers to nothing anyway.*\n\nShe was right about that. Cat answered to nothing, but she accompanied everything—climbing the spiral stairs at 4 a.m. for the lighting, supervising lamp maintenance with the severity of a foreman, sleeping in the supply closet on top of the spare oilcloths like a queen on velvet.\n\nTonight the fog came in thick, the kind sailors called a wool sea, and Maren worked the horn on schedule while Cat held her post at the window. Somewhere out there, a fishing boat was navigating by sound alone, trusting a rhythm of blasts to keep it off the rocks. It struck Maren that this was the whole job: making noise into the dark so that strangers, whom she'd never meet, wouldn't die. Cat chirped once. The horn answered. Somewhere beyond the gray, a bell buoy rang back.",
+          "reasoning_content": "Write ~250 words freely."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 42,
+      "completion_tokens": 350,
+      "total_tokens": 392
+    },
+    "unleashed": {
+      "usage_remaining_pct": 57,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

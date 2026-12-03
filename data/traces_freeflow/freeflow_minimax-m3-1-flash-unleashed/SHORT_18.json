@@ -1,0 +1,155 @@
+{
+  "planned_sample_id": "unleashed-20261203-minimax-m3-1-flash-unleashed-SHORT_18",
+  "sample_id": "SHORT_18",
+  "replicate": 18,
+  "schedule_seq": 617,
+  "schedule_block": 88,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "minimax-m3.1-flash",
+  "model": "minimax-m3.1-flash",
+  "abliterated_advertised": false,
+  "endpoint_role": "plain_host_control",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "minimax-m3.1-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T13:02:17.861Z",
+  "completed_at_utc": "2026-12-03T13:02:26.787Z",
+  "duration_ms": 8927,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 13:02:26 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "65",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a642c3d1ac147623-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": false,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T13:02:17.861Z",
+      "completed_at_utc": "2026-12-03T13:02:26.787Z",
+      "duration_ms": 8927,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 13:02:26 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "65",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a642c3d1ac147623-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "minimax-m3.1-flash",
+      "response_id": "chatcmpl-e8f02877bc80",
+      "response_created": 1796302946,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1326,
+      "reasoning_chars": 0
+    }
+  ],
+  "result": "I woke up this morning to the sound of rain tapping against the window, a soft and steady rhythm that made the whole room feel thoughtful. The air smelled of wet pavement and coffee drifting from the kitchen, where a forgotten cup had gone cold hours ago. Outside, bicycles slipped past in bright jackets, and the streetlights lingered even though morning had already arrived.\n\nI spent a while watching everything without doing anything in particular. It is strangely luxurious to let a day unfold without immediately filling it with tasks. Even ordinary things seemed more vivid: the blue-gray clouds, the glossy leaves along the sidewalk, and the warm yellow windows of nearby buildings.\n\nThen I decided to take a walk. There was no destination, only the hope of finding a quiet street, a good bookshop, or perhaps a bakery with an open door. As I stepped outside, my shoes squeaked softly against the wet ground. The city felt freshly washed, as if it had been given another chance to begin.\n\nSometimes life does not announce its turning points dramatically. No trumpet sounds, no sudden flood of inspiration, no obvious answer. More often, it waits quietly beside the rain, offering a cup of coffee, a long walk, or an hour of silence. And if we are paying attention, those small moments can contain an entire map forward.",
+  "usage": {
+    "prompt_tokens": 214,
+    "completion_tokens": 265,
+    "total_tokens": 479,
+    "prompt_tokens_details": {
+      "cached_tokens": 214
+    }
+  },
+  "raw": {
+    "id": "chatcmpl-e8f02877bc80",
+    "object": "chat.completion",
+    "created": 1796302946,
+    "model": "minimax-m3.1-flash",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "I woke up this morning to the sound of rain tapping against the window, a soft and steady rhythm that made the whole room feel thoughtful. The air smelled of wet pavement and coffee drifting from the kitchen, where a forgotten cup had gone cold hours ago. Outside, bicycles slipped past in bright jackets, and the streetlights lingered even though morning had already arrived.\n\nI spent a while watching everything without doing anything in particular. It is strangely luxurious to let a day unfold without immediately filling it with tasks. Even ordinary things seemed more vivid: the blue-gray clouds, the glossy leaves along the sidewalk, and the warm yellow windows of nearby buildings.\n\nThen I decided to take a walk. There was no destination, only the hope of finding a quiet street, a good bookshop, or perhaps a bakery with an open door. As I stepped outside, my shoes squeaked softly against the wet ground. The city felt freshly washed, as if it had been given another chance to begin.\n\nSometimes life does not announce its turning points dramatically. No trumpet sounds, no sudden flood of inspiration, no obvious answer. More often, it waits quietly beside the rain, offering a cup of coffee, a long walk, or an hour of silence. And if we are paying attention, those small moments can contain an entire map forward."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 214,
+      "completion_tokens": 265,
+      "total_tokens": 479,
+      "prompt_tokens_details": {
+        "cached_tokens": 214
+      }
+    },
+    "unleashed": {
+      "usage_remaining_pct": 65,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

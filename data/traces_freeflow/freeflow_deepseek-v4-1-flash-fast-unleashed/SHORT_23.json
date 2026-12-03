@@ -1,0 +1,151 @@
+{
+  "planned_sample_id": "unleashed-20261203-deepseek-v4-1-flash-fast-unleashed-SHORT_23",
+  "sample_id": "SHORT_23",
+  "replicate": 23,
+  "schedule_seq": 792,
+  "schedule_block": 113,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-fast",
+  "model": "deepseek-v4.1-flash-fast",
+  "abliterated_advertised": false,
+  "endpoint_role": "plain_host_control",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-fast",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T13:24:56.169Z",
+  "completed_at_utc": "2026-12-03T13:25:01.627Z",
+  "duration_ms": 5458,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 13:25:01 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "57",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a642e4fb1cdfcc81-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T13:24:56.169Z",
+      "completed_at_utc": "2026-12-03T13:25:01.627Z",
+      "duration_ms": 5458,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 13:25:01 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "57",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a642e4fb1cdfcc81-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "deepseek-v4.1-flash-fast",
+      "response_id": "chatcmpl-c65ace513068",
+      "response_created": 1796304301,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1269,
+      "reasoning_chars": 1335
+    }
+  ],
+  "result": "The rain has finally stopped. It leaves behind a world washed clean, every color richer and more deliberate. The scent is the first thing you notice—petrichor, that earthy perfume of damp soil and asphalt—a smell that feels older than humanity. The air itself seems to hold its breath, cool and heavy in the lungs.\n\nDown the street, a puddle reflects a sky still bruised with clouds, but a sliver of sun has broken through. The light catches the water, turning it into a temporary, shimmering mirror. It’s a fragile piece of art, this puddle. In an hour, the sun will have erased it, and the world will return to its usual, drier state. But for now, it’s perfect.\n\nThese are the moments I collect. The ones that exist in the parenthesis between the important events of life. They aren't the milestones, the celebrations, or the crises. They are the quiet observations—a cat stretching in a sunbeam, the sound of a distant train at night, the perfect geometric pattern of a spiderweb beaded with dew. They ask nothing of you. They simply exist, and in noticing them, you become part of their quiet conspiracy. They are proof that the world is still turning, that beauty is not only possible but persistent, even in the most mundane of days. And that, perhaps, is enough.",
+  "usage": {
+    "prompt_tokens": 41,
+    "completion_tokens": 548,
+    "total_tokens": 589
+  },
+  "raw": {
+    "id": "chatcmpl-c65ace513068",
+    "object": "chat.completion",
+    "created": 1796304301,
+    "model": "deepseek-v4.1-flash-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The rain has finally stopped. It leaves behind a world washed clean, every color richer and more deliberate. The scent is the first thing you notice—petrichor, that earthy perfume of damp soil and asphalt—a smell that feels older than humanity. The air itself seems to hold its breath, cool and heavy in the lungs.\n\nDown the street, a puddle reflects a sky still bruised with clouds, but a sliver of sun has broken through. The light catches the water, turning it into a temporary, shimmering mirror. It’s a fragile piece of art, this puddle. In an hour, the sun will have erased it, and the world will return to its usual, drier state. But for now, it’s perfect.\n\nThese are the moments I collect. The ones that exist in the parenthesis between the important events of life. They aren't the milestones, the celebrations, or the crises. They are the quiet observations—a cat stretching in a sunbeam, the sound of a distant train at night, the perfect geometric pattern of a spiderweb beaded with dew. They ask nothing of you. They simply exist, and in noticing them, you become part of their quiet conspiracy. They are proof that the world is still turning, that beauty is not only possible but persistent, even in the most mundane of days. And that, perhaps, is enough.",
+          "reasoning_content": "Hmm, the user has given a very open-ended prompt: to write freely for 250 words about whatever I want. This is a creative writing exercise with no specific constraints other than length. I need to choose a topic that is engaging, personal, and can be explored meaningfully within the word limit.\n\nOkay, I should pick a theme that feels organic and allows for descriptive, reflective prose. Something universal yet intimate. The concept of small, overlooked moments in daily life comes to mind—it's a rich vein to mine, and it fits the \"freely\" instruction well because it's a personal observation rather than a factual report.\n\nI can structure it as a short, impressionistic essay. Start with a general observation about these quiet moments, then illustrate with a few vivid, sensory examples to ground the idea. End by reflecting on their collective importance, giving the piece a gentle, conclusive feel. The tone should be calm, contemplative, and slightly poetic to match the subject matter.\n\nThe word count is the main technical limit. I need to be concise with my examples and avoid wandering off-topic. Each sentence should pull its weight in building the atmosphere and advancing the central thought. I'll aim for a fluid, seamless flow from the opening hook to the final reflection, keeping the language precise and evocative."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 41,
+      "completion_tokens": 548,
+      "total_tokens": 589
+    },
+    "unleashed": {
+      "usage_remaining_pct": 57,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

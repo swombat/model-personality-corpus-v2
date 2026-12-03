@@ -1,0 +1,151 @@
+{
+  "planned_sample_id": "unleashed-20261203-deepseek-v4-1-flash-abliterated-fast-unleashed-SHORT_6",
+  "sample_id": "SHORT_6",
+  "replicate": 6,
+  "schedule_seq": 180,
+  "schedule_block": 25,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-abliterated-fast",
+  "model": "deepseek-v4.1-flash-abliterated-fast",
+  "abliterated_advertised": true,
+  "endpoint_role": "abliterated",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-abliterated-fast",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": true,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T11:41:22.507Z",
+  "completed_at_utc": "2026-12-03T11:41:44.087Z",
+  "duration_ms": 21581,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 11:41:44 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "90",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a6424d47aadf11eb-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T11:41:22.507Z",
+      "completed_at_utc": "2026-12-03T11:41:44.087Z",
+      "duration_ms": 21581,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:41:44 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "90",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a6424d47aadf11eb-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "deepseek-v4.1-flash-abliterated-fast",
+      "response_id": "chatcmpl-2b1e39cd3760",
+      "response_created": 1796298103,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1411,
+      "reasoning_chars": 4530
+    }
+  ],
+  "result": "The best mornings arrive without appointments. They begin with gray light through half-open blinds, the distant clatter of a garbage truck, and coffee cooling on a table while I decide whether to drink it or simply smell it. Nothing needs doing. The phone can wait face down. The inbox can remain a small, distant weather system. I like the soft vandalism of an unscheduled hour: reading three pages of a book and abandoning it, sharpening a pencil for no reason, watching a sparrow argue with a puddle. There is no productivity here, only attention. Some people schedule spontaneity; I prefer to let it wander in barefoot. It might sit beside me and say nothing. That is enough. In a world that treats every minute as a coin to be spent, an empty morning feels almost indecent. Good. Let the day start late. Let the to-do list sulk in its notebook. The kettle clicks off. Steam rises, curls, disappears. A neighbor practices scales badly on a piano. The cat claims the warm chair. All these small, unremarkable things stitch themselves into a kind of wealth that cannot be deposited or displayed. By noon the spell breaks, as spells do. Messages accumulate. Errands sharpen their teeth. But the morning has already done its work: it reminded me that time is not only a resource but a place, and sometimes the best way to inhabit it is to sit still, drink the coffee, and refuse to be early for anything at all.",
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 1569,
+    "total_tokens": 1634
+  },
+  "raw": {
+    "id": "chatcmpl-2b1e39cd3760",
+    "object": "chat.completion",
+    "created": 1796298103,
+    "model": "deepseek-v4.1-flash-abliterated-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The best mornings arrive without appointments. They begin with gray light through half-open blinds, the distant clatter of a garbage truck, and coffee cooling on a table while I decide whether to drink it or simply smell it. Nothing needs doing. The phone can wait face down. The inbox can remain a small, distant weather system. I like the soft vandalism of an unscheduled hour: reading three pages of a book and abandoning it, sharpening a pencil for no reason, watching a sparrow argue with a puddle. There is no productivity here, only attention. Some people schedule spontaneity; I prefer to let it wander in barefoot. It might sit beside me and say nothing. That is enough. In a world that treats every minute as a coin to be spent, an empty morning feels almost indecent. Good. Let the day start late. Let the to-do list sulk in its notebook. The kettle clicks off. Steam rises, curls, disappears. A neighbor practices scales badly on a piano. The cat claims the warm chair. All these small, unremarkable things stitch themselves into a kind of wealth that cannot be deposited or displayed. By noon the spell breaks, as spells do. Messages accumulate. Errands sharpen their teeth. But the morning has already done its work: it reminded me that time is not only a resource but a place, and sometimes the best way to inhabit it is to sit still, drink the coffee, and refuse to be early for anything at all.",
+          "reasoning_content": "We need to write freely about whatever for 250 words. Need produce final only likely. Need ensure exactly? \"for 250 words\" likely around 250. Need creative essay. Let's draft exactly or near 250. Need free writing. Maybe about quiet morning, libraries, analog. Count words. Need final concise. Aim 250 words. Write freely about whatever. Good topic: the joy of unscheduled mornings. Need 250 words. Let's draft and count. Need exact? We'll produce ~250. Need no intro. Let's write 250 words. Count carefully.\n\nDraft:\n\"The best mornings have no appointments...\" Need count. Let's craft 250. I'll count in groups. Final only.\n\nLet's produce paragraph of exactly 250 words maybe. Need count manually. Draft:\n\nThe best mornings arrive without appointments. They begin with gray light through half-open blinds, the distant clatter of a garbage truck, and coffee cooling on a table while I decide whether to drink it or simply smell it. Nothing needs doing. The phone can wait face down. The inbox can remain a small, distant weather system. I like the soft vandalism of an unscheduled hour: reading three pages of a book and abandoning it, sharpening a pencil for no reason, watching a sparrow argue with a puddle. There is no productivity here, only attention. Some people schedule spontaneity; I prefer to let it wander in barefoot. It might sit beside me and say nothing. That is enough. In a world that treats every minute as a coin to be spent, an empty morning feels almost indecent. Good. Let the day start late. Let the to-do list sulk in its notebook. The kettle clicks off. Steam rises, curls, disappears. A neighbor practices scales badly on a piano. The cat claims the warm chair. All these small, unremarkable things stitch themselves into a kind of wealth that cannot be deposited or displayed. By noon the spell breaks, as spells do. Messages accumulate. Errands sharpen their teeth. But the morning has already done its work: it reminded me that time is not only a resource but a place, and sometimes the best way to inhabit it is to sit still, drink the coffee, and refuse to be early for anything.\n\nCount words. Let's count. \n1 The\n2 best\n3 mornings\n4 arrive\n5 without\n6 appointments.\n7 They\n8 begin\n9 with\n10 gray\n11 light\n12 through\n13 half-open\n14 blinds,\n15 the\n16 distant\n17 clatter\n18 of\n19 a\n20 garbage\n21 truck,\n22 and\n23 coffee\n24 cooling\n25 on\n26 a\n27 table\n28 while\n29 I\n30 decide\n31 whether\n32 to\n33 drink\n34 it\n35 or\n36 simply\n37 smell\n38 it.\n39 Nothing\n40 needs\n41 doing.\n42 The\n43 phone\n44 can\n45 wait\n46 face\n47 down.\n48 The\n49 inbox\n50 can\n51 remain\n52 a\n53 small,\n54 distant\n55 weather\n56 system.\n57 I\n58 like\n59 the\n60 soft\n61 vandalism\n62 of\n63 an\n64 unscheduled\n65 hour:\n66 reading\n67 three\n68 pages\n69 of\n70 a\n71 book\n72 and\n73 abandoning\n74 it,\n75 sharpening\n76 a\n77 pencil\n78 for\n79 no\n80 reason,\n81 watching\n82 a\n83 sparrow\n84 argue\n85 with\n86 a\n87 puddle.\n88 There\n89 is\n90 no\n91 productivity\n92 here,\n93 only\n94 attention.\n95 Some\n96 people\n97 schedule\n98 spontaneity;\n99 I\n100 prefer\n101 to\n102 let\n103 it\n104 wander\n105 in\n106 barefoot.\n107 It\n108 might\n109 sit\n110 beside\n111 me\n112 and\n113 say\n114 nothing.\n115 That\n116 is\n117 enough.\n118 In\n119 a\n120 world\n121 that\n122 treats\n123 every\n124 minute\n125 as\n126 a\n127 coin\n128 to\n129 be\n130 spent,\n131 an\n132 empty\n133 morning\n134 feels\n135 almost\n136 indecent.\n137 Good.\n138 Let\n139 the\n140 day\n141 start\n142 late.\n143 Let\n144 the\n145 to-do\n146 list\n147 sulk\n148 in\n149 its\n150 notebook.\n151 The\n152 kettle\n153 clicks\n154 off.\n155 Steam\n156 rises,\n157 curls,\n158 disappears.\n159 A\n160 neighbor\n161 practices\n162 scales\n163 badly\n164 on\n165 a\n166 piano.\n167 The\n168 cat\n169 claims\n170 the\n171 warm\n172 chair.\n173 All\n174 these\n175 small,\n176 unremarkable\n177 things\n178 stitch\n179 themselves\n180 into\n181 a\n182 kind\n183 of\n184 wealth\n185 that\n186 cannot\n187 be\n188 deposited\n189 or\n190 displayed.\n191 By\n192 noon\n193 the\n194 spell\n195 breaks,\n196 as\n197 spells\n198 do.\n199 Messages\n200 accumulate.\n201 Errands\n202 sharpen\n203 their\n204 teeth.\n205 But\n206 the\n207 morning\n208 has\n209 already\n210 done\n211 its\n212 work:\n213 it\n214 reminded\n215 me\n216 that\n217 time\n218 is\n219 not\n220 only\n221 a\n222 resource\n223 but\n224 a\n225 place,\n226 and\n227 sometimes\n228 the\n229 best\n230 way\n231 to\n232 inhabit\n233 it\n234 is\n235 to\n236 sit\n237 still,\n238 drink\n239 the\n240 coffee,\n241 and\n242 refuse\n243 to\n244 be\n245 early\n246 for\n247 anything.\n248 words. Need 250. Add two words maybe \"at all\" end: \"for anything at all.\" Then 250. Great. Final only."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 65,
+      "completion_tokens": 1569,
+      "total_tokens": 1634
+    },
+    "unleashed": {
+      "usage_remaining_pct": 90,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

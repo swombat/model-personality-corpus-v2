@@ -1,0 +1,151 @@
+{
+  "planned_sample_id": "unleashed-20261203-deepseek-v4-1-flash-fast-unleashed-SHORT_8",
+  "sample_id": "SHORT_8",
+  "replicate": 8,
+  "schedule_seq": 267,
+  "schedule_block": 38,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-fast",
+  "model": "deepseek-v4.1-flash-fast",
+  "abliterated_advertised": false,
+  "endpoint_role": "plain_host_control",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-fast",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T12:00:37.693Z",
+  "completed_at_utc": "2026-12-03T12:00:45.407Z",
+  "duration_ms": 7714,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 12:00:45 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "85",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a642697b9cdbbba2-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T12:00:37.693Z",
+      "completed_at_utc": "2026-12-03T12:00:45.407Z",
+      "duration_ms": 7714,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 12:00:45 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "85",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a642697b9cdbbba2-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "deepseek-v4.1-flash-fast",
+      "response_id": "chatcmpl-c7ad410c2677",
+      "response_created": 1796299245,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1196,
+      "reasoning_chars": 997
+    }
+  ],
+  "result": "The quiet is a thing with texture. It’s not the absence of sound, but a presence all its own. There’s the dense, woolen quiet of a library, thick with the scent of old paper and unspoken thoughts. Then there’s the brittle, glassy quiet of a winter forest, where the only sound is the crunch of your own boots and the weight of snow on pine branches.\n\nI chase these quiets. In a world that is perpetually screaming—with notifications, with headlines, with the clatter of daily obligation—the quiet feels like a radical act. It’s a space to hear the subtle machinery of your own mind. It’s where the ghosts of old conversations finally settle, and new ideas can take their first, tentative steps.\n\nSometimes, this quiet is a companion. It sits with you at a kitchen table in the pre-dawn hours, a shared mug of coffee between you. It’s a comfort. Other times, it’s a stark, lonely landscape, forcing you to confront parts of yourself you’d rather leave in the noise. But even then, it’s a truth. It’s a blank page, terrifying and full of promise. The quiet isn't empty. It's a canvas, waiting for the first brushstroke of a thought. It is the space between the notes where the music actually lives.",
+  "usage": {
+    "prompt_tokens": 41,
+    "completion_tokens": 489,
+    "total_tokens": 530
+  },
+  "raw": {
+    "id": "chatcmpl-c7ad410c2677",
+    "object": "chat.completion",
+    "created": 1796299245,
+    "model": "deepseek-v4.1-flash-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The quiet is a thing with texture. It’s not the absence of sound, but a presence all its own. There’s the dense, woolen quiet of a library, thick with the scent of old paper and unspoken thoughts. Then there’s the brittle, glassy quiet of a winter forest, where the only sound is the crunch of your own boots and the weight of snow on pine branches.\n\nI chase these quiets. In a world that is perpetually screaming—with notifications, with headlines, with the clatter of daily obligation—the quiet feels like a radical act. It’s a space to hear the subtle machinery of your own mind. It’s where the ghosts of old conversations finally settle, and new ideas can take their first, tentative steps.\n\nSometimes, this quiet is a companion. It sits with you at a kitchen table in the pre-dawn hours, a shared mug of coffee between you. It’s a comfort. Other times, it’s a stark, lonely landscape, forcing you to confront parts of yourself you’d rather leave in the noise. But even then, it’s a truth. It’s a blank page, terrifying and full of promise. The quiet isn't empty. It's a canvas, waiting for the first brushstroke of a thought. It is the space between the notes where the music actually lives.",
+          "reasoning_content": "Okay, the user has asked me to write freely for 250 words on any topic. This is a creative and open-ended request. The key is to pick a topic that allows for a flowing, reflective, and somewhat poetic 250-word piece, as that seems to fit the \"write freely\" instruction well.\n\nI need to choose a subject with enough depth to sustain a short, cohesive passage. The concept of \"quiet\" comes to mind—it's a universal yet often overlooked experience, perfect for exploration. I can define it not as mere silence but as a positive, active presence. I'll structure the piece by first contrasting quiet with its negative connotations, then describing its different forms in specific, vivid settings (a library, a forest, a morning), and finally connecting it to its importance in a noisy world. The tone should be calm and observant, mirroring the subject. The word count feels manageable for this approach; I'll aim for concise, evocative descriptions rather than sprawling ones to stay within the limit."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 41,
+      "completion_tokens": 489,
+      "total_tokens": 530
+    },
+    "unleashed": {
+      "usage_remaining_pct": 85,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

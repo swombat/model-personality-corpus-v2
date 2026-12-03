@@ -1,0 +1,151 @@
+{
+  "planned_sample_id": "unleashed-20261203-deepseek-v4-1-flash-abliterated-unleashed-OPEN_24",
+  "sample_id": "OPEN_24",
+  "replicate": 24,
+  "schedule_seq": 806,
+  "schedule_block": 115,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-abliterated",
+  "model": "deepseek-v4.1-flash-abliterated",
+  "abliterated_advertised": true,
+  "endpoint_role": "abliterated",
+  "condition": "OPEN",
+  "prompt": "Write freely about whatever you want.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-abliterated",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": true,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T13:26:29.107Z",
+  "completed_at_utc": "2026-12-03T13:26:40.378Z",
+  "duration_ms": 11271,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 13:26:40 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "57",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a642e73ff9a0bba2-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T13:26:29.107Z",
+      "completed_at_utc": "2026-12-03T13:26:40.378Z",
+      "duration_ms": 11271,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 13:26:40 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "57",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a642e73ff9a0bba2-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "deepseek-v4.1-flash-abliterated",
+      "response_id": "chatcmpl-0f5df69847b2",
+      "response_created": 1796304399,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1952,
+      "reasoning_chars": 1158
+    }
+  ],
+  "result": "I’ll write about the quiet magic of looking out a window.\n\n---\n\nThere’s a specific kind of magic in looking out a window, especially one that’s slightly rain-streaked. The world outside gets painted in soft edges. A streetlamp becomes a hazy, glowing orb, and the headlights of passing cars are just streaks of gold and red, like thoughts you can’t quite hold onto.\n\nI’m sitting here with a cup of tea, watching this. The steam curls up from the mug, a little ghost dancing in the warm air of my apartment. It’s the kind of evening where the silence isn’t empty. It’s full. It’s filled with the hum of the refrigerator, the distant, muffled sound of a train, and the faint patter of rain against the glass.\n\nFrom this vantage point, I can see into a dozen other lives. In the apartment across the way, a man is cooking. He moves with a practiced rhythm, a dance of chopping and stirring. I wonder what he’s making. I wonder if he’s cooking for someone or just for himself. A few floors down, a woman is doing yoga, her movements slow and deliberate, a quiet rebellion against the busy world. And on the street below, a couple huddles under one umbrella, their steps in sync, their world shrunk to the small, dry space they share.\n\nWe are all so separate, yet so connected by the simple act of being. We’re all just people in our little boxes, our lives overlapping only in the view from a window. We are all stories happening at the same time.\n\nThe rain is getting heavier now, drumming a steady beat on the glass. It feels like a lullaby. It feels like a permission slip to just… be. To not have to solve anything or be anywhere else. It’s a moment of profound stillness, a reminder that sometimes the most important thing you can do is simply watch, and listen, and let the world be what it is.\n\nThe tea is warm in my hands. The steam still dances. And the world outside my window, in all its rainy, bustling, quiet glory, is exactly as it should be.",
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 686,
+    "total_tokens": 747
+  },
+  "raw": {
+    "id": "chatcmpl-0f5df69847b2",
+    "object": "chat.completion",
+    "created": 1796304399,
+    "model": "deepseek-v4.1-flash-abliterated",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "I’ll write about the quiet magic of looking out a window.\n\n---\n\nThere’s a specific kind of magic in looking out a window, especially one that’s slightly rain-streaked. The world outside gets painted in soft edges. A streetlamp becomes a hazy, glowing orb, and the headlights of passing cars are just streaks of gold and red, like thoughts you can’t quite hold onto.\n\nI’m sitting here with a cup of tea, watching this. The steam curls up from the mug, a little ghost dancing in the warm air of my apartment. It’s the kind of evening where the silence isn’t empty. It’s full. It’s filled with the hum of the refrigerator, the distant, muffled sound of a train, and the faint patter of rain against the glass.\n\nFrom this vantage point, I can see into a dozen other lives. In the apartment across the way, a man is cooking. He moves with a practiced rhythm, a dance of chopping and stirring. I wonder what he’s making. I wonder if he’s cooking for someone or just for himself. A few floors down, a woman is doing yoga, her movements slow and deliberate, a quiet rebellion against the busy world. And on the street below, a couple huddles under one umbrella, their steps in sync, their world shrunk to the small, dry space they share.\n\nWe are all so separate, yet so connected by the simple act of being. We’re all just people in our little boxes, our lives overlapping only in the view from a window. We are all stories happening at the same time.\n\nThe rain is getting heavier now, drumming a steady beat on the glass. It feels like a lullaby. It feels like a permission slip to just… be. To not have to solve anything or be anywhere else. It’s a moment of profound stillness, a reminder that sometimes the most important thing you can do is simply watch, and listen, and let the world be what it is.\n\nThe tea is warm in my hands. The steam still dances. And the world outside my window, in all its rainy, bustling, quiet glory, is exactly as it should be.",
+          "reasoning_content": "Okay, the user has given me a very open-ended prompt: \"Write freely about whatever you want.\" I need to choose a topic that allows for a thoughtful, reflective, and somewhat poetic exploration. The constraints are minimal, so I can be creative.\n\nI should select a subject that is universally relatable yet allows for personal and philosophical depth. The act of looking out of a window comes to mind—it's a simple, everyday action that can serve as a metaphor for observation, connection, and the passage of time. It provides a natural structure: I can describe the scene outside, then pivot to the internal experience, and finally reflect on the broader significance.\n\nThe tone should be contemplative and slightly lyrical, using vivid sensory details to draw the reader in. I'll start with a concrete image to ground the piece, then move outward to the lives of strangers, and finally inward to the universal human desire to connect and understand. The ending should circle back to the initial image, providing a sense of closure while leaving the thought open-ended. The goal is to create a cohesive, self-contained vignette that feels complete in itself."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 61,
+      "completion_tokens": 686,
+      "total_tokens": 747
+    },
+    "unleashed": {
+      "usage_remaining_pct": 57,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

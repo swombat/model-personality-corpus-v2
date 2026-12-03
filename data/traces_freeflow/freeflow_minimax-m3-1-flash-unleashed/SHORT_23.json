@@ -1,0 +1,156 @@
+{
+  "planned_sample_id": "unleashed-20261203-minimax-m3-1-flash-unleashed-SHORT_23",
+  "sample_id": "SHORT_23",
+  "replicate": 23,
+  "schedule_seq": 797,
+  "schedule_block": 113,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "minimax-m3.1-flash",
+  "model": "minimax-m3.1-flash",
+  "abliterated_advertised": false,
+  "endpoint_role": "plain_host_control",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "minimax-m3.1-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T13:26:46.648Z",
+  "completed_at_utc": "2026-12-03T13:26:56.163Z",
+  "duration_ms": 9515,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 13:26:56 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "57",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a642e7ad9ca6ee1f-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T13:26:46.648Z",
+      "completed_at_utc": "2026-12-03T13:26:56.163Z",
+      "duration_ms": 9515,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 13:26:56 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "57",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a642e7ad9ca6ee1f-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "minimax-m3.1-flash",
+      "response_id": "chatcmpl-7c3e3a772e45",
+      "response_created": 1796304415,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1532,
+      "reasoning_chars": 4153
+    }
+  ],
+  "result": "I have always liked the idea of keeping a small garden, even though my yard is barely wider than a city bus. On sunny mornings, I water basil, mint, and stubborn tomatoes while sparrows conduct noisy negotiations in the fence. The garden teaches me that progress rarely resembles tidiness; most of its beauty appears between one task and the next.\n\nA crooked carrot can be more interesting than a perfect one, and a beetle eating one leaf is not necessarily a disaster. I keep notes about weather, soil, and the mysterious moods of the tomato plants, pretending these observations are more scientific than they are. Occasionally, everything fails at once, and I respond by planting another row of seeds with exaggerated confidence.\n\nThis attitude is useful beyond gardening, because many worthwhile things begin as awkward little attempts rather than grand declarations. A poem may start with a single sentence; a friendship may begin with a shared complaint about cold rain. The important part is not proving that you can succeed immediately, but remaining present long enough to notice what has changed.\n\nBy late summer, my garden is unruly, fragrant, and entirely unconvinced of my plans, yet I feel oddly grateful for every imperfect harvest. Perhaps growth works similarly in people: not through constant force, but through attention, patience, and the willingness to begin again.\n\nSo I water the basil, pull one weed, and leave room for surprise, because life rarely respects a schedule yet often rewards those who showing up.",
+  "usage": {
+    "prompt_tokens": 213,
+    "completion_tokens": 1290,
+    "total_tokens": 1503,
+    "prompt_tokens_details": {
+      "cached_tokens": 213
+    }
+  },
+  "raw": {
+    "id": "chatcmpl-7c3e3a772e45",
+    "object": "chat.completion",
+    "created": 1796304415,
+    "model": "minimax-m3.1-flash",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "I have always liked the idea of keeping a small garden, even though my yard is barely wider than a city bus. On sunny mornings, I water basil, mint, and stubborn tomatoes while sparrows conduct noisy negotiations in the fence. The garden teaches me that progress rarely resembles tidiness; most of its beauty appears between one task and the next.\n\nA crooked carrot can be more interesting than a perfect one, and a beetle eating one leaf is not necessarily a disaster. I keep notes about weather, soil, and the mysterious moods of the tomato plants, pretending these observations are more scientific than they are. Occasionally, everything fails at once, and I respond by planting another row of seeds with exaggerated confidence.\n\nThis attitude is useful beyond gardening, because many worthwhile things begin as awkward little attempts rather than grand declarations. A poem may start with a single sentence; a friendship may begin with a shared complaint about cold rain. The important part is not proving that you can succeed immediately, but remaining present long enough to notice what has changed.\n\nBy late summer, my garden is unruly, fragrant, and entirely unconvinced of my plans, yet I feel oddly grateful for every imperfect harvest. Perhaps growth works similarly in people: not through constant force, but through attention, patience, and the willingness to begin again.\n\nSo I water the basil, pull one weed, and leave room for surprise, because life rarely respects a schedule yet often rewards those who showing up.",
+          "reasoning_content": "We need produce 250 words likely exactly. Topic arbitrary. Need count. Draft exactly 250. Let's compose and count via numbered mentally. Could use paragraphs. Need exactly 250 words. I'll count tokens words.\n\nDraft:\nI have always liked... Need count reliably. Let's draft then count by groups.\n\n\"I have always liked the idea...\" Count manually with numbering.\n\nLet's make 10 sentences around 25 words each. Ensure 250.\n\n1 I have always liked the idea of keeping a small garden, even though my yard is barely wider than a city bus. (20? I1 have2 always3 liked4 the5 idea6 of7 keeping8 a9 small10 garden11 even12 though13 my14 yard15 is16 barely17 wider18 than19 a20 city21 bus22.)\n22.\n2 On sunny mornings, I water basil, mint, and stubborn tomatoes while sparrows conduct noisy negotiations in the fence. On1 sunny2 mornings3 I4 water5 basil6 mint7 and8 stubborn9 tomatoes10 while11 sparrows12 conduct13 noisy14 negotiations15 in16 the17 fence18. total 40.\n3 The garden teaches me that progress rarely resembles tidiness; most of its beauty appears between one task and the next. The1 garden2 teaches3 me4 that5 progress6 rarely7 resembles8 tidiness9 most10 of11 its12 beauty13 appears14 between15 one16 task17 and18 the19 next20. total60.\n4 A crooked carrot can be more interesting than a perfect one, and a beetle eating one leaf is not necessarily a disaster. A1 crooked2 carrot3 can4 be5 more6 interesting7 than8 a9 perfect10 one11 and12 a13 beetle14 eating15 one16 leaf17 is18 not19 necessarily20 a21 disaster22. total82.\n5 I keep notes about weather, soil, and the mysterious moods of the tomato plants, pretending these observations are more scientific than they are. I1 keep2 notes3 about4 weather5 soil6 and7 the8 mysterious9 moods10 of11 the12 tomato13 plants14 pretending15 these16 observations17 are18 more19 scientific20 than21 they22 are23. 105.\n6 Occasionally, everything fails at once, and I respond by planting another row of seeds with exaggerated confidence. Occasionally1 everything2 fails3 at4 once5 and6 I7 respond8 by9 planting10 another11 row12 of13 seeds14 with15 exaggerated16 confidence17. 122.\n7 This attitude is useful beyond gardening, because many worthwhile things begin as awkward little attempts rather than grand declarations. This1 attitude2 is3 useful4 beyond5 gardening6 because7 many8 worthwhile9 things10 begin11 as12 awkward13 little14 attempts15 rather16 than17 grand18 declarations19. 141.\n8 A poem may start with a single sentence; a friendship may begin with a shared complaint about cold rain. A1 poem2 may3 start4 with5 a6 single7 sentence8 a9 friendship10 may11 begin12 with13 a14 shared15 complaint16 about17 cold18 rain19. 160.\n9 The important part is not proving that you can succeed immediately, but remaining present long enough to notice what has changed. The1 important2 part3 is4 not5 proving6 that7 you8 can9 succeed10 immediately11 but12 remaining13 present14 long15 enough16 to17 notice18 what19 has20 changed21. 181.\n10 By late summer, my garden is unruly, fragrant, and entirely unconvinced of my plans, yet I feel oddly grateful for every imperfect harvest. By1 late2 summer3 my4 garden5 is6 unruly7 fragrant8 and9 entirely10 unconvinced11 of12 my13 plans14 yet15 I16 feel17 oddly18 grateful19 for20 every21 imperfect22 harvest23. 204.\n11 Perhaps growth works similarly in people: not through constant force, but through attention, patience, and the willingness to begin again. Perhaps1 growth2 works3 similarly4 in5 people6 not7 through8 constant9 force10 but11 through12 attention13 patience14 and15 the16 willingness17 to18 begin19 again20. 224.\n12 So I water the basil, pull one weed, and leave room for surprise, because life rarely respects a perfect schedule yet often rewards those who keep showing up. So1 I2 water3 the4 basil5 pull6 one7 weed8 and9 leave10 room11 for12 surprise13 because14 life15 rarely16 respects17 a18 perfect19 schedule20 yet21 often22 rewards23 those24 who25 keep26 showing27 up28. 252. Need remove 2. \"yet often rewards those who keep showing up\" 9 words? Remove \"perfect\" schedule (one), \"keep\" (one). Then 250. Final exact likely punctuation doesn't affect."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 213,
+      "completion_tokens": 1290,
+      "total_tokens": 1503,
+      "prompt_tokens_details": {
+        "cached_tokens": 213
+      }
+    },
+    "unleashed": {
+      "usage_remaining_pct": 57,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

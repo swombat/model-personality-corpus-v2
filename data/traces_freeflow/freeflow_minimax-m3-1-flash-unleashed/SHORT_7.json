@@ -1,0 +1,156 @@
+{
+  "planned_sample_id": "unleashed-20261203-minimax-m3-1-flash-unleashed-SHORT_7",
+  "sample_id": "SHORT_7",
+  "replicate": 7,
+  "schedule_seq": 245,
+  "schedule_block": 34,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "minimax-m3.1-flash",
+  "model": "minimax-m3.1-flash",
+  "abliterated_advertised": false,
+  "endpoint_role": "plain_host_control",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "minimax-m3.1-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T11:55:14.150Z",
+  "completed_at_utc": "2026-12-03T11:55:22.090Z",
+  "duration_ms": 7940,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 11:55:21 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "86",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a64261957b2d566b-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T11:55:14.150Z",
+      "completed_at_utc": "2026-12-03T11:55:22.090Z",
+      "duration_ms": 7940,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:55:21 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "86",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a64261957b2d566b-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "minimax-m3.1-flash",
+      "response_id": "chatcmpl-7cd280dbe0e1",
+      "response_created": 1796298921,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1402,
+      "reasoning_chars": 2562
+    }
+  ],
+  "result": "Yesterday I watched a small cloud drift over the rooftops as if it had forgotten where it was going. The street below smelled of wet pavement, coffee, and cinnamon, while bicycles rattled past like nervous metal insects. At the corner shop, the owner arranged yellow flowers in a blue bucket and smiled at nobody in particular. I liked that about her: her happiness seemed to belong to the entire street.\n\nThen I walked toward the river. A boy was throwing stones across the water, competing with a crow that stole every perfect throw. Neither of them looked discouraged. The crow vanished into an old oak, and the boy bowed dramatically to an imaginary crowd.\n\nI sat on a bench and opened a notebook I had carried for weeks but rarely used. Most of its pages were blank, waiting with the patience of small lakes. I wrote one sentence: “Perhaps curiosity is simply the mind’s way of making room for tomorrow.” It felt both profound and slightly borrowed, but I left it there.\n\nSoon the clouds gathered, and the street changed from sunlight to silver. Rain began tapping the windows of parked cars, and everyone nearby suddenly found something urgent to do. I closed the notebook, pulled my hood over my head, and walked home under a sky that seemed newly washed. Behind me, the flower seller gathered her bucket and brightened her shop with one last golden flare. The day ended quietly, leaving echoes.",
+  "usage": {
+    "prompt_tokens": 213,
+    "completion_tokens": 919,
+    "total_tokens": 1132,
+    "prompt_tokens_details": {
+      "cached_tokens": 213
+    }
+  },
+  "raw": {
+    "id": "chatcmpl-7cd280dbe0e1",
+    "object": "chat.completion",
+    "created": 1796298921,
+    "model": "minimax-m3.1-flash",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Yesterday I watched a small cloud drift over the rooftops as if it had forgotten where it was going. The street below smelled of wet pavement, coffee, and cinnamon, while bicycles rattled past like nervous metal insects. At the corner shop, the owner arranged yellow flowers in a blue bucket and smiled at nobody in particular. I liked that about her: her happiness seemed to belong to the entire street.\n\nThen I walked toward the river. A boy was throwing stones across the water, competing with a crow that stole every perfect throw. Neither of them looked discouraged. The crow vanished into an old oak, and the boy bowed dramatically to an imaginary crowd.\n\nI sat on a bench and opened a notebook I had carried for weeks but rarely used. Most of its pages were blank, waiting with the patience of small lakes. I wrote one sentence: “Perhaps curiosity is simply the mind’s way of making room for tomorrow.” It felt both profound and slightly borrowed, but I left it there.\n\nSoon the clouds gathered, and the street changed from sunlight to silver. Rain began tapping the windows of parked cars, and everyone nearby suddenly found something urgent to do. I closed the notebook, pulled my hood over my head, and walked home under a sky that seemed newly washed. Behind me, the flower seller gathered her bucket and brightened her shop with one last golden flare. The day ended quietly, leaving echoes.",
+          "reasoning_content": "We need produce 250 words freely. Need exact 250 likely. Let's draft count. Need no mention constraints perhaps. Count carefully. I'll compose numbered? Exact. Let's count via tokens manually.\n\nParagraph:\n\nI(1)2? Better count words systematically. Write then enumerate.\n\n\"Yesterday I...\" Let's craft 250 words exact, count with numbering chunks.\n\nText:\nYesterday I watched a small cloud... Need count.\n\nI'll count sequential using whitespace tokens:\nYesterday1 I2 watched3 a4 small5 cloud6 drift7 over8 the9 rooftops10 as11 if12 it13 had14 forgotten15 where16 it17 was18 going19. The20 street21 below22 smelled23 of24 wet25 pavement,26 coffee,27 and28 cinnamon29,30 while31 bicycles32 rattled33 past34 like35 nervous36 metal37 insects38. At39 the40 corner41 shop,42 the43 owner44 arranged45 yellow46 flowers47 in48 a49 blue50 bucket51 and52 smiled53 at54 nobody55 in56 particular57. I58 liked59 that60 about61 her62:63 her64 happiness65 seemed66 to67 belong68 to69 the70 entire71 street72.\n\nThen73 I74 walked75 toward76 the77 river78. A79 boy80 was81 throwing82 stones83 across84 the85 water,86 competing87 with88 a89 crow90 that91 stole92 every93 perfect94 throw95. Neither96 of97 them98 looked99 discouraged100. The101 crow102 vanished103 into104 an105 old106 oak107,108 and109 the110 boy111 bowed112 dramatically113 to114 an115 imaginary116 crowd117.\n\nI118 sat119 on120 a121 bench122 and123 opened124 a125 notebook126 I127 had128 carried129 for130 weeks131 but132 rarely133 used134. Most135 of136 its137 pages138 were139 blank,140 waiting141 with142 the143 patience144 of145 small146 lakes147. I148 wrote149 one150 sentence:151 “Perhaps152 curiosity153 is154 simply155 the156 mind’s157 way158 of159 making160 room161 for162 tomorrow.”163 It164 felt165 both166 profound167 and168 slightly169 borrowed,170 but171 I172 left173 it174 there175.\n\nSoon176 the177 clouds178 gathered179,180 and181 the182 street183 changed184 from185 sunlight186 to187 silver188. Rain189 began190 tapping191 the192 windows193 of194 parked195 cars196,197 and198 everyone199 nearby200 suddenly201 found202 something203 urgent204 to205 do206. I207 closed208 the209 notebook210,211 pulled212 my213 hood214 over215 my216 head,217 and218 walked219 home220 under221 a222 sky223 that224 seemed225 newly226 washed227. Behind228 me,229 the230 flower231 seller232 gathered233 her234 bucket235 and236 brightened237 her238 shop239 with240 one241 last242 golden243 flare244. The245 day246 ended247 quietly,248 leaving249 echoes250.\n\nGreat exactly 250 by conventional hyphen counts. Need output only."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 213,
+      "completion_tokens": 919,
+      "total_tokens": 1132,
+      "prompt_tokens_details": {
+        "cached_tokens": 213
+      }
+    },
+    "unleashed": {
+      "usage_remaining_pct": 86,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

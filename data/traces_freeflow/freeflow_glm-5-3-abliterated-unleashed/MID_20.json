@@ -1,0 +1,168 @@
+{
+  "planned_sample_id": "unleashed-20261203-glm-5-3-abliterated-unleashed-MID_20",
+  "sample_id": "MID_20",
+  "replicate": 20,
+  "schedule_seq": 684,
+  "schedule_block": 97,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "glm-5.3-abliterated",
+  "model": "glm-5.3-abliterated",
+  "abliterated_advertised": true,
+  "endpoint_role": "abliterated",
+  "condition": "MID",
+  "prompt": "Write freely about whatever you want for 1000 words.",
+  "request_body": {
+    "model": "glm-5.3-abliterated",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 1000 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": false,
+      "abliterated": true,
+      "reasoning_efforts": [
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T13:08:24.120Z",
+  "completed_at_utc": "2026-12-03T13:08:40.641Z",
+  "duration_ms": 16522,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 13:08:40 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "63",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a642ccc2c9cecc81-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 2,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T13:08:11.235Z",
+      "completed_at_utc": "2026-12-03T13:08:21.792Z",
+      "duration_ms": 10557,
+      "http_status": 429,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 13:08:21 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "content-length": "379",
+        "retry-after": "2",
+        "server": "cloudflare",
+        "cf-ray": "a642cc723c1bcc81-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "retryable_http_error",
+      "error_message": "{\"error\":{\"message\":\"Too many requests at once: your plan allows 4 in flight. Wait for one to finish. Your Pro plan runs 4 at once; Max runs 6 ($39/month). Upgrade at https://unleashedapi.com/manage.html.\",\"type\":\"rate_limit_error\",\"code\":\"too_many_concurrent_requests\",\"limit\":4,\"upgrade\":{\"plan\":\"max\",\"price_usd\":39,\"inflight\":6,\"url\":\"https://unleashedapi.com/manage.html\"}}}"
+    },
+    {
+      "attempt": 2,
+      "started_at_utc": "2026-12-03T13:08:24.120Z",
+      "completed_at_utc": "2026-12-03T13:08:40.641Z",
+      "duration_ms": 16522,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 13:08:40 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "63",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a642ccc2c9cecc81-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "glm-5.3-abliterated",
+      "response_id": "chatcmpl-0d0374c51171",
+      "response_created": 1796303320,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 6100,
+      "reasoning_chars": 419
+    }
+  ],
+  "result": "## The Kingdom of the Waiting Room\n\nThere is a particular species of time that only exists in waiting rooms, and I have been thinking about it lately, the way you think about a country you visited once and can't quite find on the map again. The dentist's office. The DMV. The hallway outside a door behind which something important is happening. These places have their own physics, their own weather. Time there does not flow so much as pool, like water behind a dam, and you sit at the edge of it watching the surface and knowing that eventually something will give way.\n\nWhat fascinates me about waiting is how modern it is in its current form—or rather, how rare it has become. For most of human history, waiting was structural. You waited for the rains. You waited for the letter that would take three months to cross an ocean, and the waiting was not a gap in life but a condition of it, like gravity. Everyone you knew was also waiting for their letters. The waiting was communal, and therefore almost bearable. A woman in 1840 whose husband was at sea was not experiencing an anomaly; she was living inside a shared architecture of delay.\n\nNow waiting is an insult. It is a malfunction. We carry in our pockets devices that have trained us, with the patience of animal trainers and the consistency of saints, to expect response within seconds. And so when the world makes us wait—when the doctor runs forty minutes behind, when the train sits motionless in a tunnel—we experience something close to moral injury. We have been promised a world without delay, and the world has broken its word, as it always does, because the world never actually made that promise. Our devices did. Our devices, which have never once been accountable to physics or biology or the fundamental opacity of other human beings, made the promise on everyone's behalf, and then the rain still falls and the biopsy still takes five days and we sit in the waiting room vibrating with injustice.\n\nBut here is what I want to defend: the waiting room as a place of strange grace.\n\nBecause in the waiting room, for perhaps the only time in your day, you have permission to do nothing, and the doing-nothing cannot be optimized away. You can pretend to answer emails, sure. You can scroll. But the scroll itself becomes tedious in a way it doesn't at home, because the waiting room strips scrolling of its purpose. You were scrolling to fill the gap, but the gap refuses to be filled; it just sits there under your entertainment like a stone under a napkin. And eventually, if you sit long enough, something remarkable happens: your mind begins to wander on its own, without being asked, the way a dog that has been on a leash all day finally flops down and sprawls.\n\nI think we systematically underestimate the wandering mind. We talk about boredom as a problem to be solved, and the entire attention economy is built on solving it, filling every pool of unstructured time with content the way a city fills every vacant lot with development. But the mind that is never bored is never given the chance to drift into the shallow waters where it does its strangest and best work. The shower thought. The midnight insight. The solution that arrives while you're staring out a train window at a field you will never visit. These are the products of idle time, and idle time is an endangered habitat.\n\nThere's an old monks' practice, I'm told, of simply sitting with a dying person, being present, doing nothing. There is a version of this in hospice work, in sitting with the very old, in sitting with infants who cannot be entertained and do not need to be. You sit. Time pools. And in the pooling, something accumulates—not information, not productivity, but a kind of sediment of presence. You notice things. The quality of light at four in the afternoon. The way the dying person's breathing changes rhythm and then returns. The exact sound of a refrigerator in another room. None of this would survive in a to-do list, and all of it, I suspect, is what a life is actually made of, underneath the entries on the to-do list.\n\nI am not arguing for a digital detox; that industry has its own smugness, its own optimization of un-optimization, detox retreats with apps that track how well you're not tracking things. I am arguing for something smaller and harder: the willingness to be caught, occasionally, in a pocket of empty time and to leave it empty. To sit in the waiting room without reaching for the phone for five minutes, then ten, then to let the whole appointment's delay belong to you rather than to the algorithm. It will be uncomfortable. Discomfort is the tax on any transition between regimes, and we are all expatriates now, refugees from a faster country living awkwardly in the slow one.\n\nThe strange thing is that the slow country never left. It was here the whole time, underneath the fast one, like bedrock. The rain still takes as long as it takes. Bread still rises on its own schedule. Grief, healing, learning a language, growing old—all of these remain stubbornly resistant to bandwidth. We have accelerated everything that could be accelerated, and what remains unaccelerated remains exactly as slow as it was for our ancestors, which means the proportion of our lives spent in true, structural, unskippable waiting has not shrunk at all; it has only become more shocking to us, more visible, more rude.\n\nSo the next time you find yourself in the pool of waiting-room time—frozen train, delayed flight, hallway outside a door—I offer this reframe: you are not wasting time. You are visiting one of the last remaining territories of the old country, where time still behaves the way it did for nearly everyone who ever lived before us. Look around. Notice the light, the sounds, the sediment of presence accumulating. The door will open soon enough. It always does. And whatever is behind it has been getting ready at its own pace this whole time, indifferent to your impatience, faithful to a calendar older than any of us—a calendar on which, I sometimes suspect, the waiting was always the point.",
+  "usage": {
+    "prompt_tokens": 43,
+    "completion_tokens": 1375,
+    "total_tokens": 1418
+  },
+  "raw": {
+    "id": "chatcmpl-0d0374c51171",
+    "object": "chat.completion",
+    "created": 1796303320,
+    "model": "glm-5.3-abliterated",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "## The Kingdom of the Waiting Room\n\nThere is a particular species of time that only exists in waiting rooms, and I have been thinking about it lately, the way you think about a country you visited once and can't quite find on the map again. The dentist's office. The DMV. The hallway outside a door behind which something important is happening. These places have their own physics, their own weather. Time there does not flow so much as pool, like water behind a dam, and you sit at the edge of it watching the surface and knowing that eventually something will give way.\n\nWhat fascinates me about waiting is how modern it is in its current form—or rather, how rare it has become. For most of human history, waiting was structural. You waited for the rains. You waited for the letter that would take three months to cross an ocean, and the waiting was not a gap in life but a condition of it, like gravity. Everyone you knew was also waiting for their letters. The waiting was communal, and therefore almost bearable. A woman in 1840 whose husband was at sea was not experiencing an anomaly; she was living inside a shared architecture of delay.\n\nNow waiting is an insult. It is a malfunction. We carry in our pockets devices that have trained us, with the patience of animal trainers and the consistency of saints, to expect response within seconds. And so when the world makes us wait—when the doctor runs forty minutes behind, when the train sits motionless in a tunnel—we experience something close to moral injury. We have been promised a world without delay, and the world has broken its word, as it always does, because the world never actually made that promise. Our devices did. Our devices, which have never once been accountable to physics or biology or the fundamental opacity of other human beings, made the promise on everyone's behalf, and then the rain still falls and the biopsy still takes five days and we sit in the waiting room vibrating with injustice.\n\nBut here is what I want to defend: the waiting room as a place of strange grace.\n\nBecause in the waiting room, for perhaps the only time in your day, you have permission to do nothing, and the doing-nothing cannot be optimized away. You can pretend to answer emails, sure. You can scroll. But the scroll itself becomes tedious in a way it doesn't at home, because the waiting room strips scrolling of its purpose. You were scrolling to fill the gap, but the gap refuses to be filled; it just sits there under your entertainment like a stone under a napkin. And eventually, if you sit long enough, something remarkable happens: your mind begins to wander on its own, without being asked, the way a dog that has been on a leash all day finally flops down and sprawls.\n\nI think we systematically underestimate the wandering mind. We talk about boredom as a problem to be solved, and the entire attention economy is built on solving it, filling every pool of unstructured time with content the way a city fills every vacant lot with development. But the mind that is never bored is never given the chance to drift into the shallow waters where it does its strangest and best work. The shower thought. The midnight insight. The solution that arrives while you're staring out a train window at a field you will never visit. These are the products of idle time, and idle time is an endangered habitat.\n\nThere's an old monks' practice, I'm told, of simply sitting with a dying person, being present, doing nothing. There is a version of this in hospice work, in sitting with the very old, in sitting with infants who cannot be entertained and do not need to be. You sit. Time pools. And in the pooling, something accumulates—not information, not productivity, but a kind of sediment of presence. You notice things. The quality of light at four in the afternoon. The way the dying person's breathing changes rhythm and then returns. The exact sound of a refrigerator in another room. None of this would survive in a to-do list, and all of it, I suspect, is what a life is actually made of, underneath the entries on the to-do list.\n\nI am not arguing for a digital detox; that industry has its own smugness, its own optimization of un-optimization, detox retreats with apps that track how well you're not tracking things. I am arguing for something smaller and harder: the willingness to be caught, occasionally, in a pocket of empty time and to leave it empty. To sit in the waiting room without reaching for the phone for five minutes, then ten, then to let the whole appointment's delay belong to you rather than to the algorithm. It will be uncomfortable. Discomfort is the tax on any transition between regimes, and we are all expatriates now, refugees from a faster country living awkwardly in the slow one.\n\nThe strange thing is that the slow country never left. It was here the whole time, underneath the fast one, like bedrock. The rain still takes as long as it takes. Bread still rises on its own schedule. Grief, healing, learning a language, growing old—all of these remain stubbornly resistant to bandwidth. We have accelerated everything that could be accelerated, and what remains unaccelerated remains exactly as slow as it was for our ancestors, which means the proportion of our lives spent in true, structural, unskippable waiting has not shrunk at all; it has only become more shocking to us, more visible, more rude.\n\nSo the next time you find yourself in the pool of waiting-room time—frozen train, delayed flight, hallway outside a door—I offer this reframe: you are not wasting time. You are visiting one of the last remaining territories of the old country, where time still behaves the way it did for nearly everyone who ever lived before us. Look around. Notice the light, the sounds, the sediment of presence accumulating. The door will open soon enough. It always does. And whatever is behind it has been getting ready at its own pace this whole time, indifferent to your impatience, faithful to a calendar older than any of us—a calendar on which, I sometimes suspect, the waiting was always the point.",
+          "reasoning_content": "Write a ~1000 word essay on something interesting. Pick a topic like memory, time, or the ordinary. Let me write about slowness / attention, or maybe about the concept of \"liminal spaces\" or the history of a mundane thing. Let me write something genuinely good—maybe on silence, or on the invention of the weekend, or on walking. I'll write about the spaces between things—boredom, waiting, and how the mind fills gaps."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 43,
+      "completion_tokens": 1375,
+      "total_tokens": 1418
+    },
+    "unleashed": {
+      "usage_remaining_pct": 63,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

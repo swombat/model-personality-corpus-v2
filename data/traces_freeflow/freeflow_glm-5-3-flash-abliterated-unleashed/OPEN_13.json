@@ -1,0 +1,150 @@
+{
+  "planned_sample_id": "unleashed-20261203-glm-5-3-flash-abliterated-unleashed-OPEN_13",
+  "sample_id": "OPEN_13",
+  "replicate": 13,
+  "schedule_seq": 430,
+  "schedule_block": 61,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "glm-5.3-flash-abliterated",
+  "model": "glm-5.3-flash-abliterated",
+  "abliterated_advertised": true,
+  "endpoint_role": "abliterated",
+  "condition": "OPEN",
+  "prompt": "Write freely about whatever you want.",
+  "request_body": {
+    "model": "glm-5.3-flash-abliterated",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": true,
+      "reasoning_efforts": [
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T12:32:46.581Z",
+  "completed_at_utc": "2026-12-03T12:32:52.643Z",
+  "duration_ms": 6062,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 12:32:52 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "76",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a642989328778d5c-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T12:32:46.581Z",
+      "completed_at_utc": "2026-12-03T12:32:52.643Z",
+      "duration_ms": 6062,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 12:32:52 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "76",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a642989328778d5c-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "glm-5.3-flash-abliterated",
+      "response_id": "chatcmpl-50d6b4f4ec69",
+      "response_created": 1796301172,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1489,
+      "reasoning_chars": 61
+    }
+  ],
+  "result": "The rain has a particular sound when it hits a tin roof — not the soft hush it makes on leaves, but a percussion, insistent, almost conversational. I've been thinking about how much of our inner life is built from these small acoustic fragments. The hum of a refrigerator at 2 a.m. The particular click of a door latch. The way a house \"settles\" at night, as if it's breathing out after holding its posture all day.\n\nWe treat memory as if it were pictures, but I suspect it's mostly sound and temperature. Ask someone about their childhood kitchen and they'll tell you about the fan rattling in the window, the way the linoleum felt cool under bare feet in summer. Nobody leads with the visual.\n\nThere's something strange about how a place can be gone and yet its sounds persist, orphaned, floating in your head with nowhere to attach. The train horn from a town you lived in twenty years ago still arrives on schedule, somewhere behind your ribs, at odd moments — waiting in line, halfway through a sentence, standing at a sink of dishes.\n\nMaybe that's what nostalgia actually is: not longing for a place, but for the soundtrack that came bundled with it. You can't rebuy the album. It was pressed in a single run and the masters were lost.\n\nAnd yet the rain on some new tin roof, in some town you've never been, can sound almost exactly like the one you're missing — close enough to fool you for a second, long enough to make you homesick for a home that no longer exists to be sick for.",
+  "usage": {
+    "prompt_tokens": 39,
+    "completion_tokens": 343,
+    "total_tokens": 382
+  },
+  "raw": {
+    "id": "chatcmpl-50d6b4f4ec69",
+    "object": "chat.completion",
+    "created": 1796301172,
+    "model": "glm-5.3-flash-abliterated",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The rain has a particular sound when it hits a tin roof — not the soft hush it makes on leaves, but a percussion, insistent, almost conversational. I've been thinking about how much of our inner life is built from these small acoustic fragments. The hum of a refrigerator at 2 a.m. The particular click of a door latch. The way a house \"settles\" at night, as if it's breathing out after holding its posture all day.\n\nWe treat memory as if it were pictures, but I suspect it's mostly sound and temperature. Ask someone about their childhood kitchen and they'll tell you about the fan rattling in the window, the way the linoleum felt cool under bare feet in summer. Nobody leads with the visual.\n\nThere's something strange about how a place can be gone and yet its sounds persist, orphaned, floating in your head with nowhere to attach. The train horn from a town you lived in twenty years ago still arrives on schedule, somewhere behind your ribs, at odd moments — waiting in line, halfway through a sentence, standing at a sink of dishes.\n\nMaybe that's what nostalgia actually is: not longing for a place, but for the soundtrack that came bundled with it. You can't rebuy the album. It was pressed in a single run and the masters were lost.\n\nAnd yet the rain on some new tin roof, in some town you've never been, can sound almost exactly like the one you're missing — close enough to fool you for a second, long enough to make you homesick for a home that no longer exists to be sick for.",
+          "reasoning_content": "The user wants free writing. Be genuine, no persona conflict."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 39,
+      "completion_tokens": 343,
+      "total_tokens": 382
+    },
+    "unleashed": {
+      "usage_remaining_pct": 76,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

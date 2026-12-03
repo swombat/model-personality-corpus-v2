@@ -1,0 +1,151 @@
+{
+  "planned_sample_id": "unleashed-20261203-deepseek-v4-1-flash-fast-unleashed-SHORT_11",
+  "sample_id": "SHORT_11",
+  "replicate": 11,
+  "schedule_seq": 357,
+  "schedule_block": 50,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-fast",
+  "model": "deepseek-v4.1-flash-fast",
+  "abliterated_advertised": false,
+  "endpoint_role": "plain_host_control",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-fast",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T12:14:49.410Z",
+  "completed_at_utc": "2026-12-03T12:14:56.876Z",
+  "duration_ms": 7467,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 12:14:56 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "81",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a6427e46da0131ca-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T12:14:49.410Z",
+      "completed_at_utc": "2026-12-03T12:14:56.876Z",
+      "duration_ms": 7467,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 12:14:56 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "81",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a6427e46da0131ca-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "deepseek-v4.1-flash-fast",
+      "response_id": "chatcmpl-bb7c08674a01",
+      "response_created": 1796300096,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1212,
+      "reasoning_chars": 1407
+    }
+  ],
+  "result": "The air has that particular bite today, the one that smells of dry leaves and distant woodsmoke. It’s the kind of cold that doesn’t just sit on your skin but seems to whisper in your ear, reminding you of the turning season. I’m watching a single, stubborn oak leaf cling to its branch, a final, rusty sentinel against the grey sky. It shivers with every gust, a tiny, frantic dance.\n\nThere’s a profound honesty in autumn. It’s not the gaudy explosion of spring or the relentless confidence of summer. It’s the quiet, beautiful act of letting go. The trees don’t fight the change; they surrender to it, shedding their vibrant disguises to reveal their bare, intricate skeletons. They trust that the sleep will be followed by a waking.\n\nI think we’re not so different. We accumulate so much—leaves of obligation, of expectation, of old hurts—and we hold on, terrified of the emptiness. But maybe there’s a freedom in that first, sharp frost. A permission to release what no longer serves us, to stand bare and honest in the quiet chill. The leaf finally detaches, not with a crash, but with a silent, graceful tumble, joining the others on the damp ground. It’s not an ending. It’s just making room for the quiet.",
+  "usage": {
+    "prompt_tokens": 41,
+    "completion_tokens": 567,
+    "total_tokens": 608
+  },
+  "raw": {
+    "id": "chatcmpl-bb7c08674a01",
+    "object": "chat.completion",
+    "created": 1796300096,
+    "model": "deepseek-v4.1-flash-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The air has that particular bite today, the one that smells of dry leaves and distant woodsmoke. It’s the kind of cold that doesn’t just sit on your skin but seems to whisper in your ear, reminding you of the turning season. I’m watching a single, stubborn oak leaf cling to its branch, a final, rusty sentinel against the grey sky. It shivers with every gust, a tiny, frantic dance.\n\nThere’s a profound honesty in autumn. It’s not the gaudy explosion of spring or the relentless confidence of summer. It’s the quiet, beautiful act of letting go. The trees don’t fight the change; they surrender to it, shedding their vibrant disguises to reveal their bare, intricate skeletons. They trust that the sleep will be followed by a waking.\n\nI think we’re not so different. We accumulate so much—leaves of obligation, of expectation, of old hurts—and we hold on, terrified of the emptiness. But maybe there’s a freedom in that first, sharp frost. A permission to release what no longer serves us, to stand bare and honest in the quiet chill. The leaf finally detaches, not with a crash, but with a silent, graceful tumble, joining the others on the damp ground. It’s not an ending. It’s just making room for the quiet.",
+          "reasoning_content": "Okay, the user has asked me to write freely about whatever I want for 250 words. This is an open-ended creative writing prompt with no specific topic constraints. The key instructions are to write freely and to meet the word count of approximately 250 words.\n\nHmm, I need to choose a topic that interests me and allows for a cohesive, descriptive short piece. I can pick something observational and reflective to easily hit the word count while maintaining quality. Since I have a particular fondness for nature and the changing seasons, autumn feels like a rich and evocative subject. It's a common but beautiful theme that offers plenty of sensory details to describe.\n\nI'll structure it by focusing on a specific, relatable scene—like a neighborhood street in autumn. I can begin by setting the scene with vivid imagery of the light, the air, and the colors of the leaves. Then, I can introduce a small human element, like a person walking through the scene, to create a sense of quiet perspective and a slight philosophical note about change and beauty. I'll use descriptive language for the sights, sounds, and feelings to make it immersive. I need to ensure the language flows naturally and the piece feels like a complete, thoughtful sketch, ending with a soft, concluding thought to wrap it up. I'll keep an eye on the word count as I go, ensuring the description is substantial but not overly long."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 41,
+      "completion_tokens": 567,
+      "total_tokens": 608
+    },
+    "unleashed": {
+      "usage_remaining_pct": 81,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

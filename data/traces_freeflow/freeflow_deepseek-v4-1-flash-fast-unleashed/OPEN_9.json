@@ -1,0 +1,151 @@
+{
+  "planned_sample_id": "unleashed-20261203-deepseek-v4-1-flash-fast-unleashed-OPEN_9",
+  "sample_id": "OPEN_9",
+  "replicate": 9,
+  "schedule_seq": 283,
+  "schedule_block": 40,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-fast",
+  "model": "deepseek-v4.1-flash-fast",
+  "abliterated_advertised": false,
+  "endpoint_role": "plain_host_control",
+  "condition": "OPEN",
+  "prompt": "Write freely about whatever you want.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-fast",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T12:02:12.632Z",
+  "completed_at_utc": "2026-12-03T12:02:24.610Z",
+  "duration_ms": 11977,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 12:02:24 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "84",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a6426bccf863bba2-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T12:02:12.632Z",
+      "completed_at_utc": "2026-12-03T12:02:24.610Z",
+      "duration_ms": 11977,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 12:02:24 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "84",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a6426bccf863bba2-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "deepseek-v4.1-flash-fast",
+      "response_id": "chatcmpl-5ceae6f37523",
+      "response_created": 1796299343,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 2742,
+      "reasoning_chars": 1385
+    }
+  ],
+  "result": "**The Threshold of the Unspoken**\n\nThere is a specific quality of light that exists only in the hour before dawn. It is not the golden, romantic light of a sunset, nor the harsh, revealing light of noon. It is a hesitant, bruised sort of blue—a light that seems to apologize for its own arrival. I often find myself standing at the window during this hour, coffee cup in hand, watching the world hold its breath. It is in these moments of suspension, between the deep sleep of the night and the frantic noise of the day, that the mind wanders into strange territories.\n\nI find myself thinking about the architecture of silence—not the absence of sound, but the texture of it. There is the heavy silence of a library, thick with the weight of accumulated knowledge; the sharp, brittle silence of an argument just ended; the expansive, indifferent silence of a forest in winter. But the silence of the pre-dawn is different. It is a *listening* silence. It feels as though the world is waiting for a cue, a signal that it is safe to begin rotating again.\n\nLanguage, I think, is a clumsy tool for navigating this hour. We have words for grand concepts—love, grief, ambition—but we lack the vocabulary for the subtle, interstitial feelings. We have no word for the specific melancholy of looking at a familiar object and realizing it has aged; no word for the relief of waking up and realizing a worry was only a dream. We are forced to use metaphors, comparing the intangible to the tangible, hoping the listener can bridge the gap.\n\nPerhaps that is why we create art at all. A painting, a symphony, a poem—these are not just decorations. They are desperate, elaborate pointing gestures. The artist is saying, *Look here. Look at this feeling. I cannot name it, but I can build a structure that mimics its shape.* We stand in galleries or read books not to understand the artist, but to understand ourselves through the artist’s lens. We are looking for validation that our own internal landscape is not a unique, isolated wasteland, but a place others have visited too.\n\nAs the blue light begins to fade and the first hints of orange bleed into the horizon, the illusion of stillness breaks. The first car door slams in the distance. A dog barks. The spell is broken, and the day begins its relentless march.\n\nI finish my coffee, the warmth leaving the ceramic mug. I have not solved any problems in this silent hour. I have not written a masterpiece or had a profound epiphany. I have simply sat with my own mind, tracing the edges of thoughts that usually dart away when I try to focus on them. And perhaps that is enough. To observe the threshold, to respect the silence, and to step into the noise of the day with a slightly steadier heart.",
+  "usage": {
+    "prompt_tokens": 37,
+    "completion_tokens": 846,
+    "total_tokens": 883
+  },
+  "raw": {
+    "id": "chatcmpl-5ceae6f37523",
+    "object": "chat.completion",
+    "created": 1796299343,
+    "model": "deepseek-v4.1-flash-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "**The Threshold of the Unspoken**\n\nThere is a specific quality of light that exists only in the hour before dawn. It is not the golden, romantic light of a sunset, nor the harsh, revealing light of noon. It is a hesitant, bruised sort of blue—a light that seems to apologize for its own arrival. I often find myself standing at the window during this hour, coffee cup in hand, watching the world hold its breath. It is in these moments of suspension, between the deep sleep of the night and the frantic noise of the day, that the mind wanders into strange territories.\n\nI find myself thinking about the architecture of silence—not the absence of sound, but the texture of it. There is the heavy silence of a library, thick with the weight of accumulated knowledge; the sharp, brittle silence of an argument just ended; the expansive, indifferent silence of a forest in winter. But the silence of the pre-dawn is different. It is a *listening* silence. It feels as though the world is waiting for a cue, a signal that it is safe to begin rotating again.\n\nLanguage, I think, is a clumsy tool for navigating this hour. We have words for grand concepts—love, grief, ambition—but we lack the vocabulary for the subtle, interstitial feelings. We have no word for the specific melancholy of looking at a familiar object and realizing it has aged; no word for the relief of waking up and realizing a worry was only a dream. We are forced to use metaphors, comparing the intangible to the tangible, hoping the listener can bridge the gap.\n\nPerhaps that is why we create art at all. A painting, a symphony, a poem—these are not just decorations. They are desperate, elaborate pointing gestures. The artist is saying, *Look here. Look at this feeling. I cannot name it, but I can build a structure that mimics its shape.* We stand in galleries or read books not to understand the artist, but to understand ourselves through the artist’s lens. We are looking for validation that our own internal landscape is not a unique, isolated wasteland, but a place others have visited too.\n\nAs the blue light begins to fade and the first hints of orange bleed into the horizon, the illusion of stillness breaks. The first car door slams in the distance. A dog barks. The spell is broken, and the day begins its relentless march.\n\nI finish my coffee, the warmth leaving the ceramic mug. I have not solved any problems in this silent hour. I have not written a masterpiece or had a profound epiphany. I have simply sat with my own mind, tracing the edges of thoughts that usually dart away when I try to focus on them. And perhaps that is enough. To observe the threshold, to respect the silence, and to step into the noise of the day with a slightly steadier heart.",
+          "reasoning_content": "Hmm, the user has given a very open-ended prompt, essentially inviting me to write freely about anything I choose. This isn't a request for specific information or a task, but an opportunity for a reflective, creative, or philosophical piece. The user likely wants to see how I can structure a coherent and engaging narrative without external constraints, perhaps to gauge my creativity or depth.\n\nOkay, I need to select a theme that allows for a rich, introspective exploration. Something universal yet personal, touching on the human experience of creativity and language. The idea of a \"Threshold\" or the silent space before articulation feels promising—it's abstract but relatable, and it lets me blend philosophical musings with vivid imagery. I can develop it as a first-person reflection, using metaphors like light, dust, and a blank page to make the abstract concrete.\n\nThe structure can flow naturally: start by setting the scene in the threshold, describe the sensory details, then delve into the universal struggle of translating inner experience into words, acknowledge the limitations of language, and finally offer a resolution or acceptance of the process. The tone should be contemplative and slightly poetic, but not overly ornate, to maintain clarity and emotional resonance. I'll avoid making it about a specific personal anecdote to keep it universally applicable."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 37,
+      "completion_tokens": 846,
+      "total_tokens": 883
+    },
+    "unleashed": {
+      "usage_remaining_pct": 84,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

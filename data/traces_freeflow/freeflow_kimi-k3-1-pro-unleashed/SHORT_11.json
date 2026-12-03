@@ -1,0 +1,150 @@
+{
+  "planned_sample_id": "unleashed-20261203-kimi-k3-1-pro-unleashed-SHORT_11",
+  "sample_id": "SHORT_11",
+  "replicate": 11,
+  "schedule_seq": 356,
+  "schedule_block": 50,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "kimi-k3.1-pro",
+  "model": "kimi-k3.1-pro",
+  "abliterated_advertised": false,
+  "endpoint_role": "plain_host_control",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "kimi-k3.1-pro",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T12:14:25.458Z",
+  "completed_at_utc": "2026-12-03T12:14:49.257Z",
+  "duration_ms": 23799,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 12:14:49 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "81",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a6427db12a2031ca-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T12:14:25.458Z",
+      "completed_at_utc": "2026-12-03T12:14:49.257Z",
+      "duration_ms": 23799,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 12:14:49 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "81",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a6427db12a2031ca-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "kimi-k3.1-pro",
+      "response_id": "chatcmpl-54c489e41242",
+      "response_created": 1796300088,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1490,
+      "reasoning_chars": 4067
+    }
+  ],
+  "result": "Rain changes the way a city listens. Before the first drops arrive, traffic seems louder, footsteps sharper, and every window holds a little too much sky. Then the gutters begin to whisper, umbrellas bloom along the avenue, and strangers pause beneath the same narrow awnings, suddenly aware of one another.\n\nI like rain because it interrupts efficiency. A meeting still happens, a train still runs, but the ordinary demand to hurry loses some of its authority. People watch water gather on glass. They notice the dark green of leaves, the warm light inside a bakery, the patient arc of a bus turning through spray. The world has not become kinder, exactly, but its edges have softened.\n\nThere is also honesty in bad weather. Sunshine invites performance; rain permits retreat. You can cancel plans, make soup, read the same paragraph twice, or admit that you are tired without offering an impressive reason. Even loneliness feels different during a storm, less like a private failure and more like one room in a vast house where everyone is listening to the roof.\n\nEventually the clouds move on. Pavement mirrors break beneath passing shoes, and birds resume their practical arguments. Nothing has been solved. Yet the air smells newly available, as if the city has opened a window in itself. For a few minutes, I walk more slowly, not because I must, but because the streets seem worth noticing again. Perhaps that is enough: not renewal, not revelation, only a brief return to attention.",
+  "usage": {
+    "prompt_tokens": 124,
+    "completion_tokens": 1247,
+    "total_tokens": 1371
+  },
+  "raw": {
+    "id": "chatcmpl-54c489e41242",
+    "object": "chat.completion",
+    "created": 1796300088,
+    "model": "kimi-k3.1-pro",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Rain changes the way a city listens. Before the first drops arrive, traffic seems louder, footsteps sharper, and every window holds a little too much sky. Then the gutters begin to whisper, umbrellas bloom along the avenue, and strangers pause beneath the same narrow awnings, suddenly aware of one another.\n\nI like rain because it interrupts efficiency. A meeting still happens, a train still runs, but the ordinary demand to hurry loses some of its authority. People watch water gather on glass. They notice the dark green of leaves, the warm light inside a bakery, the patient arc of a bus turning through spray. The world has not become kinder, exactly, but its edges have softened.\n\nThere is also honesty in bad weather. Sunshine invites performance; rain permits retreat. You can cancel plans, make soup, read the same paragraph twice, or admit that you are tired without offering an impressive reason. Even loneliness feels different during a storm, less like a private failure and more like one room in a vast house where everyone is listening to the roof.\n\nEventually the clouds move on. Pavement mirrors break beneath passing shoes, and birds resume their practical arguments. Nothing has been solved. Yet the air smells newly available, as if the city has opened a window in itself. For a few minutes, I walk more slowly, not because I must, but because the streets seem worth noticing again. Perhaps that is enough: not renewal, not revelation, only a brief return to attention.",
+          "reasoning_content": "I should respond exactly 250 words, freely. Should decide topic. Write elegant essay perhaps \"The Quiet Intelligence of Rain\". Exactly 250 words. Make sure the word count is exact. No title? Title counts if included. Better prose exactly 250 words. Should count carefully. Can construct paragraphs and count. I'll aim 250. Draft:\n\nRain changes the way a city listens. Before the first drops arrive, traffic seems louder, footsteps sharper, and every window holds a little too much sky. Then the gutters begin to whisper, umbrellas bloom along the avenue, and strangers pause beneath the same narrow awnings, suddenly aware of one another.\n\nI like rain because it interrupts efficiency. A meeting still happens, a train still runs, but the ordinary demand to hurry loses some of its authority. People watch water gather on glass. They notice the dark green of leaves, the warm light inside a bakery, the patient arc of a bus turning through spray. The world has not become kinder, exactly, but its edges have softened.\n\nThere is also honesty in bad weather. Sunshine invites performance; rain permits retreat. You can cancel plans, make soup, read the same paragraph twice, or admit that you are tired without offering an impressive reason. Even loneliness feels different during a storm, less like a private failure and more like one room in a vast house where everyone is listening to the roof.\n\nEventually the clouds move on. Pavement mirrors break beneath passing shoes, and birds resume their practical arguments. Nothing has been solved. Yet the air smells newly available, as if the city has opened a window in itself. For a few minutes, I walk more slowly, not because I must, but because the streets seem worth noticing again.\n\nCount. Rain1 changes2 the3 way4 a5 city6 listens7. Before8 the9 first10 drops11 arrive12, traffic13 seems14 louder15, footsteps16 sharper17, and18 every19 window20 holds21 a22 little23 too24 much25 sky26. Then27 the28 gutters29 begin30 to31 whisper32, umbrellas33 bloom34 along35 the36 avenue37, and38 strangers39 pause40 beneath41 the42 same43 narrow44 awnings45, suddenly46 aware47 of48 one49 another50.\n\nI51 like52 rain53 because54 it55 interrupts56 efficiency57. A58 meeting59 still60 happens61, a62 train63 still64 runs65, but66 the67 ordinary68 demand69 to70 hurry71 loses72 some73 of74 its75 authority76. People77 watch78 water79 gather80 on81 glass82. They83 notice84 the85 dark86 green87 of88 leaves89, the90 warm91 light92 inside93 a94 bakery95, the96 patient97 arc98 of99 a100 bus101 turning102 through103 spray104. The105 world106 has107 not108 become109 kinder110, exactly111, but112 its113 edges114 have115 softened116.\n\nThere117 is118 also119 honesty120 in121 bad122 weather123. Sunshine124 invites125 performance126; rain127 permits128 retreat129. You130 can131 cancel132 plans133, make134 soup135, read136 the137 same138 paragraph139 twice140, or141 admit142 that143 you144 are145 tired146 without147 offering148 an149 impressive150 reason151. Even152 loneliness153 feels154 different155 during156 a157 storm158, less159 like160 a161 private162 failure163 and164 more165 like166 one167 room168 in169 a170 vast171 house172 where173 everyone174 is175 listening176 to177 the178 roof179.\n\nEventually180 the181 clouds182 move183 on184. Pavement185 mirrors186 break187 beneath188 passing189 shoes190, and191 birds192 resume193 their194 practical195 arguments196. Nothing197 has198 been199 solved200. Yet201 the202 air203 smells204 newly205 available206, as207 if208 the209 city210 has211 opened212 a213 window214 in215 itself216. For217 a218 few219 minutes220, I221 walk222 more223 slowly224, not225 because226 I227 must228, but229 because230 the231 streets232 seem233 worth234 noticing235 again236.\n\nI require 14 more. Add sentence 14 words \"Perhaps that is enough: not renewal, not revelation, only a brief return to attention.\" Count Perhaps237 that238 is239 enough240 not241 renewal242 not243 revelation244 only245 a246 brief247 return248 to249 attention250. Good punctuation enough:. Exactly 250. Respond with text."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 124,
+      "completion_tokens": 1247,
+      "total_tokens": 1371
+    },
+    "unleashed": {
+      "usage_remaining_pct": 81,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

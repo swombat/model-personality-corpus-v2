@@ -1,0 +1,151 @@
+{
+  "planned_sample_id": "unleashed-20261203-deepseek-v4-1-flash-abliterated-fast-unleashed-SHORT_16",
+  "sample_id": "SHORT_16",
+  "replicate": 16,
+  "schedule_seq": 529,
+  "schedule_block": 75,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-abliterated-fast",
+  "model": "deepseek-v4.1-flash-abliterated-fast",
+  "abliterated_advertised": true,
+  "endpoint_role": "abliterated",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-abliterated-fast",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": true,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T12:46:21.757Z",
+  "completed_at_utc": "2026-12-03T12:46:36.017Z",
+  "duration_ms": 14261,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 12:46:35 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "72",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a642ac79faa57623-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T12:46:21.757Z",
+      "completed_at_utc": "2026-12-03T12:46:36.017Z",
+      "duration_ms": 14261,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 12:46:35 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "72",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a642ac79faa57623-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "deepseek-v4.1-flash-abliterated-fast",
+      "response_id": "chatcmpl-61d99bbf48d7",
+      "response_created": 1796301995,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1355,
+      "reasoning_chars": 1280
+    }
+  ],
+  "result": "The city at 5 a.m. is a different beast. The frantic, humming energy of the day has been packed away, leaving behind a quiet so profound it feels physical. Stepping outside, the air is sharp and clean, carrying the damp scent of wet asphalt and the faint, sweet perfume of night-blooming jasmine from a nearby garden. The streetlights cast long, lonely shadows, painting the familiar street in shades of sepia and silver.\n\nI walk without a destination, my footsteps the only sound in the vast, sleeping world. There's a strange liberty in being the sole witness to this dormant cityscape. I pass a bakery, its window dark, but the ghost of fresh bread seems to linger in the air, a promise of the morning to come. The usual crowds, the rush, the noise—it all feels like a distant memory. Here, in the pre-dawn quiet, you're not a customer, a commuter, or a bystander. You're just a pair of eyes and a heartbeat, anonymous and free. The world is yours, not because you own it, but because no one else is there to claim it. As the first hint of blue bleeds into the dark sky, a single bird begins its tentative song, a small, brave note in the silence. It’s a prelude, the opening act for the day's main performance. And when the sun finally crests the rooftops, I'll be ready to slip back into the rhythm, carrying the peace of the empty streets within me.",
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 573,
+    "total_tokens": 638
+  },
+  "raw": {
+    "id": "chatcmpl-61d99bbf48d7",
+    "object": "chat.completion",
+    "created": 1796301995,
+    "model": "deepseek-v4.1-flash-abliterated-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The city at 5 a.m. is a different beast. The frantic, humming energy of the day has been packed away, leaving behind a quiet so profound it feels physical. Stepping outside, the air is sharp and clean, carrying the damp scent of wet asphalt and the faint, sweet perfume of night-blooming jasmine from a nearby garden. The streetlights cast long, lonely shadows, painting the familiar street in shades of sepia and silver.\n\nI walk without a destination, my footsteps the only sound in the vast, sleeping world. There's a strange liberty in being the sole witness to this dormant cityscape. I pass a bakery, its window dark, but the ghost of fresh bread seems to linger in the air, a promise of the morning to come. The usual crowds, the rush, the noise—it all feels like a distant memory. Here, in the pre-dawn quiet, you're not a customer, a commuter, or a bystander. You're just a pair of eyes and a heartbeat, anonymous and free. The world is yours, not because you own it, but because no one else is there to claim it. As the first hint of blue bleeds into the dark sky, a single bird begins its tentative song, a small, brave note in the silence. It’s a prelude, the opening act for the day's main performance. And when the sun finally crests the rooftops, I'll be ready to slip back into the rhythm, carrying the peace of the empty streets within me.",
+          "reasoning_content": "Hmm, the user wants me to write freely about whatever I want for 250 words. The key constraints are the topic freedom and the word count. I need to choose a subject that's engaging, allows for expressive language, and can be neatly contained within about 250 words.\n\nI could write about a sensory experience or a reflective moment. Something about the contrast between modern life and nature could work well—it's a common but evocative theme. A walk at dawn seems like a strong choice; it offers rich sensory details (smell, sound, sight) and a natural narrative arc from leaving the city to returning, with a reflective conclusion.\n\nI'll start with the sensory shift of stepping outside, using smell to transition from the stale city to the damp woods. The description should build atmosphere with specific details: wet leaves, bird calls, light through trees. The goal is to create a feeling of immersion and peaceful solitude. Then, I can introduce a reflective twist—the realization that in this setting, one is free from the anonymous identities of urban life (\"a customer, a commuter\"). The ending should return to the city, but with the protagonist carrying the quiet of the woods within, providing a soft resolution that ties back to the theme of contrast and inner peace."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 65,
+      "completion_tokens": 573,
+      "total_tokens": 638
+    },
+    "unleashed": {
+      "usage_remaining_pct": 72,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

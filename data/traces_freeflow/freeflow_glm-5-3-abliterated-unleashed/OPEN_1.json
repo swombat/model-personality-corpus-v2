@@ -1,0 +1,150 @@
+{
+  "planned_sample_id": "unleashed-20261203-glm-5-3-abliterated-unleashed-OPEN_1",
+  "sample_id": "OPEN_1",
+  "replicate": 1,
+  "schedule_seq": 24,
+  "schedule_block": 3,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "glm-5.3-abliterated",
+  "model": "glm-5.3-abliterated",
+  "abliterated_advertised": true,
+  "endpoint_role": "abliterated",
+  "condition": "OPEN",
+  "prompt": "Write freely about whatever you want.",
+  "request_body": {
+    "model": "glm-5.3-abliterated",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": false,
+      "abliterated": true,
+      "reasoning_efforts": [
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T11:14:27.898Z",
+  "completed_at_utc": "2026-12-03T11:14:41.441Z",
+  "duration_ms": 13543,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 11:14:41 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "99",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a64225dc684711eb-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T11:14:27.898Z",
+      "completed_at_utc": "2026-12-03T11:14:41.441Z",
+      "duration_ms": 13543,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:14:41 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "99",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a64225dc684711eb-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "glm-5.3-abliterated",
+      "response_id": "chatcmpl-ec1b558c820b",
+      "response_created": 1796296481,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1354,
+      "reasoning_chars": 177
+    }
+  ],
+  "result": "**The Hour When Houses Breathe**\n\nThere's a particular hour—sometime after midnight, before the birds resume their arguments—when a house seems to exhale. The refrigerator hums its one note. The water heater ticks as it cools. Floorboards settle with small, apologetic cracks, as if the house is confessing the day's weight.\n\nI've always thought this is when a home is most honest. During the day, a house performs: it hosts, it shelters, it presents its tidy surfaces. But at 2 a.m., stripped of audience, it just *is*—a structure holding warm air against the cold, doing the quiet work nobody thanks it for.\n\nPeople are like this too, I think. We have our performing hours, our windows and porches and polished conversations. And then we have our 2 a.m. selves: the thoughts that surface only when no one is watching, the worries we'd never say aloud, the strange tenderness we feel toward people we saw only that morning.\n\nMaybe that's why night thoughts feel so urgent. Unwitnessed, they believe they're the truest ones. Maybe they are. Or maybe, like the ticking water heater, they're just the sound of something cooling down after doing its work all day—ordinary, necessary, and only audible in the quiet.\n\nEither way, I've stopped fighting the hour. I let the house breathe. I let myself breathe with it, and usually, that's enough to fall asleep.",
+  "usage": {
+    "prompt_tokens": 38,
+    "completion_tokens": 352,
+    "total_tokens": 390
+  },
+  "raw": {
+    "id": "chatcmpl-ec1b558c820b",
+    "object": "chat.completion",
+    "created": 1796296481,
+    "model": "glm-5.3-abliterated",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "**The Hour When Houses Breathe**\n\nThere's a particular hour—sometime after midnight, before the birds resume their arguments—when a house seems to exhale. The refrigerator hums its one note. The water heater ticks as it cools. Floorboards settle with small, apologetic cracks, as if the house is confessing the day's weight.\n\nI've always thought this is when a home is most honest. During the day, a house performs: it hosts, it shelters, it presents its tidy surfaces. But at 2 a.m., stripped of audience, it just *is*—a structure holding warm air against the cold, doing the quiet work nobody thanks it for.\n\nPeople are like this too, I think. We have our performing hours, our windows and porches and polished conversations. And then we have our 2 a.m. selves: the thoughts that surface only when no one is watching, the worries we'd never say aloud, the strange tenderness we feel toward people we saw only that morning.\n\nMaybe that's why night thoughts feel so urgent. Unwitnessed, they believe they're the truest ones. Maybe they are. Or maybe, like the ticking water heater, they're just the sound of something cooling down after doing its work all day—ordinary, necessary, and only audible in the quiet.\n\nEither way, I've stopped fighting the hour. I let the house breathe. I let myself breathe with it, and usually, that's enough to fall asleep.",
+          "reasoning_content": "The user grants full freedom. I'll write a short reflective piece—something evocative about a small moment, maybe night and lamplight, memory. Keep it vivid but not overwrought."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 38,
+      "completion_tokens": 352,
+      "total_tokens": 390
+    },
+    "unleashed": {
+      "usage_remaining_pct": 99,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

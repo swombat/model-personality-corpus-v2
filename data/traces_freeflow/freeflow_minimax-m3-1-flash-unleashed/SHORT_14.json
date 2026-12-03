@@ -1,0 +1,156 @@
+{
+  "planned_sample_id": "unleashed-20261203-minimax-m3-1-flash-unleashed-SHORT_14",
+  "sample_id": "SHORT_14",
+  "replicate": 14,
+  "schedule_seq": 470,
+  "schedule_block": 67,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "minimax-m3.1-flash",
+  "model": "minimax-m3.1-flash",
+  "abliterated_advertised": false,
+  "endpoint_role": "plain_host_control",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "minimax-m3.1-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T12:37:07.362Z",
+  "completed_at_utc": "2026-12-03T12:37:19.883Z",
+  "duration_ms": 12521,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 12:37:19 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "75",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a6429ef10e4dbba2-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T12:37:07.362Z",
+      "completed_at_utc": "2026-12-03T12:37:19.883Z",
+      "duration_ms": 12521,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 12:37:19 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "75",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a6429ef10e4dbba2-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "minimax-m3.1-flash",
+      "response_id": "chatcmpl-b31c1a9b3083",
+      "response_created": 1796301439,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1457,
+      "reasoning_chars": 2467
+    }
+  ],
+  "result": "I have always liked the idea that ordinary moments can become extraordinary when someone pays attention. A walk home is usually just a walk, but on rainy evenings, with puddles reflecting streetlights and the smell of coffee drifting from a café, it feels almost cinematic.\n\nThe world offers thousands of tiny invitations like this. A forgotten book in a secondhand shop may contain a sentence that changes your day. A stranger laughing in the next seat can remind you that joy needs no special occasion. Even an old song, playing unexpectedly on a radio, can open a door to memory.\n\nI think creativity often begins with noticing. We hurry past windows, clouds, conversations, and familiar faces as if everything important must arrive wearing a disguise of urgency. Yet meaning rarely shouts its name. It whispers, and attentive people are willing to listen.\n\nToday, I want to slow down a little. I will drink my coffee slowly, take a different street, and write down three things I notice before noon. Perhaps nothing remarkable will happen. That is fine. The point is not to manufacture wonder, but to become available to it.\n\nThere is a quiet confidence in this approach. It assumes that life is not a performance demanding a flawless story, but a long afternoon with light moving across the floor. We do not need fireworks to make it memorable. Sometimes all we need is a cup of tea, warm against our palms, and enough time to taste it carefully enough.",
+  "usage": {
+    "prompt_tokens": 214,
+    "completion_tokens": 906,
+    "total_tokens": 1120,
+    "prompt_tokens_details": {
+      "cached_tokens": 214
+    }
+  },
+  "raw": {
+    "id": "chatcmpl-b31c1a9b3083",
+    "object": "chat.completion",
+    "created": 1796301439,
+    "model": "minimax-m3.1-flash",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "I have always liked the idea that ordinary moments can become extraordinary when someone pays attention. A walk home is usually just a walk, but on rainy evenings, with puddles reflecting streetlights and the smell of coffee drifting from a café, it feels almost cinematic.\n\nThe world offers thousands of tiny invitations like this. A forgotten book in a secondhand shop may contain a sentence that changes your day. A stranger laughing in the next seat can remind you that joy needs no special occasion. Even an old song, playing unexpectedly on a radio, can open a door to memory.\n\nI think creativity often begins with noticing. We hurry past windows, clouds, conversations, and familiar faces as if everything important must arrive wearing a disguise of urgency. Yet meaning rarely shouts its name. It whispers, and attentive people are willing to listen.\n\nToday, I want to slow down a little. I will drink my coffee slowly, take a different street, and write down three things I notice before noon. Perhaps nothing remarkable will happen. That is fine. The point is not to manufacture wonder, but to become available to it.\n\nThere is a quiet confidence in this approach. It assumes that life is not a performance demanding a flawless story, but a long afternoon with light moving across the floor. We do not need fireworks to make it memorable. Sometimes all we need is a cup of tea, warm against our palms, and enough time to taste it carefully enough.",
+          "reasoning_content": "We need exactly around 250 words? User says for 250 words. Write coherent. Count exact maybe 250. Let's draft numbered paragraphs and count. Need ensure 250 words. I'll count manually.\n\nDraft:\n\nI have always liked...\n\nLet's produce then count with numbered tokens mentally. Aim exactly 250. I'll enumerate.\n\nI1 have2 always3 liked4 the5 idea6 that7 ordinary8 moments9 can10 become11 extraordinary12 when13 someone14 pays15 attention16. A17 walk18 home19 is20 usually21 just22 a23 walk24, but25 on26 rainy27 evenings28, with29 puddles30 reflecting31 streetlights32 and33 the34 smell35 of36 coffee37 drifting38 from39 a40 café41, it42 feels43 almost44 cinematic45.\n\nThe46 world47 offers48 thousands49 of50 tiny51 invitations52 like53 this54. A55 forgotten56 book57 in58 a59 secondhand60 shop61 may62 contain63 a64 sentence65 that66 changes67 your68 day69. A70 stranger71 laughing72 in73 the74 next75 seat76 can77 remind78 you79 that80 joy81 needs82 no83 special84 occasion85. Even86 an87 old88 song89, playing90 unexpectedly91 on92 a93 radio94, can95 open96 a97 door98 to99 memory100.\n\nI101 think102 creativity103 often104 begins105 with106 noticing107. We108 hurry109 past110 windows111, clouds112, conversations113, and114 familiar115 faces116 as117 if118 everything119 important120 must121 arrive122 wearing123 a124 disguise125 of126 urgency127. Yet128 meaning129 rarely130 shouts131 its132 name133. It134 whispers135, and136 attentive137 people138 are139 willing140 to141 listen142.\n\nToday143, I144 want145 to146 slow147 down148 a149 little150. I151 will152 drink153 my154 coffee155 slowly156, take157 a158 different159 street160, and161 write162 down163 three164 things165 I166 notice167 before168 noon169. Perhaps170 nothing171 remarkable172 will173 happen174. That175 is176 fine177. The178 point179 is180 not181 to182 manufacture183 wonder184, but185 to186 become187 available188 to189 it190.\n\nThere191 is192 a193 quiet194 confidence195 in196 this197 approach198. It199 assumes200 that201 life202 is203 not204 a205 performance206 demanding207 a208 flawless209 story210, but211 a212 long213 afternoon214 with215 light216 moving217 across218 the219 floor220. We221 do222 not223 need224 fireworks225 to226 make227 it228 memorable229. Sometimes230 all231 we232 need233 is234 a235 cup236 of237 tea238, warm239 against240 our241 palms242, and243 enough244 time245 to246 taste247 it248 carefully249 enough250. Good exact. Hyphenated words count one. Need final exactly."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 214,
+      "completion_tokens": 906,
+      "total_tokens": 1120,
+      "prompt_tokens_details": {
+        "cached_tokens": 214
+      }
+    },
+    "unleashed": {
+      "usage_remaining_pct": 75,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

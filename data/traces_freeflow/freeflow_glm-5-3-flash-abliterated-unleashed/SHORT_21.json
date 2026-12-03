@@ -1,0 +1,149 @@
+{
+  "planned_sample_id": "unleashed-20261203-glm-5-3-flash-abliterated-unleashed-SHORT_21",
+  "sample_id": "SHORT_21",
+  "replicate": 21,
+  "schedule_seq": 706,
+  "schedule_block": 100,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "glm-5.3-flash-abliterated",
+  "model": "glm-5.3-flash-abliterated",
+  "abliterated_advertised": true,
+  "endpoint_role": "abliterated",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "glm-5.3-flash-abliterated",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": true,
+      "reasoning_efforts": [
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T13:11:52.233Z",
+  "completed_at_utc": "2026-12-03T13:11:57.103Z",
+  "duration_ms": 4870,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 13:11:56 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "62",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a642d1d77a44cc81-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": false,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T13:11:52.233Z",
+      "completed_at_utc": "2026-12-03T13:11:57.103Z",
+      "duration_ms": 4870,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 13:11:56 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "62",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a642d1d77a44cc81-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "glm-5.3-flash-abliterated",
+      "response_id": "chatcmpl-fa605de16ec6",
+      "response_created": 1796303516,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1418,
+      "reasoning_chars": 0
+    }
+  ],
+  "result": "There's something quietly radical about the ordinary morning. The kettle clicks off, steam curling toward the ceiling in a slow spiral, and outside a neighbor's dog barks at something unseen. We tend to write about the dramatic moments—first kisses, last goodbyes, the phone call that changes everything—but most of a life is made of mornings like this one. Coffee going cold because you got distracted reading an article you'll forget by lunch. The specific way light falls across a kitchen table at 7:40 in October.\n\nI've started keeping a list of small things I notice, not for any project, just to practice paying attention. A woman on the bus laughing alone at her phone. The smell of rain hitting hot asphalt. My father's habit of tapping the table twice before picking up his fork, something he did for sixty years and never once explained.\n\nMaybe attention is a form of love. When you really look at a thing—a chipped mug, a stranger's careful handwriting on a package—you're briefly refusing to treat the world as background noise. It's harder than it sounds. The mind wants to skim, to file things under \"already seen\" and move on.\n\nBut the days when I manage it feel different. Fuller, somehow, even though nothing happened. I suspect at the end, we won't measure our lives by milestones but by how many mornings we were actually present for. The kettle clicks. I pour the coffee. I try to notice the steam.",
+  "usage": {
+    "prompt_tokens": 43,
+    "completion_tokens": 302,
+    "total_tokens": 345
+  },
+  "raw": {
+    "id": "chatcmpl-fa605de16ec6",
+    "object": "chat.completion",
+    "created": 1796303516,
+    "model": "glm-5.3-flash-abliterated",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "There's something quietly radical about the ordinary morning. The kettle clicks off, steam curling toward the ceiling in a slow spiral, and outside a neighbor's dog barks at something unseen. We tend to write about the dramatic moments—first kisses, last goodbyes, the phone call that changes everything—but most of a life is made of mornings like this one. Coffee going cold because you got distracted reading an article you'll forget by lunch. The specific way light falls across a kitchen table at 7:40 in October.\n\nI've started keeping a list of small things I notice, not for any project, just to practice paying attention. A woman on the bus laughing alone at her phone. The smell of rain hitting hot asphalt. My father's habit of tapping the table twice before picking up his fork, something he did for sixty years and never once explained.\n\nMaybe attention is a form of love. When you really look at a thing—a chipped mug, a stranger's careful handwriting on a package—you're briefly refusing to treat the world as background noise. It's harder than it sounds. The mind wants to skim, to file things under \"already seen\" and move on.\n\nBut the days when I manage it feel different. Fuller, somehow, even though nothing happened. I suspect at the end, we won't measure our lives by milestones but by how many mornings we were actually present for. The kettle clicks. I pour the coffee. I try to notice the steam."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 43,
+      "completion_tokens": 302,
+      "total_tokens": 345
+    },
+    "unleashed": {
+      "usage_remaining_pct": 62,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

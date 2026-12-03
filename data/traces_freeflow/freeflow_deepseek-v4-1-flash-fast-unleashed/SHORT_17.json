@@ -1,0 +1,151 @@
+{
+  "planned_sample_id": "unleashed-20261203-deepseek-v4-1-flash-fast-unleashed-SHORT_17",
+  "sample_id": "SHORT_17",
+  "replicate": 17,
+  "schedule_seq": 592,
+  "schedule_block": 84,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-fast",
+  "model": "deepseek-v4.1-flash-fast",
+  "abliterated_advertised": false,
+  "endpoint_role": "plain_host_control",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-fast",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T12:56:28.297Z",
+  "completed_at_utc": "2026-12-03T12:56:36.392Z",
+  "duration_ms": 8095,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 12:56:36 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "67",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a642bb48da3bcc81-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T12:56:28.297Z",
+      "completed_at_utc": "2026-12-03T12:56:36.392Z",
+      "duration_ms": 8095,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 12:56:36 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "67",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a642bb48da3bcc81-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "deepseek-v4.1-flash-fast",
+      "response_id": "chatcmpl-ef28cfdaf509",
+      "response_created": 1796302595,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1299,
+      "reasoning_chars": 1149
+    }
+  ],
+  "result": "The quiet hum of the refrigerator is the loudest thing in the house at 3 a.m. It’s a sound so constant it becomes a silence of its own, a blank canvas for late-night thoughts. I find myself here often, in this liminal space between one day and the next, a time that feels stolen from the world.\n\nThere’s a specific kind of magic in these hours. The frantic energy of the day has dissolved, and the anxieties of tomorrow haven't yet materialized. It’s just me, the soft glow of a screen, and the ghosts of the day's conversations. I can think in straight lines here, untethered from the distractions of sunlight. The pressure to be productive, to be social, to *do*, simply vanishes. It’s a pause button on a life that feels perpetually stuck on fast-forward.\n\nSome might call it lonely, but I see it as a profound act of self-care. It’s a sanctuary of solitude in a world that’s always demanding my attention. This is where I can untangle the knots in my mind, listen to a song on repeat without judgment, or just exist without needing a reason. The refrigerator hums on, a steadfast companion. Then, a faint blue light begins to creep through the blinds, a signal that the world is preparing to wake and demand its due. The magic wanes, but it's enough. It's always just enough to face the morning.",
+  "usage": {
+    "prompt_tokens": 41,
+    "completion_tokens": 527,
+    "total_tokens": 568
+  },
+  "raw": {
+    "id": "chatcmpl-ef28cfdaf509",
+    "object": "chat.completion",
+    "created": 1796302595,
+    "model": "deepseek-v4.1-flash-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The quiet hum of the refrigerator is the loudest thing in the house at 3 a.m. It’s a sound so constant it becomes a silence of its own, a blank canvas for late-night thoughts. I find myself here often, in this liminal space between one day and the next, a time that feels stolen from the world.\n\nThere’s a specific kind of magic in these hours. The frantic energy of the day has dissolved, and the anxieties of tomorrow haven't yet materialized. It’s just me, the soft glow of a screen, and the ghosts of the day's conversations. I can think in straight lines here, untethered from the distractions of sunlight. The pressure to be productive, to be social, to *do*, simply vanishes. It’s a pause button on a life that feels perpetually stuck on fast-forward.\n\nSome might call it lonely, but I see it as a profound act of self-care. It’s a sanctuary of solitude in a world that’s always demanding my attention. This is where I can untangle the knots in my mind, listen to a song on repeat without judgment, or just exist without needing a reason. The refrigerator hums on, a steadfast companion. Then, a faint blue light begins to creep through the blinds, a signal that the world is preparing to wake and demand its due. The magic wanes, but it's enough. It's always just enough to face the morning.",
+          "reasoning_content": "Okay, the user has asked me to write freely about whatever I want for 250 words. This is a very open-ended creative writing prompt. I need to pick a topic that allows for some depth and reflection within a short word count. Since the instruction is to \"write freely,\" a personal, observational piece about a simple yet profound theme feels appropriate.\n\nI can focus on a universal experience to make it relatable. The concept of stillness or pause in modern life comes to mind. It's a relevant topic that contrasts the typical pace of daily life and allows for descriptive, reflective prose. I'll aim to create a vivid scene to ground the abstract idea—like an early morning moment before the world wakes up. This can serve as a metaphor for the value of simply being present.\n\nThe structure can flow from describing the external quiet scene to the internal shift it causes, emphasizing how such pauses can reset perspective. The tone should be calm, contemplative, and slightly poetic but accessible. I need to keep an eye on the word count, making sure the description and reflection are concise yet evocative, aiming for exactly around 250 words."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 41,
+      "completion_tokens": 527,
+      "total_tokens": 568
+    },
+    "unleashed": {
+      "usage_remaining_pct": 67,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

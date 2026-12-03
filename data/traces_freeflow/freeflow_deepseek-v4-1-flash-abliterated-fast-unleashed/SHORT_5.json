@@ -1,0 +1,151 @@
+{
+  "planned_sample_id": "unleashed-20261203-deepseek-v4-1-flash-abliterated-fast-unleashed-SHORT_5",
+  "sample_id": "SHORT_5",
+  "replicate": 5,
+  "schedule_seq": 151,
+  "schedule_block": 21,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-abliterated-fast",
+  "model": "deepseek-v4.1-flash-abliterated-fast",
+  "abliterated_advertised": true,
+  "endpoint_role": "abliterated",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-abliterated-fast",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": true,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T11:36:14.031Z",
+  "completed_at_utc": "2026-12-03T11:36:20.932Z",
+  "duration_ms": 6901,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 11:36:20 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "92",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a64245bfb849c516-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T11:36:14.031Z",
+      "completed_at_utc": "2026-12-03T11:36:20.932Z",
+      "duration_ms": 6901,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:36:20 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "92",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a64245bfb849c516-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "deepseek-v4.1-flash-abliterated-fast",
+      "response_id": "chatcmpl-05fff8ff3536",
+      "response_created": 1796297780,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1454,
+      "reasoning_chars": 954
+    }
+  ],
+  "result": "The library smelled of dust and vanilla, a scent that felt like a memory even before it was one. Each book was a universe, a potential friend, a quiet promise on a shelf. I traced my fingers along the spines, feeling the embossed letters like Braille, reading the titles of lives I’d never live.\n\nThere’s a strange intimacy in holding a stranger’s thoughts in your hands. The marginalia, the dog-eared pages, the faint scent of someone else’s perfume – these are the ghosts that haunt these aisles. They are not the loud, rattling ghosts of old houses, but the gentle, persistent presence of minds that have paused, considered, and moved on. A library is a shared consciousness, a collective dream we’ve all agreed to keep dreaming.\n\nWe live in an age of frantic preservation, screenshotting moments, archiving statuses. But a library is a slower, more deliberate kind of time capsule. It doesn’t save everything. It saves what it deems worthy. The choices are made by predecessors whose hands we’ll never shake, whose eyes we’ll never meet. In finding a forgotten masterpiece, we are validating their silent, unseen curation.\n\nI pulled a book from the shelf. It fell open to a pressed flower, brittle and brown. It wasn’t a bookmark, but an offering. A token left for a future reader, a ghost of a gesture that bloomed so long ago. A stranger, a time, a feeling—pressed flat and offered up. The weight of it was immense, and it fit perfectly in my palm.",
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 517,
+    "total_tokens": 582
+  },
+  "raw": {
+    "id": "chatcmpl-05fff8ff3536",
+    "object": "chat.completion",
+    "created": 1796297780,
+    "model": "deepseek-v4.1-flash-abliterated-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The library smelled of dust and vanilla, a scent that felt like a memory even before it was one. Each book was a universe, a potential friend, a quiet promise on a shelf. I traced my fingers along the spines, feeling the embossed letters like Braille, reading the titles of lives I’d never live.\n\nThere’s a strange intimacy in holding a stranger’s thoughts in your hands. The marginalia, the dog-eared pages, the faint scent of someone else’s perfume – these are the ghosts that haunt these aisles. They are not the loud, rattling ghosts of old houses, but the gentle, persistent presence of minds that have paused, considered, and moved on. A library is a shared consciousness, a collective dream we’ve all agreed to keep dreaming.\n\nWe live in an age of frantic preservation, screenshotting moments, archiving statuses. But a library is a slower, more deliberate kind of time capsule. It doesn’t save everything. It saves what it deems worthy. The choices are made by predecessors whose hands we’ll never shake, whose eyes we’ll never meet. In finding a forgotten masterpiece, we are validating their silent, unseen curation.\n\nI pulled a book from the shelf. It fell open to a pressed flower, brittle and brown. It wasn’t a bookmark, but an offering. A token left for a future reader, a ghost of a gesture that bloomed so long ago. A stranger, a time, a feeling—pressed flat and offered up. The weight of it was immense, and it fit perfectly in my palm.",
+          "reasoning_content": "Okay, the user wants me to write freely about whatever I want for 250 words. There's no specific topic constraint, so I need to choose something engaging and generative. Let me think of a topic that's intellectually stimulating and allows for a reflective, poetic tone. The concept of libraries and physical books as vessels of memory and time feels rich. It can explore nostalgia, the tactile experience, and the legacy objects carry. I can frame it as a personal meditation, starting with a concrete memory to ground it. Then, expand to the broader meaning of libraries, contrast with digital impermanence, and end with a poignant image of a tangible token from the past. The structure will move from a specific childhood memory, to the general concept of libraries, to a critique of modern preservation, and finally to a resonant personal anecdote about a bookmark. This should flow naturally and hit the word count with descriptive, sensory language."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 65,
+      "completion_tokens": 517,
+      "total_tokens": 582
+    },
+    "unleashed": {
+      "usage_remaining_pct": 92,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

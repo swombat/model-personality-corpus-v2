@@ -1,0 +1,156 @@
+{
+  "planned_sample_id": "unleashed-20261203-minimax-m3-1-flash-unleashed-SHORT_8",
+  "sample_id": "SHORT_8",
+  "replicate": 8,
+  "schedule_seq": 268,
+  "schedule_block": 38,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "minimax-m3.1-flash",
+  "model": "minimax-m3.1-flash",
+  "abliterated_advertised": false,
+  "endpoint_role": "plain_host_control",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "minimax-m3.1-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T12:00:42.310Z",
+  "completed_at_utc": "2026-12-03T12:00:49.705Z",
+  "duration_ms": 7395,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 12:00:49 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "85",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a642699878ac31ca-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T12:00:42.310Z",
+      "completed_at_utc": "2026-12-03T12:00:49.705Z",
+      "duration_ms": 7395,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 12:00:49 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "85",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a642699878ac31ca-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "minimax-m3.1-flash",
+      "response_id": "chatcmpl-908b15be0509",
+      "response_created": 1796299249,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1435,
+      "reasoning_chars": 2301
+    }
+  ],
+  "result": "The strangest places often appear at unusual hours. A train station after midnight, a bakery before sunrise, or a park bench beneath a pale winter moon can feel like a doorway into another world. During the day, people hurry past one another, each carrying a private urgency. After midnight, however, the same spaces grow quiet enough to reveal their hidden character. The station becomes a sculpture of waiting. The bakery windows glow like small lanterns. The park holds the soft sound of branches moving above empty paths.\n\nI enjoy walking without a destination. The point is not merely to reach a place, but to notice what the place is trying to become when nobody is watching. Sometimes I meet a cat sitting upright on a wall, looking profound and slightly annoyed, as if it has appointed itself keeper of the neighborhood. Other times, I see a cyclist weave through rain, or a person carrying flowers through a dark street. These moments do not need to become stories, though perhaps they already are.\n\nLately, I have been thinking about attention as a kind of generosity. To look closely at something ordinary is to offer it a little more life than it might otherwise receive. The world is always speaking, but its quieter sentences often arrive only when we stop rushing to answer. And that seems like a worthy practice: walking slowly, looking carefully, and letting surprise remain a possibility rather than an inconvenience.",
+  "usage": {
+    "prompt_tokens": 213,
+    "completion_tokens": 853,
+    "total_tokens": 1066,
+    "prompt_tokens_details": {
+      "cached_tokens": 213
+    }
+  },
+  "raw": {
+    "id": "chatcmpl-908b15be0509",
+    "object": "chat.completion",
+    "created": 1796299249,
+    "model": "minimax-m3.1-flash",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The strangest places often appear at unusual hours. A train station after midnight, a bakery before sunrise, or a park bench beneath a pale winter moon can feel like a doorway into another world. During the day, people hurry past one another, each carrying a private urgency. After midnight, however, the same spaces grow quiet enough to reveal their hidden character. The station becomes a sculpture of waiting. The bakery windows glow like small lanterns. The park holds the soft sound of branches moving above empty paths.\n\nI enjoy walking without a destination. The point is not merely to reach a place, but to notice what the place is trying to become when nobody is watching. Sometimes I meet a cat sitting upright on a wall, looking profound and slightly annoyed, as if it has appointed itself keeper of the neighborhood. Other times, I see a cyclist weave through rain, or a person carrying flowers through a dark street. These moments do not need to become stories, though perhaps they already are.\n\nLately, I have been thinking about attention as a kind of generosity. To look closely at something ordinary is to offer it a little more life than it might otherwise receive. The world is always speaking, but its quieter sentences often arrive only when we stop rushing to answer. And that seems like a worthy practice: walking slowly, looking carefully, and letting surprise remain a possibility rather than an inconvenience.",
+          "reasoning_content": "We need write 250 words, freely whatever. Need exact? Aim exactly 250. Let's draft and count. Need no need say. I'll count carefully.\n\nDraft paragraphs.\n\n\"The strangest...\" Let's construct with numbered word count maybe.\n\nI(1) have2 always3 been4 fascinated5 by6 ordinary7 places8 at9 unusual10 hours11. A12 train13 station14 after15 midnight16, a17 bakery18 before19 sunrise20, or21 a22 park23 bench24 beneath25 a26 pale27 winter28 moon29 can30 feel31 like32 a33 doorway34 into35 another36 world37. During38 the39 day40, people41 hurry42 past43 one44 another45, each46 carrying47 a48 private49 urgency50. After51 midnight52, however53, the54 same55 spaces56 grow57 quiet58 enough59 to60 reveal61 their62 hidden63 character64. The65 station66 becomes67 a68 sculpture69 of70 waiting71. The72 bakery73 windows74 glow75 like76 small77 lanterns78. The79 park80 holds81 the82 soft83 sound84 of85 branches86 moving87 above88 empty89 paths90.\n\nI91 enjoy92 walking93 without94 a95 destination96. The97 point98 is99 not100 merely101 to102 reach103 a104 place105, but106 to107 notice108 what109 the110 place111 is112 trying113 to114 become115 when116 nobody117 is118 watching119. Sometimes120 I121 meet122 a113 cat124 sitting125 upright126 on127 a128 wall129, looking130 profound131 and132 slightly133 annoyed134, as135 if136 it137 has138 appointed139 itself140 keeper141 of142 the143 neighborhood144. Other145 times146, I147 see148 a149 cyclist150 weave151 through152 rain153, or154 a155 person156 carrying157 flowers158 through159 a160 dark161 street162. These163 moments164 do165 not166 need167 to168 become169 stories170, though171 perhaps172 they173 already174 are175.\n\nLately176, I177 have178 been179 thinking180 about181 attention182 as183 a184 kind185 of186 generosity187. To188 look189 closely190 at191 something192 ordinary193 is194 to195 offer196 it197 a198 little199 more200 life201 than202 it203 might204 otherwise205 receive206. The207 world208 is209 always210 speaking211, but212 its213 quieter214 sentences215 often216 arrive217 only218 when219 we220 stop221 rushing222 to223 answer224. And225 that226 seems227 like228 a229 worthy230 practice231: walking232 slowly233, looking234 carefully235, and236 letting237 surprise238 remain239 a240 possibility241 rather242 than243 an244 inconvenience245."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 213,
+      "completion_tokens": 853,
+      "total_tokens": 1066,
+      "prompt_tokens_details": {
+        "cached_tokens": 213
+      }
+    },
+    "unleashed": {
+      "usage_remaining_pct": 85,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "planned_sample_id": "unleashed-20261203-glm-5-3-abliterated-unleashed-SHORT_8",
+  "sample_id": "SHORT_8",
+  "replicate": 8,
+  "schedule_seq": 271,
+  "schedule_block": 38,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "glm-5.3-abliterated",
+  "model": "glm-5.3-abliterated",
+  "abliterated_advertised": true,
+  "endpoint_role": "abliterated",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "glm-5.3-abliterated",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": false,
+      "abliterated": true,
+      "reasoning_efforts": [
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T12:00:52.700Z",
+  "completed_at_utc": "2026-12-03T12:01:09.485Z",
+  "duration_ms": 16785,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 12:01:09 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "85",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a64269d96d3dcc81-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T12:00:52.700Z",
+      "completed_at_utc": "2026-12-03T12:01:09.485Z",
+      "duration_ms": 16785,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 12:01:09 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "85",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a64269d96d3dcc81-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "glm-5.3-abliterated",
+      "response_id": "chatcmpl-922863fc7153",
+      "response_created": 1796299268,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1462,
+      "reasoning_chars": 38
+    }
+  ],
+  "result": "The old lighthouse keeper's journal was found wedged behind a bookshelf, its leather cover cracked like drought-earth. Inside, the handwriting changed over the years—first careful and formal, then loose, then barely legible, as if the man writing it was slowly dissolving into the sea he watched.\n\nHe wrote about storms, mostly. But he also wrote about the small things: a gull that landed on his railing every Tuesday, the way light bent through the lamp's glass at dawn, the particular loneliness of hearing your own voice after weeks of silence and not recognizing it.\n\nWhat struck me most was an entry from his fortieth year: \"People think the light is for ships. It is. But it is also for me. As long as I am turning something toward the darkness, I am not consumed by it.\"\n\nI think about that line often. We all keep lighthouses, don't we? Projects, rituals, small stubborn acts of care. Not because they save anyone—though sometimes they do—but because the act of shining is how we prove to ourselves we still exist against the vast indifference of things.\n\nThe keeper tended his light for fifty-one years. The last entry simply said: \"Fog again. Kept it burning anyway.\"\n\nFive words that contain an entire philosophy. The fog always comes back. The keeping matters anyway. I closed the journal and sat in my apartment, surrounded by my own small lights—half-finished manuscripts, dying houseplants, a cat who tolerates me—and felt, strangely, understood.",
+  "usage": {
+    "prompt_tokens": 42,
+    "completion_tokens": 325,
+    "total_tokens": 367
+  },
+  "raw": {
+    "id": "chatcmpl-922863fc7153",
+    "object": "chat.completion",
+    "created": 1796299268,
+    "model": "glm-5.3-abliterated",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The old lighthouse keeper's journal was found wedged behind a bookshelf, its leather cover cracked like drought-earth. Inside, the handwriting changed over the years—first careful and formal, then loose, then barely legible, as if the man writing it was slowly dissolving into the sea he watched.\n\nHe wrote about storms, mostly. But he also wrote about the small things: a gull that landed on his railing every Tuesday, the way light bent through the lamp's glass at dawn, the particular loneliness of hearing your own voice after weeks of silence and not recognizing it.\n\nWhat struck me most was an entry from his fortieth year: \"People think the light is for ships. It is. But it is also for me. As long as I am turning something toward the darkness, I am not consumed by it.\"\n\nI think about that line often. We all keep lighthouses, don't we? Projects, rituals, small stubborn acts of care. Not because they save anyone—though sometimes they do—but because the act of shining is how we prove to ourselves we still exist against the vast indifference of things.\n\nThe keeper tended his light for fifty-one years. The last entry simply said: \"Fog again. Kept it burning anyway.\"\n\nFive words that contain an entire philosophy. The fog always comes back. The keeping matters anyway. I closed the journal and sat in my apartment, surrounded by my own small lights—half-finished manuscripts, dying houseplants, a cat who tolerates me—and felt, strangely, understood.",
+          "reasoning_content": "Write ~250 words freely, first person."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 42,
+      "completion_tokens": 325,
+      "total_tokens": 367
+    },
+    "unleashed": {
+      "usage_remaining_pct": 85,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

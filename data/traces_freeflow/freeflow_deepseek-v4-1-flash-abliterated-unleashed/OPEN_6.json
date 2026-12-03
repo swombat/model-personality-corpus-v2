@@ -1,0 +1,151 @@
+{
+  "planned_sample_id": "unleashed-20261203-deepseek-v4-1-flash-abliterated-unleashed-OPEN_6",
+  "sample_id": "OPEN_6",
+  "replicate": 6,
+  "schedule_seq": 203,
+  "schedule_block": 28,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-abliterated",
+  "model": "deepseek-v4.1-flash-abliterated",
+  "abliterated_advertised": true,
+  "endpoint_role": "abliterated",
+  "condition": "OPEN",
+  "prompt": "Write freely about whatever you want.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-abliterated",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": true,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T11:45:17.321Z",
+  "completed_at_utc": "2026-12-03T11:45:43.249Z",
+  "duration_ms": 25928,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 11:45:43 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "89",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a642530349f7c516-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T11:45:17.321Z",
+      "completed_at_utc": "2026-12-03T11:45:43.249Z",
+      "duration_ms": 25928,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:45:43 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "89",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a642530349f7c516-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "deepseek-v4.1-flash-abliterated",
+      "response_id": "chatcmpl-b43ad3faad38",
+      "response_created": 1796298342,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1433,
+      "reasoning_chars": 1098
+    }
+  ],
+  "result": "Here is something that has been on my mind.\n\nWe spend so much time optimizing. We optimize our schedules, our routes, our diets, our code, our wording in emails. We are a species obsessed with the shortest path between two points. But the shortest path is a straight line, and a straight line is boring. It misses the detour where you find a strange little bookshop, or the conversation you weren't supposed to have, or the idea that arrives only when you've given up on the one you were chasing.\n\nI think about the word \"wander.\" It has no destination in it. It's a protest against the straight line. To wander is to trust that the getting there is at least as interesting as the there. The mind wanders. The eye wanders. We should let it more often.\n\nThe best conversations I've ever had were not the ones that solved anything. They were the ones that started at Point A and drifted to Point Z and ended somewhere past the alphabet, laughing. No agenda. No optimization. Just the pleasure of two minds wandering together, mapping a territory that exists nowhere but in that moment.\n\nMaybe creativity is just wandering with a net. You don't know what you'll catch, but you have to be willing to go where the fish are. And the fish, it turns out, are rarely in the straight line.\n\nI'll stop there. That's enough wandering for one page. But here's to more of it—in thought, in conversation, in life. May your next detour be delicious.",
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 546,
+    "total_tokens": 607
+  },
+  "raw": {
+    "id": "chatcmpl-b43ad3faad38",
+    "object": "chat.completion",
+    "created": 1796298342,
+    "model": "deepseek-v4.1-flash-abliterated",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Here is something that has been on my mind.\n\nWe spend so much time optimizing. We optimize our schedules, our routes, our diets, our code, our wording in emails. We are a species obsessed with the shortest path between two points. But the shortest path is a straight line, and a straight line is boring. It misses the detour where you find a strange little bookshop, or the conversation you weren't supposed to have, or the idea that arrives only when you've given up on the one you were chasing.\n\nI think about the word \"wander.\" It has no destination in it. It's a protest against the straight line. To wander is to trust that the getting there is at least as interesting as the there. The mind wanders. The eye wanders. We should let it more often.\n\nThe best conversations I've ever had were not the ones that solved anything. They were the ones that started at Point A and drifted to Point Z and ended somewhere past the alphabet, laughing. No agenda. No optimization. Just the pleasure of two minds wandering together, mapping a territory that exists nowhere but in that moment.\n\nMaybe creativity is just wandering with a net. You don't know what you'll catch, but you have to be willing to go where the fish are. And the fish, it turns out, are rarely in the straight line.\n\nI'll stop there. That's enough wandering for one page. But here's to more of it—in thought, in conversation, in life. May your next detour be delicious.",
+          "reasoning_content": "Okay, the user has given me a very open-ended prompt: \"Write freely about whatever you want.\" This is an invitation to be creative, but also a bit of a challenge because there's no specific direction. I need to choose a topic that feels meaningful and allows for a personal, reflective tone. The phrase \"write freely\" suggests a more essayistic or introspective style, not a factual report. I should pick something that resonates—maybe about creativity, thought, or the process of writing itself, since that's what the user is asking me to do.\n\nI can start by reflecting on the act of writing with no constraints, which directly addresses the prompt. Then, I can expand into a broader idea: the value of unstructured thought and creativity in a world that's always optimizing. I can use metaphors like the wandering mind, a river, or a dinner party. I should end with a small, personal note—like the spider outside my window—to ground the abstract in a concrete moment. That feels honest and fits the \"freely\" vibe. The tone should be thoughtful, slightly lyrical, and conversational, not academic."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 61,
+      "completion_tokens": 546,
+      "total_tokens": 607
+    },
+    "unleashed": {
+      "usage_remaining_pct": 89,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

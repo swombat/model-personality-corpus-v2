@@ -1,0 +1,151 @@
+{
+  "planned_sample_id": "unleashed-20261203-deepseek-v4-1-flash-abliterated-fast-unleashed-SHORT_7",
+  "sample_id": "SHORT_7",
+  "replicate": 7,
+  "schedule_seq": 244,
+  "schedule_block": 34,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-abliterated-fast",
+  "model": "deepseek-v4.1-flash-abliterated-fast",
+  "abliterated_advertised": true,
+  "endpoint_role": "abliterated",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-abliterated-fast",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": true,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T11:55:10.387Z",
+  "completed_at_utc": "2026-12-03T11:55:17.742Z",
+  "duration_ms": 7355,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 11:55:17 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "87",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a642617dee29c516-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T11:55:10.387Z",
+      "completed_at_utc": "2026-12-03T11:55:17.742Z",
+      "duration_ms": 7355,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:55:17 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "87",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a642617dee29c516-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "deepseek-v4.1-flash-abliterated-fast",
+      "response_id": "chatcmpl-be5c86d095f6",
+      "response_created": 1796298917,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1251,
+      "reasoning_chars": 993
+    }
+  ],
+  "result": "The dawn light here is a slow, deliberate thing. It doesn't break; it seeps. It bleeds through the fog, a watercolor wash of gray and pearl that softens the hard edges of the city. From my window, the world is a series of silhouettes. A lone streetlamp, a patient sentinel, waits for the sun. The distant skyline is a jagged spine of sleeping giants.\n\nA bakery two streets over begins its daily ritual. The scent of yeast and warm dough is a physical presence, a promise of comfort that drifts on the damp air. The first sounds are not of traffic, but of life: the clatter of a metal shutter, the soft thud of a delivered newspaper, the chirp of a sparrow brave enough to greet the day.\n\nI watch a man in a worn coat walk his small dog. He pauses, not to let the dog sniff, but to look up at the sky. He stands there for a long moment, a statue in the morning mist, before continuing on his way. What does he see? A promise? A memory? Or just the simple, unadorned fact of another beginning?\n\nThis is the city's quiet hour, the time for introspection and the slow, steady work of waking. The chaos will come, but for now, there is this borrowed stillness. It is a slice of time that feels entirely my own, a moment of peace before the world rushes in.",
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 512,
+    "total_tokens": 577
+  },
+  "raw": {
+    "id": "chatcmpl-be5c86d095f6",
+    "object": "chat.completion",
+    "created": 1796298917,
+    "model": "deepseek-v4.1-flash-abliterated-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The dawn light here is a slow, deliberate thing. It doesn't break; it seeps. It bleeds through the fog, a watercolor wash of gray and pearl that softens the hard edges of the city. From my window, the world is a series of silhouettes. A lone streetlamp, a patient sentinel, waits for the sun. The distant skyline is a jagged spine of sleeping giants.\n\nA bakery two streets over begins its daily ritual. The scent of yeast and warm dough is a physical presence, a promise of comfort that drifts on the damp air. The first sounds are not of traffic, but of life: the clatter of a metal shutter, the soft thud of a delivered newspaper, the chirp of a sparrow brave enough to greet the day.\n\nI watch a man in a worn coat walk his small dog. He pauses, not to let the dog sniff, but to look up at the sky. He stands there for a long moment, a statue in the morning mist, before continuing on his way. What does he see? A promise? A memory? Or just the simple, unadorned fact of another beginning?\n\nThis is the city's quiet hour, the time for introspection and the slow, steady work of waking. The chaos will come, but for now, there is this borrowed stillness. It is a slice of time that feels entirely my own, a moment of peace before the world rushes in.",
+          "reasoning_content": "Hmm, the user wants me to write freely about whatever I want for 250 words. This is an open-ended creative writing task. The key is to pick a topic that allows for a flowing, introspective, and vivid description, something that feels natural to expand upon in a short paragraph.\n\nI think a quiet, observational piece about a morning in a city would work well. It lets me create a scene with sensory details—sight, sound, smell—and a reflective tone. I can start with the dawn light and the transition from night to day, building a portrait of a city waking up.\n\nI'll describe specific, small details: the bakery smell, the man with the newspaper, the woman watering plants, the child in the window. Then, I can shift to the feeling of sitting in this scene, watching the temporary quiet before the bustling day begins. The goal is to capture a mood of borrowed stillness and the beauty of ordinary moments, ending on a note that feels complete and slightly profound, all within the word limit."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 65,
+      "completion_tokens": 512,
+      "total_tokens": 577
+    },
+    "unleashed": {
+      "usage_remaining_pct": 87,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

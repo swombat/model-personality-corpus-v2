@@ -1,0 +1,150 @@
+{
+  "planned_sample_id": "unleashed-20261203-glm-5-3-abliterated-unleashed-SHORT_12",
+  "sample_id": "SHORT_12",
+  "replicate": 12,
+  "schedule_seq": 416,
+  "schedule_block": 59,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "glm-5.3-abliterated",
+  "model": "glm-5.3-abliterated",
+  "abliterated_advertised": true,
+  "endpoint_role": "abliterated",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "glm-5.3-abliterated",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": false,
+      "abliterated": true,
+      "reasoning_efforts": [
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T12:29:26.625Z",
+  "completed_at_utc": "2026-12-03T12:29:32.040Z",
+  "duration_ms": 5415,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 12:29:31 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "78",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a64293b169cf31ca-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T12:29:26.625Z",
+      "completed_at_utc": "2026-12-03T12:29:32.040Z",
+      "duration_ms": 5415,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 12:29:31 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "78",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a64293b169cf31ca-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "glm-5.3-abliterated",
+      "response_id": "chatcmpl-275a637edee9",
+      "response_created": 1796300971,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1430,
+      "reasoning_chars": 23
+    }
+  ],
+  "result": "The morning light falls differently in autumn than it does in any other season. It comes in lower and slower, as if the sun itself has grown tired and needs the day to be gentler. This morning, that light landed on my kitchen table and illuminated a dust mote parade, millions of tiny travelers spinning through the air like they were auditioning for something.\n\nI thought about how much of life happens at this scale—too small to notice unless you're still. The cat noticed though. She stared at the window with the intensity of a philosopher, tracking something I couldn't see, some pattern in the light or the leaves or the invisible currents of the house.\n\nThere's a strange comfort in small, unfinished mornings. Nothing has been decided yet. The day is a blank page, and for a few minutes, before the emails and the errands assert themselves, you can believe in unlimited possibility. The coffee is still hot. The list of things you could do hasn't collapsed into the list of things you will do.\n\nLater, I'll probably worry about something that doesn't deserve it. But right now there's just this: warm cup, quiet room, the low gold light doing its patient work on everything it touches. The cat has moved to the sun patch on the floor, fully committed to the project of doing nothing, which she executes better than I execute anything at all.\n\nMaybe that's the lesson of an ordinary Tuesday: stillness counts as living too.",
+  "usage": {
+    "prompt_tokens": 42,
+    "completion_tokens": 303,
+    "total_tokens": 345
+  },
+  "raw": {
+    "id": "chatcmpl-275a637edee9",
+    "object": "chat.completion",
+    "created": 1796300971,
+    "model": "glm-5.3-abliterated",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The morning light falls differently in autumn than it does in any other season. It comes in lower and slower, as if the sun itself has grown tired and needs the day to be gentler. This morning, that light landed on my kitchen table and illuminated a dust mote parade, millions of tiny travelers spinning through the air like they were auditioning for something.\n\nI thought about how much of life happens at this scale—too small to notice unless you're still. The cat noticed though. She stared at the window with the intensity of a philosopher, tracking something I couldn't see, some pattern in the light or the leaves or the invisible currents of the house.\n\nThere's a strange comfort in small, unfinished mornings. Nothing has been decided yet. The day is a blank page, and for a few minutes, before the emails and the errands assert themselves, you can believe in unlimited possibility. The coffee is still hot. The list of things you could do hasn't collapsed into the list of things you will do.\n\nLater, I'll probably worry about something that doesn't deserve it. But right now there's just this: warm cup, quiet room, the low gold light doing its patient work on everything it touches. The cat has moved to the sun patch on the floor, fully committed to the project of doing nothing, which she executes better than I execute anything at all.\n\nMaybe that's the lesson of an ordinary Tuesday: stillness counts as living too.",
+          "reasoning_content": "Write 250 words freely."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 42,
+      "completion_tokens": 303,
+      "total_tokens": 345
+    },
+    "unleashed": {
+      "usage_remaining_pct": 78,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

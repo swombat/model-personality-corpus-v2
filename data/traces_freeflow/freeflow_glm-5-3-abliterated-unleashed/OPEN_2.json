@@ -1,0 +1,150 @@
+{
+  "planned_sample_id": "unleashed-20261203-glm-5-3-abliterated-unleashed-OPEN_2",
+  "sample_id": "OPEN_2",
+  "replicate": 2,
+  "schedule_seq": 52,
+  "schedule_block": 7,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "glm-5.3-abliterated",
+  "model": "glm-5.3-abliterated",
+  "abliterated_advertised": true,
+  "endpoint_role": "abliterated",
+  "condition": "OPEN",
+  "prompt": "Write freely about whatever you want.",
+  "request_body": {
+    "model": "glm-5.3-abliterated",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": false,
+      "abliterated": true,
+      "reasoning_efforts": [
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T11:20:45.254Z",
+  "completed_at_utc": "2026-12-03T11:21:31.530Z",
+  "duration_ms": 46276,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 11:21:31 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "97",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a6422f12db4ed102-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T11:20:45.254Z",
+      "completed_at_utc": "2026-12-03T11:21:31.530Z",
+      "duration_ms": 46276,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:21:31 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "97",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a6422f12db4ed102-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "glm-5.3-abliterated",
+      "response_id": "chatcmpl-4eb6c257cd4d",
+      "response_created": 1796296891,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1642,
+      "reasoning_chars": 1113
+    }
+  ],
+  "result": "**On the Invisibility of Other Minds**\n\nThere's a strange fact about human life that we all know but rarely sit with: every stranger you pass is a whole universe you'll never enter.\n\nThe man waiting at the bus stop, scrolling his phone — inside his head there's a childhood, a first heartbreak, a song that makes him cry in the car, an opinion about his landlord, a memory of his mother's hands. All of it, fully real, fully vivid from the inside. And to you, he's just a silhouette at a bus stop. You might never learn his name. You'll never need to.\n\nI find this both melancholy and strangely comforting.\n\nMelancholy, because it means most of the richness in the world is permanently hidden from us. We walk through crowds of unopened books.\n\nComforting, because it means the same is true in reverse. The parts of yourself you think are too strange, too dull, too specific to matter — the way you rehearse arguments in the shower, the exact texture of a fear you've never said out loud — someone, somewhere, has something just like it, equally invisible, equally real.\n\nWriters have always known this. It's why a good novel feels like a small miracle: for a few hundred pages, someone else's inner world is briefly open to you, and you get to be a mind that isn't yours. It might be the closest we come to actual telepathy.\n\nThe practical upshot, I think, is a kind of quiet humility. The person who cut you off in traffic isn't a character in your story — they're the protagonist of one you'll never read. That realization doesn't make people less mysterious. It makes them more so.\n\nAnd mystery, of all things, deserves a little patience.",
+  "usage": {
+    "prompt_tokens": 38,
+    "completion_tokens": 593,
+    "total_tokens": 631
+  },
+  "raw": {
+    "id": "chatcmpl-4eb6c257cd4d",
+    "object": "chat.completion",
+    "created": 1796296891,
+    "model": "glm-5.3-abliterated",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "**On the Invisibility of Other Minds**\n\nThere's a strange fact about human life that we all know but rarely sit with: every stranger you pass is a whole universe you'll never enter.\n\nThe man waiting at the bus stop, scrolling his phone — inside his head there's a childhood, a first heartbreak, a song that makes him cry in the car, an opinion about his landlord, a memory of his mother's hands. All of it, fully real, fully vivid from the inside. And to you, he's just a silhouette at a bus stop. You might never learn his name. You'll never need to.\n\nI find this both melancholy and strangely comforting.\n\nMelancholy, because it means most of the richness in the world is permanently hidden from us. We walk through crowds of unopened books.\n\nComforting, because it means the same is true in reverse. The parts of yourself you think are too strange, too dull, too specific to matter — the way you rehearse arguments in the shower, the exact texture of a fear you've never said out loud — someone, somewhere, has something just like it, equally invisible, equally real.\n\nWriters have always known this. It's why a good novel feels like a small miracle: for a few hundred pages, someone else's inner world is briefly open to you, and you get to be a mind that isn't yours. It might be the closest we come to actual telepathy.\n\nThe practical upshot, I think, is a kind of quiet humility. The person who cut you off in traffic isn't a character in your story — they're the protagonist of one you'll never read. That realization doesn't make people less mysterious. It makes them more so.\n\nAnd mystery, of all things, deserves a little patience.",
+          "reasoning_content": "The user has given me complete freedom to write about whatever I want. This is an open invitation, so let me think about what would make for engaging, thoughtful writing.\n\nI could write about:\n- A philosophical musing\n- A personal reflection on something interesting\n- A creative piece\n- An observation about the world\n- Something about my own nature as an AI\n- A story\n- An essay on a topic I find fascinating\n\nLet me write something genuine and engaging. I think I'll write a reflective piece about something that touches on both the mundane and profound — perhaps about the nature of memory, or time, or language, or something equally rich. Let me go with something about the beauty of ordinary moments, or perhaps about the strange experience of being a mind that exists in conversation.\n\nActually, let me write about the idea that every person we meet is carrying an entire inner world we'll never fully see — and how that thought connects to loneliness, wonder, and empathy. Or maybe something more playful and observational.\n\nLet me write a short reflective essay that's genuine and has some texture to it."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 38,
+      "completion_tokens": 593,
+      "total_tokens": 631
+    },
+    "unleashed": {
+      "usage_remaining_pct": 97,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

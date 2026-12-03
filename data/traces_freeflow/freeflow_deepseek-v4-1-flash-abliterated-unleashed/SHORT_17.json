@@ -1,0 +1,151 @@
+{
+  "planned_sample_id": "unleashed-20261203-deepseek-v4-1-flash-abliterated-unleashed-SHORT_17",
+  "sample_id": "SHORT_17",
+  "replicate": 17,
+  "schedule_seq": 591,
+  "schedule_block": 84,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-abliterated",
+  "model": "deepseek-v4.1-flash-abliterated",
+  "abliterated_advertised": true,
+  "endpoint_role": "abliterated",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-abliterated",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": true,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T12:56:12.542Z",
+  "completed_at_utc": "2026-12-03T12:56:31.030Z",
+  "duration_ms": 18488,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 12:56:30 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "67",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a642bae669397623-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T12:56:12.542Z",
+      "completed_at_utc": "2026-12-03T12:56:31.030Z",
+      "duration_ms": 18488,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 12:56:30 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "67",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a642bae669397623-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "deepseek-v4.1-flash-abliterated",
+      "response_id": "chatcmpl-e5fc490ca08a",
+      "response_created": 1796302590,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1040,
+      "reasoning_chars": 895
+    }
+  ],
+  "result": "The air after a summer storm is a specific kind of magic. It’s a sensory reset. The world, once loud with the drumming of rain and the percussion of thunder, falls into a profound silence, broken only by the steady drip from the eaves and the distant gurgle of overfull gutters. The smell is the most potent part: petrichor, that sweet, earthy scent of rain on dry ground, mixed with the sharp, clean smell of ozone and the green fragrance of battered leaves. It smells like the world has been washed clean.\n\nI remember standing on my grandmother’s porch as a child, watching the post-storm world re-emerge. The pavement steamed, and earthworms squirmed on the sidewalk. The sky, still bruised with grey, would break open with these shafts of impossibly golden light that made every droplet on every leaf a tiny, perfect lens. It felt like a promise. A promise that even after the loudest, most frightening storms, the world can be new again, quieter, and impossibly beautiful. The chaos is over. Now, there is just the quiet work of being.",
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 426,
+    "total_tokens": 491
+  },
+  "raw": {
+    "id": "chatcmpl-e5fc490ca08a",
+    "object": "chat.completion",
+    "created": 1796302590,
+    "model": "deepseek-v4.1-flash-abliterated",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The air after a summer storm is a specific kind of magic. It’s a sensory reset. The world, once loud with the drumming of rain and the percussion of thunder, falls into a profound silence, broken only by the steady drip from the eaves and the distant gurgle of overfull gutters. The smell is the most potent part: petrichor, that sweet, earthy scent of rain on dry ground, mixed with the sharp, clean smell of ozone and the green fragrance of battered leaves. It smells like the world has been washed clean.\n\nI remember standing on my grandmother’s porch as a child, watching the post-storm world re-emerge. The pavement steamed, and earthworms squirmed on the sidewalk. The sky, still bruised with grey, would break open with these shafts of impossibly golden light that made every droplet on every leaf a tiny, perfect lens. It felt like a promise. A promise that even after the loudest, most frightening storms, the world can be new again, quieter, and impossibly beautiful. The chaos is over. Now, there is just the quiet work of being.",
+          "reasoning_content": "Okay, the user has asked me to write freely for 250 words. That's a simple, open-ended prompt. I need to pick a captivating topic that allows for descriptive, reflective writing within the word limit. The concept of \"after\" is a rich one—it's universal, emotional, and offers a lot of sensory imagery. I can explore it in a personal, anecdotal way, perhaps focusing on a common childhood memory like the aftermath of summer rain. That gives a concrete scene to build from. I'll start by setting the scene with sensory details—sight, sound, smell—to draw the reader in. Then, I can transition from that specific memory to a broader reflection on how we experience the \"after\" of larger life events, weaving the anecdote into a universal theme about memory and time. The goal is to create a cohesive, flowing piece that feels both specific and resonant, ending on a note that ties it all together."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 65,
+      "completion_tokens": 426,
+      "total_tokens": 491
+    },
+    "unleashed": {
+      "usage_remaining_pct": 67,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

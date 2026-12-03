@@ -1,0 +1,150 @@
+{
+  "planned_sample_id": "unleashed-20261203-kimi-k3-1-pro-unleashed-SHORT_4",
+  "sample_id": "SHORT_4",
+  "replicate": 4,
+  "schedule_seq": 124,
+  "schedule_block": 17,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "kimi-k3.1-pro",
+  "model": "kimi-k3.1-pro",
+  "abliterated_advertised": false,
+  "endpoint_role": "plain_host_control",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "kimi-k3.1-pro",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T11:30:19.764Z",
+  "completed_at_utc": "2026-12-03T11:30:51.838Z",
+  "duration_ms": 32074,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 11:30:51 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "94",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a6423d198a4ef693-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T11:30:19.764Z",
+      "completed_at_utc": "2026-12-03T11:30:51.838Z",
+      "duration_ms": 32074,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:30:51 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "94",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a6423d198a4ef693-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "kimi-k3.1-pro",
+      "response_id": "chatcmpl-fb4fbc0117e2",
+      "response_created": 1796297451,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1484,
+      "reasoning_chars": 4594
+    }
+  ],
+  "result": "The city looked different after the rain, not cleaner exactly, but less certain of its edges. Puddles borrowed the windows above them, and for a few minutes every doorway seemed to open into another sky. I walked without headphones, listening to tires unzip the streets and a shopkeeper argue cheerfully with a stubborn awning.\n\nWe speak often about escaping distraction, as though attention were a room we could lock. But attention is more like weather. It gathers, breaks, and moves on. The best I can do is notice where it falls. That morning it fell on a sparrow bathing in a gutter, on the blue glove abandoned beside a crossing, on an old man peeling an orange with astonishing patience.\n\nHe divided it into perfect crescents and offered one to a child, who refused because she was busy watching a bus exhale. He ate it himself, without disappointment. There seemed to be an entire philosophy in that small gesture: make something carefully, offer it freely, and let the world decide.\n\nBy noon the pavements were dry. The reflections vanished, returning the buildings to their ordinary work of standing still. Still, I kept thinking about those brief, upside-down cities. Perhaps wonder is not a rare event but a temporary arrangement, always nearby, waiting for water, light, and a little slowness to bring it into view.\n\nI went home slowly, carrying no revelation, only the pleasant suspicion that an unremarkable day had been quietly offering more than I knew how to receive.",
+  "usage": {
+    "prompt_tokens": 124,
+    "completion_tokens": 1384,
+    "total_tokens": 1508
+  },
+  "raw": {
+    "id": "chatcmpl-fb4fbc0117e2",
+    "object": "chat.completion",
+    "created": 1796297451,
+    "model": "kimi-k3.1-pro",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The city looked different after the rain, not cleaner exactly, but less certain of its edges. Puddles borrowed the windows above them, and for a few minutes every doorway seemed to open into another sky. I walked without headphones, listening to tires unzip the streets and a shopkeeper argue cheerfully with a stubborn awning.\n\nWe speak often about escaping distraction, as though attention were a room we could lock. But attention is more like weather. It gathers, breaks, and moves on. The best I can do is notice where it falls. That morning it fell on a sparrow bathing in a gutter, on the blue glove abandoned beside a crossing, on an old man peeling an orange with astonishing patience.\n\nHe divided it into perfect crescents and offered one to a child, who refused because she was busy watching a bus exhale. He ate it himself, without disappointment. There seemed to be an entire philosophy in that small gesture: make something carefully, offer it freely, and let the world decide.\n\nBy noon the pavements were dry. The reflections vanished, returning the buildings to their ordinary work of standing still. Still, I kept thinking about those brief, upside-down cities. Perhaps wonder is not a rare event but a temporary arrangement, always nearby, waiting for water, light, and a little slowness to bring it into view.\n\nI went home slowly, carrying no revelation, only the pleasant suspicion that an unremarkable day had been quietly offering more than I knew how to receive.",
+          "reasoning_content": "Kimi will respond ~250 words freely. I'll produce creative thoughtful passage. Should count approximate exactly perhaps 250. Should I just write? The user asks write freely whatever for 250 words. Aim exactly 250 words. I can write poetic essay. Count words carefully. I'll produce 250 words. I'll draft and count. Topic rain in city / attention. No title needed. Count paragraphs. I'll draft then count systematically.\n\n\"The city looked different after the rain, not cleaner exactly, but less certain of its edges. Puddles borrowed the windows above them, and for a few minutes every doorway seemed to open into another sky. I walked without headphones, listening to tires unzip the streets and a shopkeeper argue cheerfully with a stubborn awning.\n\nWe speak often about escaping distraction, as though attention were a room we could lock. But attention is more like weather. It gathers, breaks, and moves on. The best I can do is notice where it falls. That morning it fell on a sparrow bathing in a gutter, on the blue glove abandoned beside a crossing, on an old man peeling an orange with astonishing patience.\n\nHe divided it into perfect crescents and offered one to a child, who refused because she was busy watching a bus exhale. He ate it himself, without disappointment. There seemed to be an entire philosophy in that small gesture: make something carefully, offer it freely, and let the world decide.\n\nBy noon the pavements were dry. The reflections vanished, returning the buildings to their ordinary work of standing still. Still, I kept thinking about those brief, upside-down cities. Perhaps wonder is not a rare event but a temporary arrangement, always nearby, waiting for water, light, and a little slowness to bring it into view.\"\n\nCount:\nThe1 city2 looked3 different4 after5 the6 rain7 not8 cleaner9 exactly10 but11 less12 certain13 of14 its15 edges16. Puddles17 borrowed18 the19 windows20 above21 them22 and23 for24 a25 few26 minutes27 every28 doorway29 seemed30 to31 open32 into33 another34 sky35. I36 walked37 without38 headphones39 listening40 to41 tires42 unzip43 the44 streets45 and46 a47 shopkeeper48 argue49 cheerfully50 with51 a52 stubborn53 awning54.\n\nWe55 speak56 often57 about58 escaping59 distraction60 as61 though62 attention63 were64 a65 room66 we67 could68 lock69. But70 attention71 is72 more73 like74 weather75. It76 gathers77 breaks78 and79 moves80 on81. The82 best83 I84 can85 do86 is87 notice88 where89 it90 falls91. That92 morning93 it94 fell95 on96 a97 sparrow98 bathing99 in100 a101 gutter102 on103 the104 blue105 glove106 abandoned107 beside108 a109 crossing110 on111 an112 old113 man114 peeling115 an116 orange117 with118 astonishing119 patience120.\n\nHe121 divided122 it123 into124 perfect125 crescents126 and127 offered128 one129 to130 a131 child132 who133 refused134 because135 she136 was137 busy138 watching139 a140 bus141 exhale142. He143 ate144 it145 himself146 without147 disappointment148. There149 seemed150 to151 be152 an153 entire154 philosophy155 in156 that157 small158 gesture159 make160 something161 carefully162 offer163 it164 freely165 and166 let167 the168 world169 decide170.\n\nBy171 noon172 the173 pavements174 were175 dry176. The177 reflections178 vanished179 returning180 the181 buildings182 to183 their184 ordinary185 work186 of187 standing188 still189. Still190 I191 kept192 thinking193 about194 those195 brief196 upside-down197 cities198. Perhaps199 wonder200 is201 not202 a203 rare204 event205 but206 a207 temporary208 arrangement209 always210 nearby211 waiting212 for213 water214 light215 and216 a217 little218 slowness219 to220 bring221 it222 into223 view224.\n\nThe final response must add 26 words. \"I went home slowly, carrying no great revelation, only the pleasant suspicion that an unremarkable day had been quietly offering more than I knew how to receive.\" Count I225 went226 home227 slowly228 carrying229 no230 great231 revelation232 only233 the234 pleasant235 suspicion236 that237 an238 unremarkable239 day240 had241 been242 quietly243 offering244 more245 than246 I247 knew248 how249 to250 receive251. 27? Added sentence 27 because I to receive 27. I'll remove \"great\" gives 26. \"I went home slowly, carrying no revelation, only the pleasant suspicion that an unremarkable day had been quietly offering more than I knew how to receive.\" 26: I1 went2 home3 slowly4 carrying5 no6 revelation7 only8 the9 pleasant10 suspicion11 that12 an13 unremarkable14 day15 had16 been17 quietly18 offering19 more20 than21 I22 knew23 how24 to25 receive26. Great. Total 250. Should punctuation em dash etc no issue. Respond only prose."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 124,
+      "completion_tokens": 1384,
+      "total_tokens": 1508
+    },
+    "unleashed": {
+      "usage_remaining_pct": 94,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

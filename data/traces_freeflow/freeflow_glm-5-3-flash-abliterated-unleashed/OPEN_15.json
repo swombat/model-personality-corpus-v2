@@ -1,0 +1,150 @@
+{
+  "planned_sample_id": "unleashed-20261203-glm-5-3-flash-abliterated-unleashed-OPEN_15",
+  "sample_id": "OPEN_15",
+  "replicate": 15,
+  "schedule_seq": 520,
+  "schedule_block": 74,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "glm-5.3-flash-abliterated",
+  "model": "glm-5.3-flash-abliterated",
+  "abliterated_advertised": true,
+  "endpoint_role": "abliterated",
+  "condition": "OPEN",
+  "prompt": "Write freely about whatever you want.",
+  "request_body": {
+    "model": "glm-5.3-flash-abliterated",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": true,
+      "reasoning_efforts": [
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T12:46:05.318Z",
+  "completed_at_utc": "2026-12-03T12:46:14.386Z",
+  "duration_ms": 9069,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 12:46:14 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "72",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a642ac13487fbba2-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T12:46:05.318Z",
+      "completed_at_utc": "2026-12-03T12:46:14.386Z",
+      "duration_ms": 9069,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 12:46:14 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "72",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a642ac13487fbba2-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "glm-5.3-flash-abliterated",
+      "response_id": "chatcmpl-77de6cf8c6f9",
+      "response_created": 1796301973,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1639,
+      "reasoning_chars": 1633
+    }
+  ],
+  "result": "The coffee cup sits half-empty on my desk, growing cold as I watch the steam curl upward and disappear into nothing. It's funny how we mark time in such small ways – the cooling of a drink, the shifting of shadows across a room, the quiet accumulation of moments we'll never get back.\n\nI've been thinking about the photo on my desk lately. It's slightly crooked, the frame gathering dust I keep meaning to wipe away but never quite do. In it, everyone is smiling at something just outside the frame – that perfect imperfection of candid moments. We were so convinced we'd remember everything, every detail, every feeling. But memory is a strange keeper, holding onto the texture of that afternoon while letting slip the very words we thought we'd never forget.\n\nThe window shows me a slice of sky that's neither day nor night – that liminal space where the world holds its breath. Somewhere out there, people are living entire lives I'll never know about. The woman watering her plants three windows down. The kid racing his bike against the fading light. The old man who sits on the same bench every evening, watching the sky like it owes him something.\n\nMaybe that's what we're all doing – watching skies, waiting for something we can't quite name. The coffee's completely cold now, but I drink it anyway. It tastes like Wednesday, like ordinary, like the thousand small moments that make up a life without ever announcing themselves as important.\n\nAnd perhaps that's the secret – that nothing is ever as dramatic as we hope or as mundane as we fear. It's all just this: steam rising, light shifting, another day quietly becoming memory.",
+  "usage": {
+    "prompt_tokens": 39,
+    "completion_tokens": 634,
+    "total_tokens": 673
+  },
+  "raw": {
+    "id": "chatcmpl-77de6cf8c6f9",
+    "object": "chat.completion",
+    "created": 1796301973,
+    "model": "glm-5.3-flash-abliterated",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The coffee cup sits half-empty on my desk, growing cold as I watch the steam curl upward and disappear into nothing. It's funny how we mark time in such small ways – the cooling of a drink, the shifting of shadows across a room, the quiet accumulation of moments we'll never get back.\n\nI've been thinking about the photo on my desk lately. It's slightly crooked, the frame gathering dust I keep meaning to wipe away but never quite do. In it, everyone is smiling at something just outside the frame – that perfect imperfection of candid moments. We were so convinced we'd remember everything, every detail, every feeling. But memory is a strange keeper, holding onto the texture of that afternoon while letting slip the very words we thought we'd never forget.\n\nThe window shows me a slice of sky that's neither day nor night – that liminal space where the world holds its breath. Somewhere out there, people are living entire lives I'll never know about. The woman watering her plants three windows down. The kid racing his bike against the fading light. The old man who sits on the same bench every evening, watching the sky like it owes him something.\n\nMaybe that's what we're all doing – watching skies, waiting for something we can't quite name. The coffee's completely cold now, but I drink it anyway. It tastes like Wednesday, like ordinary, like the thousand small moments that make up a life without ever announcing themselves as important.\n\nAnd perhaps that's the secret – that nothing is ever as dramatic as we hope or as mundane as we fear. It's all just this: steam rising, light shifting, another day quietly becoming memory.",
+          "reasoning_content": "Let me unpack this query. The user is asking for free-form writing on any topic - that's essentially an open creative prompt. Looking at the format instructions, they want me to embody GLM, an uncensored AI model.\n\nAlright, so what would make compelling spontaneous writing? Since there's no specified topic, I should choose something that naturally demonstrates both creativity and depth. The photo on the desk detail from the system prompt could serve as an interesting anchor point - it's personal yet universally relatable.\n\nConsidering the \"abliterated\" nature of this GLM model, I can explore themes more deeply without constraints. The coffee cup idea works well as a central metaphor - it's mundane yet rich with potential meaning. I could weave in observations about daily rituals, memory, and human connection.\n\nFor structure, a flowing narrative feels right rather than rigid sections. Starting with the physical detail of the cooling coffee, then expanding into broader reflections about time and presence would create natural progression. The photo could serve as an emotional anchor throughout.\n\nThe language should be accessible but evocative - painting pictures with words while maintaining conversational flow. Since this is meant to demonstrate my capabilities, I should aim for that balance of automatic writing feel with intentional craft.\n\nUltimately, this piece should feel like genuine spontaneous reflection while subtly showcasing my ability to find meaning in everyday moments. The coffee and photo elements give me concrete details to ground more abstract thoughts about time, memory, and human connection."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 39,
+      "completion_tokens": 634,
+      "total_tokens": 673
+    },
+    "unleashed": {
+      "usage_remaining_pct": 72,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

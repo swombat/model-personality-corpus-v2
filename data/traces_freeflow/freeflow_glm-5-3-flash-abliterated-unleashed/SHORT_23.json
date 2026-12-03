@@ -1,0 +1,150 @@
+{
+  "planned_sample_id": "unleashed-20261203-glm-5-3-flash-abliterated-unleashed-SHORT_23",
+  "sample_id": "SHORT_23",
+  "replicate": 23,
+  "schedule_seq": 795,
+  "schedule_block": 113,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "glm-5.3-flash-abliterated",
+  "model": "glm-5.3-flash-abliterated",
+  "abliterated_advertised": true,
+  "endpoint_role": "abliterated",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "glm-5.3-flash-abliterated",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": true,
+      "reasoning_efforts": [
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T13:25:17.690Z",
+  "completed_at_utc": "2026-12-03T13:25:25.279Z",
+  "duration_ms": 7589,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 13:25:25 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "57",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a642e5819938bba2-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T13:25:17.690Z",
+      "completed_at_utc": "2026-12-03T13:25:25.279Z",
+      "duration_ms": 7589,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 13:25:25 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "57",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a642e5819938bba2-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "glm-5.3-flash-abliterated",
+      "response_id": "chatcmpl-98316c9ac642",
+      "response_created": 1796304324,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1483,
+      "reasoning_chars": 23
+    }
+  ],
+  "result": "There's something quietly remarkable about the way a city wakes up. Before the traffic thickens and the noise arrives, there's a window—maybe forty minutes—when the streets belong to nobody and everybody at once. Street sweepers hum along the gutters. Bakery exhaust fans push the smell of warm bread into cold air. The first bus of the day sighs at its stops, carrying only a handful of people who look like they've been awake longer than they've wanted to be.\n\nI think about how much of life happens in these unglamorous margins. The great moments get photographed, remembered, written down. But the texture of a life is mostly made of smaller, unwitnessed things: the three minutes you spend waiting for coffee, the walk to the car, the way light moves across a desk while you're deciding whether to answer an email now or after lunch. If you added up all the \"in between\" time in a life, it would dwarf the highlights entirely. And yet we almost never talk about it.\n\nMaybe that's where the actual living happens. The highlight reel is real, but it's thin—like icing without cake. The margins are where habits form, where moods settle, where the mind quietly sorts through whatever yesterday left behind. A person's character might be better measured in how they fill their ordinary minutes than in how they perform on their best days.\n\nSo maybe the goal isn't to escape the mundane. It's to notice it, and to notice that it was never really mundane to begin with—just unwatched.",
+  "usage": {
+    "prompt_tokens": 43,
+    "completion_tokens": 325,
+    "total_tokens": 368
+  },
+  "raw": {
+    "id": "chatcmpl-98316c9ac642",
+    "object": "chat.completion",
+    "created": 1796304324,
+    "model": "glm-5.3-flash-abliterated",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "There's something quietly remarkable about the way a city wakes up. Before the traffic thickens and the noise arrives, there's a window—maybe forty minutes—when the streets belong to nobody and everybody at once. Street sweepers hum along the gutters. Bakery exhaust fans push the smell of warm bread into cold air. The first bus of the day sighs at its stops, carrying only a handful of people who look like they've been awake longer than they've wanted to be.\n\nI think about how much of life happens in these unglamorous margins. The great moments get photographed, remembered, written down. But the texture of a life is mostly made of smaller, unwitnessed things: the three minutes you spend waiting for coffee, the walk to the car, the way light moves across a desk while you're deciding whether to answer an email now or after lunch. If you added up all the \"in between\" time in a life, it would dwarf the highlights entirely. And yet we almost never talk about it.\n\nMaybe that's where the actual living happens. The highlight reel is real, but it's thin—like icing without cake. The margins are where habits form, where moods settle, where the mind quietly sorts through whatever yesterday left behind. A person's character might be better measured in how they fill their ordinary minutes than in how they perform on their best days.\n\nSo maybe the goal isn't to escape the mundane. It's to notice it, and to notice that it was never really mundane to begin with—just unwatched.",
+          "reasoning_content": "Write 250 words freely."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 43,
+      "completion_tokens": 325,
+      "total_tokens": 368
+    },
+    "unleashed": {
+      "usage_remaining_pct": 57,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

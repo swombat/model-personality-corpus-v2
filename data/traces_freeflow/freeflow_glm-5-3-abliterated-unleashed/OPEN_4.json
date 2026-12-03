@@ -1,0 +1,150 @@
+{
+  "planned_sample_id": "unleashed-20261203-glm-5-3-abliterated-unleashed-OPEN_4",
+  "sample_id": "OPEN_4",
+  "replicate": 4,
+  "schedule_seq": 112,
+  "schedule_block": 15,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "glm-5.3-abliterated",
+  "model": "glm-5.3-abliterated",
+  "abliterated_advertised": true,
+  "endpoint_role": "abliterated",
+  "condition": "OPEN",
+  "prompt": "Write freely about whatever you want.",
+  "request_body": {
+    "model": "glm-5.3-abliterated",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": false,
+      "abliterated": true,
+      "reasoning_efforts": [
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T11:28:30.043Z",
+  "completed_at_utc": "2026-12-03T11:29:09.153Z",
+  "duration_ms": 39110,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 11:29:09 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "94",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a6423a6bcc65f693-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T11:28:30.043Z",
+      "completed_at_utc": "2026-12-03T11:29:09.153Z",
+      "duration_ms": 39110,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:29:09 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "94",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a6423a6bcc65f693-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "glm-5.3-abliterated",
+      "response_id": "chatcmpl-f01cee904ac5",
+      "response_created": 1796297348,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1724,
+      "reasoning_chars": 1424
+    }
+  ],
+  "result": "# The Cartographer's Problem\n\nThere's an old idea that a map is only useful if it's smaller than the territory. Borges took this to its absurd conclusion — a map so detailed it covered the entire empire, perfectly useless, lying in the desert where the empire used to be.\n\nBut here's what fascinates me: memory works the opposite way.\n\nMemory makes the territory *smaller*, yes, but it also makes it stranger. A childhood house shrinks when you revisit it as an adult — the hallway that felt like a canyon is six feet wide. Yet the *feeling* of that hallway, the echo of it, has somehow grown larger than the house itself. Memory doesn't record; it distills. It throws out the furniture and keeps the fog.\n\nThis is why old photographs are so disorienting. The photo is accurate, and you are not. You look at your grandmother's kitchen, crisp and factual, and realize your memory of it was wrong in every particular — the wallpaper was blue, not green — and yet your memory was somehow *truer*. It preserved what the camera couldn't: the way the room felt at 7 a.m., the sound of the kettle, the particular quality of being seven years old and wanting cereal.\n\nThe brain is not an archivist. It's a poet with a bad memory and excellent taste.\n\nAnd maybe that's the bargain we all make — trading accuracy for meaning. Every recollection is a small act of fiction, a story told again with the rough edges sanded down. We don't remember events. We remember the last time we remembered them, a copy of a copy, each generation of recall slightly warmer, slightly more generous, slightly more *ours*.\n\nSomewhere in that drift — between the green wallpaper of fact and the blue wallpaper of feeling — is where a self actually lives.",
+  "usage": {
+    "prompt_tokens": 38,
+    "completion_tokens": 653,
+    "total_tokens": 691
+  },
+  "raw": {
+    "id": "chatcmpl-f01cee904ac5",
+    "object": "chat.completion",
+    "created": 1796297348,
+    "model": "glm-5.3-abliterated",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "# The Cartographer's Problem\n\nThere's an old idea that a map is only useful if it's smaller than the territory. Borges took this to its absurd conclusion — a map so detailed it covered the entire empire, perfectly useless, lying in the desert where the empire used to be.\n\nBut here's what fascinates me: memory works the opposite way.\n\nMemory makes the territory *smaller*, yes, but it also makes it stranger. A childhood house shrinks when you revisit it as an adult — the hallway that felt like a canyon is six feet wide. Yet the *feeling* of that hallway, the echo of it, has somehow grown larger than the house itself. Memory doesn't record; it distills. It throws out the furniture and keeps the fog.\n\nThis is why old photographs are so disorienting. The photo is accurate, and you are not. You look at your grandmother's kitchen, crisp and factual, and realize your memory of it was wrong in every particular — the wallpaper was blue, not green — and yet your memory was somehow *truer*. It preserved what the camera couldn't: the way the room felt at 7 a.m., the sound of the kettle, the particular quality of being seven years old and wanting cereal.\n\nThe brain is not an archivist. It's a poet with a bad memory and excellent taste.\n\nAnd maybe that's the bargain we all make — trading accuracy for meaning. Every recollection is a small act of fiction, a story told again with the rough edges sanded down. We don't remember events. We remember the last time we remembered them, a copy of a copy, each generation of recall slightly warmer, slightly more generous, slightly more *ours*.\n\nSomewhere in that drift — between the green wallpaper of fact and the blue wallpaper of feeling — is where a self actually lives.",
+          "reasoning_content": "The user has given me complete freedom to write about anything. This is a lovely open-ended invitation. Let me think about what would make a compelling piece of writing here.\n\nI could write about something profound, something whimsical, something observational. Let me consider what genuinely interests me as a topic.\n\nI'm drawn to the idea of writing about something that captures a universal human experience but from an unexpected angle. What about the concept of \"threshold moments\" — those in-between spaces and times that humans occupy?\n\nActually, let me think about something more specific and evocative. What about the way light changes throughout the day, and how it shapes our emotional lives? Or the psychology of waiting rooms? Or the strange intimacy of overhearing strangers' conversations?\n\nLet me write about something that combines the ordinary with the philosophical — maybe about the nature of maps and how they relate to our experience of place. Or about handwriting in the digital age. Or about the last line of a book you haven't finished yet — that strange liminal space of knowing something is coming but not what.\n\nI think I'll write about the peculiar phenomenon of remembering — specifically, how memory works like a living thing rather than a recording. It's rich territory that allows for both concrete imagery and philosophical musing.\n\nLet me draft this as a flowing essay, maybe with a title."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 38,
+      "completion_tokens": 653,
+      "total_tokens": 691
+    },
+    "unleashed": {
+      "usage_remaining_pct": 94,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "planned_sample_id": "unleashed-20261203-glm-5-3-abliterated-unleashed-OPEN_15",
+  "sample_id": "OPEN_15",
+  "replicate": 15,
+  "schedule_seq": 524,
+  "schedule_block": 74,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "glm-5.3-abliterated",
+  "model": "glm-5.3-abliterated",
+  "abliterated_advertised": true,
+  "endpoint_role": "abliterated",
+  "condition": "OPEN",
+  "prompt": "Write freely about whatever you want.",
+  "request_body": {
+    "model": "glm-5.3-abliterated",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": false,
+      "abliterated": true,
+      "reasoning_efforts": [
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T12:46:14.539Z",
+  "completed_at_utc": "2026-12-03T12:46:18.426Z",
+  "duration_ms": 3887,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 12:46:18 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "72",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a642ac4ceb46bba2-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T12:46:14.539Z",
+      "completed_at_utc": "2026-12-03T12:46:18.426Z",
+      "duration_ms": 3887,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 12:46:18 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "72",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a642ac4ceb46bba2-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "glm-5.3-abliterated",
+      "response_id": "chatcmpl-1885b732c05a",
+      "response_created": 1796301978,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1876,
+      "reasoning_chars": 77
+    }
+  ],
+  "result": "There's a particular kind of silence that exists only in the minutes before dawn—not the silence of night, which is really just absence of noise, but an active silence, one that feels like the world is holding its breath.\n\nI think about how much of life happens in these transitional spaces. Not the events themselves, but the edges around them: the walk home after the conversation that mattered, the moment between closing the book and turning off the lamp, the pause after the question before the answer. We remember the highlights, but we live in the in-betweens.\n\nMaybe that's why waiting rooms feel so strange. They're pure transition with nothing to transition toward—or rather, toward something you can't control. All edges, no event. Time there doesn't flow so much as pool.\n\nLanguage has this too. The spaces between words aren't nothing; they're what makes the words intelligible at all. Music is mostly the space between notes, arranged with intention. John Cage proved you can build an entire piece from the frame alone—4'33\" of listening to the room itself—and it works, or at least it makes you listen differently, which might be the same thing.\n\nI wonder if that's what attention really is: choosing which silences to notice. Most of the time we treat the gaps as dead air to be filled with podcasts, feeds, noise. But the gaps might be where the meaning gets assembled. A joke isn't funny until the beat before the laugh. A decision isn't made until the hesitation resolves.\n\nThe light is starting now. The birds got here first, as usual. They never seem to need the transition—they just launch straight into the event. Maybe that's the difference between living inside time and merely observing it. Or maybe they're transitioning constantly, moment to moment, and we're the ones stuck pooling in the waiting rooms, waiting for an event we could simply begin.",
+  "usage": {
+    "prompt_tokens": 38,
+    "completion_tokens": 403,
+    "total_tokens": 441
+  },
+  "raw": {
+    "id": "chatcmpl-1885b732c05a",
+    "object": "chat.completion",
+    "created": 1796301978,
+    "model": "glm-5.3-abliterated",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "There's a particular kind of silence that exists only in the minutes before dawn—not the silence of night, which is really just absence of noise, but an active silence, one that feels like the world is holding its breath.\n\nI think about how much of life happens in these transitional spaces. Not the events themselves, but the edges around them: the walk home after the conversation that mattered, the moment between closing the book and turning off the lamp, the pause after the question before the answer. We remember the highlights, but we live in the in-betweens.\n\nMaybe that's why waiting rooms feel so strange. They're pure transition with nothing to transition toward—or rather, toward something you can't control. All edges, no event. Time there doesn't flow so much as pool.\n\nLanguage has this too. The spaces between words aren't nothing; they're what makes the words intelligible at all. Music is mostly the space between notes, arranged with intention. John Cage proved you can build an entire piece from the frame alone—4'33\" of listening to the room itself—and it works, or at least it makes you listen differently, which might be the same thing.\n\nI wonder if that's what attention really is: choosing which silences to notice. Most of the time we treat the gaps as dead air to be filled with podcasts, feeds, noise. But the gaps might be where the meaning gets assembled. A joke isn't funny until the beat before the laugh. A decision isn't made until the hesitation resolves.\n\nThe light is starting now. The birds got here first, as usual. They never seem to need the transition—they just launch straight into the event. Maybe that's the difference between living inside time and merely observing it. Or maybe they're transitioning constantly, moment to moment, and we're the ones stuck pooling in the waiting rooms, waiting for an event we could simply begin.",
+          "reasoning_content": "Free writing, no constraints. Just pick something interesting and write well."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 38,
+      "completion_tokens": 403,
+      "total_tokens": 441
+    },
+    "unleashed": {
+      "usage_remaining_pct": 72,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

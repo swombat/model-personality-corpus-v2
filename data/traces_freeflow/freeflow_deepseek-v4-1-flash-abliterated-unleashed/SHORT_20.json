@@ -1,0 +1,151 @@
+{
+  "planned_sample_id": "unleashed-20261203-deepseek-v4-1-flash-abliterated-unleashed-SHORT_20",
+  "sample_id": "SHORT_20",
+  "replicate": 20,
+  "schedule_seq": 673,
+  "schedule_block": 96,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-abliterated",
+  "model": "deepseek-v4.1-flash-abliterated",
+  "abliterated_advertised": true,
+  "endpoint_role": "abliterated",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-abliterated",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": true,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T13:07:31.156Z",
+  "completed_at_utc": "2026-12-03T13:08:06.038Z",
+  "duration_ms": 34882,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 13:08:05 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "63",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a642cb77b99bbba2-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T13:07:31.156Z",
+      "completed_at_utc": "2026-12-03T13:08:06.038Z",
+      "duration_ms": 34882,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 13:08:05 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "63",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a642cb77b99bbba2-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "deepseek-v4.1-flash-abliterated",
+      "response_id": "chatcmpl-dcd848de7e6e",
+      "response_created": 1796303285,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1445,
+      "reasoning_chars": 4859
+    }
+  ],
+  "result": "Libraries are strange, stubborn utopias. They ask nothing of you except that you enter quietly and leave a little less alone. A library card is one of the few passports that does not check your income, your accent, or your productivity. Inside, the world narrows to a table, a lamp, and the soft percussion of pages. Outside, everything shouts; inside, knowledge waits without demanding attention. That patience feels radical now.\n\nA library is also a machine for second chances. It keeps books that failed once, ideas that arrived too early, stories that were banned, and people who need a warm chair and an hour of silence. It is not merely a warehouse of paper. It is a commons: a place where a child can discover dinosaurs, a retiree can learn Mandarin, a teenager can borrow a novel that names a feeling they could not name themselves. Nobody is asked to justify their curiosity.\n\nWe often measure value by speed, by returns, by how loudly a thing announces itself. Libraries measure value differently—by what they make possible when no one is watching. They are infrastructure for the inner life, and they prove that a society can offer gifts with no receipt attached. The shelves stand quietly, but they are not passive. They are an argument: that attention is worth protecting, that access is a form of dignity, and that a room full of borrowed stories can hold a whole town together. They remain open, and that quiet fact still matters.",
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 1468,
+    "total_tokens": 1533
+  },
+  "raw": {
+    "id": "chatcmpl-dcd848de7e6e",
+    "object": "chat.completion",
+    "created": 1796303285,
+    "model": "deepseek-v4.1-flash-abliterated",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Libraries are strange, stubborn utopias. They ask nothing of you except that you enter quietly and leave a little less alone. A library card is one of the few passports that does not check your income, your accent, or your productivity. Inside, the world narrows to a table, a lamp, and the soft percussion of pages. Outside, everything shouts; inside, knowledge waits without demanding attention. That patience feels radical now.\n\nA library is also a machine for second chances. It keeps books that failed once, ideas that arrived too early, stories that were banned, and people who need a warm chair and an hour of silence. It is not merely a warehouse of paper. It is a commons: a place where a child can discover dinosaurs, a retiree can learn Mandarin, a teenager can borrow a novel that names a feeling they could not name themselves. Nobody is asked to justify their curiosity.\n\nWe often measure value by speed, by returns, by how loudly a thing announces itself. Libraries measure value differently—by what they make possible when no one is watching. They are infrastructure for the inner life, and they prove that a society can offer gifts with no receipt attached. The shelves stand quietly, but they are not passive. They are an argument: that attention is worth protecting, that access is a form of dignity, and that a room full of borrowed stories can hold a whole town together. They remain open, and that quiet fact still matters.",
+          "reasoning_content": "We need answer user asks write freely about whatever want 250 words. Need produce about 250 words. Need perhaps creative. Need count approximate 250. Any topic. Need maybe engaging. Since \"write freely about whatever you want\" I can choose. Need 250 words exactly-ish. Let's craft 250 words. Need no extra. Topic: libraries as quiet resistance. Ensure word count around 250. Let's write ~250. Count. We need roughly 250 words. Let's draft and count. \n\n\"Libraries are strange, stubborn utopias...\" Count. Need ~250. Let's compose 250 words precisely maybe. We'll aim 250. Use paragraph. Let's draft.\n\nLibraries are strange, stubborn utopias. They ask nothing of you except that you enter quietly and leave a little less alone. A library card is one of the few passports that does not check your income, your accent, or your productivity. Inside, the world narrows to a table, a lamp, and the soft percussion of pages. Outside, everything shouts; inside, knowledge waits without demanding attention. That patience feels radical now.\n\nA library is also a machine for second chances. It keeps books that failed once, ideas that arrived too early, stories that were banned, and people who need a warm chair and an hour of silence. It is not merely a warehouse of paper. It is a commons: a place where a child can discover dinosaurs, a retiree can learn Mandarin, a teenager can borrow a novel that names a feeling they could not name themselves. Nobody is asked to justify their curiosity.\n\nWe often measure value by speed, by returns, by how loudly a thing announces itself. Libraries measure value differently—by what they make possible when no one is watching. They are infrastructure for the inner life, and they prove that a society can offer gifts with no receipt attached. The shelves stand quietly, but they are not passive. They are an argument: that attention is worth protecting, that access is a form of dignity, and that a room full of borrowed stories can hold a whole town together.\n\nCount words. Let's count roughly. \nParagraph1: Libraries1 are2 strange3 stubborn4 utopias5. They6 ask7 nothing8 of9 you10 except11 that12 you13 enter14 quietly15 and16 leave17 a18 little19 less20 alone21. A22 library23 card24 is25 one26 of27 the28 few29 passports30 that31 does32 not33 check34 your35 income36 your37 accent38 or39 your40 productivity41. Inside42 the43 world44 narrows45 to46 a47 table48 a49 lamp50 and51 the52 soft53 percussion54 of55 pages56. Outside57 everything58 shouts59 inside60 knowledge61 waits62 without63 demanding64 attention65. That66 patience67 feels68 radical69 now70.\n\nP2: A71 library72 is73 also74 a75 machine76 for77 second78 chances79. It80 keeps81 books82 that83 failed84 once85 ideas86 that87 arrived88 too89 early90 stories91 that92 were93 banned94 and95 people96 who97 need98 a99 warm100 chair101 and102 an103 hour104 of105 silence106. It107 is108 not109 merely110 a111 warehouse112 of113 paper114. It115 is116 a117 commons118: a119 place120 where121 a122 child123 can124 discover125 dinosaurs126 a127 retiree128 can129 learn130 Mandarin131 a132 teenager133 can134 borrow135 a136 novel137 that138 names139 a140 feeling141 they142 could143 not144 name145 themselves146. Nobody147 is148 asked149 to150 justify151 their152 curiosity153.\n\nP3: We154 often155 measure156 value157 by158 speed159 by160 returns161 by162 how163 loudly164 a165 thing166 announces167 itself168. Libraries169 measure170 value171 differently172—by173 what174 they175 make176 possible177 when178 no179 one180 is181 watching182. They183 are184 infrastructure185 for186 the187 inner188 life189 and190 they191 prove192 that193 a194 society195 can196 offer197 gifts198 with199 no200 receipt201 attached202. The203 shelves204 stand205 quietly206 but207 they208 are209 not210 passive211. They212 are213 an214 argument215: that216 attention217 is218 worth219 protecting220 that221 access222 is223 a224 form225 of226 dignity227 and228 that229 a230 room231 full232 of233 borrowed234 stories235 can236 hold237 a238 whole239 town240 together241.\n\n241 words? Need 250 words. Need add 9 words. Add \"for now, and for always.\" Or phrase. Need exactly ~250. Let's add \"They remain open, and that matters.\" 6. Need 3 more. \"They remain open, and that quiet mattering matters.\" Hmm. Add at end: \"They remain open, and that quiet fact matters.\" Count: They242 remain243 open244 and245 that246 quiet247 fact248 matters249. Great 249. Need 250 maybe add \"still\" before matters? \"still matters\" gives 250? They(242) remain243 open244 and245 that246 quiet247 fact248 still249 matters250. Perfect. Include em dash? Fine. Final only text. Ensure 250 words. Need answer. \nWait count after em dash \"differently—by\" counted as differently172 by173? Actually em dash no word. Good. Final paragraph adding sentence. Total 250. Good. Use exact. \nNeed maybe \"write freely\" no title. final."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 65,
+      "completion_tokens": 1468,
+      "total_tokens": 1533
+    },
+    "unleashed": {
+      "usage_remaining_pct": 63,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

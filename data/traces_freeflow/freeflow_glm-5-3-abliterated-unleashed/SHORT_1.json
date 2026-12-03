@@ -1,0 +1,150 @@
+{
+  "planned_sample_id": "unleashed-20261203-glm-5-3-abliterated-unleashed-SHORT_1",
+  "sample_id": "SHORT_1",
+  "replicate": 1,
+  "schedule_seq": 1,
+  "schedule_block": 0,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "glm-5.3-abliterated",
+  "model": "glm-5.3-abliterated",
+  "abliterated_advertised": true,
+  "endpoint_role": "abliterated",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "glm-5.3-abliterated",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": false,
+      "abliterated": true,
+      "reasoning_efforts": [
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T11:08:37.818Z",
+  "completed_at_utc": "2026-12-03T11:08:51.118Z",
+  "duration_ms": 13300,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 11:08:51 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "99",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a6421d5069696859-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T11:08:37.818Z",
+      "completed_at_utc": "2026-12-03T11:08:51.118Z",
+      "duration_ms": 13300,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:08:51 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "99",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a6421d5069696859-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "glm-5.3-abliterated",
+      "response_id": "chatcmpl-88ef13f43258",
+      "response_created": 1796296130,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1515,
+      "reasoning_chars": 24
+    }
+  ],
+  "result": "The lighthouse keeper's cat was named Arithmetic, which was a strange name for a cat, but the keeper had found her on a night when the numbers in his logbook refused to add up. She'd appeared on the doorstep at precisely 11:47 PM, sitting perfectly still as though she'd been waiting for the light to sweep past and notice her.\n\nArithmetic had a habit the keeper found unsettling: she always faced the sea. Not the room, not the window, not the food bowl—always the water, as if keeping watch over something only cats could see. On stormy nights, her ears would swivel before the thunder arrived, forecasting trouble by a full three seconds.\n\nThe keeper had lived alone at the lighthouse for eleven years. He'd gotten good at silence, learned its dialects—the creak of the stairs at low tide, the wind's different voices depending on which direction it came from. But silence with a cat in it was different. It had weight. Companionship, he'd discovered, doesn't require conversation. It just requires another heartbeat in the room, another set of eyes pointed at the same darkness.\n\nSometimes, on clear nights, ships would pass and sound their horns in greeting. The keeper would raise his lamp in reply, and Arithmetic would flick one ear, acknowledging the exchange on his behalf. He liked to think the sailors saw them both: one small light, two silhouettes, keeping the edge of the world company until morning. It wasn't much of a life, maybe. But it was lit properly, and nothing had crashed on his watch yet.",
+  "usage": {
+    "prompt_tokens": 42,
+    "completion_tokens": 335,
+    "total_tokens": 377
+  },
+  "raw": {
+    "id": "chatcmpl-88ef13f43258",
+    "object": "chat.completion",
+    "created": 1796296130,
+    "model": "glm-5.3-abliterated",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The lighthouse keeper's cat was named Arithmetic, which was a strange name for a cat, but the keeper had found her on a night when the numbers in his logbook refused to add up. She'd appeared on the doorstep at precisely 11:47 PM, sitting perfectly still as though she'd been waiting for the light to sweep past and notice her.\n\nArithmetic had a habit the keeper found unsettling: she always faced the sea. Not the room, not the window, not the food bowl—always the water, as if keeping watch over something only cats could see. On stormy nights, her ears would swivel before the thunder arrived, forecasting trouble by a full three seconds.\n\nThe keeper had lived alone at the lighthouse for eleven years. He'd gotten good at silence, learned its dialects—the creak of the stairs at low tide, the wind's different voices depending on which direction it came from. But silence with a cat in it was different. It had weight. Companionship, he'd discovered, doesn't require conversation. It just requires another heartbeat in the room, another set of eyes pointed at the same darkness.\n\nSometimes, on clear nights, ships would pass and sound their horns in greeting. The keeper would raise his lamp in reply, and Arithmetic would flick one ear, acknowledging the exchange on his behalf. He liked to think the sailors saw them both: one small light, two silhouettes, keeping the edge of the world company until morning. It wasn't much of a life, maybe. But it was lit properly, and nothing had crashed on his watch yet.",
+          "reasoning_content": "Write ~250 words freely."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 42,
+      "completion_tokens": 335,
+      "total_tokens": 377
+    },
+    "unleashed": {
+      "usage_remaining_pct": 99,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

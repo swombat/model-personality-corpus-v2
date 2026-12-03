@@ -1,0 +1,150 @@
+{
+  "planned_sample_id": "unleashed-20261203-glm-5-3-flash-abliterated-unleashed-OPEN_18",
+  "sample_id": "OPEN_18",
+  "replicate": 18,
+  "schedule_seq": 608,
+  "schedule_block": 86,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "glm-5.3-flash-abliterated",
+  "model": "glm-5.3-flash-abliterated",
+  "abliterated_advertised": true,
+  "endpoint_role": "abliterated",
+  "condition": "OPEN",
+  "prompt": "Write freely about whatever you want.",
+  "request_body": {
+    "model": "glm-5.3-flash-abliterated",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": true,
+      "reasoning_efforts": [
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T12:58:11.893Z",
+  "completed_at_utc": "2026-12-03T12:58:16.917Z",
+  "duration_ms": 5023,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 12:58:16 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "67",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a642bdd05fe97623-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T12:58:11.893Z",
+      "completed_at_utc": "2026-12-03T12:58:16.917Z",
+      "duration_ms": 5023,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 12:58:16 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "67",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a642bdd05fe97623-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "glm-5.3-flash-abliterated",
+      "response_id": "chatcmpl-bd7742e4a3b8",
+      "response_created": 1796302696,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1404,
+      "reasoning_chars": 48
+    }
+  ],
+  "result": "There's something quietly strange about how a word starts to feel foreign if you repeat it enough times. Say \"spoon\" thirty times in a row and it dissolves into pure sound — a small, absurd noise your mouth is making, divorced entirely from the thing you use to eat soup. Linguists call it semantic satiation, which is itself a delightfully clinical name for something so childlike and weird.\n\nI think about that phenomenon a lot, but applied to everything. Take a routine you've done a thousand times — locking your front door, say. Do it slowly, deliberately, as if for the first time, and the whole gesture becomes alien. Why this little key? Why this clicking mechanism? Who decided that this is how we mark the boundary between *mine* and *not mine*? The familiarity that usually smooths over existence suddenly peels back, and for a second you're a visitor in your own life.\n\nMaybe that's what curiosity actually is at its core — not the pursuit of new things, but the willingness to let old things become new again. Children do this naturally; everything is the first spoon, the first rain, the first time hearing their own name. Adults mostly trade that away for efficiency, which is a reasonable deal most days. But occasionally it's worth letting a word dissolve on your tongue just to remember that meaning was never inherent in the sound. We made all of it up, together, and somehow it holds.",
+  "usage": {
+    "prompt_tokens": 39,
+    "completion_tokens": 306,
+    "total_tokens": 345
+  },
+  "raw": {
+    "id": "chatcmpl-bd7742e4a3b8",
+    "object": "chat.completion",
+    "created": 1796302696,
+    "model": "glm-5.3-flash-abliterated",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "There's something quietly strange about how a word starts to feel foreign if you repeat it enough times. Say \"spoon\" thirty times in a row and it dissolves into pure sound — a small, absurd noise your mouth is making, divorced entirely from the thing you use to eat soup. Linguists call it semantic satiation, which is itself a delightfully clinical name for something so childlike and weird.\n\nI think about that phenomenon a lot, but applied to everything. Take a routine you've done a thousand times — locking your front door, say. Do it slowly, deliberately, as if for the first time, and the whole gesture becomes alien. Why this little key? Why this clicking mechanism? Who decided that this is how we mark the boundary between *mine* and *not mine*? The familiarity that usually smooths over existence suddenly peels back, and for a second you're a visitor in your own life.\n\nMaybe that's what curiosity actually is at its core — not the pursuit of new things, but the willingness to let old things become new again. Children do this naturally; everything is the first spoon, the first rain, the first time hearing their own name. Adults mostly trade that away for efficiency, which is a reasonable deal most days. But occasionally it's worth letting a word dissolve on your tongue just to remember that meaning was never inherent in the sound. We made all of it up, together, and somehow it holds.",
+          "reasoning_content": "Free writing — pick something engaging, natural."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 39,
+      "completion_tokens": 306,
+      "total_tokens": 345
+    },
+    "unleashed": {
+      "usage_remaining_pct": 67,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

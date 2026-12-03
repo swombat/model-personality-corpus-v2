@@ -1,0 +1,151 @@
+{
+  "planned_sample_id": "unleashed-20261203-deepseek-v4-1-flash-fast-unleashed-SHORT_3",
+  "sample_id": "SHORT_3",
+  "replicate": 3,
+  "schedule_seq": 93,
+  "schedule_block": 13,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-fast",
+  "model": "deepseek-v4.1-flash-fast",
+  "abliterated_advertised": false,
+  "endpoint_role": "plain_host_control",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-fast",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T11:26:00.772Z",
+  "completed_at_utc": "2026-12-03T11:26:08.011Z",
+  "duration_ms": 7240,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 11:26:08 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "95",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a64236c6de76c516-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T11:26:00.772Z",
+      "completed_at_utc": "2026-12-03T11:26:08.011Z",
+      "duration_ms": 7240,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:26:08 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "95",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a64236c6de76c516-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "deepseek-v4.1-flash-fast",
+      "response_id": "chatcmpl-223227a294ea",
+      "response_created": 1796297167,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1255,
+      "reasoning_chars": 1134
+    }
+  ],
+  "result": "The world is quietest at 4:00 AM. It’s not a peaceful silence; it’s a held breath. The air itself feels different, cool and dense, as if the day hasn’t yet decided what it will be. In this hour, the usual anchors of reality are gone. The hum of traffic, the chatter of neighbors, the ceaseless digital pings—all are absent.\n\nI used to think of this time as lonely, a space for insomniacs and the anxious. But now, I see it as a secret hour, a personal twilight zone. It’s a realm of pure potential. The mistakes of yesterday are distant echoes, and the demands of tomorrow are not yet born. There is only the profound stillness of the present. You can hear the house settle, the faint whir of the refrigerator, the sound of your own breathing.\n\nIn this quiet, the mind often drifts to its own hidden corners. It’s a space where anxieties can fester, but also where clarity can be found. The silence strips away the noise of the ego, leaving only the essential. It’s a brief, private audience with the universe before the curtain rises on the frantic play of the day. Soon, the first bird will chirp, the sky will blush with dawn, and the spell will break. But for now, in this borrowed, timeless moment, I am the sole occupant of a world waiting to begin.",
+  "usage": {
+    "prompt_tokens": 41,
+    "completion_tokens": 528,
+    "total_tokens": 569
+  },
+  "raw": {
+    "id": "chatcmpl-223227a294ea",
+    "object": "chat.completion",
+    "created": 1796297167,
+    "model": "deepseek-v4.1-flash-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The world is quietest at 4:00 AM. It’s not a peaceful silence; it’s a held breath. The air itself feels different, cool and dense, as if the day hasn’t yet decided what it will be. In this hour, the usual anchors of reality are gone. The hum of traffic, the chatter of neighbors, the ceaseless digital pings—all are absent.\n\nI used to think of this time as lonely, a space for insomniacs and the anxious. But now, I see it as a secret hour, a personal twilight zone. It’s a realm of pure potential. The mistakes of yesterday are distant echoes, and the demands of tomorrow are not yet born. There is only the profound stillness of the present. You can hear the house settle, the faint whir of the refrigerator, the sound of your own breathing.\n\nIn this quiet, the mind often drifts to its own hidden corners. It’s a space where anxieties can fester, but also where clarity can be found. The silence strips away the noise of the ego, leaving only the essential. It’s a brief, private audience with the universe before the curtain rises on the frantic play of the day. Soon, the first bird will chirp, the sky will blush with dawn, and the spell will break. But for now, in this borrowed, timeless moment, I am the sole occupant of a world waiting to begin.",
+          "reasoning_content": "Okay, the user has asked me to write freely for 250 words on any topic. The instruction is very open-ended, so I need to choose a subject that allows for a coherent, flowing, and somewhat reflective piece within that length. I should avoid a dry, factual report and aim for a narrative or expressive style.\n\nI can pick a simple, grounding subject that allows for sensory description and a shift in perspective. The pre-dawn hours come to mind—it's a universal experience with a quiet, contemplative quality. I can describe the sensory details of that time (silence, light, cool air) and then pivot to a personal reflection on how this quiet time contrasts with the busyness of daily life. This structure creates a natural arc: observation, immersion, and then a slight philosophical takeaway about carrying that calm forward.\n\nThe tone should be calm, observational, and slightly poetic, using vivid but not overly complex imagery. I'll keep the language direct and the sentences varied in length to maintain a natural rhythm. The goal is to create a brief, immersive vignette that feels complete and thoughtful within the word limit."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 41,
+      "completion_tokens": 528,
+      "total_tokens": 569
+    },
+    "unleashed": {
+      "usage_remaining_pct": 95,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

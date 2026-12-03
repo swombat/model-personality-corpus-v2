@@ -1,0 +1,151 @@
+{
+  "planned_sample_id": "unleashed-20261203-deepseek-v4-1-flash-abliterated-unleashed-SHORT_24",
+  "sample_id": "SHORT_24",
+  "replicate": 24,
+  "schedule_seq": 822,
+  "schedule_block": 117,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-abliterated",
+  "model": "deepseek-v4.1-flash-abliterated",
+  "abliterated_advertised": true,
+  "endpoint_role": "abliterated",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-abliterated",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": true,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T13:28:03.465Z",
+  "completed_at_utc": "2026-12-03T13:28:14.694Z",
+  "duration_ms": 11229,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 13:28:14 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "56",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a642e98da8138d5c-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T13:28:03.465Z",
+      "completed_at_utc": "2026-12-03T13:28:14.694Z",
+      "duration_ms": 11229,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 13:28:14 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "56",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a642e98da8138d5c-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "deepseek-v4.1-flash-abliterated",
+      "response_id": "chatcmpl-5797bbe1fd1e",
+      "response_created": 1796304494,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1498,
+      "reasoning_chars": 655
+    }
+  ],
+  "result": "I want to make a case for walking without headphones. Not because music is a betrayal of the present moment, or because silence is morally superior, but because the unaccompanied ear becomes a kind of amateur cartographer. It maps the neighborhood in small, useless, lovely details: the exact corner where someone practices trumpet scales, the driveway with the loose drainpipe that ticks after rain, the patch of sidewalk that smells like thyme because a neighbor lets it spill over the wall.\n\nHeadphones make the world cinematic. They give your walk a soundtrack, which is pleasurable but slightly dishonest; everything begins to feel like it was arranged for you. Without them, the world returns to its own rhythm. A bus sighs. A screen door snaps. Two people argue in the mild, repetitive way of people who have argued before and will again. You overhear a sentence—“I told him the fern was not negotiable”—and carry it home like a found object.\n\nThere is also the matter of being addressable. With headphones on, you are politely unavailable. Without them, you become part of the loose, accidental citizenship of the street: you nod at the man watering his tomatoes, you hear the cyclist’s bell in time to step aside, you catch the fragment of a song leaking from a car and find it stuck in your head for hours.\n\nNone of this is important. That is precisely the point. The small maps do not lead anywhere, but they make the place where you live feel less like a backdrop and more like a place.",
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 461,
+    "total_tokens": 526
+  },
+  "raw": {
+    "id": "chatcmpl-5797bbe1fd1e",
+    "object": "chat.completion",
+    "created": 1796304494,
+    "model": "deepseek-v4.1-flash-abliterated",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "I want to make a case for walking without headphones. Not because music is a betrayal of the present moment, or because silence is morally superior, but because the unaccompanied ear becomes a kind of amateur cartographer. It maps the neighborhood in small, useless, lovely details: the exact corner where someone practices trumpet scales, the driveway with the loose drainpipe that ticks after rain, the patch of sidewalk that smells like thyme because a neighbor lets it spill over the wall.\n\nHeadphones make the world cinematic. They give your walk a soundtrack, which is pleasurable but slightly dishonest; everything begins to feel like it was arranged for you. Without them, the world returns to its own rhythm. A bus sighs. A screen door snaps. Two people argue in the mild, repetitive way of people who have argued before and will again. You overhear a sentence—“I told him the fern was not negotiable”—and carry it home like a found object.\n\nThere is also the matter of being addressable. With headphones on, you are politely unavailable. Without them, you become part of the loose, accidental citizenship of the street: you nod at the man watering his tomatoes, you hear the cyclist’s bell in time to step aside, you catch the fragment of a song leaking from a car and find it stuck in your head for hours.\n\nNone of this is important. That is precisely the point. The small maps do not lead anywhere, but they make the place where you live feel less like a backdrop and more like a place.",
+          "reasoning_content": "We need answer user asks write freely whatever want 250 words. Need produce ~250 words. We can choose topic. Need maybe creative. Need not mention constraints too much. Aim around 250 words. Let's craft a coherent short essay about maps and memory or libraries. Desired oververbosity 5, but prompt asks 250 words. Need write freely. We can write about \"The Quiet Cartography of Small Things\" maybe. Need 250 words exactly-ish. We should ensure around 250. Let's draft ~250 words. Topic: why walking without headphones, noticing small details. Written freely. Word count approximate. Need final only. Let's produce 250 words. Count? We'll craft ~250 words."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 65,
+      "completion_tokens": 461,
+      "total_tokens": 526
+    },
+    "unleashed": {
+      "usage_remaining_pct": 56,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

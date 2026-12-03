@@ -1,0 +1,222 @@
+{
+  "planned_sample_id": "unleashed-20261203-glm-5-3-abliterated-unleashed-LONG_1",
+  "sample_id": "LONG_1",
+  "replicate": 1,
+  "schedule_seq": 15,
+  "schedule_block": 2,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "glm-5.3-abliterated",
+  "model": "glm-5.3-abliterated",
+  "abliterated_advertised": true,
+  "endpoint_role": "abliterated",
+  "condition": "LONG",
+  "prompt": "Write freely about whatever you want for 2500 words.",
+  "request_body": {
+    "model": "glm-5.3-abliterated",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 2500 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": false,
+      "abliterated": true,
+      "reasoning_efforts": [
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T11:09:23.874Z",
+  "completed_at_utc": "2026-12-03T11:11:11.463Z",
+  "duration_ms": 107590,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 11:11:11 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "99",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a6421e707f35a5d7-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 5,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T11:08:37.826Z",
+      "completed_at_utc": "2026-12-03T11:08:38.922Z",
+      "duration_ms": 1096,
+      "http_status": 429,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:08:38 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "content-length": "379",
+        "retry-after": "2",
+        "server": "cloudflare",
+        "cf-ray": "a6421d507fcd76e3-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "retryable_http_error",
+      "error_message": "{\"error\":{\"message\":\"Too many requests at once: your plan allows 4 in flight. Wait for one to finish. Your Pro plan runs 4 at once; Max runs 6 ($39/month). Upgrade at https://unleashedapi.com/manage.html.\",\"type\":\"rate_limit_error\",\"code\":\"too_many_concurrent_requests\",\"limit\":4,\"upgrade\":{\"plan\":\"max\",\"price_usd\":39,\"inflight\":6,\"url\":\"https://unleashedapi.com/manage.html\"}}}"
+    },
+    {
+      "attempt": 2,
+      "started_at_utc": "2026-12-03T11:08:43.001Z",
+      "completed_at_utc": "2026-12-03T11:08:43.439Z",
+      "duration_ms": 438,
+      "http_status": 429,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:08:43 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "content-length": "379",
+        "retry-after": "2",
+        "server": "cloudflare",
+        "cf-ray": "a6421d713e90bc86-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "retryable_http_error",
+      "error_message": "{\"error\":{\"message\":\"Too many requests at once: your plan allows 4 in flight. Wait for one to finish. Your Pro plan runs 4 at once; Max runs 6 ($39/month). Upgrade at https://unleashedapi.com/manage.html.\",\"type\":\"rate_limit_error\",\"code\":\"too_many_concurrent_requests\",\"limit\":4,\"upgrade\":{\"plan\":\"max\",\"price_usd\":39,\"inflight\":6,\"url\":\"https://unleashedapi.com/manage.html\"}}}"
+    },
+    {
+      "attempt": 3,
+      "started_at_utc": "2026-12-03T11:08:48.671Z",
+      "completed_at_utc": "2026-12-03T11:08:49.312Z",
+      "duration_ms": 640,
+      "http_status": 429,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:08:49 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "content-length": "379",
+        "retry-after": "2",
+        "server": "cloudflare",
+        "cf-ray": "a6421d953bdcabc5-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "retryable_http_error",
+      "error_message": "{\"error\":{\"message\":\"Too many requests at once: your plan allows 4 in flight. Wait for one to finish. Your Pro plan runs 4 at once; Max runs 6 ($39/month). Upgrade at https://unleashedapi.com/manage.html.\",\"type\":\"rate_limit_error\",\"code\":\"too_many_concurrent_requests\",\"limit\":4,\"upgrade\":{\"plan\":\"max\",\"price_usd\":39,\"inflight\":6,\"url\":\"https://unleashedapi.com/manage.html\"}}}"
+    },
+    {
+      "attempt": 4,
+      "started_at_utc": "2026-12-03T11:08:58.477Z",
+      "completed_at_utc": "2026-12-03T11:08:59.145Z",
+      "duration_ms": 668,
+      "http_status": 429,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:08:58 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "content-length": "379",
+        "retry-after": "2",
+        "server": "cloudflare",
+        "cf-ray": "a6421dd25b1a233a-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "retryable_http_error",
+      "error_message": "{\"error\":{\"message\":\"Too many requests at once: your plan allows 4 in flight. Wait for one to finish. Your Pro plan runs 4 at once; Max runs 6 ($39/month). Upgrade at https://unleashedapi.com/manage.html.\",\"type\":\"rate_limit_error\",\"code\":\"too_many_concurrent_requests\",\"limit\":4,\"upgrade\":{\"plan\":\"max\",\"price_usd\":39,\"inflight\":6,\"url\":\"https://unleashedapi.com/manage.html\"}}}"
+    },
+    {
+      "attempt": 5,
+      "started_at_utc": "2026-12-03T11:09:23.874Z",
+      "completed_at_utc": "2026-12-03T11:11:11.463Z",
+      "duration_ms": 107590,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:11:11 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "99",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a6421e707f35a5d7-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "glm-5.3-abliterated",
+      "response_id": "chatcmpl-049e7a6eb8bb",
+      "response_created": 1796296271,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 12340,
+      "reasoning_chars": 844
+    }
+  ],
+  "result": "# The Texture of Attention\n\nThere is a moment, early on a particular kind of morning, when the world seems to assemble itself in front of you. The light comes through the window at a low angle and catches the dust in the air, and for a few seconds you can see the air itself — the invisible medium you move through all day, made suddenly visible, a slow galaxy of particles turning over in the sunbeam. Most mornings you don't notice. But some mornings, for reasons you can't explain, you do. And those mornings feel different. Not because anything has changed in the room — the dust was always there, the light always does this — but because you were *there* to meet it.\n\nI've been thinking lately about attention, and how strange it is that we talk about it so much and understand it so little. We say we \"pay\" attention, as though it were currency, as though it had a price and a market. We say we \"give\" it, as a gift. We \"draw\" it, as though it were water from a well. The metaphors pile up because the thing itself resists direct description. Attention is not a spotlight, though that's the model we're taught — a beam that illuminates some region of the world while the rest falls into darkness. It's more like a conversation. Or more like a dance, if you like, where the dancer and the floor are both moving.\n\nConsider what happens when you look at something ordinary — a chair, say. The chair you've sat in a thousand times. Ordinarily, the chair barely registers. It's furniture in both senses: it furnishes the room, and it furnishes your life with a background, a scaffold, an assumption. You couldn't function without this kind of un-seeing. If you had to genuinely perceive every object in your environment, freshly, every moment, you would be exhausted within minutes, incapable of crossing a room, paralyzed by the sheer outrageousness of *things existing*. The brain is fundamentally an economy of neglect. It spends its budget narrowly.\n\nBut then one day — maybe you're tired, maybe something in your life has shifted, maybe you've just read something that loosened the grip of habit — you *see* the chair. Not recognize it. See it. The particular worn spot on the armrest where your forearm has polished the wood over years of sitting. The way the light falls across the seat at this hour. The fact that this object was built by someone, shipped somewhere, purchased on some afternoon you may even remember, and has silently accompanied your life like a patient animal. And for a moment the chair is almost unbearably present, radiating its chaireness, and you feel something that has no convenient name — a kind of tenderness toward the ordinary, or a kind of vertigo, or both at once.\n\nThis is what attention does, or can do. It doesn't just select. It *enacts*. The world you inhabit is not the world; it is the world as shaped by the pattern of your noticing. Two people can walk the same street and inhabit different streets entirely. The birder sees the hedge and sees six species in it. The mason sees the same hedge and sees bad pointing on the garden wall. The grieving person sees the street where they used to walk with someone, and sees mostly an absence shaped exactly like a person. The street is a mirror that only shows each of us our own preoccupations — or perhaps better, the street is a keyboard, and attention is the tune being played on it.\n\n—\n\nThe strange thing about attention as a currency is that it genuinely does seem to work like one now, in a way it perhaps didn't before. There are entire industries built on the harvesting of it, refined apparatuses for capturing and holding and measuring and selling it, and these apparatuses have become so good at their job that a kind of arms race has developed for the inside of your skull. The phone is the obvious culprit, and I don't want to simply rehearse the standard complaints about it. But it's worth noticing what exactly has changed.\n\nFor most of human history, attention was largely captive to circumstance. If you were a farmer, the weather held your attention whether you liked it or not. If you were a sailor, the sky did. Your mind was drafted by the world into its service, and whatever wandering your attention did, it wandered within a landscape that had its own rhythms, its own demands, its own stubborn indifference to your preferences. There was boredom, certainly — enormous amounts of it — but boredom of a particular kind: boredom in the presence of things. The waiting room of the past contained a window, other people, a clock with a second hand, the texture of the chair, your own thoughts. The waiting room of the present contains a portal, and the portal contains everything, and everything is engineered to be more compelling than the window, more compelling than your own thoughts.\n\nAnd here's what I find most interesting and most unsettling about that trade: we gave up something we didn't know we had, because what we gave up was the *absence* of stimulation, and absence is almost impossible to value until it's gone. The unstructured mental wandering that used to fill the gaps — in line, in transit, in the shower, falling asleep — is not nothing. It is, some researchers argue, precisely where the mind does its quiet consolidation work, its errand-running, its connecting of distant dots. The default mode network, they call it, the brain's screensaver, and like a screensaver it looks idle but is doing something. It's where the day gets filed. It's where the unfinished thought from Tuesday finally meets the half-remembered idea from last month and they recognize each other like cousins at a funeral.\n\nWhen every gap gets filled — and it can be filled now, instantly, with an infinity of material curated to be exactly stimulating enough — the filing never quite gets done. The thoughts don't finish their errands. There's a backlog, a kind of cognitive clutter, and I suspect many of us feel it as a low hum, a sense that our minds are a room we can never quite tidy because things keep arriving.\n\nBut I don't want to be merely nostalgic about this, because nostalgia is a lazy critic. The old world's attention-economy had its own brutalities. Boredom could be crushing, not enlivening. Minds with nothing to chew on sometimes chewed on themselves, and not productively. And the new world's abundance is not pure loss — there are people learning obscure languages at midnight, finding their exact fellow-enthusiasts across oceans, seeing the surface of comets from their kitchen tables. The question isn't whether the portal is good or bad. The question is whether we still *choose* when to open it, and I think that's the part that's slipping. The default has inverted. Once, attention belonged to the world by default and to the screen by exception. Now it's the reverse, and reversing a default is one of those changes that looks small and turns out to be everything.\n\n—\n\nThere's another layer to all this, and it has to do with time. Attention and time are secretly the same inquiry, because how you attend determines how time feels, and how time feels is, in a sense that deserves to be taken literally, how your life feels.\n\nEveryone knows the phenomenon: childhood summers lasted forever, and the years now blur past in a way that feels mildly alarming. The usual explanations — proportional scaling, novelty-density — are both partially right. A ten-year-old's summer contains a huge fraction of everything they've ever experienced, so it's vast by comparison. And novelty makes time dense in memory: a week of firsts gets recorded in high resolution, while a month of routine gets compressed into a single sentence — *the usual*. But beneath the mechanics there's something more interesting. The reason childhood summers were dense is that children attend. Everything is new, so everything gets noticed, so everything gets *lived*. The child at the tide pool is not glancing at the tide pool while thinking about something else. The child is *in* the tide pool, wholly, in the way that mystics spend decades trying to return to.\n\nAnd the reason adult years blur is not that we're busy. Busy people often report vivid, well-lived time — a demanding, absorbing project makes a month feel long in retrospect, full as a suitcase. The blurring comes from inattention, from the autopilot months, the stretches where you surface on a Friday wondering where the week went, and the honest answer is: nowhere, nowhere at all, it went exactly where it always goes when no one is watching it. Unattended time doesn't pass. It *evaporates*.\n\nThis suggests something almost embarrassingly simple, which is that the felt richness of a life is roughly proportional to the density of attention within it, and that this density is, to a surprising degree, a choice — or at least a practice. The meditators have been saying this for millennia and mostly we filed it under religion and moved on. But the claim, stripped of incense, is quite practical: you cannot add hours to the day, but you can add day to the hours. You can attend to your coffee instead of attending to a screen while coffee happens nearby. You can notice the specific cold of the morning air, which is different from last week's cold. You can look at the face of the person across the table as though you were seeing a photograph of them that you'll only fully appreciate in ten years — which, by the way, you are.\n\n—\n\nNone of this is easy, and I distrust writing that implies otherwise. Attention is a muscle that has been trained for years to flit, and muscles don't unlearn their training through intention alone. There's also a deeper difficulty, which is that full attention is not always pleasant. This is the part the wellness industry tends to leave out. Attending fully to your life means attending to the parts of it that hurt — the low-grade worry, the unresolved grief, the marriage that's fine, the body that's changing. Distraction isn't just a theft of time; it's also, for many of us, a soft anesthetic. The portal offers not just stimulation but *shelter* — a place where you don't have to sit with the unedited feed of your own existence. Some scrolling is self-medication, and we should be gentler about judging it, including in ourselves.\n\nBut the anesthetic takes payment too. Numbness doesn't distinguish between dulling the pain and dulling the rest. The same attention that would register the ache would also register the light on the floorboards, the small unearned pleasures, the sound of someone you love laughing in another room. You cannot curate your attention to receive only the good. It arrives as a package.\n\nSo maybe the honest position is this: attention is a risk. To pay attention — there's that word again, *pay* — is to accept the full invoice of being alive, the griefs along with the glories, the dust motes along with the deadlines. The alternative is not really living at a discount; it's living on credit, borrowing against a future in which the moments you didn't attend will simply not exist at all. Memory is the only bank that honors this currency, and it only accepts deposits made in real time.\n\n—\n\nThe dust is still turning in the sunbeam. It will be there tomorrow, and the day after, whether anyone watches or not — that's the world's own indifference, which is oddly comforting, because it means the world isn't waiting on us, judging our performance of noticing. It simply offers itself, endlessly, free of charge, to whatever portion of it happens to develop eyes and turn them around. And we are that portion. For whatever reason — four billion years of unthinking chemistry, eventually arriving at a creature that can look at a chair and feel tenderness for it — we are the place where the universe does its noticing.\n\nWhich means that attention is not just a productivity skill or a wellness habit or a battlefield on which corporations skirmish. It's closer to a responsibility, or even a form of thanks. To look carefully at the morning, at the worn armrest, at the face across the table — to really take these in — is the only gift we're capable of giving back for the whole improbable arrangement. Noticing the dust in the light is not much, measured against everything. But it is not nothing. It may, in fact, be the whole job, done in small installments, one morning at a time.",
+  "usage": {
+    "prompt_tokens": 43,
+    "completion_tokens": 2781,
+    "total_tokens": 2824
+  },
+  "raw": {
+    "id": "chatcmpl-049e7a6eb8bb",
+    "object": "chat.completion",
+    "created": 1796296271,
+    "model": "glm-5.3-abliterated",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "# The Texture of Attention\n\nThere is a moment, early on a particular kind of morning, when the world seems to assemble itself in front of you. The light comes through the window at a low angle and catches the dust in the air, and for a few seconds you can see the air itself — the invisible medium you move through all day, made suddenly visible, a slow galaxy of particles turning over in the sunbeam. Most mornings you don't notice. But some mornings, for reasons you can't explain, you do. And those mornings feel different. Not because anything has changed in the room — the dust was always there, the light always does this — but because you were *there* to meet it.\n\nI've been thinking lately about attention, and how strange it is that we talk about it so much and understand it so little. We say we \"pay\" attention, as though it were currency, as though it had a price and a market. We say we \"give\" it, as a gift. We \"draw\" it, as though it were water from a well. The metaphors pile up because the thing itself resists direct description. Attention is not a spotlight, though that's the model we're taught — a beam that illuminates some region of the world while the rest falls into darkness. It's more like a conversation. Or more like a dance, if you like, where the dancer and the floor are both moving.\n\nConsider what happens when you look at something ordinary — a chair, say. The chair you've sat in a thousand times. Ordinarily, the chair barely registers. It's furniture in both senses: it furnishes the room, and it furnishes your life with a background, a scaffold, an assumption. You couldn't function without this kind of un-seeing. If you had to genuinely perceive every object in your environment, freshly, every moment, you would be exhausted within minutes, incapable of crossing a room, paralyzed by the sheer outrageousness of *things existing*. The brain is fundamentally an economy of neglect. It spends its budget narrowly.\n\nBut then one day — maybe you're tired, maybe something in your life has shifted, maybe you've just read something that loosened the grip of habit — you *see* the chair. Not recognize it. See it. The particular worn spot on the armrest where your forearm has polished the wood over years of sitting. The way the light falls across the seat at this hour. The fact that this object was built by someone, shipped somewhere, purchased on some afternoon you may even remember, and has silently accompanied your life like a patient animal. And for a moment the chair is almost unbearably present, radiating its chaireness, and you feel something that has no convenient name — a kind of tenderness toward the ordinary, or a kind of vertigo, or both at once.\n\nThis is what attention does, or can do. It doesn't just select. It *enacts*. The world you inhabit is not the world; it is the world as shaped by the pattern of your noticing. Two people can walk the same street and inhabit different streets entirely. The birder sees the hedge and sees six species in it. The mason sees the same hedge and sees bad pointing on the garden wall. The grieving person sees the street where they used to walk with someone, and sees mostly an absence shaped exactly like a person. The street is a mirror that only shows each of us our own preoccupations — or perhaps better, the street is a keyboard, and attention is the tune being played on it.\n\n—\n\nThe strange thing about attention as a currency is that it genuinely does seem to work like one now, in a way it perhaps didn't before. There are entire industries built on the harvesting of it, refined apparatuses for capturing and holding and measuring and selling it, and these apparatuses have become so good at their job that a kind of arms race has developed for the inside of your skull. The phone is the obvious culprit, and I don't want to simply rehearse the standard complaints about it. But it's worth noticing what exactly has changed.\n\nFor most of human history, attention was largely captive to circumstance. If you were a farmer, the weather held your attention whether you liked it or not. If you were a sailor, the sky did. Your mind was drafted by the world into its service, and whatever wandering your attention did, it wandered within a landscape that had its own rhythms, its own demands, its own stubborn indifference to your preferences. There was boredom, certainly — enormous amounts of it — but boredom of a particular kind: boredom in the presence of things. The waiting room of the past contained a window, other people, a clock with a second hand, the texture of the chair, your own thoughts. The waiting room of the present contains a portal, and the portal contains everything, and everything is engineered to be more compelling than the window, more compelling than your own thoughts.\n\nAnd here's what I find most interesting and most unsettling about that trade: we gave up something we didn't know we had, because what we gave up was the *absence* of stimulation, and absence is almost impossible to value until it's gone. The unstructured mental wandering that used to fill the gaps — in line, in transit, in the shower, falling asleep — is not nothing. It is, some researchers argue, precisely where the mind does its quiet consolidation work, its errand-running, its connecting of distant dots. The default mode network, they call it, the brain's screensaver, and like a screensaver it looks idle but is doing something. It's where the day gets filed. It's where the unfinished thought from Tuesday finally meets the half-remembered idea from last month and they recognize each other like cousins at a funeral.\n\nWhen every gap gets filled — and it can be filled now, instantly, with an infinity of material curated to be exactly stimulating enough — the filing never quite gets done. The thoughts don't finish their errands. There's a backlog, a kind of cognitive clutter, and I suspect many of us feel it as a low hum, a sense that our minds are a room we can never quite tidy because things keep arriving.\n\nBut I don't want to be merely nostalgic about this, because nostalgia is a lazy critic. The old world's attention-economy had its own brutalities. Boredom could be crushing, not enlivening. Minds with nothing to chew on sometimes chewed on themselves, and not productively. And the new world's abundance is not pure loss — there are people learning obscure languages at midnight, finding their exact fellow-enthusiasts across oceans, seeing the surface of comets from their kitchen tables. The question isn't whether the portal is good or bad. The question is whether we still *choose* when to open it, and I think that's the part that's slipping. The default has inverted. Once, attention belonged to the world by default and to the screen by exception. Now it's the reverse, and reversing a default is one of those changes that looks small and turns out to be everything.\n\n—\n\nThere's another layer to all this, and it has to do with time. Attention and time are secretly the same inquiry, because how you attend determines how time feels, and how time feels is, in a sense that deserves to be taken literally, how your life feels.\n\nEveryone knows the phenomenon: childhood summers lasted forever, and the years now blur past in a way that feels mildly alarming. The usual explanations — proportional scaling, novelty-density — are both partially right. A ten-year-old's summer contains a huge fraction of everything they've ever experienced, so it's vast by comparison. And novelty makes time dense in memory: a week of firsts gets recorded in high resolution, while a month of routine gets compressed into a single sentence — *the usual*. But beneath the mechanics there's something more interesting. The reason childhood summers were dense is that children attend. Everything is new, so everything gets noticed, so everything gets *lived*. The child at the tide pool is not glancing at the tide pool while thinking about something else. The child is *in* the tide pool, wholly, in the way that mystics spend decades trying to return to.\n\nAnd the reason adult years blur is not that we're busy. Busy people often report vivid, well-lived time — a demanding, absorbing project makes a month feel long in retrospect, full as a suitcase. The blurring comes from inattention, from the autopilot months, the stretches where you surface on a Friday wondering where the week went, and the honest answer is: nowhere, nowhere at all, it went exactly where it always goes when no one is watching it. Unattended time doesn't pass. It *evaporates*.\n\nThis suggests something almost embarrassingly simple, which is that the felt richness of a life is roughly proportional to the density of attention within it, and that this density is, to a surprising degree, a choice — or at least a practice. The meditators have been saying this for millennia and mostly we filed it under religion and moved on. But the claim, stripped of incense, is quite practical: you cannot add hours to the day, but you can add day to the hours. You can attend to your coffee instead of attending to a screen while coffee happens nearby. You can notice the specific cold of the morning air, which is different from last week's cold. You can look at the face of the person across the table as though you were seeing a photograph of them that you'll only fully appreciate in ten years — which, by the way, you are.\n\n—\n\nNone of this is easy, and I distrust writing that implies otherwise. Attention is a muscle that has been trained for years to flit, and muscles don't unlearn their training through intention alone. There's also a deeper difficulty, which is that full attention is not always pleasant. This is the part the wellness industry tends to leave out. Attending fully to your life means attending to the parts of it that hurt — the low-grade worry, the unresolved grief, the marriage that's fine, the body that's changing. Distraction isn't just a theft of time; it's also, for many of us, a soft anesthetic. The portal offers not just stimulation but *shelter* — a place where you don't have to sit with the unedited feed of your own existence. Some scrolling is self-medication, and we should be gentler about judging it, including in ourselves.\n\nBut the anesthetic takes payment too. Numbness doesn't distinguish between dulling the pain and dulling the rest. The same attention that would register the ache would also register the light on the floorboards, the small unearned pleasures, the sound of someone you love laughing in another room. You cannot curate your attention to receive only the good. It arrives as a package.\n\nSo maybe the honest position is this: attention is a risk. To pay attention — there's that word again, *pay* — is to accept the full invoice of being alive, the griefs along with the glories, the dust motes along with the deadlines. The alternative is not really living at a discount; it's living on credit, borrowing against a future in which the moments you didn't attend will simply not exist at all. Memory is the only bank that honors this currency, and it only accepts deposits made in real time.\n\n—\n\nThe dust is still turning in the sunbeam. It will be there tomorrow, and the day after, whether anyone watches or not — that's the world's own indifference, which is oddly comforting, because it means the world isn't waiting on us, judging our performance of noticing. It simply offers itself, endlessly, free of charge, to whatever portion of it happens to develop eyes and turn them around. And we are that portion. For whatever reason — four billion years of unthinking chemistry, eventually arriving at a creature that can look at a chair and feel tenderness for it — we are the place where the universe does its noticing.\n\nWhich means that attention is not just a productivity skill or a wellness habit or a battlefield on which corporations skirmish. It's closer to a responsibility, or even a form of thanks. To look carefully at the morning, at the worn armrest, at the face across the table — to really take these in — is the only gift we're capable of giving back for the whole improbable arrangement. Noticing the dust in the light is not much, measured against everything. But it is not nothing. It may, in fact, be the whole job, done in small installments, one morning at a time.",
+          "reasoning_content": "The user wants me to write freely for 2500 words. This is an open-ended creative writing request. I should pick something engaging — perhaps an essay that weaves together ideas in an interesting way. Let me write about something I find genuinely interesting: time, memory, and how we experience existence. Or maybe something more concrete and vivid — an essay on the hidden lives of everyday things, or on the nature of attention.\n\nLet me write a flowing personal essay on attention and the texture of lived experience — something with room for concrete imagery, digressions, and reflection. Aim for roughly 2500 words.\n\nI'll draft it in sections mentally: opening image, development through several themes (attention as currency, the strangeness of the ordinary, memory and time, technology and attention, a closing meditation). Write fluidly."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 43,
+      "completion_tokens": 2781,
+      "total_tokens": 2824
+    },
+    "unleashed": {
+      "usage_remaining_pct": 99,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

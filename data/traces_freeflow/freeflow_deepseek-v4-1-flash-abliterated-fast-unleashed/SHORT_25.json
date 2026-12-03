@@ -1,0 +1,151 @@
+{
+  "planned_sample_id": "unleashed-20261203-deepseek-v4-1-flash-abliterated-fast-unleashed-SHORT_25",
+  "sample_id": "SHORT_25",
+  "replicate": 25,
+  "schedule_seq": 850,
+  "schedule_block": 121,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-abliterated-fast",
+  "model": "deepseek-v4.1-flash-abliterated-fast",
+  "abliterated_advertised": true,
+  "endpoint_role": "abliterated",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-abliterated-fast",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": true,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T13:33:02.600Z",
+  "completed_at_utc": "2026-12-03T13:33:28.959Z",
+  "duration_ms": 26359,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 13:33:28 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "54",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a642f0db4d79cc81-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T13:33:02.600Z",
+      "completed_at_utc": "2026-12-03T13:33:28.959Z",
+      "duration_ms": 26359,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 13:33:28 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "54",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a642f0db4d79cc81-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "deepseek-v4.1-flash-abliterated-fast",
+      "response_id": "chatcmpl-2ee23a6da5ce",
+      "response_created": 1796304808,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1265,
+      "reasoning_chars": 1228
+    }
+  ],
+  "result": "We are all waiting for something. The low hum of the fluorescent lights in a checkout line, the impatient tap of a foot at a traffic signal, the endless refresh of a screen. Waiting is the silent, shared rhythm of modern life.\n\nBut there is a deeper, more profound waiting that happens in the quiet corners of our hearts. It’s the waiting for a letter that never comes, for a call that might change everything, for a diagnosis, for a moment of clarity in a sea of confusion. It’s the wait for the person you love to walk through the door, or the wait for the courage to finally walk out of it yourself.\n\nThis waiting is not passive. It is a crucible. It shapes us, refines us, or sometimes, breaks us. In the space between the tick and the tock, we build entire worlds of hope and fear. We rehearse conversations, we imagine outcomes, we plan for futures that may never arrive.\n\nWe wait to grow up, and then we wait to be young again. We wait for the weekend and then mourn its swift passing. The great paradox is that while we are waiting for life to begin, life is already happening in the waiting itself. The quiet moments of anticipation, the dull ache of uncertainty, the sudden jolt of a fulfilled hope—this is not the prelude to the story. This is the story.",
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 535,
+    "total_tokens": 600
+  },
+  "raw": {
+    "id": "chatcmpl-2ee23a6da5ce",
+    "object": "chat.completion",
+    "created": 1796304808,
+    "model": "deepseek-v4.1-flash-abliterated-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "We are all waiting for something. The low hum of the fluorescent lights in a checkout line, the impatient tap of a foot at a traffic signal, the endless refresh of a screen. Waiting is the silent, shared rhythm of modern life.\n\nBut there is a deeper, more profound waiting that happens in the quiet corners of our hearts. It’s the waiting for a letter that never comes, for a call that might change everything, for a diagnosis, for a moment of clarity in a sea of confusion. It’s the wait for the person you love to walk through the door, or the wait for the courage to finally walk out of it yourself.\n\nThis waiting is not passive. It is a crucible. It shapes us, refines us, or sometimes, breaks us. In the space between the tick and the tock, we build entire worlds of hope and fear. We rehearse conversations, we imagine outcomes, we plan for futures that may never arrive.\n\nWe wait to grow up, and then we wait to be young again. We wait for the weekend and then mourn its swift passing. The great paradox is that while we are waiting for life to begin, life is already happening in the waiting itself. The quiet moments of anticipation, the dull ache of uncertainty, the sudden jolt of a fulfilled hope—this is not the prelude to the story. This is the story.",
+          "reasoning_content": "Hmm, the user has given a very open-ended prompt: write freely about whatever I want for 250 words. The key constraints are the word count and the freedom. I need to choose a topic that's engaging, allows for personal reflection, and can be explored meaningfully in that length.\n\nI should pick something universally relatable yet philosophical, to give the piece some depth. The idea of \"waiting\" comes to mind—it's a common human experience that can be unpacked in different ways. I can structure it by describing waiting in its mundane forms first, then pivot to the more profound, existential waiting that defines much of life. The goal is to move from concrete examples to a reflective conclusion, showing how this passive state is actually the substance of living.\n\nThe tone should be contemplative and slightly poetic, but clear. I'll use vivid imagery for the everyday examples—traffic lights, checkout lines, kettles—to ground the abstract idea. Then, I can shift to the bigger waits: for people, for news, for purpose. The ending should tie it together with a concluding insight, positioning waiting not as empty time but as the canvas of life itself. That should hit the word count while feeling complete and coherent."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 65,
+      "completion_tokens": 535,
+      "total_tokens": 600
+    },
+    "unleashed": {
+      "usage_remaining_pct": 54,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

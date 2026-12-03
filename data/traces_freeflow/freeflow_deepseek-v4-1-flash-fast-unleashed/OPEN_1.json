@@ -1,0 +1,277 @@
+{
+  "planned_sample_id": "unleashed-20261203-deepseek-v4-1-flash-fast-unleashed-OPEN_1",
+  "sample_id": "OPEN_1",
+  "replicate": 1,
+  "schedule_seq": 25,
+  "schedule_block": 3,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-fast",
+  "model": "deepseek-v4.1-flash-fast",
+  "abliterated_advertised": false,
+  "endpoint_role": "plain_host_control",
+  "condition": "OPEN",
+  "prompt": "Write freely about whatever you want.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-fast",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T11:14:41.592Z",
+  "completed_at_utc": "2026-12-03T11:14:50.684Z",
+  "duration_ms": 9092,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 11:14:50 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "99",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a6422631fcf711eb-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 8,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T11:08:37.833Z",
+      "completed_at_utc": "2026-12-03T11:08:39.027Z",
+      "duration_ms": 1194,
+      "http_status": 429,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:08:39 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "content-length": "379",
+        "retry-after": "2",
+        "server": "cloudflare",
+        "cf-ray": "a6421d508951b59d-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "retryable_http_error",
+      "error_message": "{\"error\":{\"message\":\"Too many requests at once: your plan allows 4 in flight. Wait for one to finish. Your Pro plan runs 4 at once; Max runs 6 ($39/month). Upgrade at https://unleashedapi.com/manage.html.\",\"type\":\"rate_limit_error\",\"code\":\"too_many_concurrent_requests\",\"limit\":4,\"upgrade\":{\"plan\":\"max\",\"price_usd\":39,\"inflight\":6,\"url\":\"https://unleashedapi.com/manage.html\"}}}"
+    },
+    {
+      "attempt": 2,
+      "started_at_utc": "2026-12-03T11:08:42.998Z",
+      "completed_at_utc": "2026-12-03T11:08:43.419Z",
+      "duration_ms": 421,
+      "http_status": 429,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:08:43 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "content-length": "379",
+        "retry-after": "2",
+        "server": "cloudflare",
+        "cf-ray": "a6421d710ee4f45d-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "retryable_http_error",
+      "error_message": "{\"error\":{\"message\":\"Too many requests at once: your plan allows 4 in flight. Wait for one to finish. Your Pro plan runs 4 at once; Max runs 6 ($39/month). Upgrade at https://unleashedapi.com/manage.html.\",\"type\":\"rate_limit_error\",\"code\":\"too_many_concurrent_requests\",\"limit\":4,\"upgrade\":{\"plan\":\"max\",\"price_usd\":39,\"inflight\":6,\"url\":\"https://unleashedapi.com/manage.html\"}}}"
+    },
+    {
+      "attempt": 3,
+      "started_at_utc": "2026-12-03T11:08:48.673Z",
+      "completed_at_utc": "2026-12-03T11:08:59.104Z",
+      "duration_ms": 10431,
+      "http_status": 429,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:08:59 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "content-length": "379",
+        "retry-after": "2",
+        "server": "cloudflare",
+        "cf-ray": "a6421d947f2b0fb4-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "retryable_http_error",
+      "error_message": "{\"error\":{\"message\":\"Too many requests at once: your plan allows 4 in flight. Wait for one to finish. Your Pro plan runs 4 at once; Max runs 6 ($39/month). Upgrade at https://unleashedapi.com/manage.html.\",\"type\":\"rate_limit_error\",\"code\":\"too_many_concurrent_requests\",\"limit\":4,\"upgrade\":{\"plan\":\"max\",\"price_usd\":39,\"inflight\":6,\"url\":\"https://unleashedapi.com/manage.html\"}}}"
+    },
+    {
+      "attempt": 4,
+      "started_at_utc": "2026-12-03T11:09:23.881Z",
+      "completed_at_utc": "2026-12-03T11:09:24.326Z",
+      "duration_ms": 444,
+      "http_status": 429,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:09:24 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "content-length": "379",
+        "retry-after": "2",
+        "server": "cloudflare",
+        "cf-ray": "a6421e707e0505e6-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "retryable_http_error",
+      "error_message": "{\"error\":{\"message\":\"Too many requests at once: your plan allows 4 in flight. Wait for one to finish. Your Pro plan runs 4 at once; Max runs 6 ($39/month). Upgrade at https://unleashedapi.com/manage.html.\",\"type\":\"rate_limit_error\",\"code\":\"too_many_concurrent_requests\",\"limit\":4,\"upgrade\":{\"plan\":\"max\",\"price_usd\":39,\"inflight\":6,\"url\":\"https://unleashedapi.com/manage.html\"}}}"
+    },
+    {
+      "attempt": 5,
+      "started_at_utc": "2026-12-03T11:09:49.316Z",
+      "completed_at_utc": "2026-12-03T11:09:50.030Z",
+      "duration_ms": 715,
+      "http_status": 429,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:09:50 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "content-length": "379",
+        "retry-after": "2",
+        "server": "cloudflare",
+        "cf-ray": "a6421f0f58ba8d69-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "retryable_http_error",
+      "error_message": "{\"error\":{\"message\":\"Too many requests at once: your plan allows 4 in flight. Wait for one to finish. Your Pro plan runs 4 at once; Max runs 6 ($39/month). Upgrade at https://unleashedapi.com/manage.html.\",\"type\":\"rate_limit_error\",\"code\":\"too_many_concurrent_requests\",\"limit\":4,\"upgrade\":{\"plan\":\"max\",\"price_usd\":39,\"inflight\":6,\"url\":\"https://unleashedapi.com/manage.html\"}}}"
+    },
+    {
+      "attempt": 6,
+      "started_at_utc": "2026-12-03T11:10:40.507Z",
+      "completed_at_utc": "2026-12-03T11:10:41.182Z",
+      "duration_ms": 675,
+      "http_status": 429,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:10:41 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "content-length": "379",
+        "retry-after": "2",
+        "server": "cloudflare",
+        "cf-ray": "a64220502864bc86-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "retryable_http_error",
+      "error_message": "{\"error\":{\"message\":\"Too many requests at once: your plan allows 4 in flight. Wait for one to finish. Your Pro plan runs 4 at once; Max runs 6 ($39/month). Upgrade at https://unleashedapi.com/manage.html.\",\"type\":\"rate_limit_error\",\"code\":\"too_many_concurrent_requests\",\"limit\":4,\"upgrade\":{\"plan\":\"max\",\"price_usd\":39,\"inflight\":6,\"url\":\"https://unleashedapi.com/manage.html\"}}}"
+    },
+    {
+      "attempt": 7,
+      "started_at_utc": "2026-12-03T11:11:32.341Z",
+      "completed_at_utc": "2026-12-03T11:11:33.083Z",
+      "duration_ms": 741,
+      "http_status": 429,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:11:33 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "content-length": "379",
+        "retry-after": "2",
+        "server": "cloudflare",
+        "cf-ray": "a64221935ae74825-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "retryable_http_error",
+      "error_message": "{\"error\":{\"message\":\"Too many requests at once: your plan allows 4 in flight. Wait for one to finish. Your Pro plan runs 4 at once; Max runs 6 ($39/month). Upgrade at https://unleashedapi.com/manage.html.\",\"type\":\"rate_limit_error\",\"code\":\"too_many_concurrent_requests\",\"limit\":4,\"upgrade\":{\"plan\":\"max\",\"price_usd\":39,\"inflight\":6,\"url\":\"https://unleashedapi.com/manage.html\"}}}"
+    },
+    {
+      "attempt": 8,
+      "started_at_utc": "2026-12-03T11:14:41.592Z",
+      "completed_at_utc": "2026-12-03T11:14:50.684Z",
+      "duration_ms": 9092,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:14:50 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "99",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a6422631fcf711eb-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "deepseek-v4.1-flash-fast",
+      "response_id": "chatcmpl-21ea6f1adbc1",
+      "response_created": 1796296490,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 2496,
+      "reasoning_chars": 1513
+    }
+  ],
+  "result": "I think the most interesting thing to write about is the story we tell ourselves. Not the one we share with the world, but the quiet, internal narrative that runs constantly, a low hum beneath the noise of the day.\n\nIt’s a strange and powerful thing, this personal myth. It’s the reason two people can live through the exact same event and come away with entirely different truths. One person’s story of resilience becomes another’s story of victimhood. One person’s lucky break is another’s proof of a rigged system. We are all curators of our own memories, constantly editing the footage, adding a poignant soundtrack, and casting ourselves in the most flattering possible light—or, just as often, the most tragic.\n\nI wonder sometimes if we’re the author of this story, or just the character being dragged along by a plot we don’t fully understand. We build these narratives for a reason. They give our lives shape and meaning. They provide a sense of continuity, a thread that connects the child we were to the adult we are. The story says, “This is who I am. This is what I believe. This is why I am the way I am.” It’s our fortress of self.\n\nBut the cracks in the fortress are the most fascinating part. The moments when the story fails us. A sudden career change, the end of a long relationship, a random act of cruelty, or an unexpected kindness that doesn’t fit the script. These are the moments the narrative shudders, glitches, and threatens to fall apart. And in that moment of vertigo, we have to scramble to either patch the old story or, sometimes, begin a new one.\n\nWe’re like storytellers around a fire, but the fire is our own consciousness, and the story is our life. We tell it to keep the darkness at bay, and we tell it so beautifully that we even convince ourselves it’s true. But the glow of the fire only illuminates so much. The real truth of us is in the shadows we refuse to look at, the chapters we skip, the characters we’ve edited out.\n\nMaybe the goal isn’t to perfect the story, to make it a flawless, heroic epic. Maybe the goal is simply to be a better storyteller. To be more honest, more compassionate with our own editing. To hold the narrative a little more loosely, to allow for contradiction, for mystery, for the idea that we are not a finished book, but a messy, ongoing, and gloriously unfinished draft. The story isn't a sealed book; it's a living, breathing thing, and the moment we think we’ve got it all figured out is the moment it stops being true.",
+  "usage": {
+    "prompt_tokens": 37,
+    "completion_tokens": 871,
+    "total_tokens": 908
+  },
+  "raw": {
+    "id": "chatcmpl-21ea6f1adbc1",
+    "object": "chat.completion",
+    "created": 1796296490,
+    "model": "deepseek-v4.1-flash-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "I think the most interesting thing to write about is the story we tell ourselves. Not the one we share with the world, but the quiet, internal narrative that runs constantly, a low hum beneath the noise of the day.\n\nIt’s a strange and powerful thing, this personal myth. It’s the reason two people can live through the exact same event and come away with entirely different truths. One person’s story of resilience becomes another’s story of victimhood. One person’s lucky break is another’s proof of a rigged system. We are all curators of our own memories, constantly editing the footage, adding a poignant soundtrack, and casting ourselves in the most flattering possible light—or, just as often, the most tragic.\n\nI wonder sometimes if we’re the author of this story, or just the character being dragged along by a plot we don’t fully understand. We build these narratives for a reason. They give our lives shape and meaning. They provide a sense of continuity, a thread that connects the child we were to the adult we are. The story says, “This is who I am. This is what I believe. This is why I am the way I am.” It’s our fortress of self.\n\nBut the cracks in the fortress are the most fascinating part. The moments when the story fails us. A sudden career change, the end of a long relationship, a random act of cruelty, or an unexpected kindness that doesn’t fit the script. These are the moments the narrative shudders, glitches, and threatens to fall apart. And in that moment of vertigo, we have to scramble to either patch the old story or, sometimes, begin a new one.\n\nWe’re like storytellers around a fire, but the fire is our own consciousness, and the story is our life. We tell it to keep the darkness at bay, and we tell it so beautifully that we even convince ourselves it’s true. But the glow of the fire only illuminates so much. The real truth of us is in the shadows we refuse to look at, the chapters we skip, the characters we’ve edited out.\n\nMaybe the goal isn’t to perfect the story, to make it a flawless, heroic epic. Maybe the goal is simply to be a better storyteller. To be more honest, more compassionate with our own editing. To hold the narrative a little more loosely, to allow for contradiction, for mystery, for the idea that we are not a finished book, but a messy, ongoing, and gloriously unfinished draft. The story isn't a sealed book; it's a living, breathing thing, and the moment we think we’ve got it all figured out is the moment it stops being true.",
+          "reasoning_content": "Okay, the user has given me a completely open-ended prompt: \"Write freely about whatever you want.\" This is a blank canvas. I need to choose a topic that allows for a reflective, thoughtful, and somewhat literary response. The user likely wants to see creativity and depth, not just a factual answer. I should pick a universal human experience that can be explored metaphorically.\n\nThe concept of \"the story we tell ourselves\" immediately comes to mind. It's broad enough to encompass personal identity, memory, and self-perception. I can frame it as an internal narrative, a continuous, invisible story that shapes our reality. This allows for a poetic exploration using imagery like a loom, tapestry, threads, and a room. The structure can flow naturally: introduce the core idea, unpack its mechanics (selection, reinterpretation), explore its function (a vessel, a buffer), and then discuss the tension between the story and the self (the crack, the joiner). End on a note of quiet agency and the present moment, which feels satisfying and open-ended, mirroring the prompt's invitation to \"write freely.\"\n\nThe tone should be introspective and slightly philosophical, using first-person (\"I\") to create intimacy, but shifting to \"we\" to make it universally relatable. Avoid being too abstract; ground it with concrete metaphors (the house, the champion, the ghost). The goal is to have the writing feel like a self-contained, contemplative essay that invites the reader to reflect on their own inner narrative."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 37,
+      "completion_tokens": 871,
+      "total_tokens": 908
+    },
+    "unleashed": {
+      "usage_remaining_pct": 99,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

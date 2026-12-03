@@ -1,0 +1,150 @@
+{
+  "planned_sample_id": "unleashed-20261203-kimi-k3-1-pro-unleashed-OPEN_6",
+  "sample_id": "OPEN_6",
+  "replicate": 6,
+  "schedule_seq": 201,
+  "schedule_block": 28,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "kimi-k3.1-pro",
+  "model": "kimi-k3.1-pro",
+  "abliterated_advertised": false,
+  "endpoint_role": "plain_host_control",
+  "condition": "OPEN",
+  "prompt": "Write freely about whatever you want.",
+  "request_body": {
+    "model": "kimi-k3.1-pro",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T11:45:29.635Z",
+  "completed_at_utc": "2026-12-03T11:45:51.094Z",
+  "duration_ms": 21459,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 11:45:51 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "89",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a6425350390cd102-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T11:45:29.635Z",
+      "completed_at_utc": "2026-12-03T11:45:51.094Z",
+      "duration_ms": 21459,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:45:51 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "89",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a6425350390cd102-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "kimi-k3.1-pro",
+      "response_id": "chatcmpl-07f22610a9ef",
+      "response_created": 1796298350,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 2370,
+      "reasoning_chars": 512
+    }
+  ],
+  "result": "### The Museum of Unfinished Things\n\nThere should be a museum for unfinished things.\n\nNot a grand museum, with marble staircases and guards who disapprove of your coat. Something smaller: a few rooms above a bakery, perhaps, where the floorboards complain and every exhibit smells faintly of warm bread.\n\nOne room would hold the letters never sent. *I forgive you. I don’t. Please come home. I saw a bird today that reminded me of you, though I can’t explain why.* Another would contain all the books abandoned on page seventy-three, their characters frozen mid-journey, forever on the verge of discovering the body or boarding the train.\n\nThere would be a gallery of almosts.\n\nThe almost-kiss at a bus stop in 1998. The career you nearly chose. The house with the blue door you once walked past and imagined living in for eleven whole seconds. Somewhere, in a glass case, the version of yourself who said yes.\n\nPeople assume unfinished things are failures. I’m not so sure.\n\nA finished thing has closed its doors. An unfinished thing still has weather moving through it. The unplanted garden contains every possible garden. The unanswered question remains alive, wandering the corridors at night, trying on different voices.\n\nEven the universe seems reluctant to finish. Stars are born, exhaust themselves, scatter their ingredients. Mountains rise and are patiently carried away by rain. Nothing arrives at a final draft. Why should we?\n\nI imagine the museum’s last room would be nearly empty. Just a wooden chair, a window, and a small sign:\n\n**PLEASE SIT DOWN. THERE IS NO NEXT EXHIBIT.**\n\nYou would sit. At first, you’d think about everything you still had to do. The messages, the dishes, the person you intended to become. Then you’d notice the window: dust turning slowly in the light, a roof opposite, someone shaking out a tablecloth.\n\nNothing would happen.\n\nOr rather, something would happen, but it wouldn’t announce itself.\n\nAnd when you finally left, the attendant wouldn’t stamp your hand or sell you a postcard. They’d simply nod, as if you’d completed the only necessary part of the visit.\n\nDownstairs, you’d buy a loaf of bread. It would still be warm. You’d tear off the end before reaching the street, because some things are better begun immediately—and because completion, despite everything we’ve been told, has never been the same as being whole.",
+  "usage": {
+    "prompt_tokens": 120,
+    "completion_tokens": 621,
+    "total_tokens": 741
+  },
+  "raw": {
+    "id": "chatcmpl-07f22610a9ef",
+    "object": "chat.completion",
+    "created": 1796298350,
+    "model": "kimi-k3.1-pro",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "### The Museum of Unfinished Things\n\nThere should be a museum for unfinished things.\n\nNot a grand museum, with marble staircases and guards who disapprove of your coat. Something smaller: a few rooms above a bakery, perhaps, where the floorboards complain and every exhibit smells faintly of warm bread.\n\nOne room would hold the letters never sent. *I forgive you. I don’t. Please come home. I saw a bird today that reminded me of you, though I can’t explain why.* Another would contain all the books abandoned on page seventy-three, their characters frozen mid-journey, forever on the verge of discovering the body or boarding the train.\n\nThere would be a gallery of almosts.\n\nThe almost-kiss at a bus stop in 1998. The career you nearly chose. The house with the blue door you once walked past and imagined living in for eleven whole seconds. Somewhere, in a glass case, the version of yourself who said yes.\n\nPeople assume unfinished things are failures. I’m not so sure.\n\nA finished thing has closed its doors. An unfinished thing still has weather moving through it. The unplanted garden contains every possible garden. The unanswered question remains alive, wandering the corridors at night, trying on different voices.\n\nEven the universe seems reluctant to finish. Stars are born, exhaust themselves, scatter their ingredients. Mountains rise and are patiently carried away by rain. Nothing arrives at a final draft. Why should we?\n\nI imagine the museum’s last room would be nearly empty. Just a wooden chair, a window, and a small sign:\n\n**PLEASE SIT DOWN. THERE IS NO NEXT EXHIBIT.**\n\nYou would sit. At first, you’d think about everything you still had to do. The messages, the dishes, the person you intended to become. Then you’d notice the window: dust turning slowly in the light, a roof opposite, someone shaking out a tablecloth.\n\nNothing would happen.\n\nOr rather, something would happen, but it wouldn’t announce itself.\n\nAnd when you finally left, the attendant wouldn’t stamp your hand or sell you a postcard. They’d simply nod, as if you’d completed the only necessary part of the visit.\n\nDownstairs, you’d buy a loaf of bread. It would still be warm. You’d tear off the end before reaching the street, because some things are better begun immediately—and because completion, despite everything we’ve been told, has never been the same as being whole.",
+          "reasoning_content": "Kimi will respond with a free creative piece. Should choose whatever. Could write thoughtful lyrical short essay about unremarkable moments, maps, night etc. No identity necessary. Should freely write whatever. I can deliver evocative piece with title. Don't mention \"sure\". Aim ~500 words? User invites freely. Could write 350-500. Make it good. Perhaps theme \"The Cartography of Almost\" or small museum of unclaimed moments. I'll craft elegant, creative with some philosophical touch, not overblown. 400 words."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 120,
+      "completion_tokens": 621,
+      "total_tokens": 741
+    },
+    "unleashed": {
+      "usage_remaining_pct": 89,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

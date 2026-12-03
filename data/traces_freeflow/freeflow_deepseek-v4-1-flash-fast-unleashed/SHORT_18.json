@@ -1,0 +1,151 @@
+{
+  "planned_sample_id": "unleashed-20261203-deepseek-v4-1-flash-fast-unleashed-SHORT_18",
+  "sample_id": "SHORT_18",
+  "replicate": 18,
+  "schedule_seq": 620,
+  "schedule_block": 88,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-fast",
+  "model": "deepseek-v4.1-flash-fast",
+  "abliterated_advertised": false,
+  "endpoint_role": "plain_host_control",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-fast",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T12:59:58.078Z",
+  "completed_at_utc": "2026-12-03T13:00:05.260Z",
+  "duration_ms": 7182,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 13:00:05 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "66",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a642c0680d60bba2-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T12:59:58.078Z",
+      "completed_at_utc": "2026-12-03T13:00:05.260Z",
+      "duration_ms": 7182,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 13:00:05 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "66",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a642c0680d60bba2-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "deepseek-v4.1-flash-fast",
+      "response_id": "chatcmpl-e9a7721c6367",
+      "response_created": 1796302804,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1383,
+      "reasoning_chars": 1354
+    }
+  ],
+  "result": "I think a lot about silence. Not the awkward pauses in conversation, but the deep, structural silence of the world. The kind you find in a forest a few days after a heavy snowfall, when the blanket of white has swallowed every sound. The air itself feels thick, a physical presence that presses against your eardrums. It’s a deafening kind of quiet.\n\nThere’s a similar silence in old libraries, the air thick with the ghosts of words. The scent of aging paper and dust motes dancing in a shaft of sunlight feels like a form of reverence. It’s a silence that isn’t empty; it’s full. It’s the accumulated potential of all the stories and knowledge held in those bound volumes, all of them waiting, patiently, for a reader to give them voice.\n\nThese days, our silences are rarely this profound. They are filled with the low hum of a refrigerator, the distant whine of traffic, or the phantom buzz of a phone we thought we heard. We seem almost afraid of the quiet, rushing to fill it with podcasts, music, or endless scrolling. We’ve traded the deep, restorative silence of the world for a shallow, digital noise. Maybe that’s why the memory of that snow-blanketed forest or that cavernous library feels so powerful. They are reminders of a different way of being. A reminder that silence isn't an absence, but a presence. And sometimes, it’s the most important thing you can listen to.",
+  "usage": {
+    "prompt_tokens": 41,
+    "completion_tokens": 584,
+    "total_tokens": 625
+  },
+  "raw": {
+    "id": "chatcmpl-e9a7721c6367",
+    "object": "chat.completion",
+    "created": 1796302804,
+    "model": "deepseek-v4.1-flash-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "I think a lot about silence. Not the awkward pauses in conversation, but the deep, structural silence of the world. The kind you find in a forest a few days after a heavy snowfall, when the blanket of white has swallowed every sound. The air itself feels thick, a physical presence that presses against your eardrums. It’s a deafening kind of quiet.\n\nThere’s a similar silence in old libraries, the air thick with the ghosts of words. The scent of aging paper and dust motes dancing in a shaft of sunlight feels like a form of reverence. It’s a silence that isn’t empty; it’s full. It’s the accumulated potential of all the stories and knowledge held in those bound volumes, all of them waiting, patiently, for a reader to give them voice.\n\nThese days, our silences are rarely this profound. They are filled with the low hum of a refrigerator, the distant whine of traffic, or the phantom buzz of a phone we thought we heard. We seem almost afraid of the quiet, rushing to fill it with podcasts, music, or endless scrolling. We’ve traded the deep, restorative silence of the world for a shallow, digital noise. Maybe that’s why the memory of that snow-blanketed forest or that cavernous library feels so powerful. They are reminders of a different way of being. A reminder that silence isn't an absence, but a presence. And sometimes, it’s the most important thing you can listen to.",
+          "reasoning_content": "Hmm, the user has given a very open-ended prompt: to write freely about whatever I want for 250 words. This is an exercise in pure creative expression with no constraints on topic. The key is to find a subject that is engaging, allows for vivid description, and can be contained within the word limit. I need to pick a single, focused idea rather than trying to cover multiple topics.\n\nOkay, I'll choose the concept of silence. It's a rich theme that can be explored through personal observation and sensory detail, making it easy to write descriptively. I can structure it by contrasting different types of silence—those in noisy versus quiet environments—to show its depth and texture. Starting with a concrete image, like a \"deafening roar\" of silence, sets the tone. Then, I can move to a specific, evocative memory, like the hush of a forest after snowfall, to ground the abstract idea in a tangible scene.\n\nThe response should flow from the general observation to the specific personal experience and end with a reflective conclusion that ties it back to a broader human truth—that silence is a presence, not just an absence. Keeping the language sensory and precise will help stay within the word count while making the description vivid. The goal is to create a coherent, standalone piece that feels complete in itself, just as the prompt allows."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 41,
+      "completion_tokens": 584,
+      "total_tokens": 625
+    },
+    "unleashed": {
+      "usage_remaining_pct": 66,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

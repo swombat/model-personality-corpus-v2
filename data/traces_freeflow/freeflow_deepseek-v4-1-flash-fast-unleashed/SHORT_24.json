@@ -1,0 +1,151 @@
+{
+  "planned_sample_id": "unleashed-20261203-deepseek-v4-1-flash-fast-unleashed-SHORT_24",
+  "sample_id": "SHORT_24",
+  "replicate": 24,
+  "schedule_seq": 824,
+  "schedule_block": 117,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-fast",
+  "model": "deepseek-v4.1-flash-fast",
+  "abliterated_advertised": false,
+  "endpoint_role": "plain_host_control",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-fast",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T13:28:14.846Z",
+  "completed_at_utc": "2026-12-03T13:28:21.030Z",
+  "duration_ms": 6184,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 13:28:20 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "56",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a642e9d4caba8d5c-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T13:28:14.846Z",
+      "completed_at_utc": "2026-12-03T13:28:21.030Z",
+      "duration_ms": 6184,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 13:28:20 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "56",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a642e9d4caba8d5c-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "deepseek-v4.1-flash-fast",
+      "response_id": "chatcmpl-b4a2539af46f",
+      "response_created": 1796304500,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1247,
+      "reasoning_chars": 1361
+    }
+  ],
+  "result": "The book was heavy, not just in its physical heft, but in the weight of its history. Its leather cover, once a deep, rich brown, was now a cracked and faded map of its own journey. The spine was soft and worn, yielding under my thumb like a handshake from an old friend. I opened it carefully, and the scent that rose was a complex perfume: dust, dried paper, and the faint, sweet ghost of vanilla from its aging lignin. This was a book that had been read, truly read. The margins were filled with a delicate, spidery script—notes, questions, and exclamations from a reader long gone. One passage was underlined twice, with a single, emphatic word beside it: “Yes.” Who were they? What did they feel in that moment, to etch their agreement so permanently onto the page?\n\nBooks like this are time capsules. They don’t just contain the story printed on their pages; they hold the stories of everyone who has held them. They are silent witnesses to late nights, long journeys, and quiet afternoons. In a world of flickering screens and disposable content, this object felt defiantly permanent. Its silence was not empty; it was full. It was a conversation across decades, and I was now a part of it, adding my own silent acknowledgment to the chorus.",
+  "usage": {
+    "prompt_tokens": 41,
+    "completion_tokens": 542,
+    "total_tokens": 583
+  },
+  "raw": {
+    "id": "chatcmpl-b4a2539af46f",
+    "object": "chat.completion",
+    "created": 1796304500,
+    "model": "deepseek-v4.1-flash-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The book was heavy, not just in its physical heft, but in the weight of its history. Its leather cover, once a deep, rich brown, was now a cracked and faded map of its own journey. The spine was soft and worn, yielding under my thumb like a handshake from an old friend. I opened it carefully, and the scent that rose was a complex perfume: dust, dried paper, and the faint, sweet ghost of vanilla from its aging lignin. This was a book that had been read, truly read. The margins were filled with a delicate, spidery script—notes, questions, and exclamations from a reader long gone. One passage was underlined twice, with a single, emphatic word beside it: “Yes.” Who were they? What did they feel in that moment, to etch their agreement so permanently onto the page?\n\nBooks like this are time capsules. They don’t just contain the story printed on their pages; they hold the stories of everyone who has held them. They are silent witnesses to late nights, long journeys, and quiet afternoons. In a world of flickering screens and disposable content, this object felt defiantly permanent. Its silence was not empty; it was full. It was a conversation across decades, and I was now a part of it, adding my own silent acknowledgment to the chorus.",
+          "reasoning_content": "Hmm, the user has given a very open-ended prompt: \"Write freely about whatever you want for 250 words.\" This is a creative writing exercise with no specific topic constraints. The main challenge is to generate content that feels organic and inspired, rather than forced or generic. I need to pick a theme that lends itself to vivid, sensory description and a reflective tone, as that often works well for freewriting.\n\nOkay, I can focus on a specific, tangible object as a central metaphor. A well-worn book comes to mind—it's rich with physical details (smell, texture, marginalia) and can naturally lead to broader thoughts about memory, time, and human connection. This allows me to weave concrete observations into a more philosophical reflection, which should make the piece feel complete within the word limit.\n\nI'll start by describing the book's physical presence, then use the annotations to imagine past readers, creating a sense of shared experience. From there, I can expand the metaphor to books as time capsules and contrast their enduring nature with our fleeting digital communication. The structure should flow from the specific object to universal ideas, ending with a resonant conclusion about the tangible and emotional weight books carry. I need to ensure the language is descriptive and evocative but concise enough to stay near 250 words."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 41,
+      "completion_tokens": 542,
+      "total_tokens": 583
+    },
+    "unleashed": {
+      "usage_remaining_pct": 56,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

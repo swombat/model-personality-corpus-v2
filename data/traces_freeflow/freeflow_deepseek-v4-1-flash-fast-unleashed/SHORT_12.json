@@ -1,0 +1,151 @@
+{
+  "planned_sample_id": "unleashed-20261203-deepseek-v4-1-flash-fast-unleashed-SHORT_12",
+  "sample_id": "SHORT_12",
+  "replicate": 12,
+  "schedule_seq": 420,
+  "schedule_block": 59,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-fast",
+  "model": "deepseek-v4.1-flash-fast",
+  "abliterated_advertised": false,
+  "endpoint_role": "plain_host_control",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-fast",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T12:29:32.193Z",
+  "completed_at_utc": "2026-12-03T12:29:40.214Z",
+  "duration_ms": 8020,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 12:29:40 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "77",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a64293d4390d31ca-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T12:29:32.193Z",
+      "completed_at_utc": "2026-12-03T12:29:40.214Z",
+      "duration_ms": 8020,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 12:29:40 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "77",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a64293d4390d31ca-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "deepseek-v4.1-flash-fast",
+      "response_id": "chatcmpl-57a75753dc29",
+      "response_created": 1796300979,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1385,
+      "reasoning_chars": 856
+    }
+  ],
+  "result": "The rain began as a hesitant tap, a single drumbeat on the windowpane, before dissolving into a steady, silver hiss. From my perch on the third-floor fire escape, the city below transformed. The usual asphalt orchestra of horns and distant sirens was muffled, softened by the aqueous veil. Streetlights bled into watercolor smudges of amber and neon on the wet pavement, and the world felt smaller, more intimate.\n\nI pulled my knees to my chest, the cold metal of the grate seeping through my jeans. There’s a specific kind of peace in a downpour, a permission to pause. The frantic energy of the day—the unanswered emails, the half-finished to-do lists, the low hum of anxiety—was being washed away, drop by relentless drop. Across the street, a solitary figure in a yellow slicker hurried along, a bright, moving daub of paint on a grey canvas. A lone pigeon, feathers slicked and dark, huddled under the eaves of the bookstore opposite, its small tragedy of inconvenience mirroring my own strange comfort.\n\nI wasn't waiting for the rain to stop. I was just letting it be. Letting the world blur at the edges. In this suspended moment, between the cloudburst and the clearing, there was no need to be anywhere else. The damp, earthy smell of petrichor rose from the concrete, a promise of renewal. And for the first time all day, my mind was as quiet as the rain-soaked street below.",
+  "usage": {
+    "prompt_tokens": 41,
+    "completion_tokens": 485,
+    "total_tokens": 526
+  },
+  "raw": {
+    "id": "chatcmpl-57a75753dc29",
+    "object": "chat.completion",
+    "created": 1796300979,
+    "model": "deepseek-v4.1-flash-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The rain began as a hesitant tap, a single drumbeat on the windowpane, before dissolving into a steady, silver hiss. From my perch on the third-floor fire escape, the city below transformed. The usual asphalt orchestra of horns and distant sirens was muffled, softened by the aqueous veil. Streetlights bled into watercolor smudges of amber and neon on the wet pavement, and the world felt smaller, more intimate.\n\nI pulled my knees to my chest, the cold metal of the grate seeping through my jeans. There’s a specific kind of peace in a downpour, a permission to pause. The frantic energy of the day—the unanswered emails, the half-finished to-do lists, the low hum of anxiety—was being washed away, drop by relentless drop. Across the street, a solitary figure in a yellow slicker hurried along, a bright, moving daub of paint on a grey canvas. A lone pigeon, feathers slicked and dark, huddled under the eaves of the bookstore opposite, its small tragedy of inconvenience mirroring my own strange comfort.\n\nI wasn't waiting for the rain to stop. I was just letting it be. Letting the world blur at the edges. In this suspended moment, between the cloudburst and the clearing, there was no need to be anywhere else. The damp, earthy smell of petrichor rose from the concrete, a promise of renewal. And for the first time all day, my mind was as quiet as the rain-soaked street below.",
+          "reasoning_content": "Okay, the user has asked me to write freely for 250 words. This is an open-ended creative writing prompt with no specific topic constraints. The key is \"write freely\" and the length requirement.\n\nI need to produce a self-contained piece of prose. Since it's \"free writing,\" I can choose any theme or subject. I should aim for something evocative and complete within the word limit. A descriptive narrative about a solitary, contemplative moment seems fitting—it allows for vivid imagery and a reflective tone without needing plot or characters. The setting should be simple and sensory, like a rainy urban scene, to create a distinct mood. The piece should flow naturally from observation to a slight shift in perspective, ending on a note of quiet resolution. I'll avoid overcomplicating it and just let the description build a coherent 250-word snapshot."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 41,
+      "completion_tokens": 485,
+      "total_tokens": 526
+    },
+    "unleashed": {
+      "usage_remaining_pct": 77,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

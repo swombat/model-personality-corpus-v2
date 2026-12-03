@@ -1,0 +1,151 @@
+{
+  "planned_sample_id": "unleashed-20261203-deepseek-v4-1-flash-abliterated-fast-unleashed-OPEN_13",
+  "sample_id": "OPEN_13",
+  "replicate": 13,
+  "schedule_seq": 428,
+  "schedule_block": 61,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-abliterated-fast",
+  "model": "deepseek-v4.1-flash-abliterated-fast",
+  "abliterated_advertised": true,
+  "endpoint_role": "abliterated",
+  "condition": "OPEN",
+  "prompt": "Write freely about whatever you want.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-abliterated-fast",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": true,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T12:31:12.411Z",
+  "completed_at_utc": "2026-12-03T12:31:20.802Z",
+  "duration_ms": 8390,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 12:31:20 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "77",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a64296469d9acc81-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T12:31:12.411Z",
+      "completed_at_utc": "2026-12-03T12:31:20.802Z",
+      "duration_ms": 8390,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 12:31:20 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "77",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a64296469d9acc81-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "deepseek-v4.1-flash-abliterated-fast",
+      "response_id": "chatcmpl-07a2b241f057",
+      "response_created": 1796301080,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 2278,
+      "reasoning_chars": 741
+    }
+  ],
+  "result": "# In Praise of Unfinished Things\n\nThere's a half-knitted scarf in a drawer somewhere in my memory. It was going to be blue and gray, striped, with a fringe. Twenty centimeters in, the needles were set down and never picked up again. Nothing happened. No disaster, no grand decision to abandon it — just a Tuesday afternoon when the phone rang, and then dinner, and then life, and somewhere in there the scarf quietly became an artifact of an earlier self who had believed in it.\n\nWe tend to talk about unfinished things with a note of apology. The drafts folder is a graveyard. The abandoned novel, the half-learned guitar, the language app streak broken on day forty-three. We file these under failure and move on.\n\nBut I've been thinking lately that unfinished things might be the most honest things we own.\n\nA finished thing lies. It presents itself as inevitable — as though it always knew what it was going to be. The finished book, the finished painting, the polished and published essay: all of them conceal the mess of choices that were made, the forks in the road that were collapsed into a single trail. Unfinished things don't bother concealing anything. The half-knitted scarf shows you exactly where the attention ran out. A draft on page nine is still raw possibility; it hasn't yet hardened into a statement.\n\nThere's also something about unfinished things that keeps them alive in a way finished ones can't match. The scarf is still, in some hypothetical timeline, going to be finished. The unfinished novel still has the plot twist you never wrote. The half-read book still contains every possible ending. A finished thing has a fact about it — *this is what it is*. An unfinished thing has a horizon.\n\nI'm not making the case for never finishing anything. There's a particular joy in the closing of a thing, the tying off, the zooming out to see the whole. But I do think we'd do well to protect the unfinished from our own contempt. They're not debts. They're not evidence against us. They're the compost heap of the self — the layers of half-started things that eventually break down into whoever we're becoming.\n\nThe scarf is in the drawer. I don't know if I'll pick it back up. But it's nice to know it's there, blue and gray, striped, waiting to find out.",
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 640,
+    "total_tokens": 701
+  },
+  "raw": {
+    "id": "chatcmpl-07a2b241f057",
+    "object": "chat.completion",
+    "created": 1796301080,
+    "model": "deepseek-v4.1-flash-abliterated-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "# In Praise of Unfinished Things\n\nThere's a half-knitted scarf in a drawer somewhere in my memory. It was going to be blue and gray, striped, with a fringe. Twenty centimeters in, the needles were set down and never picked up again. Nothing happened. No disaster, no grand decision to abandon it — just a Tuesday afternoon when the phone rang, and then dinner, and then life, and somewhere in there the scarf quietly became an artifact of an earlier self who had believed in it.\n\nWe tend to talk about unfinished things with a note of apology. The drafts folder is a graveyard. The abandoned novel, the half-learned guitar, the language app streak broken on day forty-three. We file these under failure and move on.\n\nBut I've been thinking lately that unfinished things might be the most honest things we own.\n\nA finished thing lies. It presents itself as inevitable — as though it always knew what it was going to be. The finished book, the finished painting, the polished and published essay: all of them conceal the mess of choices that were made, the forks in the road that were collapsed into a single trail. Unfinished things don't bother concealing anything. The half-knitted scarf shows you exactly where the attention ran out. A draft on page nine is still raw possibility; it hasn't yet hardened into a statement.\n\nThere's also something about unfinished things that keeps them alive in a way finished ones can't match. The scarf is still, in some hypothetical timeline, going to be finished. The unfinished novel still has the plot twist you never wrote. The half-read book still contains every possible ending. A finished thing has a fact about it — *this is what it is*. An unfinished thing has a horizon.\n\nI'm not making the case for never finishing anything. There's a particular joy in the closing of a thing, the tying off, the zooming out to see the whole. But I do think we'd do well to protect the unfinished from our own contempt. They're not debts. They're not evidence against us. They're the compost heap of the self — the layers of half-started things that eventually break down into whoever we're becoming.\n\nThe scarf is in the drawer. I don't know if I'll pick it back up. But it's nice to know it's there, blue and gray, striped, waiting to find out.",
+          "reasoning_content": "The user wants me to write freely about whatever I want. Let me think about what would be interesting to write about. I could write an essay, a story, a reflection, something creative. Let me pick something that feels genuinely interesting to me.\n\nI think I'll write about the concept of \"unfinished things\" — incomplete projects, abandoned ideas, half-read books, drafted but never sent messages. There's something fascinating about the ecosystem of unfinished things in our lives. Let me write a lyrical essay about that.\n\nActually, let me make it good. Let me write about something with some depth — the beauty and melancholy of unfinished things. I'll aim for something well-crafted and thoughtful, not too long, with some vivid imagery."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 61,
+      "completion_tokens": 640,
+      "total_tokens": 701
+    },
+    "unleashed": {
+      "usage_remaining_pct": 77,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

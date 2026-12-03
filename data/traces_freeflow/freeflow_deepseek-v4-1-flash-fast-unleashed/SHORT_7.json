@@ -1,0 +1,151 @@
+{
+  "planned_sample_id": "unleashed-20261203-deepseek-v4-1-flash-fast-unleashed-SHORT_7",
+  "sample_id": "SHORT_7",
+  "replicate": 7,
+  "schedule_seq": 240,
+  "schedule_block": 34,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-fast",
+  "model": "deepseek-v4.1-flash-fast",
+  "abliterated_advertised": false,
+  "endpoint_role": "plain_host_control",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-fast",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T11:54:53.698Z",
+  "completed_at_utc": "2026-12-03T11:55:10.236Z",
+  "duration_ms": 16538,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 11:55:10 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "87",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a6426115abb8c516-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T11:54:53.698Z",
+      "completed_at_utc": "2026-12-03T11:55:10.236Z",
+      "duration_ms": 16538,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:55:10 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "87",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a6426115abb8c516-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "deepseek-v4.1-flash-fast",
+      "response_id": "chatcmpl-07b07f3ca8a4",
+      "response_created": 1796298909,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1309,
+      "reasoning_chars": 1158
+    }
+  ],
+  "result": "I think a lot about silence. Not the awkward kind that hangs between two people who have run out of things to say, but the deep, resonant silence of a world without us. I imagine a forest a thousand years after the last human has left. The silence there wouldn't be empty; it would be a substance, thick and humming with the quiet industry of roots and insects. It’s a sound I’ll never hear, a frequency of peace that feels both terrifying and holy.\n\nOur own world is so terrified of this quiet. We fill every crack with notifications, with podcasts, with the low-grade anxiety of a 24-hour news cycle. We have traded the profound silence for a frantic, shallow noise. We are rarely, if ever, truly alone with our own thoughts. It feels like we're running from something, and I suspect that something is the very silence we've lost.\n\nThere’s a certain bravery in seeking it out, in turning off the phone and just sitting. At first, the mind panics, reaching for the familiar distractions. But if you wait, the noise subsides. And in that quiet, you can finally hear the smaller, more important things: the hum of your own existence, the whisper of intuition, the simple, profound rhythm of a single breath. In that space, you’re not lonely. You’re just… there. And that feels like the most honest place to be.",
+  "usage": {
+    "prompt_tokens": 41,
+    "completion_tokens": 524,
+    "total_tokens": 565
+  },
+  "raw": {
+    "id": "chatcmpl-07b07f3ca8a4",
+    "object": "chat.completion",
+    "created": 1796298909,
+    "model": "deepseek-v4.1-flash-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "I think a lot about silence. Not the awkward kind that hangs between two people who have run out of things to say, but the deep, resonant silence of a world without us. I imagine a forest a thousand years after the last human has left. The silence there wouldn't be empty; it would be a substance, thick and humming with the quiet industry of roots and insects. It’s a sound I’ll never hear, a frequency of peace that feels both terrifying and holy.\n\nOur own world is so terrified of this quiet. We fill every crack with notifications, with podcasts, with the low-grade anxiety of a 24-hour news cycle. We have traded the profound silence for a frantic, shallow noise. We are rarely, if ever, truly alone with our own thoughts. It feels like we're running from something, and I suspect that something is the very silence we've lost.\n\nThere’s a certain bravery in seeking it out, in turning off the phone and just sitting. At first, the mind panics, reaching for the familiar distractions. But if you wait, the noise subsides. And in that quiet, you can finally hear the smaller, more important things: the hum of your own existence, the whisper of intuition, the simple, profound rhythm of a single breath. In that space, you’re not lonely. You’re just… there. And that feels like the most honest place to be.",
+          "reasoning_content": "Okay, the user is asking me to write freely about anything for 250 words. This is a straightforward creative writing prompt with no specific constraints on topic. The user likely wants to see a sample of my own writing style or perhaps just a demonstration of freeform composition. I can choose any subject I like.\n\nI should pick a topic that allows for some descriptive and reflective writing, something that feels personal or observational. The concept of silence in modern life comes to mind—it's a rich theme that allows for contrast between noise and quiet, technology and nature. I can frame it as a reflection on how we avoid silence and why it might be valuable.\n\nI'll start by contrasting the pervasive digital noise with the rare moments of true quiet. Then, I can explore the initial discomfort of silence and shift to the idea of it being a space for self-awareness and mental clarity. I should end by suggesting silence isn't empty but \"full\" of potential, bringing the reflection to a cohesive close. The tone should be thoughtful and slightly poetic, but not overly formal. I'll aim for around 250 words, so I need to be concise but evocative."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 41,
+      "completion_tokens": 524,
+      "total_tokens": 565
+    },
+    "unleashed": {
+      "usage_remaining_pct": 87,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

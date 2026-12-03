@@ -1,0 +1,150 @@
+{
+  "planned_sample_id": "unleashed-20261203-glm-5-3-flash-abliterated-unleashed-SHORT_11",
+  "sample_id": "SHORT_11",
+  "replicate": 11,
+  "schedule_seq": 354,
+  "schedule_block": 50,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "glm-5.3-flash-abliterated",
+  "model": "glm-5.3-flash-abliterated",
+  "abliterated_advertised": true,
+  "endpoint_role": "abliterated",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "glm-5.3-flash-abliterated",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": true,
+      "reasoning_efforts": [
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T12:29:37.347Z",
+  "completed_at_utc": "2026-12-03T12:29:43.198Z",
+  "duration_ms": 5850,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 12:29:43 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "77",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a64293f47af18d5c-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T12:29:37.347Z",
+      "completed_at_utc": "2026-12-03T12:29:43.198Z",
+      "duration_ms": 5850,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 12:29:43 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "77",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a64293f47af18d5c-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "glm-5.3-flash-abliterated",
+      "response_id": "chatcmpl-f6d4aef0aaf8",
+      "response_created": 1796300982,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1475,
+      "reasoning_chars": 23
+    }
+  ],
+  "result": "The lighthouse keeper's cat had opinions about the sea. This much was clear to Marisol every morning when she found the gray tabby sitting on the eastern railing, tail wrapped around her feet like a scarf, staring at the horizon with the intensity of someone who had been wronged by it personally.\n\n\"You can't fight the ocean,\" Marisol told her, carrying coffee out to the gallery. The cat didn't blink. \"Nobody can fight the ocean.\"\n\nThe storm had come through three nights ago, and the light had held, as it always held, sweeping its patient beam across water that wanted to swallow every boat foolish enough to cross it. Marisol had inherited this post from her father, who inherited it from his mother, and somewhere in that chain of keepers, the job had stopped being about the light and started being about the watching—the ritual of it, the daily confirmation that the sea was still there, still enormous, still indifferent.\n\nThe cat—Ondine, though she answered to nothing—finally turned her head. A gull had landed on the rocks below, and this, apparently, was the real affront.\n\nMarisol laughed and went inside to log the weather. Wind: twelve knots, northwest. Visibility: fair. The entries had become a kind of prayer over the years, each line a small declaration: I am here, I saw it, the light still turns.\n\nShe wondered, sometimes, who would inherit this after her. Then she looked at Ondine, who was asleep now, unbothered, and decided the question could wait.",
+  "usage": {
+    "prompt_tokens": 43,
+    "completion_tokens": 329,
+    "total_tokens": 372
+  },
+  "raw": {
+    "id": "chatcmpl-f6d4aef0aaf8",
+    "object": "chat.completion",
+    "created": 1796300982,
+    "model": "glm-5.3-flash-abliterated",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The lighthouse keeper's cat had opinions about the sea. This much was clear to Marisol every morning when she found the gray tabby sitting on the eastern railing, tail wrapped around her feet like a scarf, staring at the horizon with the intensity of someone who had been wronged by it personally.\n\n\"You can't fight the ocean,\" Marisol told her, carrying coffee out to the gallery. The cat didn't blink. \"Nobody can fight the ocean.\"\n\nThe storm had come through three nights ago, and the light had held, as it always held, sweeping its patient beam across water that wanted to swallow every boat foolish enough to cross it. Marisol had inherited this post from her father, who inherited it from his mother, and somewhere in that chain of keepers, the job had stopped being about the light and started being about the watching—the ritual of it, the daily confirmation that the sea was still there, still enormous, still indifferent.\n\nThe cat—Ondine, though she answered to nothing—finally turned her head. A gull had landed on the rocks below, and this, apparently, was the real affront.\n\nMarisol laughed and went inside to log the weather. Wind: twelve knots, northwest. Visibility: fair. The entries had become a kind of prayer over the years, each line a small declaration: I am here, I saw it, the light still turns.\n\nShe wondered, sometimes, who would inherit this after her. Then she looked at Ondine, who was asleep now, unbothered, and decided the question could wait.",
+          "reasoning_content": "Write 250 words freely."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 43,
+      "completion_tokens": 329,
+      "total_tokens": 372
+    },
+    "unleashed": {
+      "usage_remaining_pct": 77,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

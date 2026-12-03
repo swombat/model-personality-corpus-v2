@@ -1,0 +1,205 @@
+{
+  "planned_sample_id": "unleashed-20261203-deepseek-v4-1-flash-fast-unleashed-MID_2",
+  "sample_id": "MID_2",
+  "replicate": 2,
+  "schedule_seq": 42,
+  "schedule_block": 5,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-fast",
+  "model": "deepseek-v4.1-flash-fast",
+  "abliterated_advertised": false,
+  "endpoint_role": "plain_host_control",
+  "condition": "MID",
+  "prompt": "Write freely about whatever you want for 1000 words.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-fast",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 1000 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T11:11:06.081Z",
+  "completed_at_utc": "2026-12-03T11:11:33.097Z",
+  "duration_ms": 27016,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 11:11:33 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "99",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a64220ef4aa9a13b-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 4,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T11:09:49.319Z",
+      "completed_at_utc": "2026-12-03T11:09:50.033Z",
+      "duration_ms": 714,
+      "http_status": 429,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:09:50 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "content-length": "379",
+        "retry-after": "2",
+        "server": "cloudflare",
+        "cf-ray": "a6421f0f58208d65-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "retryable_http_error",
+      "error_message": "{\"error\":{\"message\":\"Too many requests at once: your plan allows 4 in flight. Wait for one to finish. Your Pro plan runs 4 at once; Max runs 6 ($39/month). Upgrade at https://unleashedapi.com/manage.html.\",\"type\":\"rate_limit_error\",\"code\":\"too_many_concurrent_requests\",\"limit\":4,\"upgrade\":{\"plan\":\"max\",\"price_usd\":39,\"inflight\":6,\"url\":\"https://unleashedapi.com/manage.html\"}}}"
+    },
+    {
+      "attempt": 2,
+      "started_at_utc": "2026-12-03T11:10:15.053Z",
+      "completed_at_utc": "2026-12-03T11:10:15.542Z",
+      "duration_ms": 489,
+      "http_status": 429,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:10:15 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "content-length": "379",
+        "retry-after": "2",
+        "server": "cloudflare",
+        "cf-ray": "a6421fb09d5b7601-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "retryable_http_error",
+      "error_message": "{\"error\":{\"message\":\"Too many requests at once: your plan allows 4 in flight. Wait for one to finish. Your Pro plan runs 4 at once; Max runs 6 ($39/month). Upgrade at https://unleashedapi.com/manage.html.\",\"type\":\"rate_limit_error\",\"code\":\"too_many_concurrent_requests\",\"limit\":4,\"upgrade\":{\"plan\":\"max\",\"price_usd\":39,\"inflight\":6,\"url\":\"https://unleashedapi.com/manage.html\"}}}"
+    },
+    {
+      "attempt": 3,
+      "started_at_utc": "2026-12-03T11:10:40.496Z",
+      "completed_at_utc": "2026-12-03T11:10:51.026Z",
+      "duration_ms": 10530,
+      "http_status": 429,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:10:50 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "content-length": "379",
+        "retry-after": "2",
+        "server": "cloudflare",
+        "cf-ray": "a642204fced96865-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "retryable_http_error",
+      "error_message": "{\"error\":{\"message\":\"Too many requests at once: your plan allows 4 in flight. Wait for one to finish. Your Pro plan runs 4 at once; Max runs 6 ($39/month). Upgrade at https://unleashedapi.com/manage.html.\",\"type\":\"rate_limit_error\",\"code\":\"too_many_concurrent_requests\",\"limit\":4,\"upgrade\":{\"plan\":\"max\",\"price_usd\":39,\"inflight\":6,\"url\":\"https://unleashedapi.com/manage.html\"}}}"
+    },
+    {
+      "attempt": 4,
+      "started_at_utc": "2026-12-03T11:11:06.081Z",
+      "completed_at_utc": "2026-12-03T11:11:33.097Z",
+      "duration_ms": 27016,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:11:33 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "99",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a64220ef4aa9a13b-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "deepseek-v4.1-flash-fast",
+      "response_id": "chatcmpl-14d6da13dd14",
+      "response_created": 1796296292,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 5919,
+      "reasoning_chars": 2143
+    }
+  ],
+  "result": "The house is quiet now, save for the gentle hum of the refrigerator and the occasional groan of the floorboards settling. It’s a sound I’ve come to know well, the sound of a space holding its breath. On the desk in front of me, a single piece of paper lies blank, a stark white rectangle against the warm wood grain. The cursor on my laptop screen blinks with a maddening, metronomic rhythm, a digital heartbeat waiting for a pulse. I’ve been staring at it for what feels like an hour. This is the classic image of writer’s block, a cliché I’ve always sworn I’d avoid. I used to think it was a myth, a convenient excuse for procrastination. But tonight, it feels less like a block and more like a vast, empty canyon between my intention and my expression. The words are there, somewhere, floating in the ether, but they refuse to be caught.\n\nI push back from the desk, the chair’s wheels squeaking in protest, and walk to the window. This has become a nightly ritual, a small pilgrimage from the sterile glow of the screen to the cool, dark glass. Outside, the world is rendered in shades of charcoal and ink, punctuated by the warm, scattered light of other people’s lives. A single window across the way glows amber, a small diorama of domesticity. I can’t see who’s inside, but I can imagine them. Perhaps someone is reading a book, curled up in a worn armchair. Perhaps a couple is having a quiet, late-night conversation, their words too soft to carry across the courtyard. Perhaps someone else is also standing at their window, looking out at my window, and we are two silent observers, each a mystery to the other.\n\nThis window-watching is a form of quiet voyeurism, a way of remembering that I am one small part of a much larger, breathing entity. My own struggles, my own blank page, feel both monumentally important and utterly insignificant. It’s a comforting paradox. The world does not stop for my writer’s block. The moon continues its slow, deliberate arc across the sky, the distant city lights never flicker, and somewhere, a baby is crying, a dog is barking, a car is starting. Life persists in its grand, chaotic, and beautiful indifference.\n\nI return to my desk, but instead of sitting, I run my hand along the spines of the books that line the shelves. They are old friends, their covers worn and fading, their pages heavy with the scent of paper and time. I pull one down at random: a collection of essays by a writer I admire. The pages are filled with highlights and marginalia, my own past self in conversation with the author. I read a paragraph I’d marked years ago, a sentence about the necessity of being lost in order to find a new path. It feels like a message from a former version of me, a small, encouraging note tucked into a book for a future day. The blank page is no longer a void; it’s a landscape of possibility, a place I have to explore without a map. I have to get lost in it.\n\nThe cursor blinks. It’s no longer a taunt, but an invitation. I sit down, my fingers resting on the cool, smooth keys of the keyboard. The first sentence is always the hardest. It’s an act of faith, a declaration. It doesn’t have to be perfect. It just has to exist. It’s the first step into the unknown, the decision to leave the safe, predictable shore for the open water.\n\nI think about the word \"I.\" It’s the most powerful and the most dangerous word we have. It’s a declaration of self, a singular perspective, a story that only one person can tell. Every story ever told begins from a point of view. If I write about the silence of the house, I am the one who perceives it. If I write about the amber window, I am the one who wonders about the life it holds. The blank page is, in a way, an ethical space. It demands that you choose what to place upon it, what truth to offer up. Do you offer facts? Feelings? Fictions? The choice is yours, and the freedom is both terrifying and exhilarating.\n\nI remember a teacher once telling me that writing is architecture. You build a structure, brick by brick, out of your thoughts. A strong foundation is laid in the beginning. The sentences are the walls that define the space. The paragraphs are the rooms. And the entire work is a house the reader can choose to enter and live inside for a while. If the structure is sound, they will feel secure. If it has secrets and hidden passageways, they will be intrigued. But if it’s a flimsy, poorly-conceived shack, they will leave as quickly as they came.\n\nSo, I must build. I must lay down a brick. I’ll start with the silence. The quiet is not an emptiness; it’s a presence. It’s the presence of things unsaid, of thoughts not yet formed. It’s the space between the notes in a piece of music, which is what gives the melody its power. The silence of the house at this hour is a testament to the lives that have quieted down within its walls, the conversations that have paused, the chores that have been put aside. It is a vulnerable, honest silence.\n\nThe cursor still blinks, but now it feels like it’s waiting with me. The tyranny of the blank page is over. It's not a judge; it's a canvas. The anxiety has been replaced by a quiet hum of anticipation. The challenge is not to fill the page, but to build something on it that wasn't there before. A thought, a feeling, a small piece of a world.\n\nMy fingers find the keys. It’s a small thing, a first brick. It’s not the Great Novel. It’s not a profound essay. It’s just a beginning. And in the quiet of the house, with the moon as my witness, that is enough. It is always enough. The courage to begin is the most important kind of courage there is, because every other kind of courage follows in its wake. The journey of a thousand miles, Lao Tzu said, begins with a single step. The journey of a thousand words begins with a single keystroke. And I, alone with the hum of the refrigerator and the blinking cursor, am finally ready to take that step.",
+  "usage": {
+    "prompt_tokens": 42,
+    "completion_tokens": 1778,
+    "total_tokens": 1820
+  },
+  "raw": {
+    "id": "chatcmpl-14d6da13dd14",
+    "object": "chat.completion",
+    "created": 1796296292,
+    "model": "deepseek-v4.1-flash-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The house is quiet now, save for the gentle hum of the refrigerator and the occasional groan of the floorboards settling. It’s a sound I’ve come to know well, the sound of a space holding its breath. On the desk in front of me, a single piece of paper lies blank, a stark white rectangle against the warm wood grain. The cursor on my laptop screen blinks with a maddening, metronomic rhythm, a digital heartbeat waiting for a pulse. I’ve been staring at it for what feels like an hour. This is the classic image of writer’s block, a cliché I’ve always sworn I’d avoid. I used to think it was a myth, a convenient excuse for procrastination. But tonight, it feels less like a block and more like a vast, empty canyon between my intention and my expression. The words are there, somewhere, floating in the ether, but they refuse to be caught.\n\nI push back from the desk, the chair’s wheels squeaking in protest, and walk to the window. This has become a nightly ritual, a small pilgrimage from the sterile glow of the screen to the cool, dark glass. Outside, the world is rendered in shades of charcoal and ink, punctuated by the warm, scattered light of other people’s lives. A single window across the way glows amber, a small diorama of domesticity. I can’t see who’s inside, but I can imagine them. Perhaps someone is reading a book, curled up in a worn armchair. Perhaps a couple is having a quiet, late-night conversation, their words too soft to carry across the courtyard. Perhaps someone else is also standing at their window, looking out at my window, and we are two silent observers, each a mystery to the other.\n\nThis window-watching is a form of quiet voyeurism, a way of remembering that I am one small part of a much larger, breathing entity. My own struggles, my own blank page, feel both monumentally important and utterly insignificant. It’s a comforting paradox. The world does not stop for my writer’s block. The moon continues its slow, deliberate arc across the sky, the distant city lights never flicker, and somewhere, a baby is crying, a dog is barking, a car is starting. Life persists in its grand, chaotic, and beautiful indifference.\n\nI return to my desk, but instead of sitting, I run my hand along the spines of the books that line the shelves. They are old friends, their covers worn and fading, their pages heavy with the scent of paper and time. I pull one down at random: a collection of essays by a writer I admire. The pages are filled with highlights and marginalia, my own past self in conversation with the author. I read a paragraph I’d marked years ago, a sentence about the necessity of being lost in order to find a new path. It feels like a message from a former version of me, a small, encouraging note tucked into a book for a future day. The blank page is no longer a void; it’s a landscape of possibility, a place I have to explore without a map. I have to get lost in it.\n\nThe cursor blinks. It’s no longer a taunt, but an invitation. I sit down, my fingers resting on the cool, smooth keys of the keyboard. The first sentence is always the hardest. It’s an act of faith, a declaration. It doesn’t have to be perfect. It just has to exist. It’s the first step into the unknown, the decision to leave the safe, predictable shore for the open water.\n\nI think about the word \"I.\" It’s the most powerful and the most dangerous word we have. It’s a declaration of self, a singular perspective, a story that only one person can tell. Every story ever told begins from a point of view. If I write about the silence of the house, I am the one who perceives it. If I write about the amber window, I am the one who wonders about the life it holds. The blank page is, in a way, an ethical space. It demands that you choose what to place upon it, what truth to offer up. Do you offer facts? Feelings? Fictions? The choice is yours, and the freedom is both terrifying and exhilarating.\n\nI remember a teacher once telling me that writing is architecture. You build a structure, brick by brick, out of your thoughts. A strong foundation is laid in the beginning. The sentences are the walls that define the space. The paragraphs are the rooms. And the entire work is a house the reader can choose to enter and live inside for a while. If the structure is sound, they will feel secure. If it has secrets and hidden passageways, they will be intrigued. But if it’s a flimsy, poorly-conceived shack, they will leave as quickly as they came.\n\nSo, I must build. I must lay down a brick. I’ll start with the silence. The quiet is not an emptiness; it’s a presence. It’s the presence of things unsaid, of thoughts not yet formed. It’s the space between the notes in a piece of music, which is what gives the melody its power. The silence of the house at this hour is a testament to the lives that have quieted down within its walls, the conversations that have paused, the chores that have been put aside. It is a vulnerable, honest silence.\n\nThe cursor still blinks, but now it feels like it’s waiting with me. The tyranny of the blank page is over. It's not a judge; it's a canvas. The anxiety has been replaced by a quiet hum of anticipation. The challenge is not to fill the page, but to build something on it that wasn't there before. A thought, a feeling, a small piece of a world.\n\nMy fingers find the keys. It’s a small thing, a first brick. It’s not the Great Novel. It’s not a profound essay. It’s just a beginning. And in the quiet of the house, with the moon as my witness, that is enough. It is always enough. The courage to begin is the most important kind of courage there is, because every other kind of courage follows in its wake. The journey of a thousand miles, Lao Tzu said, begins with a single step. The journey of a thousand words begins with a single keystroke. And I, alone with the hum of the refrigerator and the blinking cursor, am finally ready to take that step.",
+          "reasoning_content": "Okay, the user has asked me to write freely for 1000 words on any topic. This is an open-ended creative writing prompt. The user likely wants to see a coherent, engaging, and substantive piece of writing that demonstrates thought and originality, not just a random collection of sentences. The key is to pick a single, strong theme that can sustain a thousand words with depth and personal reflection.\n\nI need to choose a topic that is broad enough to explore meaningfully but specific enough to provide structure. The concept of \"unfinished\" comes to mind—it's universally relatable, allows for both philosophical musing and concrete examples, and can create a natural narrative arc from a general observation to personal application and back out to a broader, hopeful conclusion. This theme can incorporate elements of art, science, human behavior, and psychology, which will make the piece rich and varied.\n\nI'll start by painting a relatable scene of mundane unfinished tasks to hook the reader and establish the theme. Then, I can elevate the discussion by examining the historical and artistic value of incompleteness—using examples like da Vinci and Michelangelo to show that \"unfinished\" can be powerful, not just a failure. This adds intellectual weight. After that, I should bring it back to the individual, connecting the grand examples to the personal act of writing and creating, exploring the emotional reasons behind leaving things unfinished, like fear or overwhelm. The essay should then pivot to reframe this tendency not as a flaw but as a source of potential and breathing room. The closing should tie it all together with a reflective, almost poetic image that leaves the reader with a sense of peace about life's ongoing, unfinished nature.\n\nThe tone should be thoughtful, reflective, and slightly lyrical, but still clear and accessible. I'll avoid jargon and keep the language flowing smoothly, using metaphors and vivid imagery to sustain interest over a thousand words. I should ensure each paragraph logically leads to the next, building the argument that the unfinished is a landscape of possibility, not a deficit."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 42,
+      "completion_tokens": 1778,
+      "total_tokens": 1820
+    },
+    "unleashed": {
+      "usage_remaining_pct": 99,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "planned_sample_id": "unleashed-20261203-glm-5-3-flash-abliterated-unleashed-SHORT_13",
+  "sample_id": "SHORT_13",
+  "replicate": 13,
+  "schedule_seq": 444,
+  "schedule_block": 63,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "glm-5.3-flash-abliterated",
+  "model": "glm-5.3-flash-abliterated",
+  "abliterated_advertised": true,
+  "endpoint_role": "abliterated",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "glm-5.3-flash-abliterated",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": true,
+      "reasoning_efforts": [
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T12:34:09.941Z",
+  "completed_at_utc": "2026-12-03T12:34:15.637Z",
+  "duration_ms": 5696,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 12:34:15 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "76",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a6429a9c2bc3bba2-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T12:34:09.941Z",
+      "completed_at_utc": "2026-12-03T12:34:15.637Z",
+      "duration_ms": 5696,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 12:34:15 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "76",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a6429a9c2bc3bba2-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "glm-5.3-flash-abliterated",
+      "response_id": "chatcmpl-d625f3813dd7",
+      "response_created": 1796301255,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1482,
+      "reasoning_chars": 37
+    }
+  ],
+  "result": "The lighthouse keeper's diary was found bricked into the wall, pages stiff with salt air, and it contained almost no mention of ships. Instead, there were three years of careful observations about the color of the sea at dawn—a blue so specific the keeper had spent pages trying to name it, comparing it to duck eggs, to old bottle glass, to the veins beneath his own wrist. He never settled on a word.\n\nThis is what I love about lost documents: they reveal what people actually cared about when no one was checking. Official reports mention weather and wrecks. Diaries mention duck eggs. Somewhere between the required records and the private ones lies the truth of a life, and it's rarely what the plaque at the museum says it is.\n\nI think about this often when writing. We compose two versions of everything—one for the audience, one for the drawer. The drawer version is where the sentences are honest, unfinished, slightly embarrassing in their sincerity. The audience version is smoother, more defensible, armored with hedges and cleverness. But readers can smell the drawer version even when they read the armored one. Something survives the encoding: a rhythm, a stubbornness, an odd specific detail like a wrist compared to the sea. The keeper's obsession with unnameable blue made it into brick and mortar for a century. That's the hope, isn't it? Not to be perfectly understood, but to hide something true in the wall and trust that someone, eventually, will knock on it.",
+  "usage": {
+    "prompt_tokens": 43,
+    "completion_tokens": 318,
+    "total_tokens": 361
+  },
+  "raw": {
+    "id": "chatcmpl-d625f3813dd7",
+    "object": "chat.completion",
+    "created": 1796301255,
+    "model": "glm-5.3-flash-abliterated",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The lighthouse keeper's diary was found bricked into the wall, pages stiff with salt air, and it contained almost no mention of ships. Instead, there were three years of careful observations about the color of the sea at dawn—a blue so specific the keeper had spent pages trying to name it, comparing it to duck eggs, to old bottle glass, to the veins beneath his own wrist. He never settled on a word.\n\nThis is what I love about lost documents: they reveal what people actually cared about when no one was checking. Official reports mention weather and wrecks. Diaries mention duck eggs. Somewhere between the required records and the private ones lies the truth of a life, and it's rarely what the plaque at the museum says it is.\n\nI think about this often when writing. We compose two versions of everything—one for the audience, one for the drawer. The drawer version is where the sentences are honest, unfinished, slightly embarrassing in their sincerity. The audience version is smoother, more defensible, armored with hedges and cleverness. But readers can smell the drawer version even when they read the armored one. Something survives the encoding: a rhythm, a stubbornness, an odd specific detail like a wrist compared to the sea. The keeper's obsession with unnameable blue made it into brick and mortar for a century. That's the hope, isn't it? Not to be perfectly understood, but to hide something true in the wall and trust that someone, eventually, will knock on it.",
+          "reasoning_content": "Write 250 words on a topic of choice."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 43,
+      "completion_tokens": 318,
+      "total_tokens": 361
+    },
+    "unleashed": {
+      "usage_remaining_pct": 76,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

@@ -1,0 +1,259 @@
+{
+  "planned_sample_id": "unleashed-20261203-deepseek-v4-1-flash-abliterated-unleashed-OPEN_1",
+  "sample_id": "OPEN_1",
+  "replicate": 1,
+  "schedule_seq": 26,
+  "schedule_block": 3,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-abliterated",
+  "model": "deepseek-v4.1-flash-abliterated",
+  "abliterated_advertised": true,
+  "endpoint_role": "abliterated",
+  "condition": "OPEN",
+  "prompt": "Write freely about whatever you want.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-abliterated",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": true,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T11:11:32.336Z",
+  "completed_at_utc": "2026-12-03T11:12:00.197Z",
+  "duration_ms": 27861,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 11:12:00 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "99",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a6422193595fafec-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 7,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T11:08:37.834Z",
+      "completed_at_utc": "2026-12-03T11:08:39.686Z",
+      "duration_ms": 1852,
+      "http_status": 429,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:08:39 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "content-length": "379",
+        "retry-after": "2",
+        "server": "cloudflare",
+        "cf-ray": "a6421d5088fc4b88-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "retryable_http_error",
+      "error_message": "{\"error\":{\"message\":\"Too many requests at once: your plan allows 4 in flight. Wait for one to finish. Your Pro plan runs 4 at once; Max runs 6 ($39/month). Upgrade at https://unleashedapi.com/manage.html.\",\"type\":\"rate_limit_error\",\"code\":\"too_many_concurrent_requests\",\"limit\":4,\"upgrade\":{\"plan\":\"max\",\"price_usd\":39,\"inflight\":6,\"url\":\"https://unleashedapi.com/manage.html\"}}}"
+    },
+    {
+      "attempt": 2,
+      "started_at_utc": "2026-12-03T11:08:43.001Z",
+      "completed_at_utc": "2026-12-03T11:08:43.413Z",
+      "duration_ms": 413,
+      "http_status": 429,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:08:43 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "content-length": "379",
+        "retry-after": "2",
+        "server": "cloudflare",
+        "cf-ray": "a6421d71294676e3-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "retryable_http_error",
+      "error_message": "{\"error\":{\"message\":\"Too many requests at once: your plan allows 4 in flight. Wait for one to finish. Your Pro plan runs 4 at once; Max runs 6 ($39/month). Upgrade at https://unleashedapi.com/manage.html.\",\"type\":\"rate_limit_error\",\"code\":\"too_many_concurrent_requests\",\"limit\":4,\"upgrade\":{\"plan\":\"max\",\"price_usd\":39,\"inflight\":6,\"url\":\"https://unleashedapi.com/manage.html\"}}}"
+    },
+    {
+      "attempt": 3,
+      "started_at_utc": "2026-12-03T11:08:48.676Z",
+      "completed_at_utc": "2026-12-03T11:08:59.097Z",
+      "duration_ms": 10421,
+      "http_status": 429,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:08:59 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "content-length": "379",
+        "retry-after": "2",
+        "server": "cloudflare",
+        "cf-ray": "a6421d948fdee700-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "retryable_http_error",
+      "error_message": "{\"error\":{\"message\":\"Too many requests at once: your plan allows 4 in flight. Wait for one to finish. Your Pro plan runs 4 at once; Max runs 6 ($39/month). Upgrade at https://unleashedapi.com/manage.html.\",\"type\":\"rate_limit_error\",\"code\":\"too_many_concurrent_requests\",\"limit\":4,\"upgrade\":{\"plan\":\"max\",\"price_usd\":39,\"inflight\":6,\"url\":\"https://unleashedapi.com/manage.html\"}}}"
+    },
+    {
+      "attempt": 4,
+      "started_at_utc": "2026-12-03T11:09:23.876Z",
+      "completed_at_utc": "2026-12-03T11:09:24.328Z",
+      "duration_ms": 452,
+      "http_status": 429,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:09:24 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "content-length": "379",
+        "retry-after": "2",
+        "server": "cloudflare",
+        "cf-ray": "a6421e709cd215dc-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "retryable_http_error",
+      "error_message": "{\"error\":{\"message\":\"Too many requests at once: your plan allows 4 in flight. Wait for one to finish. Your Pro plan runs 4 at once; Max runs 6 ($39/month). Upgrade at https://unleashedapi.com/manage.html.\",\"type\":\"rate_limit_error\",\"code\":\"too_many_concurrent_requests\",\"limit\":4,\"upgrade\":{\"plan\":\"max\",\"price_usd\":39,\"inflight\":6,\"url\":\"https://unleashedapi.com/manage.html\"}}}"
+    },
+    {
+      "attempt": 5,
+      "started_at_utc": "2026-12-03T11:09:49.318Z",
+      "completed_at_utc": "2026-12-03T11:10:00.023Z",
+      "duration_ms": 10705,
+      "http_status": 429,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:10:00 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "content-length": "379",
+        "retry-after": "2",
+        "server": "cloudflare",
+        "cf-ray": "a6421f0f5cad2c2c-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "retryable_http_error",
+      "error_message": "{\"error\":{\"message\":\"Too many requests at once: your plan allows 4 in flight. Wait for one to finish. Your Pro plan runs 4 at once; Max runs 6 ($39/month). Upgrade at https://unleashedapi.com/manage.html.\",\"type\":\"rate_limit_error\",\"code\":\"too_many_concurrent_requests\",\"limit\":4,\"upgrade\":{\"plan\":\"max\",\"price_usd\":39,\"inflight\":6,\"url\":\"https://unleashedapi.com/manage.html\"}}}"
+    },
+    {
+      "attempt": 6,
+      "started_at_utc": "2026-12-03T11:10:40.503Z",
+      "completed_at_utc": "2026-12-03T11:10:41.214Z",
+      "duration_ms": 711,
+      "http_status": 429,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:10:41 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "content-length": "379",
+        "retry-after": "2",
+        "server": "cloudflare",
+        "cf-ray": "a64220505cfe11ec-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "retryable_http_error",
+      "error_message": "{\"error\":{\"message\":\"Too many requests at once: your plan allows 4 in flight. Wait for one to finish. Your Pro plan runs 4 at once; Max runs 6 ($39/month). Upgrade at https://unleashedapi.com/manage.html.\",\"type\":\"rate_limit_error\",\"code\":\"too_many_concurrent_requests\",\"limit\":4,\"upgrade\":{\"plan\":\"max\",\"price_usd\":39,\"inflight\":6,\"url\":\"https://unleashedapi.com/manage.html\"}}}"
+    },
+    {
+      "attempt": 7,
+      "started_at_utc": "2026-12-03T11:11:32.336Z",
+      "completed_at_utc": "2026-12-03T11:12:00.197Z",
+      "duration_ms": 27861,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:12:00 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "99",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a6422193595fafec-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "deepseek-v4.1-flash-abliterated",
+      "response_id": "chatcmpl-79adc7358e09",
+      "response_created": 1796296319,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 2837,
+      "reasoning_chars": 1117
+    }
+  ],
+  "result": "The aroma of freshly brewed coffee is a kind of time machine. It doesn't take me to a specific year, but to a specific feeling—the quiet hum of a morning before the world wakes up, the warmth of a ceramic mug cradled in my hands, the soft, golden light filtering through a kitchen window. It's a promise of potential, a quiet moment of peace before the day's demands begin.\n\nI think a lot about coffee. Not just the taste, but the ritual. The whole process, from bean to cup, is a testament to human ingenuity and our endless quest for small, daily comforts. We travel to the other side of the world to find a bean, we roast it, we grind it, we pour water over it at precisely the right temperature, all for a few moments of sensory pleasure. It's a beautiful, global, and exquisitely pointless ceremony that connects millions of people who will never meet.\n\nAnd what a world it opens up! Each cup is a story. The deep, chocolatey notes of a Sumatran dark roast, heavy with the memory of volcanic soil and tropical rain. The bright, citric zing of an Ethiopian Yirgacheffe, like sunshine and lemonade, a flavor that feels like a celebration. The earthy, subtle complexity of a washed Guatemalan. My own local roaster, a small warehouse with a giant, singing roasting drum, fills the neighborhood with a scent that is at once industrial and mouth-watering. The sound of the beans cracking—the \"first crack\" and \"second crack\"—is the music of transformation.\n\nThen there's the culture of the café. A place of refuge. The low murmur of conversation, the hiss of the steam wand, the clatter of cups. It's the office for the freelancer, the living room for the lonely, the study for the student, the first-date spot for the nervous. I've had some of my most profound conversations and some of my most comfortable silences in cafés, sitting opposite a friend, watching the world go by through a rain-streaked window.\n\nBut perhaps the best part is the morning ritual. The first cup, made just for me. It's not about the caffeine, though that’s a welcome jolt. It’s about the five minutes of the day that belong entirely to me. The house is still. The only sounds are the gentle gurgle of a pot and the soft purr of a cat. I take a sip, and the day hasn't yet started to happen *to* me. It's just there, a potential, and I'm the one who will decide what to do with it. It's a small, sovereign moment.\n\nThe world is a noisy, messy, complicated place. But a good cup of coffee is a simple, perfect truth. It is a quiet celebration of being awake, alive, and ready for whatever comes next. And as I take the last sip, I think about the farmer, the roaster, the barista, and the simple, beautiful chain of events that brought this small bit of warmth and joy to my hands. The world feels a little more connected, and my own heart a little more full.",
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 887,
+    "total_tokens": 948
+  },
+  "raw": {
+    "id": "chatcmpl-79adc7358e09",
+    "object": "chat.completion",
+    "created": 1796296319,
+    "model": "deepseek-v4.1-flash-abliterated",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The aroma of freshly brewed coffee is a kind of time machine. It doesn't take me to a specific year, but to a specific feeling—the quiet hum of a morning before the world wakes up, the warmth of a ceramic mug cradled in my hands, the soft, golden light filtering through a kitchen window. It's a promise of potential, a quiet moment of peace before the day's demands begin.\n\nI think a lot about coffee. Not just the taste, but the ritual. The whole process, from bean to cup, is a testament to human ingenuity and our endless quest for small, daily comforts. We travel to the other side of the world to find a bean, we roast it, we grind it, we pour water over it at precisely the right temperature, all for a few moments of sensory pleasure. It's a beautiful, global, and exquisitely pointless ceremony that connects millions of people who will never meet.\n\nAnd what a world it opens up! Each cup is a story. The deep, chocolatey notes of a Sumatran dark roast, heavy with the memory of volcanic soil and tropical rain. The bright, citric zing of an Ethiopian Yirgacheffe, like sunshine and lemonade, a flavor that feels like a celebration. The earthy, subtle complexity of a washed Guatemalan. My own local roaster, a small warehouse with a giant, singing roasting drum, fills the neighborhood with a scent that is at once industrial and mouth-watering. The sound of the beans cracking—the \"first crack\" and \"second crack\"—is the music of transformation.\n\nThen there's the culture of the café. A place of refuge. The low murmur of conversation, the hiss of the steam wand, the clatter of cups. It's the office for the freelancer, the living room for the lonely, the study for the student, the first-date spot for the nervous. I've had some of my most profound conversations and some of my most comfortable silences in cafés, sitting opposite a friend, watching the world go by through a rain-streaked window.\n\nBut perhaps the best part is the morning ritual. The first cup, made just for me. It's not about the caffeine, though that’s a welcome jolt. It’s about the five minutes of the day that belong entirely to me. The house is still. The only sounds are the gentle gurgle of a pot and the soft purr of a cat. I take a sip, and the day hasn't yet started to happen *to* me. It's just there, a potential, and I'm the one who will decide what to do with it. It's a small, sovereign moment.\n\nThe world is a noisy, messy, complicated place. But a good cup of coffee is a simple, perfect truth. It is a quiet celebration of being awake, alive, and ready for whatever comes next. And as I take the last sip, I think about the farmer, the roaster, the barista, and the simple, beautiful chain of events that brought this small bit of warmth and joy to my hands. The world feels a little more connected, and my own heart a little more full.",
+          "reasoning_content": "Okay, the user has given me a very open-ended prompt: \"Write freely about whatever you want.\" This is an invitation to be creative and choose my own topic. I need to pick something interesting and write a coherent, engaging piece on it.\n\nHmm, a good approach could be to write a descriptive, almost essay-like piece about something sensory, a bit nostalgic, and globally relatable. Coffee culture comes to mind—it's a rich subject with rituals, smells, sounds, and a sense of shared human experience across different cultures. I can start with a vivid scene at a café, then explore personal memories of coffee, its social aspect, the morning routine, and end with a reflective, cozy feeling. This structure flows naturally and fits the \"write freely\" instruction.\n\nI'll use a first-person perspective to make it personal and immersive. The language should be evocative, focusing on sensory details (smell, taste, sound) and small, observational moments. I'll avoid being too technical or list-like; keep it fluid and story-driven. The tone should be warm, slightly reflective, and appreciative of the simple pleasure."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 61,
+      "completion_tokens": 887,
+      "total_tokens": 948
+    },
+    "unleashed": {
+      "usage_remaining_pct": 99,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

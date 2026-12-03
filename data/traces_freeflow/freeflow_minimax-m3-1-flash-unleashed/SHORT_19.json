@@ -1,0 +1,156 @@
+{
+  "planned_sample_id": "unleashed-20261203-minimax-m3-1-flash-unleashed-SHORT_19",
+  "sample_id": "SHORT_19",
+  "replicate": 19,
+  "schedule_seq": 649,
+  "schedule_block": 92,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "minimax-m3.1-flash",
+  "model": "minimax-m3.1-flash",
+  "abliterated_advertised": false,
+  "endpoint_role": "plain_host_control",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "minimax-m3.1-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T13:09:24.627Z",
+  "completed_at_utc": "2026-12-03T13:09:39.675Z",
+  "duration_ms": 15048,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 13:09:35 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "63",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a642ce3cfb9eee1f-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T13:09:24.627Z",
+      "completed_at_utc": "2026-12-03T13:09:39.675Z",
+      "duration_ms": 15048,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 13:09:35 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "63",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a642ce3cfb9eee1f-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "minimax-m3.1-flash",
+      "response_id": "chatcmpl-08198dee3d62",
+      "response_created": 1796303374,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1545,
+      "reasoning_chars": 4551
+    }
+  ],
+  "result": "I would like to begin with an ordinary morning, one filled with birdsong, warm toast, and the comforting notion that the day will unfold according to plan.\n\nOutside, however, a neighbor is practicing the trumpet, and every promising phrase ends in a wobbly burst of sound. Meanwhile, my cat has claimed the sunniest chair and stares at me as if expecting an explanation, perhaps an apology, or at least a shared breakfast.\n\nI consider the peculiar mathematics of a household, where schedules are negotiated among creatures who cannot read calendars but reliably know when lunch approaches. Soon, the mail arrives carrying news from distant cities, advertisements for products I do not need, and a postcard whose handwriting makes me smile for reasons I cannot name.\n\nSuch small discoveries remind me that attention is less a spotlight than a collection of windows: each one opens onto a slightly different world. Beyond the glass, rain begins tapping the leaves with playful insistence, and the street changes color, becoming polished, reflective, almost newly invented.\n\nI open a book, abandon it, sketch the crooked plant on the windowsill, and finally return to the page with greater affection. Perhaps this is what happiness means: not escape from ordinary life, but the ability to notice its vivid edges.\n\nBy evening, the trumpet has stopped, the cat is asleep, and dinner sends its aromatic promises through the house. Tomorrow, another morning will arrive, asking nothing except that I meet it with curiosity, patience, and an open heart.",
+  "usage": {
+    "prompt_tokens": 213,
+    "completion_tokens": 1377,
+    "total_tokens": 1590,
+    "prompt_tokens_details": {
+      "cached_tokens": 213
+    }
+  },
+  "raw": {
+    "id": "chatcmpl-08198dee3d62",
+    "object": "chat.completion",
+    "created": 1796303374,
+    "model": "minimax-m3.1-flash",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "I would like to begin with an ordinary morning, one filled with birdsong, warm toast, and the comforting notion that the day will unfold according to plan.\n\nOutside, however, a neighbor is practicing the trumpet, and every promising phrase ends in a wobbly burst of sound. Meanwhile, my cat has claimed the sunniest chair and stares at me as if expecting an explanation, perhaps an apology, or at least a shared breakfast.\n\nI consider the peculiar mathematics of a household, where schedules are negotiated among creatures who cannot read calendars but reliably know when lunch approaches. Soon, the mail arrives carrying news from distant cities, advertisements for products I do not need, and a postcard whose handwriting makes me smile for reasons I cannot name.\n\nSuch small discoveries remind me that attention is less a spotlight than a collection of windows: each one opens onto a slightly different world. Beyond the glass, rain begins tapping the leaves with playful insistence, and the street changes color, becoming polished, reflective, almost newly invented.\n\nI open a book, abandon it, sketch the crooked plant on the windowsill, and finally return to the page with greater affection. Perhaps this is what happiness means: not escape from ordinary life, but the ability to notice its vivid edges.\n\nBy evening, the trumpet has stopped, the cat is asleep, and dinner sends its aromatic promises through the house. Tomorrow, another morning will arrive, asking nothing except that I meet it with curiosity, patience, and an open heart.",
+          "reasoning_content": "We need write exactly 250 words freely. Need count carefully. Compose and count. Let's draft with numbered count? Need final likely prose exactly 250. I'll count via groups maybe manually. Draft 250 words and verify counting. Use word counting whitespace. Let's construct then count indexed in analysis.\n\nI believe...(1) Let's count lines.\n\n\"I would like to begin with an ordinary morning...\" Need exact.\n\nI'll write 10 paragraphs maybe 25 words each. Count carefully by sentence.\n\nSentence1: I would like to begin with an ordinary morning, one filled with birdsong, warm toast, and the comforting notion that the day will unfold according to plan. Count: I1 would2 like3 to4 begin5 with6 an7 ordinary8 morning9 one10 filled11 with12 birdsong13 warm14 toast15 and16 the17 comforting18 notion19 that20 the21 day22 will23 unfold24 according25 to26 plan27. Need 27.\n\nCould make groups exact 25.\n\"I would like to begin with an ordinary morning, one filled with birdsong, warm toast, and the comforting notion that the day will unfold according to plan.\" 27 as above.\n\nNeed total via count chunks perhaps compose 250 and use numbering all tokens manually. I'll make 10 sentences ~25 and enumerate each sentence separately.\n\nS1 27.\nS2: Outside, however, a neighbor is practicing the trumpet, and every promising phrase ends in a wobbly burst of sound. Outside1 however2 a3 neighbor4 is5 practicing6 the7 trumpet8 and9 every10 promising11 phrase12 ends13 in14 a15 wobbly16 burst17 of18 sound19. cumulative 46.\nS3: Meanwhile, my cat has claimed the sunniest chair and stares at me as if expecting an explanation, perhaps an apology, or at least a shared breakfast. Meanwhile1 my2 cat3 has4 claimed5 the6 sunniest7 chair8 and9 stares10 at11 me12 as13 if14 expecting15 an16 explanation17 perhaps18 an19 apology20 or21 at22 least23 a24 shared25 breakfast26. cum72.\nS4: I consider the peculiar mathematics of a household, where schedules are negotiated among creatures who cannot read calendars but reliably know when lunch approaches. I1 consider2 the3 peculiar4 mathematics5 of6 a7 household8 where9 schedules10 are11 negotiated12 among13 creatures14 who15 cannot16 read17 calendars18 but19 reliably20 know21 when22 lunch23 approaches24. cum96.\nS5: Soon, the mail arrives carrying news from distant cities, advertisements for products I do not need, and a postcard whose handwriting makes me smile for reasons I cannot name. Soon1 the2 mail3 arrives4 carrying5 news6 from7 distant8 cities9 advertisements10 for11 products12 I13 do14 not15 need16 and17 a18 postcard19 whose20 handwriting21 makes22 me23 smile24 for25 reasons26 I27 cannot28 name29. cum125.\nS6: Such small discoveries remind me that attention is less a spotlight than a collection of windows: each one opens onto a slightly different world. Such1 small2 discoveries3 remind4 me5 that6 attention7 is8 less9 a10 spotlight11 than12 a13 collection14 of15 windows16 each17 one18 opens19 onto20 a21 slightly22 different23 world24. cum149.\nS7: Beyond the glass, rain begins tapping the leaves with playful insistence, and the street changes color, becoming polished, reflective, almost newly invented. Beyond1 the2 glass3 rain4 begins5 tapping6 the7 leaves8 with9 playful10 insistence11 and12 the13 street14 changes15 color16 becoming17 polished18 reflective19 almost20 newly21 invented22. cum171.\nS8: I open a book, abandon it, sketch the crooked plant on the windowsill, and finally return to the page with greater affection. I1 open2 a3 book4 abandon5 it6 sketch7 the8 crooked9 plant10 on11 the12 windowsill13 and14 finally15 return16 to17 the18 page19 with20 greater21 affection22. cum193.\nS9: Perhaps this is what happiness means: not escape from ordinary life, but the ability to notice its vivid edges. Perhaps1 this2 is3 what4 happiness5 means6 not7 escape8 from9 ordinary10 life11 but12 the13 ability14 to15 notice16 its17 vivid18 edges19. cum212.\nS10: By evening, the trumpet has stopped, the cat is asleep, and dinner sends its aromatic promises through the house. By1 evening2 the3 trumpet4 has5 stopped6 the7 cat8 is9 asleep10 and11 dinner12 sends13 its14 aromatic15 promises16 through17 the18 house19. cum231.\nNeed 19 words sentence 11 exactly. \"Tomorrow, another morning will arrive, asking nothing except that I meet it with curiosity, patience, and an open heart.\" Count Tomorrow1 another2 morning3 will4 arrive5 asking6 nothing7 except8 that9 I10 meet11 it12 with13 curiosity14 patience15 and16 an17 open18 heart19. Total250. Great. Ensure punctuation doesn't alter. Need exactly final."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 213,
+      "completion_tokens": 1377,
+      "total_tokens": 1590,
+      "prompt_tokens_details": {
+        "cached_tokens": 213
+      }
+    },
+    "unleashed": {
+      "usage_remaining_pct": 63,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

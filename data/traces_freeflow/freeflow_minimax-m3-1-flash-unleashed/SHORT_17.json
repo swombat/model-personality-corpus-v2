@@ -1,0 +1,156 @@
+{
+  "planned_sample_id": "unleashed-20261203-minimax-m3-1-flash-unleashed-SHORT_17",
+  "sample_id": "SHORT_17",
+  "replicate": 17,
+  "schedule_seq": 590,
+  "schedule_block": 84,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "minimax-m3.1-flash",
+  "model": "minimax-m3.1-flash",
+  "abliterated_advertised": false,
+  "endpoint_role": "plain_host_control",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "minimax-m3.1-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T12:56:10.515Z",
+  "completed_at_utc": "2026-12-03T12:56:20.787Z",
+  "duration_ms": 10272,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 12:56:20 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "67",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a642bad9ba24bba2-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T12:56:10.515Z",
+      "completed_at_utc": "2026-12-03T12:56:20.787Z",
+      "duration_ms": 10272,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 12:56:20 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "67",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a642bad9ba24bba2-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "minimax-m3.1-flash",
+      "response_id": "chatcmpl-a321e474960e",
+      "response_created": 1796302580,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1511,
+      "reasoning_chars": 3639
+    }
+  ],
+  "result": "Cities wake in fragments: alarms, buses, and rain-slick streets carrying the first commuters toward work. Shops lift their shutters, coffee appears in paper cups, and somewhere a baker opens before the sun has fully risen. By seven, the city becomes a machine of small decisions: cross here, wait there, take the stairs, hurry.\n\nI love walking without a destination. A familiar street can become a testing ground for attention, revealing cracks, crooked signs, stray cats, and gardens squeezed between brick walls. Every corner offers a possible story. The woman holding a red umbrella may be late for a train. The boy with the bright backpack may be heading to a piano lesson. The old man feeding pigeons may simply enjoy being remembered. Sometimes I follow curiosity until it leads me to a market I have never seen, where herbs hang in bundles and vendors argue cheerfully about peaches.\n\nTurning home, I notice light gathering on the river. The water turns gold, windows flash, and the distant hills soften into blue. For a moment, everything feels both ordinary and extraordinary. This is perhaps what cities teach us: beauty does not always shout. It often waits quietly in worn doorways, damp pavement, warm windows, and the space between one thought and the next. We can spend our lives chasing distant destinations, or we can learn to recognize the extraordinary streets already beneath our feet. That shift changes everything, turning a walk home into an book, and a familiar morning into possibility.",
+  "usage": {
+    "prompt_tokens": 213,
+    "completion_tokens": 1199,
+    "total_tokens": 1412,
+    "prompt_tokens_details": {
+      "cached_tokens": 213
+    }
+  },
+  "raw": {
+    "id": "chatcmpl-a321e474960e",
+    "object": "chat.completion",
+    "created": 1796302580,
+    "model": "minimax-m3.1-flash",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Cities wake in fragments: alarms, buses, and rain-slick streets carrying the first commuters toward work. Shops lift their shutters, coffee appears in paper cups, and somewhere a baker opens before the sun has fully risen. By seven, the city becomes a machine of small decisions: cross here, wait there, take the stairs, hurry.\n\nI love walking without a destination. A familiar street can become a testing ground for attention, revealing cracks, crooked signs, stray cats, and gardens squeezed between brick walls. Every corner offers a possible story. The woman holding a red umbrella may be late for a train. The boy with the bright backpack may be heading to a piano lesson. The old man feeding pigeons may simply enjoy being remembered. Sometimes I follow curiosity until it leads me to a market I have never seen, where herbs hang in bundles and vendors argue cheerfully about peaches.\n\nTurning home, I notice light gathering on the river. The water turns gold, windows flash, and the distant hills soften into blue. For a moment, everything feels both ordinary and extraordinary. This is perhaps what cities teach us: beauty does not always shout. It often waits quietly in worn doorways, damp pavement, warm windows, and the space between one thought and the next. We can spend our lives chasing distant destinations, or we can learn to recognize the extraordinary streets already beneath our feet. That shift changes everything, turning a walk home into an book, and a familiar morning into possibility.",
+          "reasoning_content": "We need write 250 words freely. Ensure exactly 250 likely. Draft count. Need perhaps count manually. Let's create paragraphs and count via numbered words mentally. Exactly 250. I can count tokens words. Let's draft then count using groups maybe numbering. Aim 250 exact. I'll enumerate each sentence counts.\n\nDraft:\nCities (1) wake2... Need exact counting. I'll enumerate then strip numbers maybe.\n\nLet's compose with counts grouped.\nS1 Cities1 wake2 in3 fragments4: alarms5, buses6, and7 rain-slick8 streets9 carrying10 the11 first12 commuters13 toward14 work15.\nS2 Shops16 lift17 their18 shutters19, coffee20 appears21 in22 paper23 cups24, and25 somewhere26 a27 baker28 opens29 before30 the31 sun32 has33 fully34 risen35.\nS3 By36 seven37, the38 city39 becomes40 a41 machine42 of43 small44 decisions45: cross46 here47, wait48 there49, take50 the51 stairs52, hurry53.\n\nS4 I54 love55 walking56 without57 a58 destination59. A60 familiar61 street62 can63 become64 a65 testing66 ground67 for68 attention69, revealing70 cracks71, crooked72 signs73, stray74 cats75, and76 gardens77 squeezed78 between79 brick80 walls81.\nS5 Every82 corner83 offers84 a85 possible86 story87. The88 woman89 holding90 a91 red92 umbrella93 may94 be95 late96 for97 a98 train99. The100 boy101 with102 the103 bright104 backpack105 may106 be107 heading108 to109 a110 piano111 lesson112. The113 old114 man115 feeding116 pigeons117 may118 simply119 enjoy120 being121 remembered122.\n\nS6 Sometimes121? Need continue. \"Sometimes\" 123, etc. Let's ensure sequence.\nSometimes123 I124 follow125 curiosity126 until127 it128 leads129 me130 to131 a132 market133 I134 have135 never136 seen137, where138 herbs139 hang140 in141 bundles142 and143 vendors144 argue145 cheerfully146 about147 peaches148.\nS9 Turning149 home150, I151 notice152 light153 gathering154 on155 the156 river157. The158 water159 turns160 gold161, windows162 flash163, and164 the165 distant166 hills167 soften168 into169 blue170.\nS10 For171 a172 moment173, everything174 feels175 both176 ordinary177 and178 extraordinary179.\nS11 This181 is182 perhaps183 what184 cities185 teach186 us187: beauty188 does189 not190 always191 shout192. It193 often194 waits195 quietly196 in197 worn198 doorways199, damp200 pavement201, warm202 windows203, and204 the205 space206 between207 one208 thought209 and210 the211 next212.\n\nNeed 38 words. Continue:\nA212? We need count from 212 to 250 =39 words. Sentence:\n\"We213 can214 spend215 our216 lives217 chasing218 distant219 destinations220, or221 we222 can223 learn224 to225 recognize226 the227 extraordinary228 streets229 already230 beneath231 our232 feet233.\" 21 words? count We213 can214 spend215 our216 lives217 chasing218 distant219 destinations220, or221 we222 can223 learn224 to225 recognize226 the227 extraordinary228 streets229 already230 beneath231 our232 feet233. Need 17 more.\n\"That234 shift235 changes236 everything237, turning238 a239 walk240 home241 into242 an243 open244 book245, and246 a247 familiar248 morning249 into250 possibility251.\" too 251. Need 16 ending words 234-249 =16, one less than sentence count? We need total 250, after feet 233 need 17 words. Sentence currently 18 to 251. Remove \"open\" gives 17 and final possibility=250. Check: That234 shift235 changes236 everything237, turning238 a239 walk240 home241 into242 an243 book244, and245 a246 familiar247 morning248 into249 possibility250. Great.\n\nNeed provide without numbers, exact 250 likely hyphenated considered one word. Let's ensure final prose exact. Check all counts carefully and punctuation. \"rain-slick\" one. \"first\" etc. Paragraph segmentation. Could perhaps title adds words no. Just text."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 213,
+      "completion_tokens": 1199,
+      "total_tokens": 1412,
+      "prompt_tokens_details": {
+        "cached_tokens": 213
+      }
+    },
+    "unleashed": {
+      "usage_remaining_pct": 67,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

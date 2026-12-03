@@ -1,0 +1,151 @@
+{
+  "planned_sample_id": "unleashed-20261203-deepseek-v4-1-flash-abliterated-fast-unleashed-SHORT_9",
+  "sample_id": "SHORT_9",
+  "replicate": 9,
+  "schedule_seq": 296,
+  "schedule_block": 42,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-abliterated-fast",
+  "model": "deepseek-v4.1-flash-abliterated-fast",
+  "abliterated_advertised": true,
+  "endpoint_role": "abliterated",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-abliterated-fast",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": true,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T12:04:00.623Z",
+  "completed_at_utc": "2026-12-03T12:04:11.235Z",
+  "duration_ms": 10612,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 12:04:10 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "84",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a6426e6fe9cc31ca-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T12:04:00.623Z",
+      "completed_at_utc": "2026-12-03T12:04:11.235Z",
+      "duration_ms": 10612,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 12:04:10 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "84",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a6426e6fe9cc31ca-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "deepseek-v4.1-flash-abliterated-fast",
+      "response_id": "chatcmpl-efb7412bc1f9",
+      "response_created": 1796299449,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1308,
+      "reasoning_chars": 396
+    }
+  ],
+  "result": "There is a particular kind of magic in the hour before the world wakes up. The air is different then—cooler, heavier, as if it holds the secrets of the night. Streetlights still hum their orange glow, but the sky is already blushing a soft, apologetic gray. It’s a liminal space, a held breath between darkness and day.\n\nI love the ritual of making coffee in that silence. The hiss of the kettle, the earthy scent blooming from the press, the first bitter sip that jolts the senses awake. No notifications yet. No demands. Just the low, steady rhythm of my own breathing and the distant, solitary chirp of a confused bird.\n\nThis is when ideas feel most tangible. The mind, uncluttered by the day’s noise, wanders freely. It’s a canvas of quiet. Problems that loomed large at midnight shrink to manageable puzzles. Dreams linger at the edge of memory, not yet chased away by logic. I can write, or simply sit and watch the room slowly fill with pale light, turning familiar objects back into themselves.\n\nSoon, the spell will break. Car engines will cough to life, the neighbor’s dog will bark, and the digital world will come knocking with its endless urgency. But for now, I hold this pocket of peace. It’s a small, daily rebellion—a moment stolen back from the chaos, savored in the stillness, just for me.",
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 386,
+    "total_tokens": 451
+  },
+  "raw": {
+    "id": "chatcmpl-efb7412bc1f9",
+    "object": "chat.completion",
+    "created": 1796299449,
+    "model": "deepseek-v4.1-flash-abliterated-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "There is a particular kind of magic in the hour before the world wakes up. The air is different then—cooler, heavier, as if it holds the secrets of the night. Streetlights still hum their orange glow, but the sky is already blushing a soft, apologetic gray. It’s a liminal space, a held breath between darkness and day.\n\nI love the ritual of making coffee in that silence. The hiss of the kettle, the earthy scent blooming from the press, the first bitter sip that jolts the senses awake. No notifications yet. No demands. Just the low, steady rhythm of my own breathing and the distant, solitary chirp of a confused bird.\n\nThis is when ideas feel most tangible. The mind, uncluttered by the day’s noise, wanders freely. It’s a canvas of quiet. Problems that loomed large at midnight shrink to manageable puzzles. Dreams linger at the edge of memory, not yet chased away by logic. I can write, or simply sit and watch the room slowly fill with pale light, turning familiar objects back into themselves.\n\nSoon, the spell will break. Car engines will cough to life, the neighbor’s dog will bark, and the digital world will come knocking with its endless urgency. But for now, I hold this pocket of peace. It’s a small, daily rebellion—a moment stolen back from the chaos, savored in the stillness, just for me.",
+          "reasoning_content": "We need to write freely about whatever we want for 250 words. So just produce a 250-word piece on any topic. Let's choose something interesting. Could be about the beauty of mundane things, or a short reflective essay. Need exactly around 250 words. I'll write about the quiet magic of early mornings, a sensory description. Ensure it's free-flowing and personal. Count words approx. Aim for 250."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 65,
+      "completion_tokens": 386,
+      "total_tokens": 451
+    },
+    "unleashed": {
+      "usage_remaining_pct": 84,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

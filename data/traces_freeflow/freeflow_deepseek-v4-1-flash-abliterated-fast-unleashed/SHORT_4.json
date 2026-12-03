@@ -1,0 +1,151 @@
+{
+  "planned_sample_id": "unleashed-20261203-deepseek-v4-1-flash-abliterated-fast-unleashed-SHORT_4",
+  "sample_id": "SHORT_4",
+  "replicate": 4,
+  "schedule_seq": 125,
+  "schedule_block": 17,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-abliterated-fast",
+  "model": "deepseek-v4.1-flash-abliterated-fast",
+  "abliterated_advertised": true,
+  "endpoint_role": "abliterated",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-abliterated-fast",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": true,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T11:30:11.470Z",
+  "completed_at_utc": "2026-12-03T11:30:18.817Z",
+  "duration_ms": 7347,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 11:30:18 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "94",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a6423ce5bb6dd102-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T11:30:11.470Z",
+      "completed_at_utc": "2026-12-03T11:30:18.817Z",
+      "duration_ms": 7347,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:30:18 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "94",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a6423ce5bb6dd102-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "deepseek-v4.1-flash-abliterated-fast",
+      "response_id": "chatcmpl-ba45da10ed35",
+      "response_created": 1796297418,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1185,
+      "reasoning_chars": 1329
+    }
+  ],
+  "result": "The best part of the day is the false dawn, that quiet hour before the sun commits to rising. The world is a watercolor wash of deep blues and soft grays, and the only sound is the low hum of the refrigerator. It is a stolen pocket of time. I cradle a warm mug, the heat seeping into my palms, a small anchor in the cool, still air. The house feels larger, emptier, holding its breath. Soon, the peace will shatter. The frantic percussion of the alarm clock, the clamor of the day, the endless pings and demands—they all wait just beyond the horizon. But for now, there is only this. This half-light is where my best thoughts live. They don’t arrive as loud epiphanies, but as gentle visitors, settling beside me at the worn kitchen table. A forgotten memory, a potential story, a quiet resolution. I don’t chase them; I just let them be. This hour is a promise to myself. A promise to remain still, to observe, to exist before the day demands I *do*. It’s a small, sacred rebellion against the tyranny of the clock. When the first true ray of sunlight finally slices through the window, it doesn’t feel like a beginning, but an ending. So, I take one last sip, and wait for the noise.",
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 543,
+    "total_tokens": 608
+  },
+  "raw": {
+    "id": "chatcmpl-ba45da10ed35",
+    "object": "chat.completion",
+    "created": 1796297418,
+    "model": "deepseek-v4.1-flash-abliterated-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The best part of the day is the false dawn, that quiet hour before the sun commits to rising. The world is a watercolor wash of deep blues and soft grays, and the only sound is the low hum of the refrigerator. It is a stolen pocket of time. I cradle a warm mug, the heat seeping into my palms, a small anchor in the cool, still air. The house feels larger, emptier, holding its breath. Soon, the peace will shatter. The frantic percussion of the alarm clock, the clamor of the day, the endless pings and demands—they all wait just beyond the horizon. But for now, there is only this. This half-light is where my best thoughts live. They don’t arrive as loud epiphanies, but as gentle visitors, settling beside me at the worn kitchen table. A forgotten memory, a potential story, a quiet resolution. I don’t chase them; I just let them be. This hour is a promise to myself. A promise to remain still, to observe, to exist before the day demands I *do*. It’s a small, sacred rebellion against the tyranny of the clock. When the first true ray of sunlight finally slices through the window, it doesn’t feel like a beginning, but an ending. So, I take one last sip, and wait for the noise.",
+          "reasoning_content": "Hmm, the user wants me to write freely about whatever I want for 250 words. That's a broad but straightforward creative prompt. The key is to choose a topic that feels personal and engaging, something that allows for vivid description and a reflective tone. I should avoid anything too technical or abstract and aim for something sensory and universal.\n\nI could write about a small, quiet moment that carries weight—something like early morning before the world wakes up. That setting feels right: it's peaceful, allows for rich sensory details (light, temperature, sound, smell of coffee), and naturally leads to introspection. The theme can be about reclaiming time and attention for oneself in a busy world.\n\nI'll structure it as a first-person narrative, starting with the setting to establish atmosphere, then moving into the physical sensations that ground the character in the present. The core will be a contrast with the later chaos of the day, explaining why this interlude matters. I'll end by returning to the specific moment, emphasizing how this small pocket of stillness is a form of quiet rebellion and a necessary anchor.\n\nThe tone should be calm, slightly poetic, and observational. Word count is a factor, so every sentence needs to pull its weight, building toward that central idea of a stolen, sacred pause."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 65,
+      "completion_tokens": 543,
+      "total_tokens": 608
+    },
+    "unleashed": {
+      "usage_remaining_pct": 94,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

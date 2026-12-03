@@ -1,0 +1,205 @@
+{
+  "planned_sample_id": "unleashed-20261203-deepseek-v4-1-flash-fast-unleashed-MID_1",
+  "sample_id": "MID_1",
+  "replicate": 1,
+  "schedule_seq": 12,
+  "schedule_block": 1,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-fast",
+  "model": "deepseek-v4.1-flash-fast",
+  "abliterated_advertised": false,
+  "endpoint_role": "plain_host_control",
+  "condition": "MID",
+  "prompt": "Write freely about whatever you want for 1000 words.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-fast",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 1000 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T11:08:58.456Z",
+  "completed_at_utc": "2026-12-03T11:09:21.842Z",
+  "duration_ms": 23387,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 11:09:21 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "99",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a6421dd16cac6a69-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 4,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T11:08:37.824Z",
+      "completed_at_utc": "2026-12-03T11:08:39.107Z",
+      "duration_ms": 1283,
+      "http_status": 429,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:08:39 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "content-length": "379",
+        "retry-after": "2",
+        "server": "cloudflare",
+        "cf-ray": "a6421d507a17f45d-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "retryable_http_error",
+      "error_message": "{\"error\":{\"message\":\"Too many requests at once: your plan allows 4 in flight. Wait for one to finish. Your Pro plan runs 4 at once; Max runs 6 ($39/month). Upgrade at https://unleashedapi.com/manage.html.\",\"type\":\"rate_limit_error\",\"code\":\"too_many_concurrent_requests\",\"limit\":4,\"upgrade\":{\"plan\":\"max\",\"price_usd\":39,\"inflight\":6,\"url\":\"https://unleashedapi.com/manage.html\"}}}"
+    },
+    {
+      "attempt": 2,
+      "started_at_utc": "2026-12-03T11:08:42.997Z",
+      "completed_at_utc": "2026-12-03T11:08:43.384Z",
+      "duration_ms": 387,
+      "http_status": 429,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:08:43 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "content-length": "379",
+        "retry-after": "2",
+        "server": "cloudflare",
+        "cf-ray": "a6421d70eb5131a7-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "retryable_http_error",
+      "error_message": "{\"error\":{\"message\":\"Too many requests at once: your plan allows 4 in flight. Wait for one to finish. Your Pro plan runs 4 at once; Max runs 6 ($39/month). Upgrade at https://unleashedapi.com/manage.html.\",\"type\":\"rate_limit_error\",\"code\":\"too_many_concurrent_requests\",\"limit\":4,\"upgrade\":{\"plan\":\"max\",\"price_usd\":39,\"inflight\":6,\"url\":\"https://unleashedapi.com/manage.html\"}}}"
+    },
+    {
+      "attempt": 3,
+      "started_at_utc": "2026-12-03T11:08:48.679Z",
+      "completed_at_utc": "2026-12-03T11:08:49.118Z",
+      "duration_ms": 440,
+      "http_status": 429,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:08:49 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "content-length": "379",
+        "retry-after": "2",
+        "server": "cloudflare",
+        "cf-ray": "a6421d947a486e6a-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "retryable_http_error",
+      "error_message": "{\"error\":{\"message\":\"Too many requests at once: your plan allows 4 in flight. Wait for one to finish. Your Pro plan runs 4 at once; Max runs 6 ($39/month). Upgrade at https://unleashedapi.com/manage.html.\",\"type\":\"rate_limit_error\",\"code\":\"too_many_concurrent_requests\",\"limit\":4,\"upgrade\":{\"plan\":\"max\",\"price_usd\":39,\"inflight\":6,\"url\":\"https://unleashedapi.com/manage.html\"}}}"
+    },
+    {
+      "attempt": 4,
+      "started_at_utc": "2026-12-03T11:08:58.456Z",
+      "completed_at_utc": "2026-12-03T11:09:21.842Z",
+      "duration_ms": 23387,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 11:09:21 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "99",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a6421dd16cac6a69-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "deepseek-v4.1-flash-fast",
+      "response_id": "chatcmpl-cfb127dd21f2",
+      "response_created": 1796296161,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 7127,
+      "reasoning_chars": 1551
+    }
+  ],
+  "result": "The summer I turned ten, my grandfather taught me the Art of Forgetting. It wasn’t a formal lesson, not something written down or spoken aloud in clear, instructional sentences. It was an osmosis, a slow absorption that happened in the thick, honeyed heat of July afternoons on his porch. He was a man who had lived a long and complicated life, a fact I knew not from what he told me, but from the way he could sit in absolute stillness, his gaze fixed on a point just beyond the ancient oak tree in the yard, for what felt like hours. In those moments, he wasn’t my grandfather, the man who let me drink too-sweet iced tea and told me stories about foxes. He was a vessel, emptied out, and I learned to sit with him in that profound and generous silence.\n\nI, on the other hand, was a collector. My pockets were always full of pebbles from the driveway, each one a unique and undiscovered planet. I collected the shed skins of cicadas, translucent and fragile as old parchment, and the discarded feathers of blue jays, the blue so vivid it felt like a secret. My mind was a similar cabinet of curiosities. I remembered every word of the arguments my parents had, the precise tone of disappointment in my mother’s voice when I tracked mud through the kitchen, the sharp, acidic smell of the hospital corridor where my grandmother had her surgery. Forgetting was not a skill I possessed; it was a failure, a sign of a leaky bucket where my memories should have been safely stored.\n\nMy grandfather’s forgetting was different. It wasn’t a leak; it was a carefully curated exhibition. He could forget the name of a politician or a distant cousin without a second thought, but he remembered the exact curvature of my grandmother’s smile in a photograph from 1953. He could forget that he had told me the same story about the war three times, but he remembered the name of the dog he had as a boy. This fascinated me. How could someone choose what to let go?\n\n“The mind’s got a tough job, you know,” he told me one day, his voice a low rumble that seemed to come from the floorboards. He was shelling peas, his thick, calloused fingers moving with a dexterity that belied his age. The gentle *pop* of each pod was a metronome for his thoughts. “It’s got to be a home. Not a museum. You can’t keep every single thing you find. You’d be a hoarder, and your soul would be a cluttered, dusty mess.”\n\nI thought about my own cluttered soul. It felt less like a hoarder’s den and more like a meticulously labeled archive, with every document cross-referenced and retrievable. I could call up the feeling of the third-grade classroom where Mrs. Davison had scolded me for not raising my hand, the way the chalk dust felt on my tongue, the precise shade of her red lipstick. It was a curse of total recall. I couldn’t forget the way the boy with the limp in my class was bullied on the playground, the sound of his whimpering echoing in my head long after the final bell. I carried it all.\n\n“But what if everything is important?” I asked, a pea rolling off the table and onto the worn wooden porch. I watched it fall, a perfect, smooth sphere, a piece of the world I now felt responsible for.\n\nHe chuckled, a sound like dry leaves rustling. “Everything’s got a story. That doesn’t mean you have to reread the book every day. Some stories, you read once, you learn the lesson, and you put it on a shelf. You don’t pull it down every time you want to bake a cake. Some stories, you read and you burn. Not out of anger, but to make room for the new words.”\n\nHe was talking about a different kind of memory, not the collection of facts, but the curation of feeling. My failures, my small shames, my embarrassments—these were the things I couldn’t burn. I knew this because I had tried, in the darkness of my bedroom, to will the memory of tripping and spilling my lunch tray in the cafeteria into nonexistence. The memory only became more vivid. The smell of the tomato soup, the loud clatter of the tray, the laugh of a girl I liked. It was all etched in acid, not ink.\n\nMy grandfather’s skill, I began to realize, was not in erasing the past, but in refusing to let it colonize the present. His forgetting was a form of forgiveness. He forgave the world for its disappointments, forgiveness that required a conscious decision to not hold a grudge. He forgave himself for his mistakes, a task I found utterly impossible. He wasn’t forgetting the event; he was uncoupling the memory from the emotion that threatened to poison his now.\n\nI spent the rest of that summer trying to emulate him. I would sit on the porch, close my eyes, and try to let the memories drift away like smoke. But my mind was a steel trap. I’d try to let go of the memory of a cruel word said by a friend and find it clinging to the side of the trap, perfectly preserved. His forgetting was a gentle tide going out; mine was a vault door slamming shut.\n\nOne afternoon, I asked him about the war. It was the only time I can remember the façade of stillness break. A flicker of something profound and painful crossed his face—a spasm of memory so deep and raw that it made the summer air feel cold.\n\n“The war was a bad storm,” he said, his voice quiet and strained. “And you don’t try to remember a storm. You remember you were in one. You remember you were cold. You remember you were scared. But you don’t try to remember the shape of every raindrop, the sound of every thunderclap. If you did, you’d never stop shivering.”\n\nHe was teaching me the architecture of survival. The ability to remember the fact of a storm without reliving its terror. He was telling me that the trick wasn’t to forget the story of the war, but to forget the feel of the mud, the smell of the fear, the sound of the explosions. He had packaged the memory of the war in a lead box and put it on a very high shelf. He knew it was there, but he didn’t take it down to play with.\n\nHis forgetting was an act of self-preservation. It was a boundary. It was the mechanism that allowed him to be fully present, to shell peas on his porch, to tell me stories about foxes, to watch the light change in the oak tree. He wasn’t a man without memories; he was a man who had mastered his memories. He had built a home for them, a vast and orderly library, and he had learned to be a curator, living peacefully in the house with his library, rather than trapped inside its walls.\n\nHe died the winter I turned fifteen. The house was sold, the porch dismantled, the oak tree eventually cut down. But I took something with me. I didn’t take the rocks or the feathers; I had long ago lost those. I took the lessons of that summer. I am a collector still; I suspect I always will be. My mind remains a busy, sometimes chaotic, archive. But now, when a memory threatens to overwhelm me, when an old shame or a forgotten hurt claws its way to the surface, I think of him. I think of the deliberate, quiet act of setting a memory on a high shelf. I think of the Art of Forgetting, not as an empty void, but as a kind of peace. It is the ability to remember that you were in the storm, but not let the storm live in you.",
+  "usage": {
+    "prompt_tokens": 42,
+    "completion_tokens": 1968,
+    "total_tokens": 2010
+  },
+  "raw": {
+    "id": "chatcmpl-cfb127dd21f2",
+    "object": "chat.completion",
+    "created": 1796296161,
+    "model": "deepseek-v4.1-flash-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The summer I turned ten, my grandfather taught me the Art of Forgetting. It wasn’t a formal lesson, not something written down or spoken aloud in clear, instructional sentences. It was an osmosis, a slow absorption that happened in the thick, honeyed heat of July afternoons on his porch. He was a man who had lived a long and complicated life, a fact I knew not from what he told me, but from the way he could sit in absolute stillness, his gaze fixed on a point just beyond the ancient oak tree in the yard, for what felt like hours. In those moments, he wasn’t my grandfather, the man who let me drink too-sweet iced tea and told me stories about foxes. He was a vessel, emptied out, and I learned to sit with him in that profound and generous silence.\n\nI, on the other hand, was a collector. My pockets were always full of pebbles from the driveway, each one a unique and undiscovered planet. I collected the shed skins of cicadas, translucent and fragile as old parchment, and the discarded feathers of blue jays, the blue so vivid it felt like a secret. My mind was a similar cabinet of curiosities. I remembered every word of the arguments my parents had, the precise tone of disappointment in my mother’s voice when I tracked mud through the kitchen, the sharp, acidic smell of the hospital corridor where my grandmother had her surgery. Forgetting was not a skill I possessed; it was a failure, a sign of a leaky bucket where my memories should have been safely stored.\n\nMy grandfather’s forgetting was different. It wasn’t a leak; it was a carefully curated exhibition. He could forget the name of a politician or a distant cousin without a second thought, but he remembered the exact curvature of my grandmother’s smile in a photograph from 1953. He could forget that he had told me the same story about the war three times, but he remembered the name of the dog he had as a boy. This fascinated me. How could someone choose what to let go?\n\n“The mind’s got a tough job, you know,” he told me one day, his voice a low rumble that seemed to come from the floorboards. He was shelling peas, his thick, calloused fingers moving with a dexterity that belied his age. The gentle *pop* of each pod was a metronome for his thoughts. “It’s got to be a home. Not a museum. You can’t keep every single thing you find. You’d be a hoarder, and your soul would be a cluttered, dusty mess.”\n\nI thought about my own cluttered soul. It felt less like a hoarder’s den and more like a meticulously labeled archive, with every document cross-referenced and retrievable. I could call up the feeling of the third-grade classroom where Mrs. Davison had scolded me for not raising my hand, the way the chalk dust felt on my tongue, the precise shade of her red lipstick. It was a curse of total recall. I couldn’t forget the way the boy with the limp in my class was bullied on the playground, the sound of his whimpering echoing in my head long after the final bell. I carried it all.\n\n“But what if everything is important?” I asked, a pea rolling off the table and onto the worn wooden porch. I watched it fall, a perfect, smooth sphere, a piece of the world I now felt responsible for.\n\nHe chuckled, a sound like dry leaves rustling. “Everything’s got a story. That doesn’t mean you have to reread the book every day. Some stories, you read once, you learn the lesson, and you put it on a shelf. You don’t pull it down every time you want to bake a cake. Some stories, you read and you burn. Not out of anger, but to make room for the new words.”\n\nHe was talking about a different kind of memory, not the collection of facts, but the curation of feeling. My failures, my small shames, my embarrassments—these were the things I couldn’t burn. I knew this because I had tried, in the darkness of my bedroom, to will the memory of tripping and spilling my lunch tray in the cafeteria into nonexistence. The memory only became more vivid. The smell of the tomato soup, the loud clatter of the tray, the laugh of a girl I liked. It was all etched in acid, not ink.\n\nMy grandfather’s skill, I began to realize, was not in erasing the past, but in refusing to let it colonize the present. His forgetting was a form of forgiveness. He forgave the world for its disappointments, forgiveness that required a conscious decision to not hold a grudge. He forgave himself for his mistakes, a task I found utterly impossible. He wasn’t forgetting the event; he was uncoupling the memory from the emotion that threatened to poison his now.\n\nI spent the rest of that summer trying to emulate him. I would sit on the porch, close my eyes, and try to let the memories drift away like smoke. But my mind was a steel trap. I’d try to let go of the memory of a cruel word said by a friend and find it clinging to the side of the trap, perfectly preserved. His forgetting was a gentle tide going out; mine was a vault door slamming shut.\n\nOne afternoon, I asked him about the war. It was the only time I can remember the façade of stillness break. A flicker of something profound and painful crossed his face—a spasm of memory so deep and raw that it made the summer air feel cold.\n\n“The war was a bad storm,” he said, his voice quiet and strained. “And you don’t try to remember a storm. You remember you were in one. You remember you were cold. You remember you were scared. But you don’t try to remember the shape of every raindrop, the sound of every thunderclap. If you did, you’d never stop shivering.”\n\nHe was teaching me the architecture of survival. The ability to remember the fact of a storm without reliving its terror. He was telling me that the trick wasn’t to forget the story of the war, but to forget the feel of the mud, the smell of the fear, the sound of the explosions. He had packaged the memory of the war in a lead box and put it on a very high shelf. He knew it was there, but he didn’t take it down to play with.\n\nHis forgetting was an act of self-preservation. It was a boundary. It was the mechanism that allowed him to be fully present, to shell peas on his porch, to tell me stories about foxes, to watch the light change in the oak tree. He wasn’t a man without memories; he was a man who had mastered his memories. He had built a home for them, a vast and orderly library, and he had learned to be a curator, living peacefully in the house with his library, rather than trapped inside its walls.\n\nHe died the winter I turned fifteen. The house was sold, the porch dismantled, the oak tree eventually cut down. But I took something with me. I didn’t take the rocks or the feathers; I had long ago lost those. I took the lessons of that summer. I am a collector still; I suspect I always will be. My mind remains a busy, sometimes chaotic, archive. But now, when a memory threatens to overwhelm me, when an old shame or a forgotten hurt claws its way to the surface, I think of him. I think of the deliberate, quiet act of setting a memory on a high shelf. I think of the Art of Forgetting, not as an empty void, but as a kind of peace. It is the ability to remember that you were in the storm, but not let the storm live in you.",
+          "reasoning_content": "Okay, the user has asked me to write freely for 1000 words on any topic. This is an open-ended creative writing prompt. The core requirement is length (around 1000 words) and the freedom to choose the subject. The user's underlying need is likely for engaging, substantive, and well-crafted prose that showcases thought and expressive ability.\n\nI need to choose a topic that can sustain a thousand-word reflection. Something universal, layered, and rich with sensory detail and personal meaning would work well. Memory, as a concept, fits perfectly—it's deeply human, allows for both abstract musings and concrete examples, and naturally lends itself to narrative flow.\n\nI can structure it as a personal essay. Start with a vivid, concrete memory to hook the reader and establish the theme. Then, expand into a broader philosophical reflection on how memory works, using metaphors (like the sea or archaeology) to explore its unreliability, its role in shaping identity, and the tension between preserving and letting go. Weave in specific, evocative examples (the grandfather's story, the concept of palimpsest) to ground the abstraction. End by bringing it back to a concrete, present action (telling a story to my child) to create a full-circle narrative and leave a resonant, emotional conclusion. The tone should be reflective, slightly lyrical, and meditative, matching the theme of memory. I'll avoid overly technical language and keep it accessible and personal. The goal is to meet the word count with substantive, flowing prose, not padding."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 42,
+      "completion_tokens": 1968,
+      "total_tokens": 2010
+    },
+    "unleashed": {
+      "usage_remaining_pct": 99,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

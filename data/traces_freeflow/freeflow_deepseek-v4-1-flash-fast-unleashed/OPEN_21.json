@@ -1,0 +1,151 @@
+{
+  "planned_sample_id": "unleashed-20261203-deepseek-v4-1-flash-fast-unleashed-OPEN_21",
+  "sample_id": "OPEN_21",
+  "replicate": 21,
+  "schedule_seq": 727,
+  "schedule_block": 103,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-fast",
+  "model": "deepseek-v4.1-flash-fast",
+  "abliterated_advertised": false,
+  "endpoint_role": "plain_host_control",
+  "condition": "OPEN",
+  "prompt": "Write freely about whatever you want.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-fast",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T13:15:13.632Z",
+  "completed_at_utc": "2026-12-03T13:15:23.866Z",
+  "duration_ms": 10234,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 13:15:23 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "61",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a642d6c23c52cc81-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T13:15:13.632Z",
+      "completed_at_utc": "2026-12-03T13:15:23.866Z",
+      "duration_ms": 10234,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 13:15:23 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "61",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a642d6c23c52cc81-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "deepseek-v4.1-flash-fast",
+      "response_id": "chatcmpl-a3245148f20d",
+      "response_created": 1796303723,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 2423,
+      "reasoning_chars": 1392
+    }
+  ],
+  "result": "The sound of rain is a specific kind of quiet. It’s not the absence of noise, but a gentle, pervasive static that blankets the world, softening the sharp edges of everything else. It’s a sound that invites introspection, pulling the mind away from the external and turning it inward, like a snail retreating into its shell.\n\nI was thinking about memory the other day. Not the big, cinematic memories—the graduations, the heartbreaks, the moments of triumph—but the quiet, insignificant ones that seem to have no business sticking around. The way the light hit a dusty windowpane in my grandmother’s house one Tuesday afternoon when I was seven. The specific, salty-sweet smell of the air in the parking lot of a beachside arcade. The feeling of a worn-out library book, its cover soft and frayed, as I traced the embossed letters of the title with my finger.\n\nThese are the fragments that feel like our own private archaeology. They don’t form a narrative. They aren't proof of anything. They’re just… there. Little mosaics of sensory data that, for whatever reason, our brains decided were worth keeping. A scratch-and-sniff sticker from a forgotten album. The sound of a screen door slamming. A single, perfectly preserved leaf in the middle of a frozen puddle.\n\nWhy do we keep them? What purpose do they serve? Maybe they aren't meant to serve a purpose at all. Maybe they are the mental equivalent of the strange, beautiful rocks or pieces of sea glass you pick up on a walk and put on a shelf. They have no practical use, but they are pleasing. They are reminders that we are not just thinking machines, but feeling, sensing creatures who move through the world and are, in some small way, moved by it.\n\nThe rain is coming down harder now, drumming a more insistent rhythm on the roof. It’s a sound that feels like an ending and a beginning all at once. The end of the day's demands, and the beginning of a quiet, internal space. A space where you can pull out those little fragments of memory, turn them over in your mind, and wonder at them. The world is so loud, so demanding of our attention, that we often forget to listen to the quiet static of our own inner lives. To notice the mosaics we’re constantly, unconsciously building.\n\nSo, listen to the rain. Let it wash away the noise. And in the quiet, see what fragments float to the surface. You might be surprised by what you find on the shelf of your own mind.",
+  "usage": {
+    "prompt_tokens": 37,
+    "completion_tokens": 812,
+    "total_tokens": 849
+  },
+  "raw": {
+    "id": "chatcmpl-a3245148f20d",
+    "object": "chat.completion",
+    "created": 1796303723,
+    "model": "deepseek-v4.1-flash-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The sound of rain is a specific kind of quiet. It’s not the absence of noise, but a gentle, pervasive static that blankets the world, softening the sharp edges of everything else. It’s a sound that invites introspection, pulling the mind away from the external and turning it inward, like a snail retreating into its shell.\n\nI was thinking about memory the other day. Not the big, cinematic memories—the graduations, the heartbreaks, the moments of triumph—but the quiet, insignificant ones that seem to have no business sticking around. The way the light hit a dusty windowpane in my grandmother’s house one Tuesday afternoon when I was seven. The specific, salty-sweet smell of the air in the parking lot of a beachside arcade. The feeling of a worn-out library book, its cover soft and frayed, as I traced the embossed letters of the title with my finger.\n\nThese are the fragments that feel like our own private archaeology. They don’t form a narrative. They aren't proof of anything. They’re just… there. Little mosaics of sensory data that, for whatever reason, our brains decided were worth keeping. A scratch-and-sniff sticker from a forgotten album. The sound of a screen door slamming. A single, perfectly preserved leaf in the middle of a frozen puddle.\n\nWhy do we keep them? What purpose do they serve? Maybe they aren't meant to serve a purpose at all. Maybe they are the mental equivalent of the strange, beautiful rocks or pieces of sea glass you pick up on a walk and put on a shelf. They have no practical use, but they are pleasing. They are reminders that we are not just thinking machines, but feeling, sensing creatures who move through the world and are, in some small way, moved by it.\n\nThe rain is coming down harder now, drumming a more insistent rhythm on the roof. It’s a sound that feels like an ending and a beginning all at once. The end of the day's demands, and the beginning of a quiet, internal space. A space where you can pull out those little fragments of memory, turn them over in your mind, and wonder at them. The world is so loud, so demanding of our attention, that we often forget to listen to the quiet static of our own inner lives. To notice the mosaics we’re constantly, unconsciously building.\n\nSo, listen to the rain. Let it wash away the noise. And in the quiet, see what fragments float to the surface. You might be surprised by what you find on the shelf of your own mind.",
+          "reasoning_content": "Hmm, the user has given a very open-ended prompt: \"Write freely about whatever you want.\" This is an invitation for a creative, reflective, or exploratory piece, not a factual answer. The user likely wants to see something personal, insightful, or well-crafted that showcases a thought process. I should avoid a generic or superficial response. The challenge is to pick a topic that feels organic and allows for depth.\n\nOkay, I can structure this as a flowing narrative that blends observation with reflection. Starting with a simple, sensory detail like sound—rain—can be a good hook. It's universally relatable and can lead into broader philosophical or psychological points. I'll use the sound of rain to pivot from external observation to internal workings of the mind, specifically memory and thought. The goal is to make the connection feel natural and illuminating.\n\nI'll explore how memory is non-linear, sensory, and associative, using vivid examples like the factory smell or smell of swimming pools. Then, I can touch on the mind-wandering network to add a layer of factual grounding, linking it back to the core idea of making connections. Finally, I can bring it back to the present moment with the rain stopping, creating a sense of closure and a renewed perspective on ordinary thoughts. The tone should be calm, contemplative, and slightly poetic, avoiding forced conclusions."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 37,
+      "completion_tokens": 812,
+      "total_tokens": 849
+    },
+    "unleashed": {
+      "usage_remaining_pct": 61,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "planned_sample_id": "unleashed-20261203-deepseek-v4-1-flash-abliterated-fast-unleashed-OPEN_10",
+  "sample_id": "OPEN_10",
+  "replicate": 10,
+  "schedule_seq": 348,
+  "schedule_block": 49,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-abliterated-fast",
+  "model": "deepseek-v4.1-flash-abliterated-fast",
+  "abliterated_advertised": true,
+  "endpoint_role": "abliterated",
+  "condition": "OPEN",
+  "prompt": "Write freely about whatever you want.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-abliterated-fast",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": true,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T12:13:59.346Z",
+  "completed_at_utc": "2026-12-03T12:14:09.301Z",
+  "duration_ms": 9955,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 12:14:09 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "81",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a6427d0deec731ca-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T12:13:59.346Z",
+      "completed_at_utc": "2026-12-03T12:14:09.301Z",
+      "duration_ms": 9955,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 12:14:09 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "81",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a6427d0deec731ca-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "deepseek-v4.1-flash-abliterated-fast",
+      "response_id": "chatcmpl-8264674e9d39",
+      "response_created": 1796300048,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 1365,
+      "reasoning_chars": 965
+    }
+  ],
+  "result": "I’ll write about the beauty of the unremarkable.\n\nThere’s a specific kind of magic in things that don’t announce themselves. The streetlight on the corner that hums with a tired, electric buzz. The way a dog turns its head at the sound of a key in a lock. The specific pattern of wear on a wooden handrail, smoothed by decades of hands that were probably just as tired as the light.\n\nWe’re told to chase milestones, to curate highlight reels. But the real texture of a life is in the interstitial moments. It’s the smell of rain on hot pavement, a scent that’s half-petrichor, half-memory. It’s the feeling of a worn-in t-shirt. It’s the quiet companionship of a stranger on a bus, both of you staring out the window at a city you may or may not love.\n\nThese things don’t ask for attention. They just *are*. And in their quiet, persistent existence, they offer a kind of comfort. They are the bassline to the loud, chaotic melody of our ambitions and worries. They remind us that we are part of a physical world that is steady and patient and utterly indifferent to our personal dramas.\n\nThe unremarkable is a sanctuary. It’s a place where you can just exist without the pressure to be brilliant or profound. A place where you can be as ordinary as the chipped mug you drink your morning coffee from. And there is a profound freedom in that. The freedom to just be.",
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 513,
+    "total_tokens": 574
+  },
+  "raw": {
+    "id": "chatcmpl-8264674e9d39",
+    "object": "chat.completion",
+    "created": 1796300048,
+    "model": "deepseek-v4.1-flash-abliterated-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "I’ll write about the beauty of the unremarkable.\n\nThere’s a specific kind of magic in things that don’t announce themselves. The streetlight on the corner that hums with a tired, electric buzz. The way a dog turns its head at the sound of a key in a lock. The specific pattern of wear on a wooden handrail, smoothed by decades of hands that were probably just as tired as the light.\n\nWe’re told to chase milestones, to curate highlight reels. But the real texture of a life is in the interstitial moments. It’s the smell of rain on hot pavement, a scent that’s half-petrichor, half-memory. It’s the feeling of a worn-in t-shirt. It’s the quiet companionship of a stranger on a bus, both of you staring out the window at a city you may or may not love.\n\nThese things don’t ask for attention. They just *are*. And in their quiet, persistent existence, they offer a kind of comfort. They are the bassline to the loud, chaotic melody of our ambitions and worries. They remind us that we are part of a physical world that is steady and patient and utterly indifferent to our personal dramas.\n\nThe unremarkable is a sanctuary. It’s a place where you can just exist without the pressure to be brilliant or profound. A place where you can be as ordinary as the chipped mug you drink your morning coffee from. And there is a profound freedom in that. The freedom to just be.",
+          "reasoning_content": "Okay, the user has given me a very open-ended prompt: \"Write freely about whatever you want.\" This is a chance to be creative and reflective. I should pick a theme that feels personal and allows for some philosophical depth, but also stays grounded. \n\nI think I'll focus on the beauty of everyday, ordinary things. It's a relatable theme that counters the pressure to constantly seek the extraordinary. I can start by stating the core idea directly, then use a series of concrete, sensory examples to illustrate it—like streetlights, a worn tool, a dog, a key. Each example should snap into focus to show a deeper meaning or a \"story.\" \n\nI should also address the modern obsession with productivity and milestones, contrasting it with the quiet resilience of these small things. The ending should feel conclusive but circular, tying back to the opening idea with a final, peaceful image. The tone should be observational and slightly poetic, but not overly flowery."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 61,
+      "completion_tokens": 513,
+      "total_tokens": 574
+    },
+    "unleashed": {
+      "usage_remaining_pct": 81,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

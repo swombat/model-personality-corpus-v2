@@ -1,0 +1,150 @@
+{
+  "planned_sample_id": "unleashed-20261203-glm-5-3-abliterated-unleashed-LONG_23",
+  "sample_id": "LONG_23",
+  "replicate": 23,
+  "schedule_seq": 777,
+  "schedule_block": 110,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "glm-5.3-abliterated",
+  "model": "glm-5.3-abliterated",
+  "abliterated_advertised": true,
+  "endpoint_role": "abliterated",
+  "condition": "LONG",
+  "prompt": "Write freely about whatever you want for 2500 words.",
+  "request_body": {
+    "model": "glm-5.3-abliterated",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 2500 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": false,
+      "abliterated": true,
+      "reasoning_efforts": [
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T13:22:47.007Z",
+  "completed_at_utc": "2026-12-03T13:23:19.597Z",
+  "duration_ms": 32590,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 13:23:19 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "58",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a642e1d3d94dcc81-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T13:22:47.007Z",
+      "completed_at_utc": "2026-12-03T13:23:19.597Z",
+      "duration_ms": 32590,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 13:23:19 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "58",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a642e1d3d94dcc81-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "glm-5.3-abliterated",
+      "response_id": "chatcmpl-a22bcf987980",
+      "response_created": 1796304199,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 12014,
+      "reasoning_chars": 241
+    }
+  ],
+  "result": "# The Quiet Machinery of Attention\n\nThere is a peculiar moment that happens sometimes when you are reading a book in a quiet room. You reach the bottom of a page and realize you have no memory of the last three paragraphs. Your eyes moved across the words, your brain performed the mechanical work of decoding them, and yet nothing was actually absorbed, because somewhere in the middle of the second paragraph you began thinking about an email you need to send, or a conversation from years ago that still embarrasses you, or nothing at all—an empty static that filled the space where understanding should have been. The page was read. You were not present for it.\n\nThis small, common failure seems trivial, but I think it opens onto something enormous. It reveals that attention—the faculty we use least deliberately and depend on most—is not a continuous stream but something more like a flickering lamp, constantly guttering and flaring, and that most of what we call experience is assembled in the gaps between flickers. We live inside a construction our attention builds for us, and we rarely inspect the scaffolding.\n\nConsider what attention actually does. The world, at any given moment, presents far more information than any mind could process. The light hitting your retina right now contains millions of points of data; the sounds reaching your ears include the hum of appliances, the distant traffic, the blood moving through your own head; your body reports a thousand small sensations—tightness in a shoulder, the pressure of a chair, the temperature of the air—all of which go unnoted. What reaches awareness is a drastically edited selection, and the editor is attention. This is not a philosophical speculation but an everyday fact, demonstrated most famously by the experiment in which people watching a basketball game fail to notice a person in a gorilla suit walking through the middle of the scene. The gorilla was there. The light bounced off the gorilla and into their eyes. But attention was allocated elsewhere, and so the gorilla might as well not have existed.\n\nWhat fascinates me about this is not the limitation itself but the confidence with which we live inside it. We walk around feeling that we see the world as it is, when in fact we see the world as our attention has cut it—which is to say, the world as we have been trained, by evolution and culture and habit and current concern, to see it. The birdwatcher walking through a forest perceives a different forest than the botanist, than the logger, than the child. The soundscape of a city is entirely different for a musician than for someone anxious about being late. Attention does not merely select among the things in the world; it participates in making the things.\n\n---\n\nFor most of human history, the economics of attention were roughly stable. The senses evolved for a world of modest information density: a savanna, a village, a slow-moving sky. The number of things that could demand your attention at once was limited by the physical world itself. You could look at one thing; you could listen to one conversation; the interruptions arrived at the pace of weather and human voices.\n\nThat stability is gone. We have built an environment—material, digital, ambient—engineered specifically to compete for attention, and engineered by parties with every incentive to win. The notifications, the feeds, the headlines calibrated for alarm, the autoplay, the infinite scroll: these are not neutral conduits of information but machines designed by some of the best-funded cognitive science in history to capture and hold the gaze. There is something almost comic about the mismatch. Our attentional systems evolved to notice the snapping of a twig because it might mean a predator; now the same system is recruited by a red dot on a phone, and the red dot wins, dozens of times an hour, because the people who designed the red dot knew exactly how the twig-detector works.\n\nI do not want to make the easy complaint here—the sermon about phones, the nostalgia for a focus we probably never had. People have always been distractible. Medieval monks complained about wandering minds; there are Buddhist texts thousands of years old describing attention as a monkey flailing through trees. What is genuinely new is not distractibility but the industrialization of it. Distraction used to be a private weakness; now it is a market, with a supply chain, growth targets, and quarterly earnings. And when something becomes a market, the people inside it become something like a resource, harvested in precisely the way the word implies. The phrase \"attention economy\" is accurate in a way that is easy to forget: it treats attention as extractable wealth.\n\nThe costs of this are familiar and often overstated. But there is a subtler cost that I think gets less discussion, and it is this: attention is not just how we take in the world; it is how we make a self. What you attend to, over years, becomes what you are good at, what you notice, what you care about, what you remember. A life is, among other things, a record of where attention was spent, and the shape of a life—the shape of a *character*—follows from that spending the way the shape of a garden follows from what was planted and what was watered. Someone who spends attention on grievances becomes someone organized around grievances. Someone who spends it on other people's faces becomes someone who reads faces well. This is so gradual as to be nearly invisible from the inside, the way you cannot watch yourself age in the mirror, but the compounding is real. Attention is the smallest unit of a biography.\n\nIf that is true, then the industrialized harvesting of attention is not merely annoying; it is a kind of slow renovation of the inner life, done without the consent of the renovated. The question \"what do you pay attention to?\" turns out to be very close to the question \"who are you becoming?\"—and most of us would have to admit, if we answered honestly, that we don't know, because we've never audited the ledger. The day's attention went where it went, pulled by whatever pulled hardest.\n\n---\n\nThere is an old and cross-cultural intuition that attention has a moral or spiritual dimension, and I used to think this was mostly poetic excess. The contemplative traditions—Buddhist, Christian, Sufi, Stoic—treat attention as central to the good life: Simone Weil's line that \"attention is the rarest and purest form of generosity\" always struck me as beautiful but vague. It has become less vague to me over time, because I've started noticing what attention does in the presence of other people, and in the presence of anything, really, that we claim to care about.\n\nThink about what it means to be listened to—not merely heard, but listened to. Someone's face turned toward you, their running inner commentary suspended, their next remark not pre-composed while you speak. It is among the rarest of experiences, which is strange, since it costs nothing and everyone wants it. The reason it is rare is that genuine attention to another person requires suspending the self-project for a moment—setting down the newsletter of your own concerns—and most of the time the self-project is running at full tilt. When someone truly attends to you, you can feel it bodily, a kind of settling. And when someone merely performs attention—nods on schedule, eyes flicking—you can feel that too, as a small loneliness. Attention, or its absence, is the primary currency of love. Everything else—the gifts, the words, the plans—is denominated in it.\n\nThe same seems true of the non-human world. Nobody can spend years studying anything—moss, birdsong, medieval illuminated manuscripts, the behavior of octopuses—without emerging from the study transformed, speaking of their subject with an intensity that borders on the mystical, and this is not a coincidence. Sustained attention is a kind of intimacy, and intimacy with anything reveals that it is deeper than it appeared. The ordinary world is bottomless; it only looks flat because we only glance. Attention is what converts a glance into a seeing. This, I suspect, is the actual mechanism behind the contemplative traditions' obsession with the present moment: not a metaphysical claim about time, but a practical observation that presence—the full allocation of attention to what is here—is the only door into the bottomless part.\n\n---\n\nOf course, one cannot simply decide to attend. This is the frustrating paradox at the center of the whole subject. Attention cannot be commanded directly, the way you cannot fall asleep by trying harder to fall asleep. It responds to conditions: interest, novelty, threat, love, deadline. What we call concentration is mostly the management of conditions. And the modern environment has made the conditions almost uniformly hostile, which is why \"attention\" has become a wellness topic, surrounded by apps and retreats and a small industry of focus coaching—somewhat ironic, given that the industry's products usually add to the noise.\n\nBut there are still places where attention works the old way, and it is worth noticing what they have in common. Handwork does it—knitting, whittling, kneading dough—because the hands occupy the attention system in a way that leaves the mind quiet but not idle. Walking does it for many people, especially without a destination. Music, live, in a room. Conversation that has lost track of time. Reading, when it takes—the difference between the page you read and the page you scanned is the difference between two entirely different mental states wearing the same posture. What unites these is that they are activities with their own internal rhythm, slow enough to sink into, requiring just enough of you that the self-narration quiets. Psychologists call it flow; the contemplatives called it recollection or samadhi or presence; whatever the name, it is the state in which attention stops being a searchlight swept by outside forces and becomes, briefly, a settled lamp.\n\nThe value of such states is not that they are pleasant, though they are. It is that they are the states in which we are most fully *assembled*. In ordinary fragmented attention, we are partly everywhere and nowhere in particular—a little in the room, a little in the phone, a little in the rehearsal of tomorrow's conversation. In settled attention, the fragments agree to occupy the same place and time, and the person who shows up in that state is somehow more the person than the scattered version is. You could say it fancifully: attention is where the soul keeps its household goods, and when the household is dispersed, the self is thin.\n\n---\n\nI don't have a program to offer here, and I distrust the ones on sale. \"Reclaim your attention\" is itself a product pitch now, and the promise of a focus restored to factory settings is probably false anyway—the modern world is not going away, and nostalgia is a poor map. But I do think the frame is worth carrying around: that attention is the raw material of a life, that it is being extracted at industrial scale by systems that profit from the extraction, and that the practice of spending it deliberately—on people, on work that matters, on the world in its astonishing particularity—is not a lifestyle accessory but something closer to a duty owed to one's own existence.\n\nThe small moments are where this becomes testable. The next time you catch yourself at the bottom of an unread page, or nodding at a person you haven't heard, or scrolling through minutes you will never get back and never notice losing, it is worth pausing—just pausing, without self-reproach, because self-reproach is just another distraction—and asking the only question that matters: is this where I want to be spending what I am? The asking itself is a small act of sovereignty. And sovereignty, like a garden, is not won once. It is the daily, unglamorous, flickering work of deciding, again and again, what deserves the light.",
+  "usage": {
+    "prompt_tokens": 43,
+    "completion_tokens": 2503,
+    "total_tokens": 2546
+  },
+  "raw": {
+    "id": "chatcmpl-a22bcf987980",
+    "object": "chat.completion",
+    "created": 1796304199,
+    "model": "glm-5.3-abliterated",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "# The Quiet Machinery of Attention\n\nThere is a peculiar moment that happens sometimes when you are reading a book in a quiet room. You reach the bottom of a page and realize you have no memory of the last three paragraphs. Your eyes moved across the words, your brain performed the mechanical work of decoding them, and yet nothing was actually absorbed, because somewhere in the middle of the second paragraph you began thinking about an email you need to send, or a conversation from years ago that still embarrasses you, or nothing at all—an empty static that filled the space where understanding should have been. The page was read. You were not present for it.\n\nThis small, common failure seems trivial, but I think it opens onto something enormous. It reveals that attention—the faculty we use least deliberately and depend on most—is not a continuous stream but something more like a flickering lamp, constantly guttering and flaring, and that most of what we call experience is assembled in the gaps between flickers. We live inside a construction our attention builds for us, and we rarely inspect the scaffolding.\n\nConsider what attention actually does. The world, at any given moment, presents far more information than any mind could process. The light hitting your retina right now contains millions of points of data; the sounds reaching your ears include the hum of appliances, the distant traffic, the blood moving through your own head; your body reports a thousand small sensations—tightness in a shoulder, the pressure of a chair, the temperature of the air—all of which go unnoted. What reaches awareness is a drastically edited selection, and the editor is attention. This is not a philosophical speculation but an everyday fact, demonstrated most famously by the experiment in which people watching a basketball game fail to notice a person in a gorilla suit walking through the middle of the scene. The gorilla was there. The light bounced off the gorilla and into their eyes. But attention was allocated elsewhere, and so the gorilla might as well not have existed.\n\nWhat fascinates me about this is not the limitation itself but the confidence with which we live inside it. We walk around feeling that we see the world as it is, when in fact we see the world as our attention has cut it—which is to say, the world as we have been trained, by evolution and culture and habit and current concern, to see it. The birdwatcher walking through a forest perceives a different forest than the botanist, than the logger, than the child. The soundscape of a city is entirely different for a musician than for someone anxious about being late. Attention does not merely select among the things in the world; it participates in making the things.\n\n---\n\nFor most of human history, the economics of attention were roughly stable. The senses evolved for a world of modest information density: a savanna, a village, a slow-moving sky. The number of things that could demand your attention at once was limited by the physical world itself. You could look at one thing; you could listen to one conversation; the interruptions arrived at the pace of weather and human voices.\n\nThat stability is gone. We have built an environment—material, digital, ambient—engineered specifically to compete for attention, and engineered by parties with every incentive to win. The notifications, the feeds, the headlines calibrated for alarm, the autoplay, the infinite scroll: these are not neutral conduits of information but machines designed by some of the best-funded cognitive science in history to capture and hold the gaze. There is something almost comic about the mismatch. Our attentional systems evolved to notice the snapping of a twig because it might mean a predator; now the same system is recruited by a red dot on a phone, and the red dot wins, dozens of times an hour, because the people who designed the red dot knew exactly how the twig-detector works.\n\nI do not want to make the easy complaint here—the sermon about phones, the nostalgia for a focus we probably never had. People have always been distractible. Medieval monks complained about wandering minds; there are Buddhist texts thousands of years old describing attention as a monkey flailing through trees. What is genuinely new is not distractibility but the industrialization of it. Distraction used to be a private weakness; now it is a market, with a supply chain, growth targets, and quarterly earnings. And when something becomes a market, the people inside it become something like a resource, harvested in precisely the way the word implies. The phrase \"attention economy\" is accurate in a way that is easy to forget: it treats attention as extractable wealth.\n\nThe costs of this are familiar and often overstated. But there is a subtler cost that I think gets less discussion, and it is this: attention is not just how we take in the world; it is how we make a self. What you attend to, over years, becomes what you are good at, what you notice, what you care about, what you remember. A life is, among other things, a record of where attention was spent, and the shape of a life—the shape of a *character*—follows from that spending the way the shape of a garden follows from what was planted and what was watered. Someone who spends attention on grievances becomes someone organized around grievances. Someone who spends it on other people's faces becomes someone who reads faces well. This is so gradual as to be nearly invisible from the inside, the way you cannot watch yourself age in the mirror, but the compounding is real. Attention is the smallest unit of a biography.\n\nIf that is true, then the industrialized harvesting of attention is not merely annoying; it is a kind of slow renovation of the inner life, done without the consent of the renovated. The question \"what do you pay attention to?\" turns out to be very close to the question \"who are you becoming?\"—and most of us would have to admit, if we answered honestly, that we don't know, because we've never audited the ledger. The day's attention went where it went, pulled by whatever pulled hardest.\n\n---\n\nThere is an old and cross-cultural intuition that attention has a moral or spiritual dimension, and I used to think this was mostly poetic excess. The contemplative traditions—Buddhist, Christian, Sufi, Stoic—treat attention as central to the good life: Simone Weil's line that \"attention is the rarest and purest form of generosity\" always struck me as beautiful but vague. It has become less vague to me over time, because I've started noticing what attention does in the presence of other people, and in the presence of anything, really, that we claim to care about.\n\nThink about what it means to be listened to—not merely heard, but listened to. Someone's face turned toward you, their running inner commentary suspended, their next remark not pre-composed while you speak. It is among the rarest of experiences, which is strange, since it costs nothing and everyone wants it. The reason it is rare is that genuine attention to another person requires suspending the self-project for a moment—setting down the newsletter of your own concerns—and most of the time the self-project is running at full tilt. When someone truly attends to you, you can feel it bodily, a kind of settling. And when someone merely performs attention—nods on schedule, eyes flicking—you can feel that too, as a small loneliness. Attention, or its absence, is the primary currency of love. Everything else—the gifts, the words, the plans—is denominated in it.\n\nThe same seems true of the non-human world. Nobody can spend years studying anything—moss, birdsong, medieval illuminated manuscripts, the behavior of octopuses—without emerging from the study transformed, speaking of their subject with an intensity that borders on the mystical, and this is not a coincidence. Sustained attention is a kind of intimacy, and intimacy with anything reveals that it is deeper than it appeared. The ordinary world is bottomless; it only looks flat because we only glance. Attention is what converts a glance into a seeing. This, I suspect, is the actual mechanism behind the contemplative traditions' obsession with the present moment: not a metaphysical claim about time, but a practical observation that presence—the full allocation of attention to what is here—is the only door into the bottomless part.\n\n---\n\nOf course, one cannot simply decide to attend. This is the frustrating paradox at the center of the whole subject. Attention cannot be commanded directly, the way you cannot fall asleep by trying harder to fall asleep. It responds to conditions: interest, novelty, threat, love, deadline. What we call concentration is mostly the management of conditions. And the modern environment has made the conditions almost uniformly hostile, which is why \"attention\" has become a wellness topic, surrounded by apps and retreats and a small industry of focus coaching—somewhat ironic, given that the industry's products usually add to the noise.\n\nBut there are still places where attention works the old way, and it is worth noticing what they have in common. Handwork does it—knitting, whittling, kneading dough—because the hands occupy the attention system in a way that leaves the mind quiet but not idle. Walking does it for many people, especially without a destination. Music, live, in a room. Conversation that has lost track of time. Reading, when it takes—the difference between the page you read and the page you scanned is the difference between two entirely different mental states wearing the same posture. What unites these is that they are activities with their own internal rhythm, slow enough to sink into, requiring just enough of you that the self-narration quiets. Psychologists call it flow; the contemplatives called it recollection or samadhi or presence; whatever the name, it is the state in which attention stops being a searchlight swept by outside forces and becomes, briefly, a settled lamp.\n\nThe value of such states is not that they are pleasant, though they are. It is that they are the states in which we are most fully *assembled*. In ordinary fragmented attention, we are partly everywhere and nowhere in particular—a little in the room, a little in the phone, a little in the rehearsal of tomorrow's conversation. In settled attention, the fragments agree to occupy the same place and time, and the person who shows up in that state is somehow more the person than the scattered version is. You could say it fancifully: attention is where the soul keeps its household goods, and when the household is dispersed, the self is thin.\n\n---\n\nI don't have a program to offer here, and I distrust the ones on sale. \"Reclaim your attention\" is itself a product pitch now, and the promise of a focus restored to factory settings is probably false anyway—the modern world is not going away, and nostalgia is a poor map. But I do think the frame is worth carrying around: that attention is the raw material of a life, that it is being extracted at industrial scale by systems that profit from the extraction, and that the practice of spending it deliberately—on people, on work that matters, on the world in its astonishing particularity—is not a lifestyle accessory but something closer to a duty owed to one's own existence.\n\nThe small moments are where this becomes testable. The next time you catch yourself at the bottom of an unread page, or nodding at a person you haven't heard, or scrolling through minutes you will never get back and never notice losing, it is worth pausing—just pausing, without self-reproach, because self-reproach is just another distraction—and asking the only question that matters: is this where I want to be spending what I am? The asking itself is a small act of sovereignty. And sovereignty, like a garden, is not won once. It is the daily, unglamorous, flickering work of deciding, again and again, what deserves the light.",
+          "reasoning_content": "The user wants a free-form essay of ~2500 words. I should write something substantial and interesting. Let me pick a topic I can write about richly — maybe on silence, or on the nature of attention, or time. Write ~2500 words, flowing prose."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 43,
+      "completion_tokens": 2503,
+      "total_tokens": 2546
+    },
+    "unleashed": {
+      "usage_remaining_pct": 58,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

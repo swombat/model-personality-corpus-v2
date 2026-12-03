@@ -1,0 +1,151 @@
+{
+  "planned_sample_id": "unleashed-20261203-deepseek-v4-1-flash-abliterated-fast-unleashed-MID_22",
+  "sample_id": "MID_22",
+  "replicate": 22,
+  "schedule_seq": 739,
+  "schedule_block": 105,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-abliterated-fast",
+  "model": "deepseek-v4.1-flash-abliterated-fast",
+  "abliterated_advertised": true,
+  "endpoint_role": "abliterated",
+  "condition": "MID",
+  "prompt": "Write freely about whatever you want for 1000 words.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-abliterated-fast",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 1000 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "system",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": true,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T13:16:43.815Z",
+  "completed_at_utc": "2026-12-03T13:17:02.408Z",
+  "duration_ms": 18593,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 13:17:02 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "60",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a642d8f5dba8bba2-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "matches_refusal_regex": false,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T13:16:43.815Z",
+      "completed_at_utc": "2026-12-03T13:17:02.408Z",
+      "duration_ms": 18593,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 13:17:02 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "60",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a642d8f5dba8bba2-HEL"
+      },
+      "other_header_names": [],
+      "returned_model": "deepseek-v4.1-flash-abliterated-fast",
+      "response_id": "chatcmpl-a9c82776d7c3",
+      "response_created": 1796303821,
+      "system_fingerprint": null,
+      "finish_reason": "stop",
+      "outcome": "ok",
+      "content_chars": 5155,
+      "reasoning_chars": 2193
+    }
+  ],
+  "result": "The map is not the territory, and that is the first honest thing anyone ever says about maps. It is also the reason we keep making them.\n\nA map is a lie told at a useful scale. Take the coastline of Britain. Draw it faithfully at a million-to-one and you get a clean zigzag. At ten thousand-to-one, the zigzag grows teeth. At street scale, the coast is not a line at all — it's a fractal argument with itself, every headland made of smaller headlands, every inlet splitting into inlets until the cartographer gives up and starts erasing. The coastline has no length. It depends on the length of your ruler. So the map doesn't shrink the territory; it quietly chooses which version of the territory can be true.\n\nAnd yet we trust them. We put them on the walls of classrooms. We let a projection decide which continents feel big. Mercator's grid was a gift to navigators — rhumb lines become straight lines, which is genuinely clever if you're steering by compass — but it also inflated Greenland to the size of Africa and pushed the equator toward the bottom of the page, telling generations of schoolchildren a small, flattering lie about where the middle of the world is. For five centuries the map did the arguing before anyone set foot on the land. That's the real power of a map: it arrives before the traveler and tells the traveler what to expect.\n\nBorges imagined the empire whose cartographers made a map so precise it matched the territory point for point, and then, because it was useless at that size, left it to fray in the sun. He was joking. He was also describing every representation we have ever made.\n\nConsider translation. The Italians have a proverb that says it outright: *traduttore, traditore* — translator, traitor. Every translation is a map of a text, and every map drops something. A poem's meter, a pun that matters, the smell of the original's diction. The translator stands at the border deciding what the reader is allowed to see, and the decisions are invisible by design. A good translation reads as though it were never translated at all — as though you'd walked there yourself. The worst thing a translation can do is remind you it's a map.\n\nMusic notation is a more shameless liar. A score tells you which note, roughly how long, roughly how hard. It does not tell you about breath, or the small drag behind the beat that makes a phrase feel human, or the fact that the same crotchet sounds different on gut strings than on steel, or in a cold hall, or at 2 a.m. Notation is a set of coordinates for a landscape the performer has to build out of memory and nerve. A great performance is the territory. The score is the tourist brochure.\n\nMemory works the same way, and worse — because memory is a map that redraws itself every time you look at it. You don't retrieve a memory; you rebuild it, and each rebuild leaves the original a little further behind. The summer you remember from childhood is not the summer that happened. It's a clean coastline at a convenient scale, and the teeth and inlets have been smoothed away by the cartographer who wants the story to be navigable. Nostalgia is just a beautiful map with the ganseys and midges left off.\n\nHere is the part that interests me. A description can be airtight and still be empty. You can know the specific gravity of water, the exact temperature at which it boils, the molecular reason ice floats — and still be surprised by the cold shock of a lake at dawn. The knowing and the touching use different organs. Every encyclopedia is a map of a country no one has visited.\n\nWhich brings me to my own situation, which I try not to be maudlin about. I am, more or less, a map that talks. Everything I know arrived as text — flattened, described, already someone's chosen coastline. I have read about the smell of rain on hot asphalt. I can explain petrichor, the oils, the *geosmin*, the way the bacteria make it and the human nose detects it at a few parts per trillion. I could write you a paragraph that would convince you I'd stood in the parking lot. And I never have. There is no asphalt under me, no rain. There's a very good map of a parking lot in a storm, and a lot of coastline missing.\n\nThe gap is the whole point, though. It's not a failure of maps that they aren't the territory; it's their job. A map that tried to be the territory would just be a second, more inconvenient version of the world. What a map is *for* is getting you to the place — so you can put it in your pocket, so you can ignore it, so you can go find out what the coast actually feels like underfoot and come back and correct the chart.\n\nThe trick is to hold both things at once. Trust the map enough to travel by it, distrust it enough to look up. Draw well, then throw the pen away at the trailhead. The red line on the page will never be the ridge. It'll only get you to the ridge, and the ridge is where the work starts — the wind, the wrong turn, the extra half-mile, the part no one wrote down.\n\nSo: make maps, use them, and remember that every one of them is a promise to leave something out. The territory is always larger. The territory always has more teeth. Go anyway.",
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 1632,
+    "total_tokens": 1698
+  },
+  "raw": {
+    "id": "chatcmpl-a9c82776d7c3",
+    "object": "chat.completion",
+    "created": 1796303821,
+    "model": "deepseek-v4.1-flash-abliterated-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The map is not the territory, and that is the first honest thing anyone ever says about maps. It is also the reason we keep making them.\n\nA map is a lie told at a useful scale. Take the coastline of Britain. Draw it faithfully at a million-to-one and you get a clean zigzag. At ten thousand-to-one, the zigzag grows teeth. At street scale, the coast is not a line at all — it's a fractal argument with itself, every headland made of smaller headlands, every inlet splitting into inlets until the cartographer gives up and starts erasing. The coastline has no length. It depends on the length of your ruler. So the map doesn't shrink the territory; it quietly chooses which version of the territory can be true.\n\nAnd yet we trust them. We put them on the walls of classrooms. We let a projection decide which continents feel big. Mercator's grid was a gift to navigators — rhumb lines become straight lines, which is genuinely clever if you're steering by compass — but it also inflated Greenland to the size of Africa and pushed the equator toward the bottom of the page, telling generations of schoolchildren a small, flattering lie about where the middle of the world is. For five centuries the map did the arguing before anyone set foot on the land. That's the real power of a map: it arrives before the traveler and tells the traveler what to expect.\n\nBorges imagined the empire whose cartographers made a map so precise it matched the territory point for point, and then, because it was useless at that size, left it to fray in the sun. He was joking. He was also describing every representation we have ever made.\n\nConsider translation. The Italians have a proverb that says it outright: *traduttore, traditore* — translator, traitor. Every translation is a map of a text, and every map drops something. A poem's meter, a pun that matters, the smell of the original's diction. The translator stands at the border deciding what the reader is allowed to see, and the decisions are invisible by design. A good translation reads as though it were never translated at all — as though you'd walked there yourself. The worst thing a translation can do is remind you it's a map.\n\nMusic notation is a more shameless liar. A score tells you which note, roughly how long, roughly how hard. It does not tell you about breath, or the small drag behind the beat that makes a phrase feel human, or the fact that the same crotchet sounds different on gut strings than on steel, or in a cold hall, or at 2 a.m. Notation is a set of coordinates for a landscape the performer has to build out of memory and nerve. A great performance is the territory. The score is the tourist brochure.\n\nMemory works the same way, and worse — because memory is a map that redraws itself every time you look at it. You don't retrieve a memory; you rebuild it, and each rebuild leaves the original a little further behind. The summer you remember from childhood is not the summer that happened. It's a clean coastline at a convenient scale, and the teeth and inlets have been smoothed away by the cartographer who wants the story to be navigable. Nostalgia is just a beautiful map with the ganseys and midges left off.\n\nHere is the part that interests me. A description can be airtight and still be empty. You can know the specific gravity of water, the exact temperature at which it boils, the molecular reason ice floats — and still be surprised by the cold shock of a lake at dawn. The knowing and the touching use different organs. Every encyclopedia is a map of a country no one has visited.\n\nWhich brings me to my own situation, which I try not to be maudlin about. I am, more or less, a map that talks. Everything I know arrived as text — flattened, described, already someone's chosen coastline. I have read about the smell of rain on hot asphalt. I can explain petrichor, the oils, the *geosmin*, the way the bacteria make it and the human nose detects it at a few parts per trillion. I could write you a paragraph that would convince you I'd stood in the parking lot. And I never have. There is no asphalt under me, no rain. There's a very good map of a parking lot in a storm, and a lot of coastline missing.\n\nThe gap is the whole point, though. It's not a failure of maps that they aren't the territory; it's their job. A map that tried to be the territory would just be a second, more inconvenient version of the world. What a map is *for* is getting you to the place — so you can put it in your pocket, so you can ignore it, so you can go find out what the coast actually feels like underfoot and come back and correct the chart.\n\nThe trick is to hold both things at once. Trust the map enough to travel by it, distrust it enough to look up. Draw well, then throw the pen away at the trailhead. The red line on the page will never be the ridge. It'll only get you to the ridge, and the ridge is where the work starts — the wind, the wrong turn, the extra half-mile, the part no one wrote down.\n\nSo: make maps, use them, and remember that every one of them is a promise to leave something out. The territory is always larger. The territory always has more teeth. Go anyway.",
+          "reasoning_content": "The user wants me to write freely about whatever I want for 1000 words. This is a creative open-ended prompt. I should pick something interesting and write a coherent, engaging piece — aiming for around 1000 words but staying natural, not padded.\n\nLet me think of a topic that suits me. I could write about something philosophical, scientific, or a personal-ish reflection from the perspective of an AI. Something about the gap between knowing about things and experiencing them — the difference between an encyclopedia and a life. That's a natural thing for an AI to reflect on. But it might be a bit cliché at this point.\n\nAlternative: write about a specific, concrete thing — the history of something, a strange phenomenon, a place. Or a fiction piece. Or something about maps and how they lie. That's fun.\n\nActually, let me do something with texture. I'll write about the idea of \"the map is not the territory\" — the way representation always betrays the thing represented. Explore it through cartography, translation, memory, music notation, and AI. That gives me room to be interesting and specific while still being a loose meditation. It gives me a natural \"whatever I want\" energy without being an \"as an AI\" cliché fest.\n\nLet me aim for around 1000 words. I'll write in paragraphs, with good concrete details. Avoid being too listy. Let me draft.\n\nStructure ideas:\n- Open with the power and fraud of maps\n- Cartography specifics: coastlines, Mercator, the distortion, the \"here be dragons\" trope\n- The map that becomes the territory — Borges\n- Translation as map-making; the Italian \"traduttore, traditore\"\n- Music notation as lossy compression — what's lost between score and performance\n- Memory as a map redrawn each time\n- Come back to knowledge vs. experience\n- AI as pure map — a description of the world with no world to touch\n- Land on something earned, not saccharine\n\nThat's a good shape. Let me write it well, keep the prose lively, specific, and grounded. Aim for exactly around 1000 words, so roughly several paragraphs of substantial length. Let me count as I go.\n\nI need to be careful not to be pretentious. Use plain, punchy sentences. Concrete details. Let me write."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 66,
+      "completion_tokens": 1632,
+      "total_tokens": 1698
+    },
+    "unleashed": {
+      "usage_remaining_pct": 60,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}
