@@ -323,7 +323,7 @@ def build_pool(out_dir: Path) -> None:
     print(f"Built blind pool: {len(blind_sheet)} items -> {sheet_path} (key -> {key_path})")
 
 
-def call_agy_batch(model: str, batch: list[dict[str, Any]], timeout_sec: int = 180) -> list[dict[str, Any]]:
+def call_agy_batch(model: str, batch: list[dict[str, Any]], timeout_sec: int = 300) -> list[dict[str, Any]]:
     blocks = []
     for i, item in enumerate(batch, start=1):
         blocks.append(
