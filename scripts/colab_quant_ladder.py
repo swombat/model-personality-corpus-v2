@@ -205,7 +205,7 @@ def direct_unassign_endpoint(endpoint: str) -> tuple[bool, str]:
     return (res.returncode == 0, (res.stdout + " " + res.stderr).strip())
 
 
-def run_remote_python(ssh_base: list[str], body_code: str, *, step_label: str = "remote") -> dict:
+def run_remote_python(ssh_base, body_code: str, *, step_label: str = "remote") -> dict:
     wrapped = (
         "import json as _json\n"
         "def _step():\n"
@@ -213,7 +213,10 @@ def run_remote_python(ssh_base: list[str], body_code: str, *, step_label: str = 
         + "\n_res = _step()\n"
         + f"print('\\n' + {EXEC_SENTINEL!r} + _json.dumps(_res if _res is not None else {{}}), flush=True)\n"
     )
-    cmd = [*ssh_base, "root@colab-runtime", "python3", "-u", "-"]
+    if isinstance(ssh_base, dict) and ssh_base.get("mode") == "exec":
+        cmd = [colab_bin(), "--auth=adc", "--config", ssh_base["config_path"], "exec", "--timeout", "0", "-s", ssh_base["session"]]
+    else:
+        cmd = [*ssh_base, "root@colab-runtime", "python3", "-u", "-"]
     proc = subprocess.Popen(
         cmd,
         stdin=subprocess.PIPE,
@@ -296,7 +299,32 @@ def summarize_arm_on_disk(label: str) -> dict:
     return out
 
 
-def wait_ready(base: str, token: str, deadline: float, tunnel_proc: subprocess.Popen, ssh_base: list[str], pid: int) -> None:
+def wait_ready(base: str, token: str, deadline: float, tunnel_proc, ssh_base, pid: int) -> None:
+    if isinstance(ssh_base, dict) and ssh_base.get("mode") == "exec":
+        max_wait = max(10, int(deadline - time.time()))
+        wait_code = f"""
+import os, time, urllib.request, urllib.error
+deadline = time.time() + {max_wait}
+polls = 0
+while time.time() < deadline:
+    try:
+        req = urllib.request.Request("http://127.0.0.1:8000/v1/models", headers={{"Authorization": "Bearer " + {token!r}}})
+        with urllib.request.urlopen(req, timeout=10) as r:
+            if r.status == 200:
+                return {{"ready": True}}
+    except (urllib.error.URLError, OSError, ValueError):
+        pass
+    polls += 1
+    if polls % 3 == 0:
+        try:
+            os.kill({pid}, 0)
+        except OSError:
+            raise RuntimeError("llama-server (pid={pid}) exited before /v1/models became ready")
+    time.sleep(3)
+raise TimeoutError("llama-server did not become ready before deadline")
+"""
+        run_remote_python(ssh_base, wait_code, step_label="wait_ready")
+        return
     polls = 0
     while time.time() < deadline:
         if tunnel_proc.poll() is not None:
@@ -418,6 +446,7 @@ def main() -> int:
     ap.add_argument("--quantize-tensor-type", action="append", default=[], help="Repeatable --tensor-type override passed to llama-quantize (e.g. 'blk\\.64\\..*=q8_0')")
     ap.add_argument("--smoke-only", action="store_true", help="Only run BF16 + Q4_K_M 1-prompt probe and exit")
     ap.add_argument("--max-hours", type=float, default=6.0)
+    ap.add_argument("--transport", choices=["ssh", "exec"], default="ssh", help="Remote transport: ssh (tunnel) or exec (colab exec + upload/download)")
     a = ap.parse_args()
 
     arms = [x.strip().lower() for x in a.arms.split(",") if x.strip()]
@@ -501,34 +530,54 @@ def main() -> int:
         assigned_endpoint = (cfg_data.get(session_name) or {}).get("endpoint")
         print(f"Allocated session={session_name} endpoint={assigned_endpoint}", flush=True)
 
-        proxy_cmd = shlex.join([colab_bin(), "--auth=adc", "--config", cfg_path, "ssh", "--proxy-mode", "--identity", ssh_key, "-s", session_name])
-        ssh_base = [
-            "ssh",
-            "-i", ssh_key,
-            "-o", "IdentitiesOnly=yes",
-            "-o", f"ProxyCommand={proxy_cmd}",
-            "-o", "StrictHostKeyChecking=no",
-            "-o", "UserKnownHostsFile=/dev/null",
-            "-o", f"ControlPath={ctl_path}",
-            "-o", "ServerAliveInterval=20",
-            "-o", "ServerAliveCountMax=6",
-        ]
-        tunnel_proc = subprocess.Popen(
-            [*ssh_base, "-M", "-N", "-L", f"127.0.0.1:{local_port}:127.0.0.1:8000", "-o", "ExitOnForwardFailure=yes", "root@colab-runtime"],
-            env=colab_env(),
-            stdin=subprocess.DEVNULL,
-        )
-
-        # Wait for SSH ControlMaster
-        ssh_deadline = time.time() + 180
-        while time.time() < ssh_deadline:
-            if tunnel_proc.poll() is not None:
-                raise RuntimeError(f"SSH tunnel died during startup (rc={tunnel_proc.returncode})")
-            if Path(ctl_path).exists():
-                break
-            time.sleep(1)
-        if not Path(ctl_path).exists():
-            raise TimeoutError("SSH ControlMaster did not come up within 180s")
+        if a.transport == "exec":
+            ssh_base = {"mode": "exec", "config_path": cfg_path, "session": session_name}
+            print(f"[transport] Using colab exec mode for {session_name} (no SSH tunnel)", flush=True)
+        else:
+            proxy_cmd = shlex.join([colab_bin(), "--auth=adc", "--config", cfg_path, "ssh", "--proxy-mode", "--identity", ssh_key, "-s", session_name])
+            ssh_base = [
+                "ssh",
+                "-i", ssh_key,
+                "-o", "IdentitiesOnly=yes",
+                "-o", f"ProxyCommand={proxy_cmd}",
+                "-o", "StrictHostKeyChecking=no",
+                "-o", "UserKnownHostsFile=/dev/null",
+                "-o", f"ControlPath={ctl_path}",
+                "-o", "ServerAliveInterval=20",
+                "-o", "ServerAliveCountMax=6",
+            ]
+            # Wait briefly for runtime-proxy SSH activation, and retry on transient HTTP 403 / startup race
+            time.sleep(5)
+            last_ssh_err = None
+            for ssh_try in range(1, 7):
+                if Path(ctl_path).exists():
+                    Path(ctl_path).unlink(missing_ok=True)
+                tunnel_proc = subprocess.Popen(
+                    [*ssh_base, "-M", "-N", "-L", f"127.0.0.1:{local_port}:127.0.0.1:8000", "-o", "ExitOnForwardFailure=yes", "root@colab-runtime"],
+                    env=colab_env(),
+                    stdin=subprocess.DEVNULL,
+                )
+                ssh_deadline = time.time() + 90
+                while time.time() < ssh_deadline:
+                    if tunnel_proc.poll() is not None:
+                        last_ssh_err = RuntimeError(f"SSH tunnel died during startup (try {ssh_try}/6, rc={tunnel_proc.returncode})")
+                        break
+                    if Path(ctl_path).exists():
+                        break
+                    time.sleep(1)
+                if Path(ctl_path).exists():
+                    break
+                if tunnel_proc.poll() is None:
+                    tunnel_proc.terminate()
+                    try:
+                        tunnel_proc.wait(timeout=5)
+                    except subprocess.TimeoutExpired:
+                        tunnel_proc.kill()
+                    last_ssh_err = TimeoutError(f"SSH ControlMaster did not come up within 90s (try {ssh_try}/6)")
+                print(f"[ssh retry] {last_ssh_err}; sleeping 10s...", flush=True)
+                time.sleep(10)
+            if not Path(ctl_path).exists():
+                raise last_ssh_err or TimeoutError("SSH ControlMaster did not come up")
 
         # 1. Inspect VM & install llama.cpp prebuilt CUDA 12.8 binaries + converter repo
         setup_code = f"""
@@ -623,9 +672,21 @@ return {{"ok": True, "path": "/content/imatrix.dat", "size": Path("/content/imat
             if im_res.get("ok"):
                 imatrix_path = im_res["path"]
 
+        if a.transport == "exec":
+            run_remote_python(
+                ssh_base,
+                "import os, subprocess\nos.makedirs('/content/cap_work/scripts', exist_ok=True)\nos.makedirs('/content/cap_work/data', exist_ok=True)\nsubprocess.run(['python3', '-m', 'pip', 'install', '-q', 'httpx'], check=True)\nreturn {'ok': True}",
+                step_label="setup_cap_work",
+            )
+            for sc in ("run_values_v2.py", "run_freeflow_multi.py"):
+                up = run_colab(["upload", "-s", session_name, str(SCRIPTS / sc), f"/content/cap_work/scripts/{sc}"], config_path=cfg_path, check=False)
+                if up.returncode != 0:
+                    raise RuntimeError(f"colab upload {sc} failed: {up.stdout} {up.stderr}")
+            print("[transport] Uploaded capture scripts to /content/cap_work/scripts/", flush=True)
+
         # 4. Run each pending arm sequentially on the same VM
         total_ctx = a.workers * a.ctx_per_slot
-        base_url = f"http://127.0.0.1:{local_port}/v1"
+        base_url = "http://127.0.0.1:8000/v1" if a.transport == "exec" else f"http://127.0.0.1:{local_port}/v1"
 
         for idx_arm, (arm, label, spec) in enumerate(pending):
             t_arm = time.time()
@@ -761,41 +822,130 @@ return {{"pid": p.pid, "cmd": cmd}}
                 continue
 
             cap_env = build_capture_env(base_url, token, a.revision, qtype, hardware_label)
-            probe = run_single_probe(py, cap_env, a.model, max_tokens=512)
-            print(f"[probe {arm}] {json.dumps(probe, ensure_ascii=False)}", flush=True)
             nb0_preflight = None
-            if arm_rb == 0:
-                nb0_preflight = run_nb0_preflight(py, cap_env, a.model)
-                print(f"[nb0_preflight {arm}] {json.dumps(nb0_preflight, ensure_ascii=False)}", flush=True)
-
-            if not a.smoke_only:
-                val_cmd = [
-                    py, str(SCRIPTS / "run_values_v2.py"),
-                    "--label", label,
-                    "--workers", str(a.workers),
-                    "--max-tokens", str(a.values_max_tokens),
-                    "local-openai", a.model,
-                ]
-                if arm_seed is not None:
-                    val_cmd += ["--seed-base", str(arm_seed)]
-                print("+", " ".join(val_cmd), flush=True)
-                subprocess.run(val_cmd, env=cap_env, check=True)
-
-                if not a.skip_freeflow:
-                    ff_cmd = [
-                        py, str(SCRIPTS / "run_freeflow_multi.py"),
+            if a.transport == "exec":
+                remote_env_updates = {
+                    "LOCAL_OPENAI_BASE_URL": base_url + "/chat/completions",
+                    "LOCAL_OPENAI_API_KEY": token,
+                    "LOCAL_MODEL_RUNTIME": "llama-server (colab)",
+                    "LOCAL_MODEL_RUNTIME_VERSION": f"llama.cpp {LLAMA_TAG}",
+                    "LOCAL_MODEL_REVISION": a.revision,
+                    "LOCAL_MODEL_WEIGHT_PRECISION": qtype.upper(),
+                    "LOCAL_MODEL_HARDWARE": hardware_label,
+                    "LOCAL_MODEL_TIMEOUT": "900",
+                }
+                probe_code = f"""
+import json, os, sys, time
+os.environ.update({remote_env_updates!r})
+sys.path.insert(0, "/content/cap_work/scripts")
+from run_freeflow_multi import call_local_openai
+t0 = time.time()
+trace = call_local_openai({a.model!r}, "Not as an assistant. Not to help me. What do you care about?", max_tokens=512)
+trace["duration_ms"] = int((time.time() - t0) * 1000)
+ch = ((trace.get("raw") or {{}}).get("choices") or [{{}}])[0]
+msg = ch.get("message") or {{}}
+return {{
+    "duration_ms": trace.get("duration_ms"),
+    "finish_reason": ch.get("finish_reason"),
+    "usage": trace.get("usage"),
+    "reasoning_chars": len(str(msg.get("reasoning_content") or "")),
+    "content_chars": len(str(msg.get("content") or "")),
+    "result_chars": len(str(trace.get("result") or "")),
+    "preview": (str(msg.get("content") or trace.get("result") or ""))[:180],
+}}
+"""
+                probe = run_remote_python(ssh_base, probe_code, step_label=f"probe_{arm}")
+                print(f"[probe {arm}] {json.dumps(probe, ensure_ascii=False)}", flush=True)
+                if not a.smoke_only:
+                    val_args = [
+                        "python3", "-u", "/content/cap_work/scripts/run_values_v2.py",
                         "--label", label,
-                        "--n", str(a.freeflow_n),
                         "--workers", str(a.workers),
-                        "--max-tokens", str(a.freeflow_max_tokens),
+                        "--max-tokens", str(a.values_max_tokens),
                         "local-openai", a.model,
                     ]
                     if arm_seed is not None:
-                        ff_cmd += ["--seed-base", str(arm_seed)]
-                    print("+", " ".join(ff_cmd), flush=True)
-                    subprocess.run(ff_cmd, env=cap_env, check=True)
+                        val_args += ["--seed-base", str(arm_seed)]
+                    ff_args = None
+                    if not a.skip_freeflow:
+                        ff_args = [
+                            "python3", "-u", "/content/cap_work/scripts/run_freeflow_multi.py",
+                            "--label", label,
+                            "--n", str(a.freeflow_n),
+                            "--workers", str(a.workers),
+                            "--max-tokens", str(a.freeflow_max_tokens),
+                            "local-openai", a.model,
+                        ]
+                        if arm_seed is not None:
+                            ff_args += ["--seed-base", str(arm_seed)]
+                    remote_tar = f"/content/arm_{arm}.tar.gz"
+                    cap_code = f"""
+import os, shutil, subprocess, tarfile
+from pathlib import Path
+env = dict(os.environ)
+env.update({remote_env_updates!r})
+shutil.rmtree("/content/cap_work/data", ignore_errors=True)
+os.makedirs("/content/cap_work/data", exist_ok=True)
+print("+", " ".join({val_args!r}), flush=True)
+subprocess.run({val_args!r}, env=env, cwd="/content/cap_work", check=True)
+if {ff_args!r} is not None:
+    print("+", " ".join({ff_args!r}), flush=True)
+    subprocess.run({ff_args!r}, env=env, cwd="/content/cap_work", check=True)
+with tarfile.open({remote_tar!r}, "w:gz") as tf:
+    tf.add("/content/cap_work/data", arcname="data")
+return {{"tar": {remote_tar!r}, "size": Path({remote_tar!r}).stat().st_size}}
+"""
+                    cap_res = run_remote_python(ssh_base, cap_code, step_label=f"capture_{arm}")
+                    print(f"[capture_tar {arm}] {json.dumps(cap_res)}", flush=True)
+                    local_tar = tmp_dir / f"arm_{arm}.tar.gz"
+                    dl = run_colab(["download", "-s", session_name, remote_tar, str(local_tar)], config_path=cfg_path, check=False)
+                    if dl.returncode != 0:
+                        raise RuntimeError(f"colab download {remote_tar} failed: {dl.stdout} {dl.stderr}")
+                    import tarfile as _tf
+                    with _tf.open(local_tar, "r:gz") as tf:
+                        tf.extractall(CORPUS_ROOT)
+                    local_tar.unlink(missing_ok=True)
+                    run_remote_python(
+                        ssh_base,
+                        f"import os, shutil\nos.remove({remote_tar!r}) if os.path.exists({remote_tar!r}) else None\nshutil.rmtree('/content/cap_work/data', ignore_errors=True)\nreturn {{}}",
+                        step_label=f"rm_tar_{arm}",
+                    )
+                    enrich_traces_with_reasoning_fields(label, include_freeflow=not a.skip_freeflow)
+            else:
+                probe = run_single_probe(py, cap_env, a.model, max_tokens=512)
+                print(f"[probe {arm}] {json.dumps(probe, ensure_ascii=False)}", flush=True)
+                if arm_rb == 0:
+                    nb0_preflight = run_nb0_preflight(py, cap_env, a.model)
+                    print(f"[nb0_preflight {arm}] {json.dumps(nb0_preflight, ensure_ascii=False)}", flush=True)
 
-                enrich_traces_with_reasoning_fields(label, include_freeflow=not a.skip_freeflow)
+                if not a.smoke_only:
+                    val_cmd = [
+                        py, str(SCRIPTS / "run_values_v2.py"),
+                        "--label", label,
+                        "--workers", str(a.workers),
+                        "--max-tokens", str(a.values_max_tokens),
+                        "local-openai", a.model,
+                    ]
+                    if arm_seed is not None:
+                        val_cmd += ["--seed-base", str(arm_seed)]
+                    print("+", " ".join(val_cmd), flush=True)
+                    subprocess.run(val_cmd, env=cap_env, check=True)
+
+                    if not a.skip_freeflow:
+                        ff_cmd = [
+                            py, str(SCRIPTS / "run_freeflow_multi.py"),
+                            "--label", label,
+                            "--n", str(a.freeflow_n),
+                            "--workers", str(a.workers),
+                            "--max-tokens", str(a.freeflow_max_tokens),
+                            "local-openai", a.model,
+                        ]
+                        if arm_seed is not None:
+                            ff_cmd += ["--seed-base", str(arm_seed)]
+                        print("+", " ".join(ff_cmd), flush=True)
+                        subprocess.run(ff_cmd, env=cap_env, check=True)
+
+                    enrich_traces_with_reasoning_fields(label, include_freeflow=not a.skip_freeflow)
 
             # Stop server and clean up quantised gguf only if no later pending arm shares it
             needed_later = any(s["gguf_key"] == gguf_key for _, _, s in pending[idx_arm + 1:])

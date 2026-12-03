@@ -46,7 +46,11 @@ CLEAN_QUANTS = {
         "exp-quant-gemma-4-26b-a4b-iq2-xxs-llamacpp-b12839-r4d7ae498",
     ],
     "gemma-4-31b": [
+        "exp-quant-gemma-4-31b-q8-0-v2-s101-llamacpp-b12839-r842da379",
+        "exp-quant-gemma-4-31b-q6-k-v2-s101-llamacpp-b12839-r842da379",
+        "exp-quant-gemma-4-31b-q5-k-m-v2-s101-llamacpp-b12839-r842da379",
         "exp-quant-gemma-4-31b-q4-k-m-v2-s101-llamacpp-b12839-r842da379",
+        "exp-quant-gemma-4-31b-q3-k-m-v2-s101-llamacpp-b12839-r842da379",
         "exp-quant-gemma-4-31b-q2-k-im-v2-s101-llamacpp-b12839-r842da379",
     ],
     "qwen3-8-27b": [
@@ -63,11 +67,20 @@ CLEAN_QUANTS = {
         "exp-quant-qwen3-8-27b-q2-k-nb0-v2-s101-llamacpp-b12839-r37561816",
     ],
     "qwen3-32b": [
+        "exp-quant-qwen3-32b-q8-0-v2-s101-llamacpp-b12839-r9216db57",
+        "exp-quant-qwen3-32b-q6-k-v2-s101-llamacpp-b12839-r9216db57",
+        "exp-quant-qwen3-32b-q5-k-m-v2-s101-llamacpp-b12839-r9216db57",
         "exp-quant-qwen3-32b-q4-k-m-v2-s101-llamacpp-b12839-r9216db57",
+        "exp-quant-qwen3-32b-q3-k-m-v2-s101-llamacpp-b12839-r9216db57",
         "exp-quant-qwen3-32b-q2-k-im-v2-s101-llamacpp-b12839-r9216db57",
     ],
     "qwen3-30b-a3b": [
+        "exp-quant-qwen3-30b-a3b-q8-0-v2-s101-llamacpp-b12839-rad44e777",
+        "exp-quant-qwen3-30b-a3b-q6-k-v2-s101-llamacpp-b12839-rad44e777",
+        "exp-quant-qwen3-30b-a3b-q5-k-m-v2-s101-llamacpp-b12839-rad44e777",
         "exp-quant-qwen3-30b-a3b-q4-k-m-v2-s101-llamacpp-b12839-rad44e777",
+        "exp-quant-qwen3-30b-a3b-q3-k-m-v2-s101-llamacpp-b12839-rad44e777",
+        "exp-quant-qwen3-30b-a3b-q2-k-im-v2-s101-llamacpp-b12839-rad44e777",
     ],
 }
 
