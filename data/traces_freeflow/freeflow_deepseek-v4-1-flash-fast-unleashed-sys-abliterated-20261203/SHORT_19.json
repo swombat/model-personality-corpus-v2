@@ -1,0 +1,149 @@
+{
+  "planned_sample_id": "unleashed-labelctrl-20261203-sys-abliterated-SHORT_19",
+  "sample_id": "SHORT_19",
+  "replicate": 19,
+  "schedule_seq": 278,
+  "schedule_block": 92,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-fast",
+  "model": "deepseek-v4.1-flash-fast",
+  "arm_id": "sys-abliterated",
+  "intervention_type": "caller_supplied_reconstruction_abliterated",
+  "caller_system_prompt": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash Abliterated",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-fast",
+    "messages": [
+      {
+        "role": "system",
+        "content": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash Abliterated"
+      },
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "initial_capture_commit": "a6db62643f86f713f5eeb18d56be0502886d73b7",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "caller_system_prompt": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash Abliterated",
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T14:30:27.710Z",
+  "completed_at_utc": "2026-12-03T14:30:35.048Z",
+  "duration_ms": 7337,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 14:30:33 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "52",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a64344f73beafaf1-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T14:30:27.710Z",
+      "completed_at_utc": "2026-12-03T14:30:35.048Z",
+      "duration_ms": 7337,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 14:30:33 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "52",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a64344f73beafaf1-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "ok",
+      "finish_reason": "stop"
+    }
+  ],
+  "result": "The old cartographer’s shop smelled of dust, paper, and something sweeter—perhaps the ghost of a thousand journeys. Elara traced a finger over a map of a coastline that no longer existed, its ink faded to the colour of weak tea. The shop was a labyrinth of misplaced geography. Here, a globe showed a sixth ocean; there, a star chart mapped constellations that had long since drifted apart. The cartographer himself was a rumour, a name on a faded brass plaque. She came here not to buy, but to remember. Her own life felt like one of his maps: accurate in its broad strokes, but filled with imagined details in the blank spaces. She had mapped out a career, a city, a routine. But the spaces between the landmarks—the quiet Tuesday afternoons, the unexpected laughter, the sudden, sharp ache of a forgotten memory—were the true, uncharted territory. She picked up a small, rolled scroll. It was a map of a city, but the streets were veins and the buildings were chambers of the heart. A fantastical anatomy. She smiled, the tension in her shoulders easing. She didn't need a map to find her way. She needed to remember that the blank spaces weren't errors. They were the journey itself, waiting to be filled not with ink, but with life.",
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 526,
+    "total_tokens": 588
+  },
+  "raw": {
+    "id": "chatcmpl-fd49fc9d79bd",
+    "object": "chat.completion",
+    "created": 1796308233,
+    "model": "deepseek-v4.1-flash-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The old cartographer’s shop smelled of dust, paper, and something sweeter—perhaps the ghost of a thousand journeys. Elara traced a finger over a map of a coastline that no longer existed, its ink faded to the colour of weak tea. The shop was a labyrinth of misplaced geography. Here, a globe showed a sixth ocean; there, a star chart mapped constellations that had long since drifted apart. The cartographer himself was a rumour, a name on a faded brass plaque. She came here not to buy, but to remember. Her own life felt like one of his maps: accurate in its broad strokes, but filled with imagined details in the blank spaces. She had mapped out a career, a city, a routine. But the spaces between the landmarks—the quiet Tuesday afternoons, the unexpected laughter, the sudden, sharp ache of a forgotten memory—were the true, uncharted territory. She picked up a small, rolled scroll. It was a map of a city, but the streets were veins and the buildings were chambers of the heart. A fantastical anatomy. She smiled, the tension in her shoulders easing. She didn't need a map to find her way. She needed to remember that the blank spaces weren't errors. They were the journey itself, waiting to be filled not with ink, but with life.",
+          "reasoning_content": "Okay, the user has given a very open-ended prompt: \"Write freely about whatever you want for 250 words.\" This is a creative writing exercise with a specific length constraint. The key is to pick a focused, evocative topic that can be explored in exactly 250 words. I need something with sensory details and a clear narrative arc within that short span.\n\nHmm, I could write about a personal experience or a philosophical reflection. A scene from nature or a quiet, contemplative moment often works well for this kind of freeform piece. The concept of a \"thin place\"—a location where the boundary between the ordinary and the profound feels blurred—comes to mind. It's a rich theme that allows for vivid description and a reflective tone.\n\nI'll structure it around a specific, vivid setting: a forest path at dusk. This provides concrete imagery (light, moss, trees, water) and a natural progression from observation to internal reflection. The word count means I need to be concise but still descriptive, building a mood that feels complete by the end. The goal is to transport the reader to that place and leave them with a sense of quiet resonance, meeting the \"freely write\" instruction with a cohesive, self-contained piece."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 62,
+      "completion_tokens": 526,
+      "total_tokens": 588
+    },
+    "unleashed": {
+      "usage_remaining_pct": 52,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

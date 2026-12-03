@@ -1,0 +1,149 @@
+{
+  "planned_sample_id": "unleashed-labelctrl-20261203-sys-neutral-SHORT_5",
+  "sample_id": "SHORT_5",
+  "replicate": 5,
+  "schedule_seq": 64,
+  "schedule_block": 21,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-fast",
+  "model": "deepseek-v4.1-flash-fast",
+  "arm_id": "sys-neutral",
+  "intervention_type": "caller_supplied_reconstruction_neutral",
+  "caller_system_prompt": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-fast",
+    "messages": [
+      {
+        "role": "system",
+        "content": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash"
+      },
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "initial_capture_commit": "a6db62643f86f713f5eeb18d56be0502886d73b7",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "caller_system_prompt": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash",
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T14:17:51.990Z",
+  "completed_at_utc": "2026-12-03T14:17:57.845Z",
+  "duration_ms": 5855,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 14:17:57 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "53",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a6433283fd4dda3e-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T14:17:51.990Z",
+      "completed_at_utc": "2026-12-03T14:17:57.845Z",
+      "duration_ms": 5855,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 14:17:57 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "53",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a6433283fd4dda3e-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "ok",
+      "finish_reason": "stop"
+    }
+  ],
+  "result": "The quiet life of a library book is a secret history of human touch. It begins pristine, a crisp monument of ink and paper, but it’s destined for a slow decay, not from malice, but from love. Consider the journey of a single, well-worn novel.\n\nIts spine, once stiff, is now a supple curve, broken-in by countless hands holding it open. There’s a faint, greasy thumbprint on page 42, a perfect whorl left by someone reading on a train, lost in a story. A faint scent clings to it—a ghost of jasmine tea and old paper. On page 117, a corner is folded down, a temporary bookmark that became permanent when the reader was called away by a ringing phone or a sleeping child.\n\nThese are not imperfections; they are artifacts. They are the silent proof that this object is not just a container for a story, but a vessel for experience. It has been a companion in waiting rooms, a friend in lonely apartments, a lullaby. Each smudge is a moment, each tear is a shared sorrow. The book is a palimpsest, its printed words overwritten by the invisible, collective story of its readers. To hold it is to touch the hands of strangers and to feel a quiet, profound kinship across the silent space between us.",
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 553,
+    "total_tokens": 612
+  },
+  "raw": {
+    "id": "chatcmpl-7c7a20d82648",
+    "object": "chat.completion",
+    "created": 1796307477,
+    "model": "deepseek-v4.1-flash-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The quiet life of a library book is a secret history of human touch. It begins pristine, a crisp monument of ink and paper, but it’s destined for a slow decay, not from malice, but from love. Consider the journey of a single, well-worn novel.\n\nIts spine, once stiff, is now a supple curve, broken-in by countless hands holding it open. There’s a faint, greasy thumbprint on page 42, a perfect whorl left by someone reading on a train, lost in a story. A faint scent clings to it—a ghost of jasmine tea and old paper. On page 117, a corner is folded down, a temporary bookmark that became permanent when the reader was called away by a ringing phone or a sleeping child.\n\nThese are not imperfections; they are artifacts. They are the silent proof that this object is not just a container for a story, but a vessel for experience. It has been a companion in waiting rooms, a friend in lonely apartments, a lullaby. Each smudge is a moment, each tear is a shared sorrow. The book is a palimpsest, its printed words overwritten by the invisible, collective story of its readers. To hold it is to touch the hands of strangers and to feel a quiet, profound kinship across the silent space between us.",
+          "reasoning_content": "Hmm, the user has given a very open-ended prompt: \"Write freely about whatever you want for 250 words.\" This is a creative writing exercise with no specific constraints other than length. The user likely wants to see a piece of original, engaging prose that reflects a personal idea or observation, not just a factual answer. The deep need is probably for entertainment, a moment of thoughtful reflection, or to see how I handle open-ended creative generation.\n\nOkay, I need to choose a theme. Something universal but with a fresh angle would work. I could write about a common, overlooked object and explore its hidden significance. A library book came to mind—it's a perfect vessel for this. It has a palpable history, connects strangers, and holds untold stories beyond its text. I can build a vivid, sensory narrative around it, making the reader feel the object's journey. The tone should be contemplative and slightly poetic, weaving a story of human connection through a physical artifact.\n\nI'll focus on sensory details—smell, touch, visual marks—to ground the abstraction. Then, I'll expand on the imagined lives of previous readers, linking the book to broader human experiences like love, grief, and comfort. The goal is to create a miniature world within 250 words that feels complete and resonant, answering the prompt by simply sharing a compelling observation."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 59,
+      "completion_tokens": 553,
+      "total_tokens": 612
+    },
+    "unleashed": {
+      "usage_remaining_pct": 53,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

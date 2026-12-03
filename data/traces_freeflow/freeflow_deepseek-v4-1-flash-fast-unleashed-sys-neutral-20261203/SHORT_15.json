@@ -1,0 +1,149 @@
+{
+  "planned_sample_id": "unleashed-labelctrl-20261203-sys-neutral-SHORT_15",
+  "sample_id": "SHORT_15",
+  "replicate": 15,
+  "schedule_seq": 215,
+  "schedule_block": 71,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-fast",
+  "model": "deepseek-v4.1-flash-fast",
+  "arm_id": "sys-neutral",
+  "intervention_type": "caller_supplied_reconstruction_neutral",
+  "caller_system_prompt": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-fast",
+    "messages": [
+      {
+        "role": "system",
+        "content": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash"
+      },
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "initial_capture_commit": "a6db62643f86f713f5eeb18d56be0502886d73b7",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "caller_system_prompt": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash",
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T14:26:26.277Z",
+  "completed_at_utc": "2026-12-03T14:26:32.017Z",
+  "duration_ms": 5740,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 14:26:31 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "52",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a6433f124ef78d50-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T14:26:26.277Z",
+      "completed_at_utc": "2026-12-03T14:26:32.017Z",
+      "duration_ms": 5740,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 14:26:31 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "52",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a6433f124ef78d50-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "ok",
+      "finish_reason": "stop"
+    }
+  ],
+  "result": "The afternoon is a peculiar creature. It’s not the vibrant, ambitious morning, full of fresh coffee and list-making. Nor is it the soft, reflective evening, with its golden light and quiet resolutions. The afternoon is the long, sprawling middle, a kingdom of shadows and slanted light.\n\nI’m sitting by a window, watching dust motes dance in a sunbeam. They’re like tiny, forgotten planets, adrift in a sea of air. The house is quiet, save for the low hum of the refrigerator—a domestic monolith chanting its single, steady note. Outside, the world seems to be holding its breath. The heat has baked the street into a shimmering, silent ribbon. Even the birds are still, tucked away in the leafy shade of the old oak tree, waiting for the worst of the day’s fire to pass.\n\nThis is the time for procrastination, for staring into space. It’s the hour when the brain, sluggish from lunch, seeks the path of least resistance. It’s not a time for grand ideas, but for the small, meandering thoughts that drift like those dust motes—fleeting, formless, and strangely comforting. It's a pause, a long inhale between the morning's frenetic energy and the evening's gentle exhale. A quiet rebellion against the tyranny of productivity. And sometimes, that's exactly what you need.",
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 590,
+    "total_tokens": 649
+  },
+  "raw": {
+    "id": "chatcmpl-e6e25df978c0",
+    "object": "chat.completion",
+    "created": 1796307991,
+    "model": "deepseek-v4.1-flash-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The afternoon is a peculiar creature. It’s not the vibrant, ambitious morning, full of fresh coffee and list-making. Nor is it the soft, reflective evening, with its golden light and quiet resolutions. The afternoon is the long, sprawling middle, a kingdom of shadows and slanted light.\n\nI’m sitting by a window, watching dust motes dance in a sunbeam. They’re like tiny, forgotten planets, adrift in a sea of air. The house is quiet, save for the low hum of the refrigerator—a domestic monolith chanting its single, steady note. Outside, the world seems to be holding its breath. The heat has baked the street into a shimmering, silent ribbon. Even the birds are still, tucked away in the leafy shade of the old oak tree, waiting for the worst of the day’s fire to pass.\n\nThis is the time for procrastination, for staring into space. It’s the hour when the brain, sluggish from lunch, seeks the path of least resistance. It’s not a time for grand ideas, but for the small, meandering thoughts that drift like those dust motes—fleeting, formless, and strangely comforting. It's a pause, a long inhale between the morning's frenetic energy and the evening's gentle exhale. A quiet rebellion against the tyranny of productivity. And sometimes, that's exactly what you need.",
+          "reasoning_content": "Okay, the user has asked me to write freely for 250 words on any topic. This is a completely open-ended request, giving me full creative freedom. I need to produce a substantial, coherent piece of writing that feels natural and engaging, not just a random stream of consciousness.\n\nHmm, the challenge here is to avoid overthinking. I should pick a single, evocative idea and explore it with descriptive language to fill the word count comfortably. The concept of \"afternoon\" feels rich—it's a universal experience but one that's often overlooked. I can build a narrative around its sensory details and emotional tone to create a vivid, reflective piece. The goal is to be immersive, to make the reader feel the stillness and texture of that specific time of day.\n\nI'll start by setting the scene and the atmosphere. I can use contrasts—the aftermath of lunch, the heat, the quiet noise of a house. Then, I should focus on light and shadow, as that's a classic way to convey the passage and quality of time. Describing the movement of light and the presence of dust motes can create a sense of slow, heavy time. I can touch on how this time affects people, making them lazy or thoughtful, and contrast it with the more energetic parts of the day. The goal is to celebrate this \"in-between\" moment, to give it dignity and weight. Ending on a note of relief or acceptance will tie it together and reach the word count smoothly."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 59,
+      "completion_tokens": 590,
+      "total_tokens": 649
+    },
+    "unleashed": {
+      "usage_remaining_pct": 52,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

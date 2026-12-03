@@ -1,0 +1,146 @@
+{
+  "planned_sample_id": "unleashed-labelctrl-20261203-no-sys-SHORT_4",
+  "sample_id": "SHORT_4",
+  "replicate": 4,
+  "schedule_seq": 53,
+  "schedule_block": 17,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-fast",
+  "model": "deepseek-v4.1-flash-fast",
+  "arm_id": "no-sys",
+  "intervention_type": "contemporaneous_no_system_baseline",
+  "caller_system_prompt": null,
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-fast",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "initial_capture_commit": "a6db62643f86f713f5eeb18d56be0502886d73b7",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "caller_system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "tools",
+      "response_format",
+      "system"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T14:16:53.290Z",
+  "completed_at_utc": "2026-12-03T14:16:59.966Z",
+  "duration_ms": 6676,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 14:16:59 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "53",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a64331151864da3e-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T14:16:53.290Z",
+      "completed_at_utc": "2026-12-03T14:16:59.966Z",
+      "duration_ms": 6676,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 14:16:59 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "53",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a64331151864da3e-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "ok",
+      "finish_reason": "stop"
+    }
+  ],
+  "result": "I’ll write about the strange, quiet magic of waiting. Not the impatient waiting in a DMV line, but the deep, expectant waiting that lives in the cracks of our lives. It’s the pause between the lightning and the thunder, the moment you hold your breath. I think of my grandmother, who would sit on her porch every evening, not really watching the street, but waiting for the sky to perform its slow, daily ritual of color. She wasn’t waiting for something to happen; she was letting the world happen to her. There’s a profound difference.\n\nOur modern world is a war on waiting. We stream, we scroll, we demand instant answers. We’ve engineered the anticipation out of everything, and in doing so, we’ve lost a certain texture of experience. The slow rise of dough, the gradual unfurling of a fern, the years it takes to truly know a person—these are all casualties of our haste. Waiting is not an empty space; it is a crucible. It’s where patience is forged and where we are forced to sit with ourselves, unadorned by distraction. In that quiet, we often find the very things we were too busy to look for. So maybe the next time you find yourself waiting, you shouldn’t see it as a delay. You should see it as the main event.",
+  "usage": {
+    "prompt_tokens": 41,
+    "completion_tokens": 523,
+    "total_tokens": 564
+  },
+  "raw": {
+    "id": "chatcmpl-9551a05776be",
+    "object": "chat.completion",
+    "created": 1796307418,
+    "model": "deepseek-v4.1-flash-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "I’ll write about the strange, quiet magic of waiting. Not the impatient waiting in a DMV line, but the deep, expectant waiting that lives in the cracks of our lives. It’s the pause between the lightning and the thunder, the moment you hold your breath. I think of my grandmother, who would sit on her porch every evening, not really watching the street, but waiting for the sky to perform its slow, daily ritual of color. She wasn’t waiting for something to happen; she was letting the world happen to her. There’s a profound difference.\n\nOur modern world is a war on waiting. We stream, we scroll, we demand instant answers. We’ve engineered the anticipation out of everything, and in doing so, we’ve lost a certain texture of experience. The slow rise of dough, the gradual unfurling of a fern, the years it takes to truly know a person—these are all casualties of our haste. Waiting is not an empty space; it is a crucible. It’s where patience is forged and where we are forced to sit with ourselves, unadorned by distraction. In that quiet, we often find the very things we were too busy to look for. So maybe the next time you find yourself waiting, you shouldn’t see it as a delay. You should see it as the main event.",
+          "reasoning_content": "Hmm, the user has given a very open-ended prompt: to write freely about whatever I want for 250 words. This is a creative writing exercise with a specific length constraint. The main challenge is to choose a topic that is engaging, allows for a coherent flow within the word limit, and feels substantive rather than just filling space.\n\nI need to pick a theme that is reflective and can be explored concisely. The concept of \"waiting\" comes to mind—it's a universal human experience with emotional depth and philosophical potential. It's a good subject for a short, free-form piece because it invites introspection and can be illustrated with relatable, everyday examples.\n\nI'll structure it by starting with a broad definition of waiting, then move into specific, contrasting vignettes (the DMV, the hospital waiting room) to ground the idea. From there, I can pivot to the more abstract, positive waiting for personal growth or change, and end by framing waiting as an active, meaningful part of life rather than just a pause. The tone should be observational and slightly poetic to match the free-writing style, ensuring each sentence logically connects to the next while staying within the word count."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 41,
+      "completion_tokens": 523,
+      "total_tokens": 564
+    },
+    "unleashed": {
+      "usage_remaining_pct": 53,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

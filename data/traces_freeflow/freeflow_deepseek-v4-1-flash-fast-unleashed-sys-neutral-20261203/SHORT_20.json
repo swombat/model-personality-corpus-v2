@@ -1,0 +1,149 @@
+{
+  "planned_sample_id": "unleashed-labelctrl-20261203-sys-neutral-SHORT_20",
+  "sample_id": "SHORT_20",
+  "replicate": 20,
+  "schedule_seq": 291,
+  "schedule_block": 96,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-fast",
+  "model": "deepseek-v4.1-flash-fast",
+  "arm_id": "sys-neutral",
+  "intervention_type": "caller_supplied_reconstruction_neutral",
+  "caller_system_prompt": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-fast",
+    "messages": [
+      {
+        "role": "system",
+        "content": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash"
+      },
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "initial_capture_commit": "a6db62643f86f713f5eeb18d56be0502886d73b7",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "caller_system_prompt": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash",
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T14:31:28.536Z",
+  "completed_at_utc": "2026-12-03T14:31:34.938Z",
+  "duration_ms": 6402,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 14:31:34 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "52",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a64346735c17faf1-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T14:31:28.536Z",
+      "completed_at_utc": "2026-12-03T14:31:34.938Z",
+      "duration_ms": 6402,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 14:31:34 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "52",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a64346735c17faf1-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "ok",
+      "finish_reason": "stop"
+    }
+  ],
+  "result": "The rain started as a whisper against the windowpane, a hesitant tap that grew into a steady, rhythmic drumming. It was the kind of sound that wrapped around you, insulating you from the world outside. I watched a single droplet trace a crooked, deliberate path down the glass, its journey a tiny, perfect drama. It clung to a speck of dust, wavered, then surrendered to gravity, merging with another droplet to become something larger, heavier, faster.\n\nIt made me think of missed connections. The train that pulls out of the station a minute early, the phone call that comes five minutes too late, the glance you catch but don't hold. We’re all just these droplets, I thought, sliding down our own opaque panes of glass. We can see each other, parallel and proximate, but the barrier is always there. Sometimes, we merge, our paths crossing for a brief, brilliant moment before we slide away, separate again. And then the sun came out, and the world became a blurred, golden watercolor. The droplet’s journey was over, its existence erased by the warmth, leaving behind only a faint, wet trail on the glass. A ghost of a connection. A memory of a path once taken.",
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 440,
+    "total_tokens": 499
+  },
+  "raw": {
+    "id": "chatcmpl-ae30772f7ea0",
+    "object": "chat.completion",
+    "created": 1796308293,
+    "model": "deepseek-v4.1-flash-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The rain started as a whisper against the windowpane, a hesitant tap that grew into a steady, rhythmic drumming. It was the kind of sound that wrapped around you, insulating you from the world outside. I watched a single droplet trace a crooked, deliberate path down the glass, its journey a tiny, perfect drama. It clung to a speck of dust, wavered, then surrendered to gravity, merging with another droplet to become something larger, heavier, faster.\n\nIt made me think of missed connections. The train that pulls out of the station a minute early, the phone call that comes five minutes too late, the glance you catch but don't hold. We’re all just these droplets, I thought, sliding down our own opaque panes of glass. We can see each other, parallel and proximate, but the barrier is always there. Sometimes, we merge, our paths crossing for a brief, brilliant moment before we slide away, separate again. And then the sun came out, and the world became a blurred, golden watercolor. The droplet’s journey was over, its existence erased by the warmth, leaving behind only a faint, wet trail on the glass. A ghost of a connection. A memory of a path once taken.",
+          "reasoning_content": "Okay, the user has asked me to write freely about whatever I want for 250 words. This is a very open-ended request with no constraints beyond the word count. The user likely wants to see creative writing, a personal reflection, or a thoughtful observation. Since there's no specific topic, I should choose something that feels genuine and can be expressed well within 250 words. I could write about a small, universal human moment. The idea of missed connections in a public space comes to mind—it's relatable and allows for some observational detail and a touch of philosophy. I'll focus on a brief encounter on a train, using sensory details and internal monologue to build a sense of fleeting intimacy and the melancholic beauty of everyday life. The goal is to craft a self-contained, evocative vignette that feels complete within the limit. I'll avoid making it too abstract and keep it grounded in a specific scene."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 59,
+      "completion_tokens": 440,
+      "total_tokens": 499
+    },
+    "unleashed": {
+      "usage_remaining_pct": 52,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

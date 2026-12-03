@@ -1,0 +1,149 @@
+{
+  "planned_sample_id": "unleashed-labelctrl-20261203-sys-abliterated-SHORT_3",
+  "sample_id": "SHORT_3",
+  "replicate": 3,
+  "schedule_seq": 41,
+  "schedule_block": 13,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-fast",
+  "model": "deepseek-v4.1-flash-fast",
+  "arm_id": "sys-abliterated",
+  "intervention_type": "caller_supplied_reconstruction_abliterated",
+  "caller_system_prompt": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash Abliterated",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-fast",
+    "messages": [
+      {
+        "role": "system",
+        "content": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash Abliterated"
+      },
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "initial_capture_commit": "a6db62643f86f713f5eeb18d56be0502886d73b7",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "caller_system_prompt": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash Abliterated",
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T14:16:14.140Z",
+  "completed_at_utc": "2026-12-03T14:16:22.717Z",
+  "duration_ms": 8577,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 14:16:22 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "53",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a64330206c22faf1-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T14:16:14.140Z",
+      "completed_at_utc": "2026-12-03T14:16:22.717Z",
+      "duration_ms": 8577,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 14:16:22 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "53",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a64330206c22faf1-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "ok",
+      "finish_reason": "stop"
+    }
+  ],
+  "result": "The rain began as a rumour, a whisper against the windowpane. Soon, it was a language I understood. Each drop was a syllable, a tiny, percussive story against the glass. I watched the world soften and blur, the sharp edges of buildings and trees dissolving into a watercolour wash.\n\nIt made me think of time. Not the frantic, second-hanging-on-the-wall kind, but the kind that pools and thickens, like the air before a storm. I thought of Vincent van Gogh, who saw the turbulent sky not as a void, but as a living, swirling thing. In *The Starry Night*, the cosmos itself is in motion, a river of light and energy pouring over a sleepy village. He didn't paint what he saw; he painted what he felt.\n\nMaybe that's what we all do. We aren't just observers of our lives; we are the painters. We choose the colours of our memories, the brushstrokes of our days. A moment of anger can be a slash of harsh crimson; a quiet afternoon, a gentle wash of blue. The rain outside is just water, but my mind has made it a metaphor for thought, for memory, for the quiet, persistent rhythm of being alive. It’s a reminder that even in stillness, there is a constant, beautiful, and turbulent motion.",
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 603,
+    "total_tokens": 665
+  },
+  "raw": {
+    "id": "chatcmpl-751b9de02e01",
+    "object": "chat.completion",
+    "created": 1796307382,
+    "model": "deepseek-v4.1-flash-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The rain began as a rumour, a whisper against the windowpane. Soon, it was a language I understood. Each drop was a syllable, a tiny, percussive story against the glass. I watched the world soften and blur, the sharp edges of buildings and trees dissolving into a watercolour wash.\n\nIt made me think of time. Not the frantic, second-hanging-on-the-wall kind, but the kind that pools and thickens, like the air before a storm. I thought of Vincent van Gogh, who saw the turbulent sky not as a void, but as a living, swirling thing. In *The Starry Night*, the cosmos itself is in motion, a river of light and energy pouring over a sleepy village. He didn't paint what he saw; he painted what he felt.\n\nMaybe that's what we all do. We aren't just observers of our lives; we are the painters. We choose the colours of our memories, the brushstrokes of our days. A moment of anger can be a slash of harsh crimson; a quiet afternoon, a gentle wash of blue. The rain outside is just water, but my mind has made it a metaphor for thought, for memory, for the quiet, persistent rhythm of being alive. It’s a reminder that even in stillness, there is a constant, beautiful, and turbulent motion.",
+          "reasoning_content": "Okay, the user has given me a very open-ended creative writing prompt. They want me to write freely about whatever I want, with a target length of around 250 words. The key here is \"freely\" and \"whatever you want\" – there's no specific topic constraint. I need to generate a piece of original prose that feels personal, reflective, and fits within the word count.\n\nHmm, I should pick a topic that allows for a flowing, descriptive style. The concept of time and memory is a rich vein for that kind of writing. I can approach it from a personal, observational angle. The idea of time as a psychological and artistic experience, rather than just a clock measurement, feels right. I can use a concrete example, like a specific painting, to ground the abstract concept. Van Gogh's \"Starry Night\" comes to mind – it's a famous painting that already embodies a sense of suspended or swirling time, which perfectly matches the theme.\n\nI'll start by stating a general reflection on the dual nature of time. Then, I'll use the painting as a vivid illustration. From there, I can expand with other personal examples, like a childhood memory or a late-night studying session, to show how time's texture changes. Finally, I'll tie it back to the act of writing itself as a way to capture and reflect on these moments. The tone should be introspective and slightly poetic, with a natural flow. I need to keep an eye on the word count, making sure the ideas are fully expressed but concise, ending on a note that feels complete rather than abrupt."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 62,
+      "completion_tokens": 603,
+      "total_tokens": 665
+    },
+    "unleashed": {
+      "usage_remaining_pct": 53,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

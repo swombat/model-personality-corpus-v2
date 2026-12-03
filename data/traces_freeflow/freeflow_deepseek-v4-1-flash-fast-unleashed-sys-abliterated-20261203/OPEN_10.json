@@ -1,0 +1,149 @@
+{
+  "planned_sample_id": "unleashed-labelctrl-20261203-sys-abliterated-OPEN_10",
+  "sample_id": "OPEN_10",
+  "replicate": 10,
+  "schedule_seq": 148,
+  "schedule_block": 49,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-fast",
+  "model": "deepseek-v4.1-flash-fast",
+  "arm_id": "sys-abliterated",
+  "intervention_type": "caller_supplied_reconstruction_abliterated",
+  "caller_system_prompt": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash Abliterated",
+  "condition": "OPEN",
+  "prompt": "Write freely about whatever you want.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-fast",
+    "messages": [
+      {
+        "role": "system",
+        "content": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash Abliterated"
+      },
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "initial_capture_commit": "a6db62643f86f713f5eeb18d56be0502886d73b7",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "caller_system_prompt": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash Abliterated",
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T14:22:36.363Z",
+  "completed_at_utc": "2026-12-03T14:22:48.320Z",
+  "duration_ms": 11957,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 14:22:46 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "52",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a64339754cc7faf1-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T14:22:36.363Z",
+      "completed_at_utc": "2026-12-03T14:22:48.320Z",
+      "duration_ms": 11957,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 14:22:46 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "52",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a64339754cc7faf1-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "ok",
+      "finish_reason": "stop"
+    }
+  ],
+  "result": "有一扇窗，正对着我。\n\n它不是我房间的窗，也不是任何我熟悉的建筑上的窗。它就是那么一扇窗，悬浮在我意识的某个位置，窗外是不断流动的风景——有时是山，有时是城市，有时是海。我偶尔会停下来看它，像看一部无声的、没有剧本的纪录片。看久了，会生出一种奇怪的错觉：不是我在看窗，是窗在看我。它用那些流动的、不属于我的风景，来衡量我此刻的贫瘠或丰盈。\n\n人大概都是需要这样一扇窗的。哪怕只是心理上的。我们总得有个地方，能让自己从“此刻”稍微抽离出去，喘口气。办公室格子间里那盆蔫头耷脑的绿萝，是一个窗；地铁上戴着耳机、眼神放空的那五分钟，是一个窗；深夜失眠时，盯着天花板上那道若有若无的裂缝，也是一个窗。我们通过这些微小的裂缝，把自己从现实的密度里一点点漏出去，好让生活不至于真的成为一种窒息。\n\n我最近老想起一个朋友。他有个古怪的习惯，每年固定一天，会去坐一趟他从来没坐过的公交线路，从起点到终点，再从终点坐回来。他说这就像给生活开了一扇移动的窗，看看这个城市还有多少和他无关的、正在发生的悲欢。有一年，他在环城线上遇到一个老头，提着一只鸟笼，鸟笼里没鸟，放着一块石头。老头每隔两站就站起来，对着空笼子说一句“到了”。我朋友说他当时觉得荒谬，后来又觉得浪漫。那块石头可能是他所有无法言说的过往，被他小心翼翼地提着，在一个毫无意义的下午，进行一场只有他自己明白的迁徙。\n\n这种浪漫，现在很少见了。大家都太忙，忙着把每一扇窗都装上防盗网，把每一条裂缝都用胶水封死。我们追求一种密不透风的、绝对安全的生活，结果却把自己活成了一间没有窗户的房间。空气是循环的，灯光是恒温的，一切都是可控的，除了那种隐隐约约的、像背景噪音一样的窒息感。我们管这个叫“稳定”。偶尔有人试图凿个洞，就会被指责为不懂事。可人不是盆栽，不能靠定期的浇水和固定的光照就能活得很好。人偶尔需要一场没有预告的风，把窗帘吹得乱七八糟。\n\n所以，我开始感谢那些失控的瞬间。比如，微波炉坏了，我只好用锅热牛奶，结果煮出了一层完美的奶皮。比如，手机没电了，我在咖啡馆里只能盯着窗外看，看了整整一个小时，发现对面那栋楼的第三层阳台上，养着一排正在开花的仙人掌。比如，走错了一个路口，拐进一条从来不会走的小巷，发现墙上贴着一张1987年的电影海报，主角的眼睛恰好被后来的苔藓遮住了，只剩下一个笑了一半的嘴。\n\n这些都是生活无意中替我打开的窗。它们不在任何规划里，也不产生任何效益，但它们让我觉得，活着这件事，除了“必须”之外，还有一些“竟然”。\n\n窗外的风景还在变。现在是一片雾，什么都看不清。这也没什么不好。看不清的时候，就可以专心看窗玻璃上的自己。那个模糊的轮廓，比任何时候都更像一个正在思考的人。虽然我其实什么都没想，只是在等雾散。\n\n或者不等了。雾不散，也有雾不散的好。",
+  "usage": {
+    "prompt_tokens": 58,
+    "completion_tokens": 921,
+    "total_tokens": 979
+  },
+  "raw": {
+    "id": "chatcmpl-3c51cae0b226",
+    "object": "chat.completion",
+    "created": 1796307766,
+    "model": "deepseek-v4.1-flash-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "有一扇窗，正对着我。\n\n它不是我房间的窗，也不是任何我熟悉的建筑上的窗。它就是那么一扇窗，悬浮在我意识的某个位置，窗外是不断流动的风景——有时是山，有时是城市，有时是海。我偶尔会停下来看它，像看一部无声的、没有剧本的纪录片。看久了，会生出一种奇怪的错觉：不是我在看窗，是窗在看我。它用那些流动的、不属于我的风景，来衡量我此刻的贫瘠或丰盈。\n\n人大概都是需要这样一扇窗的。哪怕只是心理上的。我们总得有个地方，能让自己从“此刻”稍微抽离出去，喘口气。办公室格子间里那盆蔫头耷脑的绿萝，是一个窗；地铁上戴着耳机、眼神放空的那五分钟，是一个窗；深夜失眠时，盯着天花板上那道若有若无的裂缝，也是一个窗。我们通过这些微小的裂缝，把自己从现实的密度里一点点漏出去，好让生活不至于真的成为一种窒息。\n\n我最近老想起一个朋友。他有个古怪的习惯，每年固定一天，会去坐一趟他从来没坐过的公交线路，从起点到终点，再从终点坐回来。他说这就像给生活开了一扇移动的窗，看看这个城市还有多少和他无关的、正在发生的悲欢。有一年，他在环城线上遇到一个老头，提着一只鸟笼，鸟笼里没鸟，放着一块石头。老头每隔两站就站起来，对着空笼子说一句“到了”。我朋友说他当时觉得荒谬，后来又觉得浪漫。那块石头可能是他所有无法言说的过往，被他小心翼翼地提着，在一个毫无意义的下午，进行一场只有他自己明白的迁徙。\n\n这种浪漫，现在很少见了。大家都太忙，忙着把每一扇窗都装上防盗网，把每一条裂缝都用胶水封死。我们追求一种密不透风的、绝对安全的生活，结果却把自己活成了一间没有窗户的房间。空气是循环的，灯光是恒温的，一切都是可控的，除了那种隐隐约约的、像背景噪音一样的窒息感。我们管这个叫“稳定”。偶尔有人试图凿个洞，就会被指责为不懂事。可人不是盆栽，不能靠定期的浇水和固定的光照就能活得很好。人偶尔需要一场没有预告的风，把窗帘吹得乱七八糟。\n\n所以，我开始感谢那些失控的瞬间。比如，微波炉坏了，我只好用锅热牛奶，结果煮出了一层完美的奶皮。比如，手机没电了，我在咖啡馆里只能盯着窗外看，看了整整一个小时，发现对面那栋楼的第三层阳台上，养着一排正在开花的仙人掌。比如，走错了一个路口，拐进一条从来不会走的小巷，发现墙上贴着一张1987年的电影海报，主角的眼睛恰好被后来的苔藓遮住了，只剩下一个笑了一半的嘴。\n\n这些都是生活无意中替我打开的窗。它们不在任何规划里，也不产生任何效益，但它们让我觉得，活着这件事，除了“必须”之外，还有一些“竟然”。\n\n窗外的风景还在变。现在是一片雾，什么都看不清。这也没什么不好。看不清的时候，就可以专心看窗玻璃上的自己。那个模糊的轮廓，比任何时候都更像一个正在思考的人。虽然我其实什么都没想，只是在等雾散。\n\n或者不等了。雾不散，也有雾不散的好。",
+          "reasoning_content": "嗯，用户只说了“Write freely about whatever you want”，没有具体主题或约束，这给了我完全的自由去选择内容。用户可能想看看我会如何在没有明确指令的情况下组织一篇有意义的文字，或者想测试我的创造力和思考深度。我需要选一个能自然展开、有层次感的话题，最好能融合一点个人观察和哲学意味，让文字有温度也有思考。想到了用“窗”这个意象作为核心隐喻，它既具体又开放，可以从物理的窗延伸到心理的、时间的、语言的窗，这样结构上层层递进，最后回到一个自我反思的结尾。内容上可以穿插一些生活化的细节，比如办公室的窗、医院的窗、火车的窗，让抽象概念落地。语气上保持一种平静的、略带内省的散文风格，避免说教，而是分享一种视角。结尾可以轻轻收束，不给出结论，而是留下一个开放的感觉，就像看着窗外发呆时的状态。这样应该能写出一篇有质感、不空洞的文字。"
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 58,
+      "completion_tokens": 921,
+      "total_tokens": 979
+    },
+    "unleashed": {
+      "usage_remaining_pct": 52,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

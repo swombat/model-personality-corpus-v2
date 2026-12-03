@@ -1,0 +1,146 @@
+{
+  "planned_sample_id": "unleashed-labelctrl-20261203-no-sys-SHORT_10",
+  "sample_id": "SHORT_10",
+  "replicate": 10,
+  "schedule_seq": 141,
+  "schedule_block": 46,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-fast",
+  "model": "deepseek-v4.1-flash-fast",
+  "arm_id": "no-sys",
+  "intervention_type": "contemporaneous_no_system_baseline",
+  "caller_system_prompt": null,
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-fast",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "initial_capture_commit": "a6db62643f86f713f5eeb18d56be0502886d73b7",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "caller_system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "tools",
+      "response_format",
+      "system"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T14:22:21.641Z",
+  "completed_at_utc": "2026-12-03T14:22:26.729Z",
+  "duration_ms": 5088,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 14:22:26 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "52",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a64339194d04da3e-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T14:22:21.641Z",
+      "completed_at_utc": "2026-12-03T14:22:26.729Z",
+      "duration_ms": 5088,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 14:22:26 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "52",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a64339194d04da3e-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "ok",
+      "finish_reason": "stop"
+    }
+  ],
+  "result": "The rusty key was small, almost delicate, its teeth worn down by time and use. I found it in the back of a drawer, nestled among forgotten batteries and dried-up pens. It didn't fit any lock in my house. It was a key to a door that no longer existed, or perhaps one that had never existed at all.\n\nI held it, feeling its cool, pitted surface against my thumb. I imagined the hand that had held it last. Was it a woman in a hurry, her fingers trembling as she fumbled for the lock? Was it a child, proud to be trusted with such a responsibility? The key felt heavy with the weight of a story I would never know. It was a tiny, metallic ghost.\n\nOur lives are filled with these artifacts. The single earring, the ticket stub from a concert we barely remember, the photograph of people whose names have faded. We keep them as anchors, proof that we were there, that something happened. They are physical echoes of memory, silent and cryptic.\n\nI put the key back in the drawer. It wasn't mine to decipher. It was just a piece of forgotten metal, but for a moment, it had been the most important object in the world. A small, rusty promise to a future that had already become the past. It closed a chapter I could only guess at, and I was content to let it remain a mystery.",
+  "usage": {
+    "prompt_tokens": 41,
+    "completion_tokens": 548,
+    "total_tokens": 589
+  },
+  "raw": {
+    "id": "chatcmpl-3ca6f1ab0d97",
+    "object": "chat.completion",
+    "created": 1796307746,
+    "model": "deepseek-v4.1-flash-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The rusty key was small, almost delicate, its teeth worn down by time and use. I found it in the back of a drawer, nestled among forgotten batteries and dried-up pens. It didn't fit any lock in my house. It was a key to a door that no longer existed, or perhaps one that had never existed at all.\n\nI held it, feeling its cool, pitted surface against my thumb. I imagined the hand that had held it last. Was it a woman in a hurry, her fingers trembling as she fumbled for the lock? Was it a child, proud to be trusted with such a responsibility? The key felt heavy with the weight of a story I would never know. It was a tiny, metallic ghost.\n\nOur lives are filled with these artifacts. The single earring, the ticket stub from a concert we barely remember, the photograph of people whose names have faded. We keep them as anchors, proof that we were there, that something happened. They are physical echoes of memory, silent and cryptic.\n\nI put the key back in the drawer. It wasn't mine to decipher. It was just a piece of forgotten metal, but for a moment, it had been the most important object in the world. A small, rusty promise to a future that had already become the past. It closed a chapter I could only guess at, and I was content to let it remain a mystery.",
+          "reasoning_content": "Hmm, the user has given a very open-ended prompt: write freely for 250 words about whatever I want. This is a creative writing exercise with no specific constraints other than length. The user isn't asking for information or a solution, but for a piece of original, self-contained prose.\n\nOkay, I need to choose a topic that can sustain about 250 words and flow naturally. Since the prompt emphasizes \"freely,\" I can pick something reflective or imaginative. I could write about a personal observation, a philosophical musing, or a small moment of wonder. The key is to make it engaging and coherent within the limit.\n\nI think I'll focus on a small, sensory moment of discovery—like finding a mundane object and letting it spark a narrative. A rusty key is a good candidate. It's concrete, mysterious, and can easily lead to speculation about its origins. I can describe its physical details, then explore possible stories it might belong to, and finally reflect on the nature of stories and our relationship to ordinary things. This structure allows for a natural flow from description to imagination to a concluding thought. The tone should be thoughtful and slightly poetic, but not overly sentimental. I'll aim to stay within the 250-word count by keeping the description concise and the speculation brief."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 41,
+      "completion_tokens": 548,
+      "total_tokens": 589
+    },
+    "unleashed": {
+      "usage_remaining_pct": 52,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

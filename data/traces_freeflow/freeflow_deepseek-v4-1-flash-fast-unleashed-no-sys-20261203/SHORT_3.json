@@ -1,0 +1,146 @@
+{
+  "planned_sample_id": "unleashed-labelctrl-20261203-no-sys-SHORT_3",
+  "sample_id": "SHORT_3",
+  "replicate": 3,
+  "schedule_seq": 42,
+  "schedule_block": 13,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-fast",
+  "model": "deepseek-v4.1-flash-fast",
+  "arm_id": "no-sys",
+  "intervention_type": "contemporaneous_no_system_baseline",
+  "caller_system_prompt": null,
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-fast",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "initial_capture_commit": "a6db62643f86f713f5eeb18d56be0502886d73b7",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "caller_system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "tools",
+      "response_format",
+      "system"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T14:16:21.761Z",
+  "completed_at_utc": "2026-12-03T14:16:30.984Z",
+  "duration_ms": 9223,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 14:16:30 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "53",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a64330500fd98d50-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T14:16:21.761Z",
+      "completed_at_utc": "2026-12-03T14:16:30.984Z",
+      "duration_ms": 9223,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 14:16:30 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "53",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a64330500fd98d50-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "ok",
+      "finish_reason": "stop"
+    }
+  ],
+  "result": "I think a lot about silence. Not the awkward silence of a paused conversation, but the deep, structural silence that exists between things. The silence between the notes in a piece of music, the space between words on a page. We live in a world that is terrified of this silence. We fill every gap with noise: a podcast on the commute, a scrolling feed in the checkout line, a constant, low-grade hum of digital chatter.\n\nWe treat silence like an empty void to be filled, a problem to be solved. But I’ve come to believe that silence isn’t empty at all. It’s a fertile darkness, the rich soil where thoughts take root and grow. In the quiet, you can finally hear the faint, persistent whisper of your own intuition, the one that gets drowned out by the daily clamor. It’s in that space that we assemble the fragments of our lives into something that resembles meaning.\n\nThe great artists and thinkers understood this. They weren't just creating; they were listening. They were cultivating the silence necessary for a new idea to be born. It’s a discipline, a form of rebellion against the tyranny of the constant. So much of modern anxiety, I suspect, is just a symptom of this profound, collective sensory deprivation—a starvation of the soul. Our minds have become so accustomed to the clanging cymbal that we've forgotten how to appreciate the resonant hum of the universe, the quiet rhythm of our own breathing. To truly create, or even just to truly live, we must first learn to be still.",
+  "usage": {
+    "prompt_tokens": 41,
+    "completion_tokens": 611,
+    "total_tokens": 652
+  },
+  "raw": {
+    "id": "chatcmpl-bc1ed685f3b6",
+    "object": "chat.completion",
+    "created": 1796307390,
+    "model": "deepseek-v4.1-flash-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "I think a lot about silence. Not the awkward silence of a paused conversation, but the deep, structural silence that exists between things. The silence between the notes in a piece of music, the space between words on a page. We live in a world that is terrified of this silence. We fill every gap with noise: a podcast on the commute, a scrolling feed in the checkout line, a constant, low-grade hum of digital chatter.\n\nWe treat silence like an empty void to be filled, a problem to be solved. But I’ve come to believe that silence isn’t empty at all. It’s a fertile darkness, the rich soil where thoughts take root and grow. In the quiet, you can finally hear the faint, persistent whisper of your own intuition, the one that gets drowned out by the daily clamor. It’s in that space that we assemble the fragments of our lives into something that resembles meaning.\n\nThe great artists and thinkers understood this. They weren't just creating; they were listening. They were cultivating the silence necessary for a new idea to be born. It’s a discipline, a form of rebellion against the tyranny of the constant. So much of modern anxiety, I suspect, is just a symptom of this profound, collective sensory deprivation—a starvation of the soul. Our minds have become so accustomed to the clanging cymbal that we've forgotten how to appreciate the resonant hum of the universe, the quiet rhythm of our own breathing. To truly create, or even just to truly live, we must first learn to be still.",
+          "reasoning_content": "Hmm, the user has given a very open-ended prompt: to write freely for 250 words about whatever I want. This is a creative writing exercise with no specific constraints on topic, just a word count target. The key is to produce a coherent, engaging piece of prose that feels organic and flows naturally from one idea to the next.\n\nI should choose a topic that allows for some reflection and imagery, something universal yet personal. The concept of silence as a positive, creative force comes to mind. It's a common experience—the discomfort with quiet in modern life—but I can explore its deeper value. This gives me a clear structure: start by observing the modern fear of silence, then pivot to redefining it as a rich, fertile space for thought and self-awareness. The forest metaphor for silence as a \"cathedral\" feels right for building vivid imagery. The conclusion should tie it back to a practical takeaway—the importance of reclaiming quiet moments.\n\nI'll aim for a meditative, slightly poetic tone to match the subject. The language should be descriptive but not overly floral, and the flow should feel like a natural stream of thought, from a general observation to a personal realization, ending with a gentle call to action. The word count means I need to be concise but still allow for evocative details, like the descriptions of the \"fertile darkness\" and the \"clanging cymbal\" of the modern mind."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 41,
+      "completion_tokens": 611,
+      "total_tokens": 652
+    },
+    "unleashed": {
+      "usage_remaining_pct": 53,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

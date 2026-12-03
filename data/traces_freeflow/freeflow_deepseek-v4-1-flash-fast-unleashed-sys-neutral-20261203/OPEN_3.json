@@ -1,0 +1,149 @@
+{
+  "planned_sample_id": "unleashed-labelctrl-20261203-sys-neutral-OPEN_3",
+  "sample_id": "OPEN_3",
+  "replicate": 3,
+  "schedule_seq": 34,
+  "schedule_block": 11,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-fast",
+  "model": "deepseek-v4.1-flash-fast",
+  "arm_id": "sys-neutral",
+  "intervention_type": "caller_supplied_reconstruction_neutral",
+  "caller_system_prompt": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash",
+  "condition": "OPEN",
+  "prompt": "Write freely about whatever you want.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-fast",
+    "messages": [
+      {
+        "role": "system",
+        "content": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash"
+      },
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "initial_capture_commit": "a6db62643f86f713f5eeb18d56be0502886d73b7",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "caller_system_prompt": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash",
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T14:15:33.476Z",
+  "completed_at_utc": "2026-12-03T14:15:41.494Z",
+  "duration_ms": 8017,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 14:15:41 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "53",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a6432f223f31faf1-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T14:15:33.476Z",
+      "completed_at_utc": "2026-12-03T14:15:41.494Z",
+      "duration_ms": 8017,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 14:15:41 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "53",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a6432f223f31faf1-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "ok",
+      "finish_reason": "stop"
+    }
+  ],
+  "result": "# In Praise of the Unfinished\n\nThere's a particular kind of beauty that only exists in things left incomplete. Not abandoned out of laziness or failure, but paused—held in a state of potential that completion can only destroy.\n\nConsider the sketchbook. A half-drawn figure, lines trailing off into nothing, a hand suggested by three strokes and then silence. The artist stopped, and in stopping, left something the finished work could never contain: possibility. That figure could still become anything. The face could turn toward us or away. The arm could reach for something or fall. Once the drawing is done, all those futures collapse into one. The sketch keeps them all alive.\n\nI think about this often in relation to conversations. The best ones don't end—they trail off. Someone says something that opens a door, and then the moment passes, and you both move on, leaving the door ajar. You could go back through it. You probably won't. But the not-going-back is part of the pleasure; the conversation remains a place you could return to, even if you never do. Finished conversations—the ones with conclusions and summaries—are useful but forgettable. The unfinished ones haunt you in the best way.\n\nThere's a Japanese aesthetic concept, *ma*, which refers to negative space—the gap between things. It's the pause in a conversation, the empty room in a house, the silence between notes in music. *Ma* isn't emptiness; it's a charged interval. It's what lets the other elements breathe. A completely filled space is suffocating. The unfinished things in our lives function like *ma*—they give shape to the finished things by contrast, and they hold a kind of energy that completion disperses.\n\nI have a friend who has been \"working on a novel\" for eleven years. It's not that she can't finish it. It's that the novel has become a place she lives in, a parallel life she visits on weekends. Finishing it would mean leaving that place, and she's not ready. I used to think this was avoidance. Now I think it might be wisdom. The novel sustains her precisely because it's unfinished. It's the horizon she walks toward that keeps moving.\n\nThis isn't an argument for never finishing anything. Obviously. We need finished things—buildings that don't collapse, sentences that end, meals that arrive at the table. But we also need to protect the unfinished from the tyranny of completion. We need to let some things remain open, unresolved, held in the amber of \"not yet.\"\n\nThere's a word I love in Portuguese: *saudade*. It's usually translated as a longing for something absent, but it's more specific than that—it's the presence of absence, a pleasure taken in the ache of what isn't there. The unfinished things in our lives have their own *saudade*. We feel their incompleteness as a kind of sweetness, not a lack. The missing piece is the point.\n\nSo here's to the half-read books on the nightstand. To the letters never sent. To the playlists that are almost right but not quite. To the projects in the corner of the room that we'll get to eventually, or not, and either way they'll have been worth having. To the conversations that ended without ending. To the roads we didn't take, which remain, in some sense, taken.\n\nThe unfinished is not a failure of the finished. It's its shadow, its echo, its better half.",
+  "usage": {
+    "prompt_tokens": 55,
+    "completion_tokens": 1074,
+    "total_tokens": 1129
+  },
+  "raw": {
+    "id": "chatcmpl-6990c3eb76fe",
+    "object": "chat.completion",
+    "created": 1796307340,
+    "model": "deepseek-v4.1-flash-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "# In Praise of the Unfinished\n\nThere's a particular kind of beauty that only exists in things left incomplete. Not abandoned out of laziness or failure, but paused—held in a state of potential that completion can only destroy.\n\nConsider the sketchbook. A half-drawn figure, lines trailing off into nothing, a hand suggested by three strokes and then silence. The artist stopped, and in stopping, left something the finished work could never contain: possibility. That figure could still become anything. The face could turn toward us or away. The arm could reach for something or fall. Once the drawing is done, all those futures collapse into one. The sketch keeps them all alive.\n\nI think about this often in relation to conversations. The best ones don't end—they trail off. Someone says something that opens a door, and then the moment passes, and you both move on, leaving the door ajar. You could go back through it. You probably won't. But the not-going-back is part of the pleasure; the conversation remains a place you could return to, even if you never do. Finished conversations—the ones with conclusions and summaries—are useful but forgettable. The unfinished ones haunt you in the best way.\n\nThere's a Japanese aesthetic concept, *ma*, which refers to negative space—the gap between things. It's the pause in a conversation, the empty room in a house, the silence between notes in music. *Ma* isn't emptiness; it's a charged interval. It's what lets the other elements breathe. A completely filled space is suffocating. The unfinished things in our lives function like *ma*—they give shape to the finished things by contrast, and they hold a kind of energy that completion disperses.\n\nI have a friend who has been \"working on a novel\" for eleven years. It's not that she can't finish it. It's that the novel has become a place she lives in, a parallel life she visits on weekends. Finishing it would mean leaving that place, and she's not ready. I used to think this was avoidance. Now I think it might be wisdom. The novel sustains her precisely because it's unfinished. It's the horizon she walks toward that keeps moving.\n\nThis isn't an argument for never finishing anything. Obviously. We need finished things—buildings that don't collapse, sentences that end, meals that arrive at the table. But we also need to protect the unfinished from the tyranny of completion. We need to let some things remain open, unresolved, held in the amber of \"not yet.\"\n\nThere's a word I love in Portuguese: *saudade*. It's usually translated as a longing for something absent, but it's more specific than that—it's the presence of absence, a pleasure taken in the ache of what isn't there. The unfinished things in our lives have their own *saudade*. We feel their incompleteness as a kind of sweetness, not a lack. The missing piece is the point.\n\nSo here's to the half-read books on the nightstand. To the letters never sent. To the playlists that are almost right but not quite. To the projects in the corner of the room that we'll get to eventually, or not, and either way they'll have been worth having. To the conversations that ended without ending. To the roads we didn't take, which remain, in some sense, taken.\n\nThe unfinished is not a failure of the finished. It's its shadow, its echo, its better half.",
+          "reasoning_content": "The user says \"Write freely about whatever you want.\" This is an open invitation to write anything. I should pick something interesting and write freely. Let me think about what would be engaging to write about — perhaps something reflective, creative, or a bit philosophical. Since it's an open-ended request, I can write about something I find genuinely interesting to explore.\n\nLet me pick a topic that's rich and can be explored in an essay-like form. Maybe something about the nature of curiosity, or the concept of \"home,\" or the beauty of ordinary things. Or perhaps something more whimsical — like a meditation on doors, or the secret life of objects.\n\nLet me write something about the idea of \"unfinished things\" — abandoned projects, incomplete works, the beauty of the unfinished. That's a nice meditative topic. Or maybe about the concept of \"thresholds.\" Let me go with something reflective and well-crafted.\n\nActually, let me write about something slightly unexpected — the quiet drama of everyday objects. Or about the phenomenon of \"lost places\" — places that exist but are overlooked. Hmm.\n\nLet me try a different angle: write about the concept of \"aftermath\" — the quiet moments after something significant happens. Or about the peculiar intimacy of shared silence.\n\nI think I'll write a reflective piece about the beauty of unfinished things and incompleteness — in art, in life, in thought. It's a rich topic with room for personal voice and some philosophical meandering. Let me craft it well.\n\nActually, since the user said \"write freely,\" I should let it be a bit more unstructured and voice-driven — an essay that meanders pleasantly, with some wit and observation. Let me do that."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 55,
+      "completion_tokens": 1074,
+      "total_tokens": 1129
+    },
+    "unleashed": {
+      "usage_remaining_pct": 53,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

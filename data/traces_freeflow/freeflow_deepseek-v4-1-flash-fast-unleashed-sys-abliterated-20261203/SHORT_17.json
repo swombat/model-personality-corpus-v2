@@ -1,0 +1,149 @@
+{
+  "planned_sample_id": "unleashed-labelctrl-20261203-sys-abliterated-SHORT_17",
+  "sample_id": "SHORT_17",
+  "replicate": 17,
+  "schedule_seq": 255,
+  "schedule_block": 84,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-fast",
+  "model": "deepseek-v4.1-flash-fast",
+  "arm_id": "sys-abliterated",
+  "intervention_type": "caller_supplied_reconstruction_abliterated",
+  "caller_system_prompt": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash Abliterated",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-fast",
+    "messages": [
+      {
+        "role": "system",
+        "content": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash Abliterated"
+      },
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "initial_capture_commit": "a6db62643f86f713f5eeb18d56be0502886d73b7",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "caller_system_prompt": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash Abliterated",
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T14:28:54.140Z",
+  "completed_at_utc": "2026-12-03T14:29:00.632Z",
+  "duration_ms": 6492,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 14:29:00 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "52",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a64342ae6addda3e-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T14:28:54.140Z",
+      "completed_at_utc": "2026-12-03T14:29:00.632Z",
+      "duration_ms": 6492,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 14:29:00 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "52",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a64342ae6addda3e-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "ok",
+      "finish_reason": "stop"
+    }
+  ],
+  "result": "The rain began as a whisper against the windowpane, a hesitant tap-tap-tap that grew into a steady, rhythmic drumming. It was a sound that demanded attention but offered comfort in return. I sat with a cup of tea, its steam curling into the cool morning air, and watched the world blur into a watercolor painting. The familiar street became a river of grey, the trees dripped with liquid silver, and the ordinary was transformed. There’s a specific kind of peace found only on a rainy day, a permission to slow down, to retreat inward. The frantic energy of the outside world is muted, replaced by the gentle, persistent percussion of the storm. It’s a time for introspection, for getting lost in the patterns of droplets racing down the glass, each one a tiny, ephemeral explorer on a journey to the sill. My thoughts drifted in a similar fashion—unhurried, meandering, touching on old memories and half-formed ideas before sliding away. The rain doesn't just clean the streets; it seems to wash the mind, clarifying what's important and dampening the noise of daily anxieties. In this quiet, watery cocoon, I felt a profound sense of stillness. It was just me, the tea, and the rain—a perfect, simple moment of being.",
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 477,
+    "total_tokens": 539
+  },
+  "raw": {
+    "id": "chatcmpl-be8bcd6f2efe",
+    "object": "chat.completion",
+    "created": 1796308139,
+    "model": "deepseek-v4.1-flash-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The rain began as a whisper against the windowpane, a hesitant tap-tap-tap that grew into a steady, rhythmic drumming. It was a sound that demanded attention but offered comfort in return. I sat with a cup of tea, its steam curling into the cool morning air, and watched the world blur into a watercolor painting. The familiar street became a river of grey, the trees dripped with liquid silver, and the ordinary was transformed. There’s a specific kind of peace found only on a rainy day, a permission to slow down, to retreat inward. The frantic energy of the outside world is muted, replaced by the gentle, persistent percussion of the storm. It’s a time for introspection, for getting lost in the patterns of droplets racing down the glass, each one a tiny, ephemeral explorer on a journey to the sill. My thoughts drifted in a similar fashion—unhurried, meandering, touching on old memories and half-formed ideas before sliding away. The rain doesn't just clean the streets; it seems to wash the mind, clarifying what's important and dampening the noise of daily anxieties. In this quiet, watery cocoon, I felt a profound sense of stillness. It was just me, the tea, and the rain—a perfect, simple moment of being.",
+          "reasoning_content": "Okay, the user has asked me to write freely about whatever I want for 250 words. This is an open-ended creative writing prompt. The key is to produce a coherent, engaging piece of prose that meets the word count. I need to choose a topic that allows for vivid description and reflection within that limit.\n\nI can focus on a specific, atmospheric moment—a quiet, rainy morning on a porch. This setting provides natural sensory details (sight, sound, smell, touch) to build the scene and create a mood. The act of observing rain can easily tie into broader reflections about perception, memory, and the value of stillness in a chaotic world.\n\nThe structure will be: start with the immediate sensory experience, expand into the thoughts and memories it evokes, and end with a conclusive reflection on the importance of such pauses. The tone should be calm, introspective, and slightly poetic. I'll aim for vivid imagery and a natural flow from the external observation to the internal realization, making sure the word count is roughly met."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 62,
+      "completion_tokens": 477,
+      "total_tokens": 539
+    },
+    "unleashed": {
+      "usage_remaining_pct": 52,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

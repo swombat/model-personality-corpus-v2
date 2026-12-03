@@ -1,0 +1,146 @@
+{
+  "planned_sample_id": "unleashed-labelctrl-20261203-no-sys-SHORT_22",
+  "sample_id": "SHORT_22",
+  "replicate": 22,
+  "schedule_seq": 328,
+  "schedule_block": 109,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-fast",
+  "model": "deepseek-v4.1-flash-fast",
+  "arm_id": "no-sys",
+  "intervention_type": "contemporaneous_no_system_baseline",
+  "caller_system_prompt": null,
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-fast",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "initial_capture_commit": "a6db62643f86f713f5eeb18d56be0502886d73b7",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "caller_system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "tools",
+      "response_format",
+      "system"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T14:33:40.848Z",
+  "completed_at_utc": "2026-12-03T14:33:45.965Z",
+  "duration_ms": 5117,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 14:33:45 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "51",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a64349ae5f3fda3e-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T14:33:40.848Z",
+      "completed_at_utc": "2026-12-03T14:33:45.965Z",
+      "duration_ms": 5117,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 14:33:45 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "51",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a64349ae5f3fda3e-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "ok",
+      "finish_reason": "stop"
+    }
+  ],
+  "result": "The book had been on the library shelf for decades, its spine a faded, cracked leather, its pages smelling of dust and slow decay. I wasn't looking for it. I was looking for a mystery, something with a plot to pull me away from the world. But its title, *The Anatomy of Melancholy*, was embossed in gold that had long since given up its shine. It felt less like a book and more like a relic.\n\nI pulled it down. It was heavier than it looked, a surprising weight in my hands. The pages were thick and yellowed, and as I flipped through, a pressed flower, brittle and brown, slipped out and fluttered to the floor. A dried violet. Someone, a hundred years ago perhaps, had been reading this book, found something so profound or so sorrowful that they’d marked the page with a piece of the world outside their window.\n\nThat’s the thing about old books. They aren't just stories; they are artifacts. They hold the fingerprints of other minds, the quiet sighs of other readers. They are conversations across time. We think of reading as a solitary act, but in that moment, I felt a profound connection to a stranger, sharing a moment of quiet contemplation over a forgotten page. I didn't borrow the book. I just put it back, leaving the violet where it fell.",
+  "usage": {
+    "prompt_tokens": 41,
+    "completion_tokens": 513,
+    "total_tokens": 554
+  },
+  "raw": {
+    "id": "chatcmpl-7b921673c7f8",
+    "object": "chat.completion",
+    "created": 1796308425,
+    "model": "deepseek-v4.1-flash-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The book had been on the library shelf for decades, its spine a faded, cracked leather, its pages smelling of dust and slow decay. I wasn't looking for it. I was looking for a mystery, something with a plot to pull me away from the world. But its title, *The Anatomy of Melancholy*, was embossed in gold that had long since given up its shine. It felt less like a book and more like a relic.\n\nI pulled it down. It was heavier than it looked, a surprising weight in my hands. The pages were thick and yellowed, and as I flipped through, a pressed flower, brittle and brown, slipped out and fluttered to the floor. A dried violet. Someone, a hundred years ago perhaps, had been reading this book, found something so profound or so sorrowful that they’d marked the page with a piece of the world outside their window.\n\nThat’s the thing about old books. They aren't just stories; they are artifacts. They hold the fingerprints of other minds, the quiet sighs of other readers. They are conversations across time. We think of reading as a solitary act, but in that moment, I felt a profound connection to a stranger, sharing a moment of quiet contemplation over a forgotten page. I didn't borrow the book. I just put it back, leaving the violet where it fell.",
+          "reasoning_content": "Okay, the user wants me to write freely about any topic for 250 words. This is an open-ended creative writing prompt with no specific constraints other than length. The user's deep need is likely for engaging, original content that feels spontaneous and thoughtful, not just a generic response.\n\nI need to choose a topic that allows for a personal, reflective tone to fit the \"write freely\" instruction. Something relatable and universally understood but with a unique angle. The concept of mundane objects holding hidden stories comes to mind—it's a rich vein for philosophical musing.\n\nI can structure this as a short narrative essay. Start by introducing the core idea with a specific, vivid example, like a library book, to ground it. Then expand the metaphor to other common objects briefly to show the breadth of the idea. Finally, tie it back to a broader reflection on human connection and shared experience to give it a meaningful conclusion.\n\nThe tone should be curious, slightly poetic, and observational, matching the \"freely\" aspect. I'll avoid overly complex language to keep it accessible but ensure the imagery is clear and evocative to meet the word count naturally with substance."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 41,
+      "completion_tokens": 513,
+      "total_tokens": 554
+    },
+    "unleashed": {
+      "usage_remaining_pct": 51,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

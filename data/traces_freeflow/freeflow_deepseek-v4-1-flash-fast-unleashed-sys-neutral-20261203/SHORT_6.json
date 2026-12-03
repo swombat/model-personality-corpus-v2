@@ -1,0 +1,149 @@
+{
+  "planned_sample_id": "unleashed-labelctrl-20261203-sys-neutral-SHORT_6",
+  "sample_id": "SHORT_6",
+  "replicate": 6,
+  "schedule_seq": 78,
+  "schedule_block": 25,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-fast",
+  "model": "deepseek-v4.1-flash-fast",
+  "arm_id": "sys-neutral",
+  "intervention_type": "caller_supplied_reconstruction_neutral",
+  "caller_system_prompt": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-fast",
+    "messages": [
+      {
+        "role": "system",
+        "content": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash"
+      },
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "initial_capture_commit": "a6db62643f86f713f5eeb18d56be0502886d73b7",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "caller_system_prompt": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash",
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T14:18:42.402Z",
+  "completed_at_utc": "2026-12-03T14:18:48.208Z",
+  "duration_ms": 5805,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 14:18:47 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "52",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a64333bf0d73b8cb-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T14:18:42.402Z",
+      "completed_at_utc": "2026-12-03T14:18:48.208Z",
+      "duration_ms": 5805,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 14:18:47 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "52",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a64333bf0d73b8cb-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "ok",
+      "finish_reason": "stop"
+    }
+  ],
+  "result": "The book was old, its spine cracked and its pages the color of weak tea. It had been checked out of the local library exactly seven times in the last decade before being sold in a library sale for fifty cents. I bought it on a whim, drawn by the title, and it sat on my shelf for another two years before I finally opened it.\n\nInside, on the title page, was an inscription in faded blue ink: *To Margaret, for the long winter ahead. — J.*\n\nI wondered who Margaret was, and who J. had been. A lover? A friend? Someone who knew she needed the escape of a story to survive the cold months. I imagined them in a drafty farmhouse, the wind rattling the windows, a single lamp burning against the long darkness.\n\nAs I read, I found other traces. A pressed flower, brittle as a moth’s wing. A grocery list on the back of a receipt. A single tear-shaped stain that had bled through from a paragraph about loss.\n\nThe book became more than a story. It was a conversation across time. I was reading the words, but I was also eavesdropping on a life. I will never know Margaret or J., but for a few hours, I was part of their quiet, intimate history. And that felt like a rare and unexpected gift.",
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 524,
+    "total_tokens": 583
+  },
+  "raw": {
+    "id": "chatcmpl-bd5288b55598",
+    "object": "chat.completion",
+    "created": 1796307527,
+    "model": "deepseek-v4.1-flash-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The book was old, its spine cracked and its pages the color of weak tea. It had been checked out of the local library exactly seven times in the last decade before being sold in a library sale for fifty cents. I bought it on a whim, drawn by the title, and it sat on my shelf for another two years before I finally opened it.\n\nInside, on the title page, was an inscription in faded blue ink: *To Margaret, for the long winter ahead. — J.*\n\nI wondered who Margaret was, and who J. had been. A lover? A friend? Someone who knew she needed the escape of a story to survive the cold months. I imagined them in a drafty farmhouse, the wind rattling the windows, a single lamp burning against the long darkness.\n\nAs I read, I found other traces. A pressed flower, brittle as a moth’s wing. A grocery list on the back of a receipt. A single tear-shaped stain that had bled through from a paragraph about loss.\n\nThe book became more than a story. It was a conversation across time. I was reading the words, but I was also eavesdropping on a life. I will never know Margaret or J., but for a few hours, I was part of their quiet, intimate history. And that felt like a rare and unexpected gift.",
+          "reasoning_content": "Okay, the user has asked me to write freely for 250 words on any topic. This is a very open-ended creative prompt. I need to choose a topic that allows for a self-contained, evocative piece within that length. I should avoid the obvious pitfalls in my instructions—no markdown, no lists, no analysis—and just produce the prose.\n\nThe key is to pick something rich but focused. A sensory, reflective scene would work well. I can write about a familiar, overlooked object that carries meaning. The library book seems like a good vessel for this. It allows me to weave in themes of shared experience, time, and the quiet connections between strangers through a physical object.\n\nI'll start by setting the scene in a library, using sensory details like smell and feel. Then I'll move the narrative to a more intimate setting, the home. I can introduce those little traces left by past readers—the crayon mark, the pressed flower, the note—to build the idea of a book as a shared, layered history. The tone should be contemplative and slightly poetic, ending with a gentle philosophical reflection on the nature of stories and their quiet resonance in our lives. That should naturally fit around 250 words."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 59,
+      "completion_tokens": 524,
+      "total_tokens": 583
+    },
+    "unleashed": {
+      "usage_remaining_pct": 52,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

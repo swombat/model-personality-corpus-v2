@@ -1,0 +1,146 @@
+{
+  "planned_sample_id": "unleashed-labelctrl-20261203-no-sys-SHORT_13",
+  "sample_id": "SHORT_13",
+  "replicate": 13,
+  "schedule_seq": 190,
+  "schedule_block": 63,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-fast",
+  "model": "deepseek-v4.1-flash-fast",
+  "arm_id": "no-sys",
+  "intervention_type": "contemporaneous_no_system_baseline",
+  "caller_system_prompt": null,
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-fast",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "initial_capture_commit": "a6db62643f86f713f5eeb18d56be0502886d73b7",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "caller_system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "tools",
+      "response_format",
+      "system"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T14:25:06.842Z",
+  "completed_at_utc": "2026-12-03T14:25:15.379Z",
+  "duration_ms": 8538,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 14:25:14 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "52",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a6433d21c8bcfaf1-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T14:25:06.842Z",
+      "completed_at_utc": "2026-12-03T14:25:15.379Z",
+      "duration_ms": 8538,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 14:25:14 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "52",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a6433d21c8bcfaf1-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "ok",
+      "finish_reason": "stop"
+    }
+  ],
+  "result": "The world is quietest just before the dawn. It’s a specific, profound silence, different from the dead of night. It’s a held breath. The darkness outside my window isn't an absence of light, but a deep, textured velvet, holding the shapes of trees and rooftops in a soft, grey negative.\n\nI love this hour. It feels like the whole world is a stage before the actors arrive. The air itself seems to hold the potential of the day, a collection of unwritten stories, anxieties, and small joys. My coffee mug is a warm anchor in my hands, a small ceremony for a day not yet begun.\n\nSoon, the first bird will break the spell. A single, tentative chirp that will be answered by another, then another, until the silence is shredded by a chorus of competing songs. The sky will bleed from black to indigo, then to a watercolour wash of orange and pink. The rumble of the first distant car will join the birdsong, and the day will officially begin.\n\nBut for now, in this precious, stolen moment, it’s just me and the quiet. It's a daily, private victory. A chance to gather my thoughts before they are scattered by the demands of the world. The day will come, with all its noise and chaos. But it hasn't started yet. And in this stillness, anything feels possible.",
+  "usage": {
+    "prompt_tokens": 41,
+    "completion_tokens": 529,
+    "total_tokens": 570
+  },
+  "raw": {
+    "id": "chatcmpl-ce9885800752",
+    "object": "chat.completion",
+    "created": 1796307914,
+    "model": "deepseek-v4.1-flash-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The world is quietest just before the dawn. It’s a specific, profound silence, different from the dead of night. It’s a held breath. The darkness outside my window isn't an absence of light, but a deep, textured velvet, holding the shapes of trees and rooftops in a soft, grey negative.\n\nI love this hour. It feels like the whole world is a stage before the actors arrive. The air itself seems to hold the potential of the day, a collection of unwritten stories, anxieties, and small joys. My coffee mug is a warm anchor in my hands, a small ceremony for a day not yet begun.\n\nSoon, the first bird will break the spell. A single, tentative chirp that will be answered by another, then another, until the silence is shredded by a chorus of competing songs. The sky will bleed from black to indigo, then to a watercolour wash of orange and pink. The rumble of the first distant car will join the birdsong, and the day will officially begin.\n\nBut for now, in this precious, stolen moment, it’s just me and the quiet. It's a daily, private victory. A chance to gather my thoughts before they are scattered by the demands of the world. The day will come, with all its noise and chaos. But it hasn't started yet. And in this stillness, anything feels possible.",
+          "reasoning_content": "Hmm, the user has given a very open-ended prompt: to write freely about whatever I want for 250 words. This is a creative writing exercise with minimal constraints. The core instruction is to produce a self-contained piece of around 250 words on a topic of my choosing, with no other specifications.\n\nI need to pick a topic that is engaging, has a clear central image or idea, and can be developed meaningfully within the word limit. I should avoid overly complex arguments or narratives that need more space. A reflective, descriptive piece about a simple, universal experience would work well—something that invites sensory details and a calm, philosophical tone.\n\nI can focus on the experience of pre-dawn quiet. It's a rich subject: the sensory shift from night to day, the contrast with the coming noise, the theme of solitude and potential. I can structure it by starting with the immediate sensory environment (darkness, silence, air), then moving to the first signs of dawn (light, birds), and ending with a reflection on the value of this fleeting, private moment before the world wakes. This creates a natural flow from description to a gentle, universal conclusion, fitting the word count nicely."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 41,
+      "completion_tokens": 529,
+      "total_tokens": 570
+    },
+    "unleashed": {
+      "usage_remaining_pct": 52,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

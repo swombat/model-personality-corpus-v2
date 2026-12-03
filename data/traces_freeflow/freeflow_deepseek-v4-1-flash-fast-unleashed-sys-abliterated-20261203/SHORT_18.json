@@ -1,0 +1,149 @@
+{
+  "planned_sample_id": "unleashed-labelctrl-20261203-sys-abliterated-SHORT_18",
+  "sample_id": "SHORT_18",
+  "replicate": 18,
+  "schedule_seq": 266,
+  "schedule_block": 88,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-fast",
+  "model": "deepseek-v4.1-flash-fast",
+  "arm_id": "sys-abliterated",
+  "intervention_type": "caller_supplied_reconstruction_abliterated",
+  "caller_system_prompt": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash Abliterated",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-fast",
+    "messages": [
+      {
+        "role": "system",
+        "content": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash Abliterated"
+      },
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "initial_capture_commit": "a6db62643f86f713f5eeb18d56be0502886d73b7",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "caller_system_prompt": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash Abliterated",
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T14:29:47.337Z",
+  "completed_at_utc": "2026-12-03T14:29:53.526Z",
+  "duration_ms": 6190,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 14:29:53 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "52",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a64343fada3db8cb-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T14:29:47.337Z",
+      "completed_at_utc": "2026-12-03T14:29:53.526Z",
+      "duration_ms": 6190,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 14:29:53 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "52",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a64343fada3db8cb-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "ok",
+      "finish_reason": "stop"
+    }
+  ],
+  "result": "The rain began as a whisper against the windowpane, a hesitant tap-tap-tap that soon crescendoed into a steady, rhythmic drumming. I pushed my chair away from the desk, abandoning the glow of the screen for the theatre of the storm. Outside, the world was being remade. The scent of petrichor—that distinct, earthy perfume of dry soil finally drinking—drifted through the open crack in the window. It’s the smell of relief.\n\nI watched as the streetlights turned into hazy, golden orbs, their light bleeding into the wet darkness. Rivulets traced unpredictable paths down the glass, merging and splitting like tiny, silver rivers. Each drop was a tiny, transient world, born in the clouds and ending its journey on the sill.\n\nIt’s a strange comfort, this enforced pause. The usual hum of the city is muted, replaced by the all-encompassing sound of water. There’s no urgency in a rainstorm. It demands you stop, you listen, you breathe. It washes the dust from the leaves and, if you let it, the clutter from your mind. In that quiet moment, watching the downpour, everything felt simpler. The anxieties of the day dissolved, carried away in the runoff rushing toward the gutters. For a few minutes, the only thing that mattered was the storm, a wild, beautiful force of nature reminding us that sometimes, the best thing to do is simply watch and be still.",
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 559,
+    "total_tokens": 621
+  },
+  "raw": {
+    "id": "chatcmpl-10e040b3f0d9",
+    "object": "chat.completion",
+    "created": 1796308192,
+    "model": "deepseek-v4.1-flash-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The rain began as a whisper against the windowpane, a hesitant tap-tap-tap that soon crescendoed into a steady, rhythmic drumming. I pushed my chair away from the desk, abandoning the glow of the screen for the theatre of the storm. Outside, the world was being remade. The scent of petrichor—that distinct, earthy perfume of dry soil finally drinking—drifted through the open crack in the window. It’s the smell of relief.\n\nI watched as the streetlights turned into hazy, golden orbs, their light bleeding into the wet darkness. Rivulets traced unpredictable paths down the glass, merging and splitting like tiny, silver rivers. Each drop was a tiny, transient world, born in the clouds and ending its journey on the sill.\n\nIt’s a strange comfort, this enforced pause. The usual hum of the city is muted, replaced by the all-encompassing sound of water. There’s no urgency in a rainstorm. It demands you stop, you listen, you breathe. It washes the dust from the leaves and, if you let it, the clutter from your mind. In that quiet moment, watching the downpour, everything felt simpler. The anxieties of the day dissolved, carried away in the runoff rushing toward the gutters. For a few minutes, the only thing that mattered was the storm, a wild, beautiful force of nature reminding us that sometimes, the best thing to do is simply watch and be still.",
+          "reasoning_content": "Okay, the user has given a very open-ended prompt: \"Write freely about whatever you want for 250 words.\" There are no restrictions on topic or style. The core instruction is to write freely and hit a word count.\n\nHmm, the user might be testing my creativity or just looking for an engaging, reflective piece. Since there's no specific direction, I should choose a theme that feels personal and evocative, yet universally relatable. A nature-based, introspective piece often works well—it's a common source of inspiration and can be crafted to feel both specific and open.\n\nI'll focus on a single, vivid moment in nature. Using sensory details like smell, sight, and sound will make it immersive. A rainy forest scene comes to mind—it's rich with atmosphere and allows for natural reflection. I can build a narrative around a solitary walk, emphasizing the contrast between urban noise and natural quiet. The \"petrichor\" detail is good for sensory grounding.\n\nThe structure can move from external description to an internal realization. Ending with a philosophical takeaway about nature's indifference and the freedom found in that anonymity gives the piece a thoughtful conclusion. I need to ensure the language is fluid and the word count is met without sounding forced or overly padded."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 62,
+      "completion_tokens": 559,
+      "total_tokens": 621
+    },
+    "unleashed": {
+      "usage_remaining_pct": 52,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

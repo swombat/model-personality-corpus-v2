@@ -1,0 +1,149 @@
+{
+  "planned_sample_id": "unleashed-labelctrl-20261203-sys-neutral-SHORT_21",
+  "sample_id": "SHORT_21",
+  "replicate": 21,
+  "schedule_seq": 303,
+  "schedule_block": 100,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-fast",
+  "model": "deepseek-v4.1-flash-fast",
+  "arm_id": "sys-neutral",
+  "intervention_type": "caller_supplied_reconstruction_neutral",
+  "caller_system_prompt": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-fast",
+    "messages": [
+      {
+        "role": "system",
+        "content": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash"
+      },
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "initial_capture_commit": "a6db62643f86f713f5eeb18d56be0502886d73b7",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "caller_system_prompt": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash",
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T14:32:15.101Z",
+  "completed_at_utc": "2026-12-03T14:32:23.540Z",
+  "duration_ms": 8439,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 14:32:23 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "51",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a64347966c79faf1-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T14:32:15.101Z",
+      "completed_at_utc": "2026-12-03T14:32:23.540Z",
+      "duration_ms": 8439,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 14:32:23 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "51",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a64347966c79faf1-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "ok",
+      "finish_reason": "stop"
+    }
+  ],
+  "result": "The rain began not as a gentle whisper, but as a sudden, percussive rhythm against the windowpane. It was a sound that demanded attention, pulling me from the haze of a lazy afternoon. Within moments, the world outside transformed. The dull greens of the leaves deepened into a rich, saturated emerald, and the grey pavement darkened, becoming a slick mirror for the bruised, violet sky.\n\nThe air, once heavy with humidity, now carried the clean, metallic scent of ozone. It was the smell of renewal, of the earth exhaling. Each drop that hit the glass shattered into a thousand tiny reflections, a miniature fireworks display of light and water. I watched as a small river formed in the street, carrying with it stray leaves and forgotten debris, a temporary, fleeting procession towards the storm drains.\n\nIt’s a strange paradox, how a rainy day can feel both confining and freeing. We are trapped indoors, yet our minds can wander through the drumming rhythm of the storm. The usual hum of the city is muted, replaced by the simple, powerful force of nature. It’s a moment of forced stillness, a pause button on the frantic pace of life, reminding us that sometimes, the most profound thing we can do is simply listen.",
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 469,
+    "total_tokens": 528
+  },
+  "raw": {
+    "id": "chatcmpl-6fdcda848836",
+    "object": "chat.completion",
+    "created": 1796308343,
+    "model": "deepseek-v4.1-flash-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The rain began not as a gentle whisper, but as a sudden, percussive rhythm against the windowpane. It was a sound that demanded attention, pulling me from the haze of a lazy afternoon. Within moments, the world outside transformed. The dull greens of the leaves deepened into a rich, saturated emerald, and the grey pavement darkened, becoming a slick mirror for the bruised, violet sky.\n\nThe air, once heavy with humidity, now carried the clean, metallic scent of ozone. It was the smell of renewal, of the earth exhaling. Each drop that hit the glass shattered into a thousand tiny reflections, a miniature fireworks display of light and water. I watched as a small river formed in the street, carrying with it stray leaves and forgotten debris, a temporary, fleeting procession towards the storm drains.\n\nIt’s a strange paradox, how a rainy day can feel both confining and freeing. We are trapped indoors, yet our minds can wander through the drumming rhythm of the storm. The usual hum of the city is muted, replaced by the simple, powerful force of nature. It’s a moment of forced stillness, a pause button on the frantic pace of life, reminding us that sometimes, the most profound thing we can do is simply listen.",
+          "reasoning_content": "Okay, the user has asked me to write freely for 250 words on any topic. This is a very open-ended request, so I have complete freedom in content and style. The main constraint is the word count, so I need to ensure my response is substantial but stays around that limit.\n\nI should choose a topic that is simple, sensory, and allows for vivid description to fill the word count naturally. Something universally relatable, like the experience of morning rain, comes to mind. It's a common, peaceful scene that can be broken down into specific, descriptive paragraphs: the arrival of the rain, its effect on the natural world, its effect on human activity (or pause thereof), and a final reflection. This structure will help me build a coherent piece that flows logically and meets the length requirement without feeling forced.\n\nI'll use a calm, observational tone and focus on small details—the sound, the smell, the movement—to create an immersive 250-word vignette. The goal is to paint a complete picture within the allotted space."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 59,
+      "completion_tokens": 469,
+      "total_tokens": 528
+    },
+    "unleashed": {
+      "usage_remaining_pct": 51,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

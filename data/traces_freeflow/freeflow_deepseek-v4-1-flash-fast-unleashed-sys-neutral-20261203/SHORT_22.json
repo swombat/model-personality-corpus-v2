@@ -1,0 +1,149 @@
+{
+  "planned_sample_id": "unleashed-labelctrl-20261203-sys-neutral-SHORT_22",
+  "sample_id": "SHORT_22",
+  "replicate": 22,
+  "schedule_seq": 330,
+  "schedule_block": 109,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-fast",
+  "model": "deepseek-v4.1-flash-fast",
+  "arm_id": "sys-neutral",
+  "intervention_type": "caller_supplied_reconstruction_neutral",
+  "caller_system_prompt": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-fast",
+    "messages": [
+      {
+        "role": "system",
+        "content": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash"
+      },
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "initial_capture_commit": "a6db62643f86f713f5eeb18d56be0502886d73b7",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "caller_system_prompt": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash",
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T14:33:47.563Z",
+  "completed_at_utc": "2026-12-03T14:33:54.205Z",
+  "duration_ms": 6642,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 14:33:54 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "51",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a64349d84b7bfaf1-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T14:33:47.563Z",
+      "completed_at_utc": "2026-12-03T14:33:54.205Z",
+      "duration_ms": 6642,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 14:33:54 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "51",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a64349d84b7bfaf1-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "ok",
+      "finish_reason": "stop"
+    }
+  ],
+  "result": "Silence is a canvas. Most people fear it, rushing to fill the void with noise, with idle chatter, with the glow of a screen. But I’ve come to crave it. There’s a specific texture to the quiet of an empty house at midday, a weight to the air before a thunderstorm breaks. It’s not an absence, but a presence.\n\nIn that space, the mind doesn't stop; it recalibrates. It’s where the fragments of the day settle like dust motes in a sunbeam, finally visible. You notice the hum of the refrigerator, the distant bark of a dog, the subtle creak of the floorboards as the house breathes. These aren't distractions; they are the rhythm section of reality.\n\nWe spend so much time broadcasting—our opinions, our curated lives, our anxieties—that we forget how to simply receive. Silence is the ultimate act of receiving. It’s listening without the pressure to reply. It’s the pause between the inhale and the exhale.\n\nIn a world screaming for attention, the most radical act might just be to sit, completely still, and listen to the vast, humming nothing. Because within that nothing, you often find the only thing worth hearing: yourself, unedited and unplugged.",
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 535,
+    "total_tokens": 594
+  },
+  "raw": {
+    "id": "chatcmpl-38e309a256b1",
+    "object": "chat.completion",
+    "created": 1796308433,
+    "model": "deepseek-v4.1-flash-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Silence is a canvas. Most people fear it, rushing to fill the void with noise, with idle chatter, with the glow of a screen. But I’ve come to crave it. There’s a specific texture to the quiet of an empty house at midday, a weight to the air before a thunderstorm breaks. It’s not an absence, but a presence.\n\nIn that space, the mind doesn't stop; it recalibrates. It’s where the fragments of the day settle like dust motes in a sunbeam, finally visible. You notice the hum of the refrigerator, the distant bark of a dog, the subtle creak of the floorboards as the house breathes. These aren't distractions; they are the rhythm section of reality.\n\nWe spend so much time broadcasting—our opinions, our curated lives, our anxieties—that we forget how to simply receive. Silence is the ultimate act of receiving. It’s listening without the pressure to reply. It’s the pause between the inhale and the exhale.\n\nIn a world screaming for attention, the most radical act might just be to sit, completely still, and listen to the vast, humming nothing. Because within that nothing, you often find the only thing worth hearing: yourself, unedited and unplugged.",
+          "reasoning_content": "Hmm, the user has given a very open-ended prompt: \"Write freely about whatever you want for 250 words.\" This is a creative writing exercise with no specific topic constraints, just a word count target. The main challenge is to choose a subject that feels personal, engaging, and can be developed into a coherent piece within the limit.\n\nI need to pick a theme that is relatable and can evoke sensory details. The concept of silence feels rich—it's a universal experience but often overlooked. I can frame it not as an absence but as a presence, which gives the writing a reflective, slightly poetic angle. That perspective allows for vivid, concrete imagery (empty office, snowfall, pre-storm air) to ground the abstract idea.\n\nI'll structure it by first presenting the common misconception about silence, then immediately subverting it with examples that show its \"texture\" and \"weight.\" The goal is to move from external scenes to an internal observation, ending by tying it back to a broader human tendency—our fear of stillness and capital-N Nothing. This creates a small narrative arc from description to insight. The closing line about a radical act ties it to a modern context, giving the piece a thoughtful conclusion. The word count seems manageable; I'll aim for concise, evocative sentences to fit the limit without rushing the idea."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 59,
+      "completion_tokens": 535,
+      "total_tokens": 594
+    },
+    "unleashed": {
+      "usage_remaining_pct": 51,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

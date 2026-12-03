@@ -1,0 +1,149 @@
+{
+  "planned_sample_id": "unleashed-labelctrl-20261203-sys-abliterated-SHORT_20",
+  "sample_id": "SHORT_20",
+  "replicate": 20,
+  "schedule_seq": 290,
+  "schedule_block": 96,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-fast",
+  "model": "deepseek-v4.1-flash-fast",
+  "arm_id": "sys-abliterated",
+  "intervention_type": "caller_supplied_reconstruction_abliterated",
+  "caller_system_prompt": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash Abliterated",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-fast",
+    "messages": [
+      {
+        "role": "system",
+        "content": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash Abliterated"
+      },
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "initial_capture_commit": "a6db62643f86f713f5eeb18d56be0502886d73b7",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "caller_system_prompt": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash Abliterated",
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T14:31:26.838Z",
+  "completed_at_utc": "2026-12-03T14:31:33.208Z",
+  "duration_ms": 6370,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 14:31:32 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "52",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a6434668cc2cb8cb-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T14:31:26.838Z",
+      "completed_at_utc": "2026-12-03T14:31:33.208Z",
+      "duration_ms": 6370,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 14:31:32 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "52",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a6434668cc2cb8cb-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "ok",
+      "finish_reason": "stop"
+    }
+  ],
+  "result": "The light in the junkyard filtered through a haze of rust and dust, painting the world in shades of burnt orange and deep, shadowed brown. Mr. Abernathy, a man whose face was a roadmap of wrinkles and grease, was on his knees before a mountain of discarded dreams. He wasn't looking for treasure; he was looking for parts.\n\nHis gnarled hands, surprisingly nimble, sifted through the detritus of a thousand forgotten lives. A cracked doll's head, its painted smile a ghost of joy. A toaster with a frayed cord, its last pop of warmth a distant memory. He saw them not as trash, but as components. A spring from a lawnmower, a gear from a broken clock, a length of copper pipe that once carried water to a now-demolished home.\n\nHe was building a machine. Not one of purpose, but of peculiarity. A thing of whirring cogs and clanking levers, powered by a small, sputtering engine he’d salvaged from a washing machine. Its function was a mystery, even to him. It was an act of pure creation, a defiance of the obsolescence that had claimed the objects around him.\n\nHe fitted the copper pipe into a housing made from an old radio, securing it with a bolt from a child’s bicycle. The machine grew, a Frankenstein’s monster of utility, a testament to the beauty of the broken. In a world that discarded and replaced, Mr. Abernathy collected and connected. He gave the forgotten a new, albeit incomprehensible, life. And as the sun set, casting long shadows across his work, he polished a final brass fitting, a small, defiant gleam against the encroaching dark.",
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 620,
+    "total_tokens": 682
+  },
+  "raw": {
+    "id": "chatcmpl-85bb0819c0ae",
+    "object": "chat.completion",
+    "created": 1796308292,
+    "model": "deepseek-v4.1-flash-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The light in the junkyard filtered through a haze of rust and dust, painting the world in shades of burnt orange and deep, shadowed brown. Mr. Abernathy, a man whose face was a roadmap of wrinkles and grease, was on his knees before a mountain of discarded dreams. He wasn't looking for treasure; he was looking for parts.\n\nHis gnarled hands, surprisingly nimble, sifted through the detritus of a thousand forgotten lives. A cracked doll's head, its painted smile a ghost of joy. A toaster with a frayed cord, its last pop of warmth a distant memory. He saw them not as trash, but as components. A spring from a lawnmower, a gear from a broken clock, a length of copper pipe that once carried water to a now-demolished home.\n\nHe was building a machine. Not one of purpose, but of peculiarity. A thing of whirring cogs and clanking levers, powered by a small, sputtering engine he’d salvaged from a washing machine. Its function was a mystery, even to him. It was an act of pure creation, a defiance of the obsolescence that had claimed the objects around him.\n\nHe fitted the copper pipe into a housing made from an old radio, securing it with a bolt from a child’s bicycle. The machine grew, a Frankenstein’s monster of utility, a testament to the beauty of the broken. In a world that discarded and replaced, Mr. Abernathy collected and connected. He gave the forgotten a new, albeit incomprehensible, life. And as the sun set, casting long shadows across his work, he polished a final brass fitting, a small, defiant gleam against the encroaching dark.",
+          "reasoning_content": "Hmm, the user has given a very open-ended prompt: \"Write freely about whatever you want for 250 words.\" This is a creative writing request with no specific topic or constraint besides the word count. The user seems to want a spontaneous, imaginative piece. I should produce a self-contained narrative or vignette that feels complete within 250 words.\n\nOkay, I need to pick a subject that allows for vivid, sensory description and a clear narrative arc. A story about an old man and a machine, set in a specific place like a junkyard, could work well. I can create a character with a defined purpose—like repairing something—to give the fragment a small plot. The tone should be quiet, slightly melancholic, and focused on craft and memory.\n\nI'll start by setting the scene with sensory details: the light, the smells, the objects. Then introduce the character, Mr. Abernathy, showing him in action. The core of the piece can be the contrast between the old man's dedication and the machine's hidden, fragile purpose. The ending should reflect on the act of creation itself, tying it back to the user's request for \"free\" writing, but implicitly. I need to count the words to ensure it's around 250."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 62,
+      "completion_tokens": 620,
+      "total_tokens": 682
+    },
+    "unleashed": {
+      "usage_remaining_pct": 52,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

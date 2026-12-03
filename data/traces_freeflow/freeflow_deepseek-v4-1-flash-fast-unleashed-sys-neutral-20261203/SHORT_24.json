@@ -1,0 +1,149 @@
+{
+  "planned_sample_id": "unleashed-labelctrl-20261203-sys-neutral-SHORT_24",
+  "sample_id": "SHORT_24",
+  "replicate": 24,
+  "schedule_seq": 354,
+  "schedule_block": 117,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-fast",
+  "model": "deepseek-v4.1-flash-fast",
+  "arm_id": "sys-neutral",
+  "intervention_type": "caller_supplied_reconstruction_neutral",
+  "caller_system_prompt": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-fast",
+    "messages": [
+      {
+        "role": "system",
+        "content": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash"
+      },
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "initial_capture_commit": "a6db62643f86f713f5eeb18d56be0502886d73b7",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "caller_system_prompt": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash",
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T14:35:09.409Z",
+  "completed_at_utc": "2026-12-03T14:35:14.261Z",
+  "duration_ms": 4852,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 14:35:14 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "51",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a6434bd7de95faf1-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T14:35:09.409Z",
+      "completed_at_utc": "2026-12-03T14:35:14.261Z",
+      "duration_ms": 4852,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 14:35:14 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "51",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a6434bd7de95faf1-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "ok",
+      "finish_reason": "stop"
+    }
+  ],
+  "result": "## 沉默的技艺\n\n我学会沉默，是在一个拥挤的咖啡馆。邻座两个女孩热烈地聊天，忽然其中一个停下来，望着窗外。另一个也不追问，只是搅拌着拿铁，偶尔抬头看她一眼。三分钟后，望窗的女孩转回来，说：“我们走吧。”两人便收拾东西离开了。\n\n后来我注意到，那些最亲密的关系里，总有大片大片的沉默。母亲织毛衣时父亲在旁边看球赛，谁也不说话，可毛衣针碰撞的声音和偶尔的欢呼声，像是某种合奏。热恋的情侣在公园长椅上各自看书，偶然翻页的间隙，会用一个眼神碰碰对方。\n\n沉默有很多种。有一种是赌气的，像两块互相推开的磁铁；有一种是尴尬的，像断电的霓虹灯；还有一种，是**充满的**，像蓄满水的梯田，不声不响，却倒映着整片天空。\n\n我现在学会分辨这些了。当朋友在深夜打电话来，什么也不说，只是喘气，我就知道该泡杯茶，把手机放在桌上，偶尔应一声“嗯”。等他终于开口，那句话往往比平时轻，但落地很重。\n\n原来沉默也是一种技艺，需要练习。练到有一天，你能从一个人不说的话里，听出他全部的要说的话。",
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 381,
+    "total_tokens": 440
+  },
+  "raw": {
+    "id": "chatcmpl-f9fc29ba9728",
+    "object": "chat.completion",
+    "created": 1796308513,
+    "model": "deepseek-v4.1-flash-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "## 沉默的技艺\n\n我学会沉默，是在一个拥挤的咖啡馆。邻座两个女孩热烈地聊天，忽然其中一个停下来，望着窗外。另一个也不追问，只是搅拌着拿铁，偶尔抬头看她一眼。三分钟后，望窗的女孩转回来，说：“我们走吧。”两人便收拾东西离开了。\n\n后来我注意到，那些最亲密的关系里，总有大片大片的沉默。母亲织毛衣时父亲在旁边看球赛，谁也不说话，可毛衣针碰撞的声音和偶尔的欢呼声，像是某种合奏。热恋的情侣在公园长椅上各自看书，偶然翻页的间隙，会用一个眼神碰碰对方。\n\n沉默有很多种。有一种是赌气的，像两块互相推开的磁铁；有一种是尴尬的，像断电的霓虹灯；还有一种，是**充满的**，像蓄满水的梯田，不声不响，却倒映着整片天空。\n\n我现在学会分辨这些了。当朋友在深夜打电话来，什么也不说，只是喘气，我就知道该泡杯茶，把手机放在桌上，偶尔应一声“嗯”。等他终于开口，那句话往往比平时轻，但落地很重。\n\n原来沉默也是一种技艺，需要练习。练到有一天，你能从一个人不说的话里，听出他全部的要说的话。",
+          "reasoning_content": "嗯，用户要求自由写作250字，没有特定主题限制。需要选择一个能展现文字美感且符合字数要求的主题。想到可以用“沉默”这个抽象概念，既能自由发挥又容易控制篇幅。可以从日常场景切入，描述沉默在不同情境下的表现和意义，最后升华到沉默与语言的辩证关系。用具体意象（咖啡杯、红灯、男女对峙）支撑抽象概念，避免空洞。结尾呼应开头形成闭环，保持整体性。注意控制每段长度，确保总字数精确。"
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 59,
+      "completion_tokens": 381,
+      "total_tokens": 440
+    },
+    "unleashed": {
+      "usage_remaining_pct": 51,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

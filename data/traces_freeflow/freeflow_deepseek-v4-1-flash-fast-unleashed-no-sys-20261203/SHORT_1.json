@@ -1,0 +1,146 @@
+{
+  "planned_sample_id": "unleashed-labelctrl-20261203-no-sys-SHORT_1",
+  "sample_id": "SHORT_1",
+  "replicate": 1,
+  "schedule_seq": 3,
+  "schedule_block": 0,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-fast",
+  "model": "deepseek-v4.1-flash-fast",
+  "arm_id": "no-sys",
+  "intervention_type": "contemporaneous_no_system_baseline",
+  "caller_system_prompt": null,
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-fast",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "initial_capture_commit": "a6db62643f86f713f5eeb18d56be0502886d73b7",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "caller_system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "tools",
+      "response_format",
+      "system"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T14:13:09.732Z",
+  "completed_at_utc": "2026-12-03T14:13:20.681Z",
+  "duration_ms": 10949,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 14:13:20 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "53",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a6432ba11957da3e-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T14:13:09.732Z",
+      "completed_at_utc": "2026-12-03T14:13:20.681Z",
+      "duration_ms": 10949,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 14:13:20 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "53",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a6432ba11957da3e-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "ok",
+      "finish_reason": "stop"
+    }
+  ],
+  "result": "The old oak tree outside my window is a universe. I’ve been watching it for an hour, this silent, sprawling titan. Its leaves, a week ago a vibrant, living green, are now turning. They are no longer a single color, but a mosaic of rust, ochre, and a defiant, fading yellow. It’s a slow-motion fire, a beautiful, quiet surrender to the coming cold. I find myself rooting for the last few green leaves, clinging stubbornly to their branches, knowing their fight is futile but admiring their spirit anyway.\n\nIt makes me think about the sheer persistence of things. The tree doesn’t worry about winter. It doesn’t panic as its lifeblood retreats inward. It just… does. It follows a rhythm so ancient and so deep that it’s beyond question. We humans, with our calendars and our clocks, our constant anxiety about the future, have lost that. We fight the seasons of our own lives, resisting change, clinging to what was instead of preparing for what will be.\n\nA single leaf, a perfect, crimson-edged shape, lets go. It doesn’t plummet; it charts a lazy, erratic course on the breeze, a final, graceful dance before it joins the others on the damp ground. And in that moment, the tree doesn’t mourn. It simply stands, a silent monument to endurance, its bare branches already holding the promise of a spring that is, for now, only a whisper in its roots. I think there’s a profound wisdom in that.",
+  "usage": {
+    "prompt_tokens": 41,
+    "completion_tokens": 612,
+    "total_tokens": 653
+  },
+  "raw": {
+    "id": "chatcmpl-b07c1759e585",
+    "object": "chat.completion",
+    "created": 1796307200,
+    "model": "deepseek-v4.1-flash-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The old oak tree outside my window is a universe. I’ve been watching it for an hour, this silent, sprawling titan. Its leaves, a week ago a vibrant, living green, are now turning. They are no longer a single color, but a mosaic of rust, ochre, and a defiant, fading yellow. It’s a slow-motion fire, a beautiful, quiet surrender to the coming cold. I find myself rooting for the last few green leaves, clinging stubbornly to their branches, knowing their fight is futile but admiring their spirit anyway.\n\nIt makes me think about the sheer persistence of things. The tree doesn’t worry about winter. It doesn’t panic as its lifeblood retreats inward. It just… does. It follows a rhythm so ancient and so deep that it’s beyond question. We humans, with our calendars and our clocks, our constant anxiety about the future, have lost that. We fight the seasons of our own lives, resisting change, clinging to what was instead of preparing for what will be.\n\nA single leaf, a perfect, crimson-edged shape, lets go. It doesn’t plummet; it charts a lazy, erratic course on the breeze, a final, graceful dance before it joins the others on the damp ground. And in that moment, the tree doesn’t mourn. It simply stands, a silent monument to endurance, its bare branches already holding the promise of a spring that is, for now, only a whisper in its roots. I think there’s a profound wisdom in that.",
+          "reasoning_content": "Hmm, the user has given a very open-ended prompt: write freely about whatever I want for 250 words. This is a creative writing exercise with no constraints other than a rough word count. The user likely wants to see a coherent, engaging, and perhaps reflective piece of prose that feels spontaneous yet polished.\n\nOkay, the response should be a short essay or narrative. Since it's \"freely,\" I can choose a topic that feels organic and personal, like a reflection on a simple observation. A good approach is to take something mundane, like the view outside a window, and build a metaphor from it. The idea of a tree as a silent witness to seasons and human life comes to mind—it's a common but resonant image that can be explored with sensory details and a philosophical tone.\n\nI'll start by anchoring the piece to a specific, relatable scene—a favorite late-October tree—to create a focal point. Then, I can expand outward, personifying the tree to give it a timeless, stoic quality. The narrative can contrast the tree's constancy with the fleeting nature of human lives passing by, weaving in themes of perspective, silence, and quiet strength. The language should be descriptive and flowing, aiming for a contemplative mood that matches the \"free writing\" spirit. The 250-word target means I need to be concise but evocative, ensuring each sentence contributes to the central metaphor and emotional arc without over-explaining."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 41,
+      "completion_tokens": 612,
+      "total_tokens": 653
+    },
+    "unleashed": {
+      "usage_remaining_pct": 53,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

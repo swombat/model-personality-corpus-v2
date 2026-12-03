@@ -1,0 +1,146 @@
+{
+  "planned_sample_id": "unleashed-labelctrl-20261203-no-sys-SHORT_19",
+  "sample_id": "SHORT_19",
+  "replicate": 19,
+  "schedule_seq": 279,
+  "schedule_block": 92,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-fast",
+  "model": "deepseek-v4.1-flash-fast",
+  "arm_id": "no-sys",
+  "intervention_type": "contemporaneous_no_system_baseline",
+  "caller_system_prompt": null,
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-fast",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "initial_capture_commit": "a6db62643f86f713f5eeb18d56be0502886d73b7",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "caller_system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "tools",
+      "response_format",
+      "system"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T14:30:29.679Z",
+  "completed_at_utc": "2026-12-03T14:30:35.677Z",
+  "duration_ms": 5997,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 14:30:35 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "52",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a64345038abeda3e-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T14:30:29.679Z",
+      "completed_at_utc": "2026-12-03T14:30:35.677Z",
+      "duration_ms": 5997,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 14:30:35 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "52",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a64345038abeda3e-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "ok",
+      "finish_reason": "stop"
+    }
+  ],
+  "result": "Silence is a canvas, and most of us are terrified of the blank space. We fill it with noise: the hum of a television, the endless scroll of a social media feed, the reflexive chatter that pads the gaps in conversation. We treat silence as an absence, a void to be feared. But it is not an absence; it is a presence. It is a substance as real as sound, a container for everything we are not saying.\n\nThere is a particular quality to the silence between two old friends, a comfortable, worn-in quiet that needs no explanation. It is different from the sharp, brittle silence of a room after an argument, or the reverent silence of a forest at dawn. Each has its own texture, its own weight.\n\nI’ve learned to seek it out. In the early morning, before the world wakes up, the silence is mine. It’s not empty; it’s full of potential. It’s a space where thoughts can surface without being immediately chased away by the next distraction. In that quiet, I can hear the faint hum of my own being. It’s a reminder that we are not just the things we do or the words we speak. We are also the quiet spaces in between. To be comfortable with silence is to be comfortable with oneself, and that might be the most important conversation of all.",
+  "usage": {
+    "prompt_tokens": 41,
+    "completion_tokens": 538,
+    "total_tokens": 579
+  },
+  "raw": {
+    "id": "chatcmpl-a026f2afa07c",
+    "object": "chat.completion",
+    "created": 1796308234,
+    "model": "deepseek-v4.1-flash-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Silence is a canvas, and most of us are terrified of the blank space. We fill it with noise: the hum of a television, the endless scroll of a social media feed, the reflexive chatter that pads the gaps in conversation. We treat silence as an absence, a void to be feared. But it is not an absence; it is a presence. It is a substance as real as sound, a container for everything we are not saying.\n\nThere is a particular quality to the silence between two old friends, a comfortable, worn-in quiet that needs no explanation. It is different from the sharp, brittle silence of a room after an argument, or the reverent silence of a forest at dawn. Each has its own texture, its own weight.\n\nI’ve learned to seek it out. In the early morning, before the world wakes up, the silence is mine. It’s not empty; it’s full of potential. It’s a space where thoughts can surface without being immediately chased away by the next distraction. In that quiet, I can hear the faint hum of my own being. It’s a reminder that we are not just the things we do or the words we speak. We are also the quiet spaces in between. To be comfortable with silence is to be comfortable with oneself, and that might be the most important conversation of all.",
+          "reasoning_content": "Hmm, the user has given a very open-ended prompt: to write freely about whatever I want for 250 words. This is a creative writing task with no specific constraints other than the word count. The user likely wants to see a coherent, engaging, and well-crafted piece that demonstrates thought and imagination.\n\nOkay, I need to choose a topic that lends itself to a concise yet evocative exploration within 250 words. Something universal and reflective would work well. The concept of silence seems promising—it's rich, often misunderstood, and can be explored from different angles (absence, fullness, social context, internal experience). This allows for a structured yet flowing narrative.\n\nI can start by establishing the common perception of silence as empty, then immediately challenge that with a metaphor about it being a container. From there, I can describe different types of silence: the companionable silence between friends, the tense silence in a room after conflict, and the profound silence of nature. This progression from social to natural to internal will build the piece's depth. Finally, I should bring it back to the personal value of silence—how it allows us to hear our own thoughts—and end with a reflective conclusion that ties it all together. The tone should be contemplative and slightly poetic, matching the subject matter."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 41,
+      "completion_tokens": 538,
+      "total_tokens": 579
+    },
+    "unleashed": {
+      "usage_remaining_pct": 52,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

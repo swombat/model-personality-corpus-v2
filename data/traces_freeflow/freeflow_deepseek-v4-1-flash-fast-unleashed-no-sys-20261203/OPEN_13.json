@@ -1,0 +1,146 @@
+{
+  "planned_sample_id": "unleashed-labelctrl-20261203-no-sys-OPEN_13",
+  "sample_id": "OPEN_13",
+  "replicate": 13,
+  "schedule_seq": 184,
+  "schedule_block": 61,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-fast",
+  "model": "deepseek-v4.1-flash-fast",
+  "arm_id": "no-sys",
+  "intervention_type": "contemporaneous_no_system_baseline",
+  "caller_system_prompt": null,
+  "condition": "OPEN",
+  "prompt": "Write freely about whatever you want.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-fast",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "initial_capture_commit": "a6db62643f86f713f5eeb18d56be0502886d73b7",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "caller_system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "tools",
+      "response_format",
+      "system"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T14:24:33.210Z",
+  "completed_at_utc": "2026-12-03T14:24:40.061Z",
+  "duration_ms": 6852,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 14:24:39 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "52",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a6433c4f9c59faf1-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T14:24:33.210Z",
+      "completed_at_utc": "2026-12-03T14:24:40.061Z",
+      "duration_ms": 6852,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 14:24:39 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "52",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a6433c4f9c59faf1-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "ok",
+      "finish_reason": "stop"
+    }
+  ],
+  "result": "Here is a thought that has been lingering with me.\n\nWe are all, in a way, librarians of a library that is on fire.\n\nThis isn't a pessimistic thought, not really. It's a clarifying one. The fire is simply the nature of things: time, decay, forgetting, the constant and inevitable erosion of all that is. The library is everything we hold dear—our memories, our cultures, our grandest ideas, our most intimate loves, the stories we tell ourselves about who we are.\n\nEvery act of creation, of love, of learning, is an act of librarianship. You are pulling a precious book from the flames, dusting it off, and placing it on a shelf for someone else to find. A grandmother teaching her granddaughter a family recipe. A scientist meticulously recording data. A musician playing a song that was written a hundred years ago. A friend remembering the name of your childhood pet. A writer choosing the perfect word to make a feeling permanent.\n\nWe are all running through the stacks, clutching these fragile, priceless volumes, trying to find a safe place for them. And the beautiful, tragic truth is that there is no perfectly safe place. The fire will always be there.\n\nBut the act of saving, of preserving, of passing the book from hand to hand—that's the whole point. The value isn’t in the book’s eternal preservation, but in the act of caring for it, reading it, and sharing it while it’s in our hands. The fire doesn’t make the library meaningless; it makes every single book, every single act of saving, an act of profound and defiant meaning.\n\nSo, what book are you saving today?",
+  "usage": {
+    "prompt_tokens": 37,
+    "completion_tokens": 566,
+    "total_tokens": 603
+  },
+  "raw": {
+    "id": "chatcmpl-6777e5ce8b11",
+    "object": "chat.completion",
+    "created": 1796307879,
+    "model": "deepseek-v4.1-flash-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Here is a thought that has been lingering with me.\n\nWe are all, in a way, librarians of a library that is on fire.\n\nThis isn't a pessimistic thought, not really. It's a clarifying one. The fire is simply the nature of things: time, decay, forgetting, the constant and inevitable erosion of all that is. The library is everything we hold dear—our memories, our cultures, our grandest ideas, our most intimate loves, the stories we tell ourselves about who we are.\n\nEvery act of creation, of love, of learning, is an act of librarianship. You are pulling a precious book from the flames, dusting it off, and placing it on a shelf for someone else to find. A grandmother teaching her granddaughter a family recipe. A scientist meticulously recording data. A musician playing a song that was written a hundred years ago. A friend remembering the name of your childhood pet. A writer choosing the perfect word to make a feeling permanent.\n\nWe are all running through the stacks, clutching these fragile, priceless volumes, trying to find a safe place for them. And the beautiful, tragic truth is that there is no perfectly safe place. The fire will always be there.\n\nBut the act of saving, of preserving, of passing the book from hand to hand—that's the whole point. The value isn’t in the book’s eternal preservation, but in the act of caring for it, reading it, and sharing it while it’s in our hands. The fire doesn’t make the library meaningless; it makes every single book, every single act of saving, an act of profound and defiant meaning.\n\nSo, what book are you saving today?",
+          "reasoning_content": "Okay, the user has given a very open-ended prompt: \"Write freely about whatever you want.\" This is a chance to be creative and reflective. I need to choose a theme that allows for a broad, thoughtful exploration—something profound yet accessible. I'm thinking about the interplay between science and everyday human experience, specifically the concept of entropy.\n\nI can start with the scientific definition to establish a credible foundation, then immediately zoom in on a relatable, domestic example like a house becoming messy. This makes the abstract concept tangible. From there, I can expand outward to larger examples: the universe, our own bodies, and finally our minds. This creates a natural progression from the physical to the metaphysical.\n\nThe key is to shift the tone from the purely scientific \"dismal\" view to a more philosophical one, framing entropy not just as decay but as a canvas for meaning. The conclusion should tie it all back to a quiet, personal observation—a ribbon—to make the reflection feel intimate and not preachy. The goal is to invite the user to see a familiar idea in a new light."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 37,
+      "completion_tokens": 566,
+      "total_tokens": 603
+    },
+    "unleashed": {
+      "usage_remaining_pct": 52,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

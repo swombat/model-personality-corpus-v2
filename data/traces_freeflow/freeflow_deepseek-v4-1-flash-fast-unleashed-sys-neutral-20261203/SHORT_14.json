@@ -1,0 +1,149 @@
+{
+  "planned_sample_id": "unleashed-labelctrl-20261203-sys-neutral-SHORT_14",
+  "sample_id": "SHORT_14",
+  "replicate": 14,
+  "schedule_seq": 204,
+  "schedule_block": 67,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-fast",
+  "model": "deepseek-v4.1-flash-fast",
+  "arm_id": "sys-neutral",
+  "intervention_type": "caller_supplied_reconstruction_neutral",
+  "caller_system_prompt": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-fast",
+    "messages": [
+      {
+        "role": "system",
+        "content": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash"
+      },
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "initial_capture_commit": "a6db62643f86f713f5eeb18d56be0502886d73b7",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "caller_system_prompt": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash",
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T14:25:46.636Z",
+  "completed_at_utc": "2026-12-03T14:25:52.350Z",
+  "duration_ms": 5714,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 14:25:52 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "52",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a6433e1a7883b8cb-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T14:25:46.636Z",
+      "completed_at_utc": "2026-12-03T14:25:52.350Z",
+      "duration_ms": 5714,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 14:25:52 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "52",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a6433e1a7883b8cb-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "ok",
+      "finish_reason": "stop"
+    }
+  ],
+  "result": "The world is quietest at 4:17 AM. It’s not a profound silence, not the absence of sound, but a held breath. The refrigerator’s hum is the only monarch, ruling over a kingdom of sleeping shadows. In this hour, the anxieties of the day haven’t yet woken up. They’re dormant, curled in the corners of the mind, waiting for the sun’s first call.\n\nI make coffee, and the ritual feels sacred. The hiss of the kettle, the sharp, bitter scent of the grounds—these are the first prayers of the day. The steam curls into the air, a ghost in the dim light of the range hood. Outside, the streetlights cast long, lonely pools of orange on the asphalt, illuminating nothing but their own vigilance.\n\nThis is the time for the unwritten sentence, the unsculpted idea. It’s a private space, a parenthesis in the frantic run-on sentence of life. There’s no audience, no expectation. Just the ticking of the clock and the slow, steady rhythm of my own breath. Soon, the first bird will chirp, a hesitant question to the sky. Soon, the world will stretch and creak and demand its due. But for now, in this stolen hour, I am the sole inhabitant of a quiet universe, and it is enough.",
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 452,
+    "total_tokens": 511
+  },
+  "raw": {
+    "id": "chatcmpl-f1a71fb53eab",
+    "object": "chat.completion",
+    "created": 1796307951,
+    "model": "deepseek-v4.1-flash-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The world is quietest at 4:17 AM. It’s not a profound silence, not the absence of sound, but a held breath. The refrigerator’s hum is the only monarch, ruling over a kingdom of sleeping shadows. In this hour, the anxieties of the day haven’t yet woken up. They’re dormant, curled in the corners of the mind, waiting for the sun’s first call.\n\nI make coffee, and the ritual feels sacred. The hiss of the kettle, the sharp, bitter scent of the grounds—these are the first prayers of the day. The steam curls into the air, a ghost in the dim light of the range hood. Outside, the streetlights cast long, lonely pools of orange on the asphalt, illuminating nothing but their own vigilance.\n\nThis is the time for the unwritten sentence, the unsculpted idea. It’s a private space, a parenthesis in the frantic run-on sentence of life. There’s no audience, no expectation. Just the ticking of the clock and the slow, steady rhythm of my own breath. Soon, the first bird will chirp, a hesitant question to the sky. Soon, the world will stretch and creak and demand its due. But for now, in this stolen hour, I am the sole inhabitant of a quiet universe, and it is enough.",
+          "reasoning_content": "Okay, the user has asked me to write freely about whatever I want for 250 words. This is a creative writing prompt with a specific length constraint. The instruction is open-ended, so I need to choose a topic that allows for a cohesive, descriptive paragraph within that word limit. A reflective, observational piece about a common experience would work well—it's engaging and can be richly detailed. I'll focus on the pre-dawn hours, a quiet and personal subject that lends itself to vivid sensory description. I can structure it by starting with the immediate environment, then describing the process of waking, the quiet activities, the transition of dawn breaking, and end with a reflective thought on the value of that solitary time. The challenge is to maintain a natural flow and hit the word count precisely, ensuring the prose is fluid and evocative without being overly complex."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 59,
+      "completion_tokens": 452,
+      "total_tokens": 511
+    },
+    "unleashed": {
+      "usage_remaining_pct": 52,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

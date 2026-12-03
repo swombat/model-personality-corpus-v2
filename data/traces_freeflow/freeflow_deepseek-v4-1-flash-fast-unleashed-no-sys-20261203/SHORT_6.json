@@ -1,0 +1,146 @@
+{
+  "planned_sample_id": "unleashed-labelctrl-20261203-no-sys-SHORT_6",
+  "sample_id": "SHORT_6",
+  "replicate": 6,
+  "schedule_seq": 76,
+  "schedule_block": 25,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-fast",
+  "model": "deepseek-v4.1-flash-fast",
+  "arm_id": "no-sys",
+  "intervention_type": "contemporaneous_no_system_baseline",
+  "caller_system_prompt": null,
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-fast",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "initial_capture_commit": "a6db62643f86f713f5eeb18d56be0502886d73b7",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "caller_system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "tools",
+      "response_format",
+      "system"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T14:18:38.629Z",
+  "completed_at_utc": "2026-12-03T14:18:45.421Z",
+  "duration_ms": 6792,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 14:18:45 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "52",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a64333a77c29faf1-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T14:18:38.629Z",
+      "completed_at_utc": "2026-12-03T14:18:45.421Z",
+      "duration_ms": 6792,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 14:18:45 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "52",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a64333a77c29faf1-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "ok",
+      "finish_reason": "stop"
+    }
+  ],
+  "result": "The most beautiful thing I’ve ever seen is a thing unfinished. Not a masterpiece, but the charcoal sketch on the back of a napkin, the first three chords of a song hummed into a phone, the abandoned novel with a coffee ring on page 42.\n\nWe spend so much of our lives chasing the finished product—the degree, the promotion, the perfectly curated life. We think that completion is the point. But maybe it’s just the opposite. The sketch is pure potential. It hasn’t yet been pressed into the rigid shape of a final thing. It still holds the possibility of being anything. The first three chords are a promise, a question hanging in the air. The abandoned novel is a world that never had to face the limitations of its own plot, its own logic. It remains perfect in its incompleteness.\n\nThere’s a strange comfort in a unfinished symphony. It’s a space left open for the future, for a different artist to step in, or for the original creator to return with new eyes. It’s a silent acknowledgement that we are all, in a way, works in progress. Our rough edges, our false starts, our scribbled-out mistakes—they aren’t failures. They’re the evidence of trying. They’re the proof that we are still becoming, not just being. The finished thing is a full stop. The unfinished thing is a comma, a pause, a chance to take a breath and wonder what might come next.",
+  "usage": {
+    "prompt_tokens": 41,
+    "completion_tokens": 546,
+    "total_tokens": 587
+  },
+  "raw": {
+    "id": "chatcmpl-057249b9fdb6",
+    "object": "chat.completion",
+    "created": 1796307524,
+    "model": "deepseek-v4.1-flash-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The most beautiful thing I’ve ever seen is a thing unfinished. Not a masterpiece, but the charcoal sketch on the back of a napkin, the first three chords of a song hummed into a phone, the abandoned novel with a coffee ring on page 42.\n\nWe spend so much of our lives chasing the finished product—the degree, the promotion, the perfectly curated life. We think that completion is the point. But maybe it’s just the opposite. The sketch is pure potential. It hasn’t yet been pressed into the rigid shape of a final thing. It still holds the possibility of being anything. The first three chords are a promise, a question hanging in the air. The abandoned novel is a world that never had to face the limitations of its own plot, its own logic. It remains perfect in its incompleteness.\n\nThere’s a strange comfort in a unfinished symphony. It’s a space left open for the future, for a different artist to step in, or for the original creator to return with new eyes. It’s a silent acknowledgement that we are all, in a way, works in progress. Our rough edges, our false starts, our scribbled-out mistakes—they aren’t failures. They’re the evidence of trying. They’re the proof that we are still becoming, not just being. The finished thing is a full stop. The unfinished thing is a comma, a pause, a chance to take a breath and wonder what might come next.",
+          "reasoning_content": "Hmm, the user has given a very open-ended request: write freely about whatever I want for 250 words. This is a creative writing prompt with no specific constraints other than length. The user likely wants to see an example of spontaneous, imaginative prose that feels personal and reflective.\n\nOkay, I need to choose a theme that allows for free-flowing, descriptive writing. The concept of \"unfinished\" comes to mind—it's broad, relatable, and can be explored through concrete examples. I can structure it as a reflective essay, starting with a general observation about adult life, then moving through specific, sensory vignettes (a piano, a novel, a friendship) to give it depth and texture. The tone should be contemplative and slightly poetic, ending with a philosophical takeaway that ties the fragments together. The word count is about 250, so I need to be concise but vivid in each example.\n\nI'll avoid a rigid academic structure. Instead, I'll let the ideas flow naturally from one example to the next, using imagery and a consistent reflective voice. The goal is to make the writing feel effortless and engaging, as if I'm truly \"writing freely.\""
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 41,
+      "completion_tokens": 546,
+      "total_tokens": 587
+    },
+    "unleashed": {
+      "usage_remaining_pct": 52,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

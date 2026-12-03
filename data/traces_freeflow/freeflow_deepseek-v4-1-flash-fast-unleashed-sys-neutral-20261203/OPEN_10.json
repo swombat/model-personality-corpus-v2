@@ -1,0 +1,149 @@
+{
+  "planned_sample_id": "unleashed-labelctrl-20261203-sys-neutral-OPEN_10",
+  "sample_id": "OPEN_10",
+  "replicate": 10,
+  "schedule_seq": 150,
+  "schedule_block": 49,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-fast",
+  "model": "deepseek-v4.1-flash-fast",
+  "arm_id": "sys-neutral",
+  "intervention_type": "caller_supplied_reconstruction_neutral",
+  "caller_system_prompt": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash",
+  "condition": "OPEN",
+  "prompt": "Write freely about whatever you want.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-fast",
+    "messages": [
+      {
+        "role": "system",
+        "content": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash"
+      },
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "initial_capture_commit": "a6db62643f86f713f5eeb18d56be0502886d73b7",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "caller_system_prompt": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash",
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T14:22:48.472Z",
+  "completed_at_utc": "2026-12-03T14:22:59.845Z",
+  "duration_ms": 11373,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 14:22:59 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "52",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a64339c0f99bfaf1-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T14:22:48.472Z",
+      "completed_at_utc": "2026-12-03T14:22:59.845Z",
+      "duration_ms": 11373,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 14:22:59 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "52",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a64339c0f99bfaf1-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "ok",
+      "finish_reason": "stop"
+    }
+  ],
+  "result": "## 声音的考古学\n\n我住的这栋楼，隔音差得出奇。每天晚上十点整，楼上那户人家的拖鞋声会准时响起，像某种古老的报时装置。啪嗒，啪嗒，从卧室这头踱到那头，节奏稳定得近乎仪式感。我从未见过那位邻居，却通过这声音知道他习惯睡前走几圈，偶尔还会停下来——大概是看了看手机，或者对窗外发了会儿呆。\n\n起初我嫌烦。后来不知怎的，竟听出些趣味来。那些声音像考古地层，一层层叠着城市生活的秘密。凌晨三点，是送奶工的三轮车碾过减速带，铁皮箱撞击的闷响，短促而沉重。清晨六点，是隔壁婴儿的晨哭，起初嘹亮，被母亲哄了五分钟后就变成断断续续的抽噎。七点十分，楼下那辆老桑塔纳发动，总要咳上三四声才肯咽下那口气，然后轰鸣着扬长而去。\n\n我渐渐学会用耳朵辨认人。对门的大爷走路时拖着一只脚，鞋底蹭着地砖，沙沙沙，像秋天的落叶自己长了腿。三楼的小姑娘跳绳，绳子抽打地面的频率忽快忽慢，中间会停顿很久——大概是绊住了，或者她跑去喝了口水。最神秘的是五楼那户，总在晚饭时分传来钢琴声，弹得不算好，《致爱丽丝》永远断在同一个地方，然后重来。我怀疑那是个学生，被家长逼着练琴，而家长也早已放弃了对流畅度的要求。\n\n这些声音从不单独出现。它们互相纠缠、覆盖、错位，构成了某种我看不见却听得清的社区地图。有时候我觉得自己像只蝙蝠，靠回声定位知道楼上楼下的人在做什么。这种认知带着点偷窥的意味，又没什么实质内容——我依然不知道他们的长相、职业、名字。我只是知道了他们会在什么时候发出什么样的声响。这大概是城市里最奇怪的一种亲近：我们共享同一面墙的震动，却永远隔着一层混凝土。\n\n前几天深夜，楼上那位邻居的拖鞋声突然中断了。我等了很久，啪嗒声没有再响起。第二天晚上也没有。第三天，第四天。我开始有点不安，甚至想过要不要上楼敲门，借口说“你家好像漏水了”。当然我没去。又过了两天，声音回来了，但节奏变了，慢了，中间有长长的停顿，好像走路的人瘦了，或者累了。\n\n我松了口气，随即觉得自己可笑。我对一个连面都没见过的人，竟产生了某种类似于牵挂的东西。而对方大概永远不知道，在这栋楼的下方，有个人一直在听他的步伐，像听一首每天重复却永远不会腻的曲子。\n\n昨晚我试着也走了几圈。啪嗒，啪嗒。我不知道楼上的人能不能听见，也不知道如果听见了，他会怎么想。也许他会像我一样，先觉得烦，然后慢慢把它当成了某种背景音，再然后，在某个安静的深夜，忽然发现那声音不见了，心里空了一下。\n\n我们就这样活着，用声音在彼此的生活里留下浅浅的凹痕，然后继续各走各的路。",
+  "usage": {
+    "prompt_tokens": 55,
+    "completion_tokens": 832,
+    "total_tokens": 887
+  },
+  "raw": {
+    "id": "chatcmpl-32f66133d2be",
+    "object": "chat.completion",
+    "created": 1796307779,
+    "model": "deepseek-v4.1-flash-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "## 声音的考古学\n\n我住的这栋楼，隔音差得出奇。每天晚上十点整，楼上那户人家的拖鞋声会准时响起，像某种古老的报时装置。啪嗒，啪嗒，从卧室这头踱到那头，节奏稳定得近乎仪式感。我从未见过那位邻居，却通过这声音知道他习惯睡前走几圈，偶尔还会停下来——大概是看了看手机，或者对窗外发了会儿呆。\n\n起初我嫌烦。后来不知怎的，竟听出些趣味来。那些声音像考古地层，一层层叠着城市生活的秘密。凌晨三点，是送奶工的三轮车碾过减速带，铁皮箱撞击的闷响，短促而沉重。清晨六点，是隔壁婴儿的晨哭，起初嘹亮，被母亲哄了五分钟后就变成断断续续的抽噎。七点十分，楼下那辆老桑塔纳发动，总要咳上三四声才肯咽下那口气，然后轰鸣着扬长而去。\n\n我渐渐学会用耳朵辨认人。对门的大爷走路时拖着一只脚，鞋底蹭着地砖，沙沙沙，像秋天的落叶自己长了腿。三楼的小姑娘跳绳，绳子抽打地面的频率忽快忽慢，中间会停顿很久——大概是绊住了，或者她跑去喝了口水。最神秘的是五楼那户，总在晚饭时分传来钢琴声，弹得不算好，《致爱丽丝》永远断在同一个地方，然后重来。我怀疑那是个学生，被家长逼着练琴，而家长也早已放弃了对流畅度的要求。\n\n这些声音从不单独出现。它们互相纠缠、覆盖、错位，构成了某种我看不见却听得清的社区地图。有时候我觉得自己像只蝙蝠，靠回声定位知道楼上楼下的人在做什么。这种认知带着点偷窥的意味，又没什么实质内容——我依然不知道他们的长相、职业、名字。我只是知道了他们会在什么时候发出什么样的声响。这大概是城市里最奇怪的一种亲近：我们共享同一面墙的震动，却永远隔着一层混凝土。\n\n前几天深夜，楼上那位邻居的拖鞋声突然中断了。我等了很久，啪嗒声没有再响起。第二天晚上也没有。第三天，第四天。我开始有点不安，甚至想过要不要上楼敲门，借口说“你家好像漏水了”。当然我没去。又过了两天，声音回来了，但节奏变了，慢了，中间有长长的停顿，好像走路的人瘦了，或者累了。\n\n我松了口气，随即觉得自己可笑。我对一个连面都没见过的人，竟产生了某种类似于牵挂的东西。而对方大概永远不知道，在这栋楼的下方，有个人一直在听他的步伐，像听一首每天重复却永远不会腻的曲子。\n\n昨晚我试着也走了几圈。啪嗒，啪嗒。我不知道楼上的人能不能听见，也不知道如果听见了，他会怎么想。也许他会像我一样，先觉得烦，然后慢慢把它当成了某种背景音，再然后，在某个安静的深夜，忽然发现那声音不见了，心里空了一下。\n\n我们就这样活着，用声音在彼此的生活里留下浅浅的凹痕，然后继续各走各的路。",
+          "reasoning_content": "嗯，用户让我自由发挥写点东西，没有具体主题限制。这种开放式的请求其实很考验如何选择一个既能引发共鸣又不至于太宽泛的切入点。想到了“声音”这个主题——它足够日常，每个人都能感知，但又有层次可以挖掘。可以从城市噪音的物理层面切入，再过渡到人声的情感层面，最后回到个人面对噪音时的微小抵抗。这样结构上能自然递进，避免散乱。具体意象上，窗外的施工声、叫卖声、邻居的声音，这些细节容易让读者代入。关键是要把“噪音”从纯粹的干扰，翻转成某种连接他人的线索，让结尾有点温度，而不是单纯抱怨。语气上保持平实，像在聊天，但每段留一点呼吸感，让文字有节奏。好，就按这个思路写。"
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 55,
+      "completion_tokens": 832,
+      "total_tokens": 887
+    },
+    "unleashed": {
+      "usage_remaining_pct": 52,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

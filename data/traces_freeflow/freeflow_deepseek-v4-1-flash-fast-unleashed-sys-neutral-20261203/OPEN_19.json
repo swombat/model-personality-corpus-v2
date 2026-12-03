@@ -1,0 +1,149 @@
+{
+  "planned_sample_id": "unleashed-labelctrl-20261203-sys-neutral-OPEN_19",
+  "sample_id": "OPEN_19",
+  "replicate": 19,
+  "schedule_seq": 271,
+  "schedule_block": 90,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-fast",
+  "model": "deepseek-v4.1-flash-fast",
+  "arm_id": "sys-neutral",
+  "intervention_type": "caller_supplied_reconstruction_neutral",
+  "caller_system_prompt": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash",
+  "condition": "OPEN",
+  "prompt": "Write freely about whatever you want.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-fast",
+    "messages": [
+      {
+        "role": "system",
+        "content": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash"
+      },
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "initial_capture_commit": "a6db62643f86f713f5eeb18d56be0502886d73b7",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "caller_system_prompt": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash",
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T14:29:55.945Z",
+  "completed_at_utc": "2026-12-03T14:30:03.264Z",
+  "duration_ms": 7320,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 14:30:02 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "52",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a6434430ab30da3e-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T14:29:55.945Z",
+      "completed_at_utc": "2026-12-03T14:30:03.264Z",
+      "duration_ms": 7320,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 14:30:02 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "52",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a6434430ab30da3e-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "ok",
+      "finish_reason": "stop"
+    }
+  ],
+  "result": "今天想聊一个很小、但很有意思的事。\n\n前几天在书店翻到一本旧书，里面夹着一张借书卡。卡上只有三个名字，日期分别是1987年、1992年和2003年。最后一栏墨迹很新，写着“2023”。也就是说，这本书在二十年后被第四个人借走了。\n\n我盯着那张卡片看了很久，有一种奇怪的感触：前三个借书人彼此不认识，可能永远也不会知道对方是谁，但他们通过同一本书、同一张卡，在时间上产生了微弱的连接。这种连接很轻，轻到几乎不存在，但它的确发生了。\n\n这让我想到一个词——“被看见的渴望”。我们写东西、拍照、发动态，甚至只是随手在书里画一道线，本质上都是在留下“我来过”的痕迹。大部分痕迹会被忽略，但偶尔，某个陌生人会在几十年后看到它，然后花五分钟想象你的样子。\n\n这种想象毫无根据，却莫名温情。就像我此刻完全不知道1987年借走这本书的人是谁，但我下意识觉得，那个人应该是个下午去图书馆的、安静的人。当然，这完全是我的投射。但话说回来，人和人之间大部分的理解，不都是某种善意的投射吗？\n\n所以如果你今天也在某个角落留下了痕迹——哪怕只是一张借书卡上的签名——别觉得它微不足道。也许三十年后，它会成为某个陌生人下午发呆时的一小片风景。\n\n好了，就写到这。我要把书还回去了，顺便在卡上添个日期。",
+  "usage": {
+    "prompt_tokens": 55,
+    "completion_tokens": 517,
+    "total_tokens": 572
+  },
+  "raw": {
+    "id": "chatcmpl-60652ba5ea72",
+    "object": "chat.completion",
+    "created": 1796308202,
+    "model": "deepseek-v4.1-flash-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "今天想聊一个很小、但很有意思的事。\n\n前几天在书店翻到一本旧书，里面夹着一张借书卡。卡上只有三个名字，日期分别是1987年、1992年和2003年。最后一栏墨迹很新，写着“2023”。也就是说，这本书在二十年后被第四个人借走了。\n\n我盯着那张卡片看了很久，有一种奇怪的感触：前三个借书人彼此不认识，可能永远也不会知道对方是谁，但他们通过同一本书、同一张卡，在时间上产生了微弱的连接。这种连接很轻，轻到几乎不存在，但它的确发生了。\n\n这让我想到一个词——“被看见的渴望”。我们写东西、拍照、发动态，甚至只是随手在书里画一道线，本质上都是在留下“我来过”的痕迹。大部分痕迹会被忽略，但偶尔，某个陌生人会在几十年后看到它，然后花五分钟想象你的样子。\n\n这种想象毫无根据，却莫名温情。就像我此刻完全不知道1987年借走这本书的人是谁，但我下意识觉得，那个人应该是个下午去图书馆的、安静的人。当然，这完全是我的投射。但话说回来，人和人之间大部分的理解，不都是某种善意的投射吗？\n\n所以如果你今天也在某个角落留下了痕迹——哪怕只是一张借书卡上的签名——别觉得它微不足道。也许三十年后，它会成为某个陌生人下午发呆时的一小片风景。\n\n好了，就写到这。我要把书还回去了，顺便在卡上添个日期。",
+          "reasoning_content": "嗯，用户让我自由写作，没有指定主题。这给了我很大的发挥空间，但也要确保内容有价值，不能随意敷衍。用户可能想看看我的思考深度和文字风格，或者单纯想获得一些灵感启发。\n\n想到了可以从日常小事切入，比如最近读到的一个有趣轶事——某位作家被邻居误认作“玩电脑的”。这个素材本身就有反差萌，能自然带出对创作者身份的思考。可以顺着这个思路展开：先描述场景建立画面感，再抛出“被看见的渴望”这个核心矛盾，用镜子比喻身份困境，最后用“纸船”的意象收尾，既保持轻盈感又有哲理余味。\n\n需要注意避免说教，用具体细节代替抽象论述。比如用“偷看一眼”这个动作比直接说“希望被认可”更生动。结尾要留白，让句子本身传递情绪，而不是强行升华。整体保持口语化的散文风格，像朋友聊天时忽然想到的片段。"
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 55,
+      "completion_tokens": 517,
+      "total_tokens": 572
+    },
+    "unleashed": {
+      "usage_remaining_pct": 52,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

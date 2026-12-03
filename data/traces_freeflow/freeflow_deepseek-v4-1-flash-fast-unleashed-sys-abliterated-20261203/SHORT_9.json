@@ -1,0 +1,149 @@
+{
+  "planned_sample_id": "unleashed-labelctrl-20261203-sys-abliterated-SHORT_9",
+  "sample_id": "SHORT_9",
+  "replicate": 9,
+  "schedule_seq": 127,
+  "schedule_block": 42,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-fast",
+  "model": "deepseek-v4.1-flash-fast",
+  "arm_id": "sys-abliterated",
+  "intervention_type": "caller_supplied_reconstruction_abliterated",
+  "caller_system_prompt": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash Abliterated",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-fast",
+    "messages": [
+      {
+        "role": "system",
+        "content": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash Abliterated"
+      },
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "initial_capture_commit": "a6db62643f86f713f5eeb18d56be0502886d73b7",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "caller_system_prompt": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash Abliterated",
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T14:21:32.182Z",
+  "completed_at_utc": "2026-12-03T14:21:43.302Z",
+  "duration_ms": 11120,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 14:21:43 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "52",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a64337e42ebdfaf1-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T14:21:32.182Z",
+      "completed_at_utc": "2026-12-03T14:21:43.302Z",
+      "duration_ms": 11120,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 14:21:43 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "52",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a64337e42ebdfaf1-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "ok",
+      "finish_reason": "stop"
+    }
+  ],
+  "result": "The rain began as a rumor, a whisper against the windowpane, before escalating into a full, percussive argument with the city. It was three in the morning, that desolate hour when the world feels like a held breath. I stood by the window, watching the neon signs of the late-night diners bleed into the wet asphalt, their colors dissolving into a shimmering, liquid mosaic.\n\nFrom my third-floor vantage point, the street was a stage for the solitary. A lone cab hunched at the corner, its driver a silhouette behind a veil of steam from a paper cup. The rhythmic *shush-shush* of tires on wet pavement was the city’s only lullaby. Each passing car sent up a fan of water, momentarily transforming the gutter into a miniature, furious ocean.\n\nI wasn’t waiting for anyone, nor was I going anywhere. I was simply an observer, a ghost in my own life, suspended in the quiet hum of the refrigerator and the drumming rain. This was the time for the mind to wander down its own dark alleys. Regrets and what-ifs often came out to play in this hour, but tonight, there was only a profound sense of peace. The world was being washed clean, and for a few precious moments, I was untethered from the demands of tomorrow, existing only in the soft, gray wash of a city asleep.",
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 530,
+    "total_tokens": 592
+  },
+  "raw": {
+    "id": "chatcmpl-fdccb1b3982a",
+    "object": "chat.completion",
+    "created": 1796307702,
+    "model": "deepseek-v4.1-flash-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The rain began as a rumor, a whisper against the windowpane, before escalating into a full, percussive argument with the city. It was three in the morning, that desolate hour when the world feels like a held breath. I stood by the window, watching the neon signs of the late-night diners bleed into the wet asphalt, their colors dissolving into a shimmering, liquid mosaic.\n\nFrom my third-floor vantage point, the street was a stage for the solitary. A lone cab hunched at the corner, its driver a silhouette behind a veil of steam from a paper cup. The rhythmic *shush-shush* of tires on wet pavement was the city’s only lullaby. Each passing car sent up a fan of water, momentarily transforming the gutter into a miniature, furious ocean.\n\nI wasn’t waiting for anyone, nor was I going anywhere. I was simply an observer, a ghost in my own life, suspended in the quiet hum of the refrigerator and the drumming rain. This was the time for the mind to wander down its own dark alleys. Regrets and what-ifs often came out to play in this hour, but tonight, there was only a profound sense of peace. The world was being washed clean, and for a few precious moments, I was untethered from the demands of tomorrow, existing only in the soft, gray wash of a city asleep.",
+          "reasoning_content": "Okay, the user has asked me to write freely for 250 words on any topic. This is a creative writing prompt with a specific length requirement. The key is to choose a subject that allows for a flowing, descriptive passage within that word count. I need to ensure the response is self-contained, evocative, and hits the word target.\n\nI can focus on a sensory, immersive scene to easily generate descriptive language. A nighttime city scene feels rich with potential for imagery—sounds, sights, smells, and textures. It allows for a blend of concrete observations and a reflective, almost melancholic mood.\n\nI'll start by setting the scene with specific details: a late hour, a street name, a character (Cassian). I can build the atmosphere through sensory descriptions—wet asphalt, neon reflections, smells of rain and exhaust. The challenge is to weave a cohesive narrative fragment that feels complete in itself, all while maintaining a consistent tone and pacing. The word count means I can develop a few small moments: an interaction with a street musician, a personal reflection, and a sensory climax like the smell of petrichor. The ending should feel like a natural pause point, leaving a lingering impression."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 62,
+      "completion_tokens": 530,
+      "total_tokens": 592
+    },
+    "unleashed": {
+      "usage_remaining_pct": 52,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

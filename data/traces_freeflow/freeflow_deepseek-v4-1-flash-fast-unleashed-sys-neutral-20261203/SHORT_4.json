@@ -1,0 +1,149 @@
+{
+  "planned_sample_id": "unleashed-labelctrl-20261203-sys-neutral-SHORT_4",
+  "sample_id": "SHORT_4",
+  "replicate": 4,
+  "schedule_seq": 52,
+  "schedule_block": 17,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-fast",
+  "model": "deepseek-v4.1-flash-fast",
+  "arm_id": "sys-neutral",
+  "intervention_type": "caller_supplied_reconstruction_neutral",
+  "caller_system_prompt": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-fast",
+    "messages": [
+      {
+        "role": "system",
+        "content": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash"
+      },
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "initial_capture_commit": "a6db62643f86f713f5eeb18d56be0502886d73b7",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "caller_system_prompt": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash",
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T14:16:47.740Z",
+  "completed_at_utc": "2026-12-03T14:16:56.387Z",
+  "duration_ms": 8647,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 14:16:56 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "53",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a64330f26a558d50-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T14:16:47.740Z",
+      "completed_at_utc": "2026-12-03T14:16:56.387Z",
+      "duration_ms": 8647,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 14:16:56 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "53",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a64330f26a558d50-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "ok",
+      "finish_reason": "stop"
+    }
+  ],
+  "result": "The world is quiet in the early morning. There’s a specific quality to the light before the sun fully commits to the day, a soft gray that feels full of potential. It’s my favorite hour. The frantic pace of modern life hasn't started its engine yet. No notifications, no deadlines, just the gentle hum of the refrigerator and the distant sound of a single bird.\n\nI think we often forget to carve out these pockets of silence. We fill every moment with podcasts, scrolling, or the endless news cycle. But in this stillness, thoughts have room to breathe. I can untangle the knots of yesterday and plan for tomorrow without the pressure of immediate reaction.\n\nThis morning, I’m just watching the steam rise from my mug, twisting in the air like a slow-motion dancer. It’s a simple thing, but it feels profound. It’s a reminder that peace isn't something you find; it’s something you allow. As the sky begins to turn from gray to a pale blue, I know the noise will return soon. But for now, I’m content to sit in the quiet, gathering a little bit of calm to carry with me into the chaos. It’s a small ritual, but it makes all the difference.",
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 483,
+    "total_tokens": 542
+  },
+  "raw": {
+    "id": "chatcmpl-32a882f816ce",
+    "object": "chat.completion",
+    "created": 1796307415,
+    "model": "deepseek-v4.1-flash-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The world is quiet in the early morning. There’s a specific quality to the light before the sun fully commits to the day, a soft gray that feels full of potential. It’s my favorite hour. The frantic pace of modern life hasn't started its engine yet. No notifications, no deadlines, just the gentle hum of the refrigerator and the distant sound of a single bird.\n\nI think we often forget to carve out these pockets of silence. We fill every moment with podcasts, scrolling, or the endless news cycle. But in this stillness, thoughts have room to breathe. I can untangle the knots of yesterday and plan for tomorrow without the pressure of immediate reaction.\n\nThis morning, I’m just watching the steam rise from my mug, twisting in the air like a slow-motion dancer. It’s a simple thing, but it feels profound. It’s a reminder that peace isn't something you find; it’s something you allow. As the sky begins to turn from gray to a pale blue, I know the noise will return soon. But for now, I’m content to sit in the quiet, gathering a little bit of calm to carry with me into the chaos. It’s a small ritual, but it makes all the difference.",
+          "reasoning_content": "Okay, the user wants me to write freely for 250 words about any topic. This is a creative writing prompt with no specific constraints other than the suggested length. I need to choose a theme that allows for a flowing, reflective, and personal tone, as that feels natural for a freewriting exercise.\n\nI can use a sensory, observational start to draw the reader in, maybe from a quiet, early morning setting. That creates an intimate mood. From there, I can explore a common human experience—like the weight of daily pressures—and pivot to a counterpoint: the importance of pauses, quiet moments, and non-productivity. That contrast can lead to a broader reflection on time and mindfulness.\n\nThe goal is to make it feel genuine and unhurried, not like a lecture. I'll use metaphors (the hour as a promise, mornings as a blank page) and conclude with a simple, universal wish for the reader, which ties the reflective piece together nicely and adds a personal touch. The word count should naturally fit within the 250-word limit if I keep the paragraphs concise and the ideas cohesive."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 59,
+      "completion_tokens": 483,
+      "total_tokens": 542
+    },
+    "unleashed": {
+      "usage_remaining_pct": 53,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

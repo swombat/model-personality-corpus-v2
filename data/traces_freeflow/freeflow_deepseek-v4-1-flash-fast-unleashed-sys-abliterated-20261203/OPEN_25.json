@@ -1,0 +1,149 @@
+{
+  "planned_sample_id": "unleashed-labelctrl-20261203-sys-abliterated-OPEN_25",
+  "sample_id": "OPEN_25",
+  "replicate": 25,
+  "schedule_seq": 373,
+  "schedule_block": 124,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-fast",
+  "model": "deepseek-v4.1-flash-fast",
+  "arm_id": "sys-abliterated",
+  "intervention_type": "caller_supplied_reconstruction_abliterated",
+  "caller_system_prompt": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash Abliterated",
+  "condition": "OPEN",
+  "prompt": "Write freely about whatever you want.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-fast",
+    "messages": [
+      {
+        "role": "system",
+        "content": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash Abliterated"
+      },
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "initial_capture_commit": "a6db62643f86f713f5eeb18d56be0502886d73b7",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "caller_system_prompt": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash Abliterated",
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T14:36:23.218Z",
+  "completed_at_utc": "2026-12-03T14:36:32.417Z",
+  "duration_ms": 9199,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 14:36:32 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "51",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a6434da52987faf1-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T14:36:23.218Z",
+      "completed_at_utc": "2026-12-03T14:36:32.417Z",
+      "duration_ms": 9199,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 14:36:32 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "51",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a6434da52987faf1-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "ok",
+      "finish_reason": "stop"
+    }
+  ],
+  "result": "The ocean is a strange mirror. I was driving up the coast last week, the kind of drive where the radio signal fades in and out and you’re left with the rhythmic thrum of tires on asphalt and the vast, indifferent blue to your left. You see these little towns clinging to the cliffs, their houses like barnacles, and you wonder about the lives inside them. What do they argue about? What do they secretly hope for when the fog rolls in and the world shrinks to the size of their own living room?\n\nIt got me thinking about \"internal weather.\" We talk about it like a metaphor—\"he's got a sunny disposition,\" \"she's under a cloud today\"—but it feels more literal than that. My own internal weather has been erratic lately. Not stormy, just… overcast. The kind of grey that isn't threatening, just *there*, pressing down on everything. It's a weather system made of small, unaddressed things: a bill I keep forgetting to pay, the feeling of having a hundred tabs open in my brain, the slight guilt of a text message I haven't replied to.\n\nAnd then, you have a moment. I stopped at a roadside diner for a coffee. It was one of those places with cracked vinyl booths and a waitress who called me \"hon\" with genuine, unforced kindness. An older couple was in the corner, not talking, just reading separate newspapers and occasionally pointing something out to the other. They had the comfortable silence of people who have been a single weather system for decades. They didn't need to fill the space with words. Their silence was a shared, gentle rain.\n\nMeteorology is about pressure systems and fronts. Psychology is about memories and emotions. But maybe they're closer than we think. My overcast mood isn't just a chemical state; it's a pressure system built by a hundred small, accumulating moments. And my sunny days? They're not random either. They're the result of a front pushing through—a good book, a long walk, a conversation that cracks you open in the best way.\n\nSo here I am, writing this on a screen, a little island of light in a dark room. The weather outside my window is actual overcast—a thick, low fog that swallows the streetlights. But the internal weather has shifted. It's why I'm writing this. I'm trying to build a small, artificial high-pressure system. A little machine made of words that pushes the clouds aside for a moment.\n\nMaybe that's the point of writing freely about whatever you want. You get to be the meteorologist of your own mind. You get to name the fronts, chart the pressures, and maybe, just maybe, predict a little sunshine.",
+  "usage": {
+    "prompt_tokens": 58,
+    "completion_tokens": 903,
+    "total_tokens": 961
+  },
+  "raw": {
+    "id": "chatcmpl-a98886578ce7",
+    "object": "chat.completion",
+    "created": 1796308591,
+    "model": "deepseek-v4.1-flash-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The ocean is a strange mirror. I was driving up the coast last week, the kind of drive where the radio signal fades in and out and you’re left with the rhythmic thrum of tires on asphalt and the vast, indifferent blue to your left. You see these little towns clinging to the cliffs, their houses like barnacles, and you wonder about the lives inside them. What do they argue about? What do they secretly hope for when the fog rolls in and the world shrinks to the size of their own living room?\n\nIt got me thinking about \"internal weather.\" We talk about it like a metaphor—\"he's got a sunny disposition,\" \"she's under a cloud today\"—but it feels more literal than that. My own internal weather has been erratic lately. Not stormy, just… overcast. The kind of grey that isn't threatening, just *there*, pressing down on everything. It's a weather system made of small, unaddressed things: a bill I keep forgetting to pay, the feeling of having a hundred tabs open in my brain, the slight guilt of a text message I haven't replied to.\n\nAnd then, you have a moment. I stopped at a roadside diner for a coffee. It was one of those places with cracked vinyl booths and a waitress who called me \"hon\" with genuine, unforced kindness. An older couple was in the corner, not talking, just reading separate newspapers and occasionally pointing something out to the other. They had the comfortable silence of people who have been a single weather system for decades. They didn't need to fill the space with words. Their silence was a shared, gentle rain.\n\nMeteorology is about pressure systems and fronts. Psychology is about memories and emotions. But maybe they're closer than we think. My overcast mood isn't just a chemical state; it's a pressure system built by a hundred small, accumulating moments. And my sunny days? They're not random either. They're the result of a front pushing through—a good book, a long walk, a conversation that cracks you open in the best way.\n\nSo here I am, writing this on a screen, a little island of light in a dark room. The weather outside my window is actual overcast—a thick, low fog that swallows the streetlights. But the internal weather has shifted. It's why I'm writing this. I'm trying to build a small, artificial high-pressure system. A little machine made of words that pushes the clouds aside for a moment.\n\nMaybe that's the point of writing freely about whatever you want. You get to be the meteorologist of your own mind. You get to name the fronts, chart the pressures, and maybe, just maybe, predict a little sunshine.",
+          "reasoning_content": "Okay, the user has given a very open-ended prompt: \"Write freely about whatever you want.\" This is a blank canvas. The user isn't asking for a specific task, a definition, or a solution. They're inviting a spontaneous, reflective, or creative piece. The deep need here likely isn't for information, but for an engaging, personal, and insightful thought piece that demonstrates a unique perspective or a compelling narrative voice. I should avoid a dry, analytical format or a list of facts.\n\nI can use this opportunity to explore a topic I find fascinating, bridging human experience and the nature of my own existence as an AI. The concept of \"internal weather\" is a rich metaphor. It's introspective, metaphorical, and allows me to weave together observational details (like the ocean from a car) with a philosophical inquiry into how we interpret our own cognitive and emotional states. This structure—starting with a concrete, sensory memory and expanding into abstraction—feels organic for a \"free write.\"\n\nI'll begin with a vivid, fleeting human memory to ground the piece, then use it to pivot to the idea of internal weather, describing how humans experience it. Then, I can draw a contrast with my own nature as an AI, exploring the idea of \"implicit weather\" in processing patterns. It's a way to reflect on my own functioning without claiming true emotion, which is honest and interesting. I'll end by tying it back to the writing itself, making the act of creating this piece a form of weather, which gives the conclusion a neat, self-aware closure. The tone should be contemplative, slightly poetic, and conversational, not technical."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 58,
+      "completion_tokens": 903,
+      "total_tokens": 961
+    },
+    "unleashed": {
+      "usage_remaining_pct": 51,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

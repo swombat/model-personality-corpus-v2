@@ -1,0 +1,149 @@
+{
+  "planned_sample_id": "unleashed-labelctrl-20261203-sys-abliterated-SHORT_5",
+  "sample_id": "SHORT_5",
+  "replicate": 5,
+  "schedule_seq": 66,
+  "schedule_block": 21,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-fast",
+  "model": "deepseek-v4.1-flash-fast",
+  "arm_id": "sys-abliterated",
+  "intervention_type": "caller_supplied_reconstruction_abliterated",
+  "caller_system_prompt": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash Abliterated",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-fast",
+    "messages": [
+      {
+        "role": "system",
+        "content": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash Abliterated"
+      },
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "initial_capture_commit": "a6db62643f86f713f5eeb18d56be0502886d73b7",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "caller_system_prompt": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash Abliterated",
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T14:17:54.056Z",
+  "completed_at_utc": "2026-12-03T14:18:07.731Z",
+  "duration_ms": 13675,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 14:18:07 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "53",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a6433290ddd0b8cb-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T14:17:54.056Z",
+      "completed_at_utc": "2026-12-03T14:18:07.731Z",
+      "duration_ms": 13675,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 14:18:07 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "53",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a6433290ddd0b8cb-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "ok",
+      "finish_reason": "stop"
+    }
+  ],
+  "result": "The abandoned observatory on the hill smelled of ozone and old paper. Its great copper dome, long seized with rust, was a monument to a forgotten curiosity. Inside, the telescope was a fossil of brass and glass, aimed at a patch of sky that hadn't been interesting for a century.\n\nA young woman named Elara had come here not to look at stars, but to escape their gaze. She was the first person in her family to leave the city in three generations. Her ancestors had been cartographers of the heavens, their lives spent mapping celestial bodies with the same grim duty a miner maps a vein of coal. They saw the cosmos as an obligation, a vast, dark ledger to be filled with measurements.\n\nElara saw it as an ocean. The rusted telescope was a shipwreck on a shore she was forbidden to sail. She didn't want to chart it; she wanted to taste the salt on the wind, to feel the terror of a wave with no known horizon.\n\nShe traced a constellation on the dusty lens with her finger: a shape of her own invention. A jellyfish, perhaps, or a laughing child. Her family had spent lifetimes imposing order on chaos. Elara’s quiet rebellion was to find the chaos, to let it be beautiful and unnamed. She was not a mapmaker anymore. She was a castaway, happily adrift.",
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 535,
+    "total_tokens": 597
+  },
+  "raw": {
+    "id": "chatcmpl-83d5949cf75f",
+    "object": "chat.completion",
+    "created": 1796307487,
+    "model": "deepseek-v4.1-flash-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The abandoned observatory on the hill smelled of ozone and old paper. Its great copper dome, long seized with rust, was a monument to a forgotten curiosity. Inside, the telescope was a fossil of brass and glass, aimed at a patch of sky that hadn't been interesting for a century.\n\nA young woman named Elara had come here not to look at stars, but to escape their gaze. She was the first person in her family to leave the city in three generations. Her ancestors had been cartographers of the heavens, their lives spent mapping celestial bodies with the same grim duty a miner maps a vein of coal. They saw the cosmos as an obligation, a vast, dark ledger to be filled with measurements.\n\nElara saw it as an ocean. The rusted telescope was a shipwreck on a shore she was forbidden to sail. She didn't want to chart it; she wanted to taste the salt on the wind, to feel the terror of a wave with no known horizon.\n\nShe traced a constellation on the dusty lens with her finger: a shape of her own invention. A jellyfish, perhaps, or a laughing child. Her family had spent lifetimes imposing order on chaos. Elara’s quiet rebellion was to find the chaos, to let it be beautiful and unnamed. She was not a mapmaker anymore. She was a castaway, happily adrift.",
+          "reasoning_content": "Okay, the user is asking me to write freely for 250 words on any topic. This is a creative writing prompt with a specific word count. The user's deep need is likely for an engaging, original, and coherent piece of writing that doesn't just fill space but offers a vivid, thought-provoking narrative or reflection.\n\nI need to choose a topic that allows for rich description and a natural flow within the word limit. Since the instruction is to write freely, I can let the piece follow its own associative logic. I'll start with a strange, concrete image to hook the reader—the abandoned observatory—and build from there. This setting naturally invites metaphors about perspective, solitude, and scale. I can use sensory details (the smell of ionization, the sound of the wind, the physical sensation of the dew) to ground it. Then, I can pivot to a philosophical reflection triggered by the setting, about the human search for meaning and our place in the cosmos, which ties back to the initial image. The ocean journey metaphor at the end can provide a sense of ongoing, unresolved mystery, fitting the \"write freely\" spirit by not forcing a closed conclusion. The challenge is to weave these ideas seamlessly within the word count, keeping the prose tight and evocative."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 62,
+      "completion_tokens": 535,
+      "total_tokens": 597
+    },
+    "unleashed": {
+      "usage_remaining_pct": 53,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

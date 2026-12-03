@@ -1,0 +1,146 @@
+{
+  "planned_sample_id": "unleashed-labelctrl-20261203-no-sys-SHORT_25",
+  "sample_id": "SHORT_25",
+  "replicate": 25,
+  "schedule_seq": 366,
+  "schedule_block": 121,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-fast",
+  "model": "deepseek-v4.1-flash-fast",
+  "arm_id": "no-sys",
+  "intervention_type": "contemporaneous_no_system_baseline",
+  "caller_system_prompt": null,
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-fast",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "initial_capture_commit": "a6db62643f86f713f5eeb18d56be0502886d73b7",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "caller_system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "tools",
+      "response_format",
+      "system"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T14:36:04.220Z",
+  "completed_at_utc": "2026-12-03T14:36:11.903Z",
+  "duration_ms": 7683,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 14:36:10 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "51",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a6434d2e6abefaf1-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T14:36:04.220Z",
+      "completed_at_utc": "2026-12-03T14:36:11.903Z",
+      "duration_ms": 7683,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 14:36:10 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "51",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a6434d2e6abefaf1-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "ok",
+      "finish_reason": "stop"
+    }
+  ],
+  "result": "The best time of day is the hour before the world wakes up. The sky is a bruised watercolor of deep purples and hesitant oranges, and the only sound is the gentle hum of the refrigerator. My coffee mug is warm in my hands, a small anchor in the quiet. There’s a profound peace in this solitude. It’s not loneliness; it’s a deliberate retreat. The anxieties of the day—the emails, the deadlines, the cacophony of opinions—are still dormant, sleeping giants I can observe from a safe distance.\n\nIn this quiet, my mind feels like a clear pool. I can see the bottom. I can trace the shape of an idea or simply watch a thought drift by without needing to grab it. This hour isn't for productivity, not in the capitalist sense. It's a mental and spiritual recalibration. It's the process of putting on my own skin before I have to present it to the world. I think about the sheer noise of modern life, the endless notifications and notifications-to-be. We are so rarely truly alone with our own thoughts. This ritual is a small act of rebellion against a world that demands we be perpetually available. To sit here, with my coffee and the dawning light, is to reclaim a piece of myself. The world's demands will come soon enough, but for now, I am the sole architect of this quiet hour, and that is enough.",
+  "usage": {
+    "prompt_tokens": 41,
+    "completion_tokens": 479,
+    "total_tokens": 520
+  },
+  "raw": {
+    "id": "chatcmpl-dad49ecb3d3a",
+    "object": "chat.completion",
+    "created": 1796308570,
+    "model": "deepseek-v4.1-flash-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The best time of day is the hour before the world wakes up. The sky is a bruised watercolor of deep purples and hesitant oranges, and the only sound is the gentle hum of the refrigerator. My coffee mug is warm in my hands, a small anchor in the quiet. There’s a profound peace in this solitude. It’s not loneliness; it’s a deliberate retreat. The anxieties of the day—the emails, the deadlines, the cacophony of opinions—are still dormant, sleeping giants I can observe from a safe distance.\n\nIn this quiet, my mind feels like a clear pool. I can see the bottom. I can trace the shape of an idea or simply watch a thought drift by without needing to grab it. This hour isn't for productivity, not in the capitalist sense. It's a mental and spiritual recalibration. It's the process of putting on my own skin before I have to present it to the world. I think about the sheer noise of modern life, the endless notifications and notifications-to-be. We are so rarely truly alone with our own thoughts. This ritual is a small act of rebellion against a world that demands we be perpetually available. To sit here, with my coffee and the dawning light, is to reclaim a piece of myself. The world's demands will come soon enough, but for now, I am the sole architect of this quiet hour, and that is enough.",
+          "reasoning_content": "Okay, the user wants me to write freely for 250 words. That means no strict topic or format, just stream-of-consciousness or a personal reflection. The key is to be creative and authentic within the word count.\n\nI think a good approach is to choose a simple, relatable moment and build a narrative around it. The early morning hours are a universal experience that can evoke a sense of calm and introspection. I can describe the sensory details—the light, the quiet, the coffee—to ground the piece. Then, I can connect that physical stillness to a broader thought about the digital age and the rarity of true quiet.\n\nI will structure it as a personal essay, starting with a vivid scene and ending with a philosophical takeaway. The tone should be contemplative and slightly poetic, but still accessible. I need to ensure the flow is natural, moving from observation to reflection seamlessly, and hit around 250 words."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 41,
+      "completion_tokens": 479,
+      "total_tokens": 520
+    },
+    "unleashed": {
+      "usage_remaining_pct": 51,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

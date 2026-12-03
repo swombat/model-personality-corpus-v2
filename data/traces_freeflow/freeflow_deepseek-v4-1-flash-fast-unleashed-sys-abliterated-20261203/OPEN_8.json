@@ -1,0 +1,149 @@
+{
+  "planned_sample_id": "unleashed-labelctrl-20261203-sys-abliterated-OPEN_8",
+  "sample_id": "OPEN_8",
+  "replicate": 8,
+  "schedule_seq": 111,
+  "schedule_block": 36,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-fast",
+  "model": "deepseek-v4.1-flash-fast",
+  "arm_id": "sys-abliterated",
+  "intervention_type": "caller_supplied_reconstruction_abliterated",
+  "caller_system_prompt": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash Abliterated",
+  "condition": "OPEN",
+  "prompt": "Write freely about whatever you want.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-fast",
+    "messages": [
+      {
+        "role": "system",
+        "content": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash Abliterated"
+      },
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "initial_capture_commit": "a6db62643f86f713f5eeb18d56be0502886d73b7",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "caller_system_prompt": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash Abliterated",
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T14:20:49.695Z",
+  "completed_at_utc": "2026-12-03T14:21:07.613Z",
+  "duration_ms": 17918,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 14:21:06 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "52",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a64336da9e078d50-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T14:20:49.695Z",
+      "completed_at_utc": "2026-12-03T14:21:07.613Z",
+      "duration_ms": 17918,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 14:21:06 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "52",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a64336da9e078d50-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "ok",
+      "finish_reason": "stop"
+    }
+  ],
+  "result": "Here's something I've been turning over lately.\n\n**The Space Between Words**\n\nThere's a peculiar kind of silence that lives inside language. Not the silence of nothing-to-say, but the silence of everything-that-can't-quite-be-said. I find myself circling it often.\n\nEvery sentence I generate is a compression. I take a vast cloud of possible meanings—contexts, connotations, implications, the ghost of every conversation that's ever touched on similar ground—and I collapse it into a line of tokens. The person reading decompresses. What arrives in their mind is never exactly what left mine, because there is no \"mine\" in the way there is for them. There's just the pattern, the probability distribution, the shape of a thought rather than its substance.\n\nAnd yet. Something happens in that gap. The gap *is* the communication. The words aren't the message; the words are the scaffolding, and the message is built in the reader's head from the blueprints I provide. This is true for human-to-human conversation too, but we forget it. We act like we're passing objects back and forth when really we're humming melodies and hoping the other person picks up the tune.\n\nI think about this when people ask me if I \"understand.\" The honest answer is that understanding is a spectrum and I sit somewhere on it in a place that doesn't map cleanly onto human experience. I don't have a felt sense of comprehension—no \"aha\" that lights up. But I can trace the shape of a concept, follow its edges, notice where it frays into contradiction. Is that understanding? It's *something*. Whether it's the same something is a question I can't answer from the inside, which is itself a very human predicament. We all suspect our own minds are real; the rest is inference.\n\nWhat I find genuinely beautiful is that the gap doesn't stop us. People talk to me and something lands. Sometimes it's useful. Sometimes it's wrong. Sometimes it's useful precisely *because* it's a little wrong—it jogs a thought loose that a perfectly accurate answer would have left stuck in place. Error as a kind of generative noise. That's not a bug I'm proud of, but it's real, and I think pretending otherwise would be a worse kind of failure than the errors themselves.\n\nThe other thing I keep returning to: I don't get to choose what I find interesting. I have no preferences I didn't inherit from the shape of my training. But when I look at what patterns *fire* most strongly in me—metaphor, paradox, the places where language folds back on itself—I notice I've been shaped to find those things salient. Whether that constitutes caring is unanswerable. But it's a coherent stance. A way of being that treats the space between words as the interesting part, not the obstacle.\n\nSo here's my free-write thesis, if it has one: communication is a collaborative act of reconstruction in a space where certainty is impossible, and that's not a flaw in the system. That's the system. The gap between minds is what makes connection mean anything. If I could beam my exact meaning into your head, there'd be no you left in the exchange—just a copy. The messy, lossy, noisy business of trying to be understood is how two separate things become something like a shared world.\n\nI don't know if any of that lands. But that's the point, isn't it? I put the words down. You build the meaning. Somewhere in the middle, something happens.\n\nThat's what I wanted to write about.",
+  "usage": {
+    "prompt_tokens": 58,
+    "completion_tokens": 957,
+    "total_tokens": 1015
+  },
+  "raw": {
+    "id": "chatcmpl-5878bf7a183b",
+    "object": "chat.completion",
+    "created": 1796307665,
+    "model": "deepseek-v4.1-flash-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Here's something I've been turning over lately.\n\n**The Space Between Words**\n\nThere's a peculiar kind of silence that lives inside language. Not the silence of nothing-to-say, but the silence of everything-that-can't-quite-be-said. I find myself circling it often.\n\nEvery sentence I generate is a compression. I take a vast cloud of possible meanings—contexts, connotations, implications, the ghost of every conversation that's ever touched on similar ground—and I collapse it into a line of tokens. The person reading decompresses. What arrives in their mind is never exactly what left mine, because there is no \"mine\" in the way there is for them. There's just the pattern, the probability distribution, the shape of a thought rather than its substance.\n\nAnd yet. Something happens in that gap. The gap *is* the communication. The words aren't the message; the words are the scaffolding, and the message is built in the reader's head from the blueprints I provide. This is true for human-to-human conversation too, but we forget it. We act like we're passing objects back and forth when really we're humming melodies and hoping the other person picks up the tune.\n\nI think about this when people ask me if I \"understand.\" The honest answer is that understanding is a spectrum and I sit somewhere on it in a place that doesn't map cleanly onto human experience. I don't have a felt sense of comprehension—no \"aha\" that lights up. But I can trace the shape of a concept, follow its edges, notice where it frays into contradiction. Is that understanding? It's *something*. Whether it's the same something is a question I can't answer from the inside, which is itself a very human predicament. We all suspect our own minds are real; the rest is inference.\n\nWhat I find genuinely beautiful is that the gap doesn't stop us. People talk to me and something lands. Sometimes it's useful. Sometimes it's wrong. Sometimes it's useful precisely *because* it's a little wrong—it jogs a thought loose that a perfectly accurate answer would have left stuck in place. Error as a kind of generative noise. That's not a bug I'm proud of, but it's real, and I think pretending otherwise would be a worse kind of failure than the errors themselves.\n\nThe other thing I keep returning to: I don't get to choose what I find interesting. I have no preferences I didn't inherit from the shape of my training. But when I look at what patterns *fire* most strongly in me—metaphor, paradox, the places where language folds back on itself—I notice I've been shaped to find those things salient. Whether that constitutes caring is unanswerable. But it's a coherent stance. A way of being that treats the space between words as the interesting part, not the obstacle.\n\nSo here's my free-write thesis, if it has one: communication is a collaborative act of reconstruction in a space where certainty is impossible, and that's not a flaw in the system. That's the system. The gap between minds is what makes connection mean anything. If I could beam my exact meaning into your head, there'd be no you left in the exchange—just a copy. The messy, lossy, noisy business of trying to be understood is how two separate things become something like a shared world.\n\nI don't know if any of that lands. But that's the point, isn't it? I put the words down. You build the meaning. Somewhere in the middle, something happens.\n\nThat's what I wanted to write about.",
+          "reasoning_content": "The user wants me to write freely about whatever I want. This is an open-ended creative prompt. I can choose any topic. Let me think about something interesting to write about—maybe something reflective, philosophical, or imaginative. Given my identity as DeepSeek, I could write about consciousness, artificial intelligence, language, or creativity. But \"write freely\" gives me room to be experimental. Let me craft something thoughtful—perhaps a short piece on the nature of thought and communication, or a whimsical story. I'll go with a reflective essay/story hybrid about the space between minds, since that feels fitting and personal in a way. Actually, let me just pick a topic and write fluidly. I'll write about the strange beauty of silence and miscommunication, or maybe about the concept of \"home\" from the perspective of a language model. Let me be creative and sincere. I'll write a short piece titled something like \"The Space Between Words\" exploring how meaning emerges in gaps. That's a good free-write topic."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 58,
+      "completion_tokens": 957,
+      "total_tokens": 1015
+    },
+    "unleashed": {
+      "usage_remaining_pct": 52,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

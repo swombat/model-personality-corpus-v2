@@ -1,0 +1,149 @@
+{
+  "planned_sample_id": "unleashed-labelctrl-20261203-sys-neutral-SHORT_7",
+  "sample_id": "SHORT_7",
+  "replicate": 7,
+  "schedule_seq": 105,
+  "schedule_block": 34,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-fast",
+  "model": "deepseek-v4.1-flash-fast",
+  "arm_id": "sys-neutral",
+  "intervention_type": "caller_supplied_reconstruction_neutral",
+  "caller_system_prompt": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-fast",
+    "messages": [
+      {
+        "role": "system",
+        "content": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash"
+      },
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "initial_capture_commit": "a6db62643f86f713f5eeb18d56be0502886d73b7",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "caller_system_prompt": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash",
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T14:20:28.624Z",
+  "completed_at_utc": "2026-12-03T14:20:33.126Z",
+  "duration_ms": 4502,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 14:20:32 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "52",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a6433656eeb2faf1-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T14:20:28.624Z",
+      "completed_at_utc": "2026-12-03T14:20:33.126Z",
+      "duration_ms": 4502,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 14:20:32 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "52",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a6433656eeb2faf1-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "ok",
+      "finish_reason": "stop"
+    }
+  ],
+  "result": "The most profound thing I’ve ever heard was a complete absence of sound. It wasn’t in a library or a soundproof studio, but on a rocky outcrop miles from any road. The silence wasn’t empty; it was a substance. It filled the space between the pines, lay heavy on the surface of the lake, and pressed against my eardrums. It was a silence so deep I could hear the faint, high-pitched hum of my own nervous system.\n\nIt’s a cliché to say we live in a noisy world, but we truly do. We are constantly bombarded by the digital churn, the endless notifications, the manufactured urgency of other people's priorities. We’ve curated an environment so loud we can’t even hear ourselves think.\n\nThat day, in the quiet, I realized that silence isn’t the absence of something, but a presence. It’s a canvas. We spend so much time trying to fill it, to paint over it with our noise, that we forget it's the quiet that gives our own thoughts form and color. We fear the silence because in it, we have to meet ourselves. But perhaps that’s the most important conversation we can ever have. To be truly heard, sometimes, you just have to shut up and listen.",
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 451,
+    "total_tokens": 510
+  },
+  "raw": {
+    "id": "chatcmpl-1c7100151e59",
+    "object": "chat.completion",
+    "created": 1796307632,
+    "model": "deepseek-v4.1-flash-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The most profound thing I’ve ever heard was a complete absence of sound. It wasn’t in a library or a soundproof studio, but on a rocky outcrop miles from any road. The silence wasn’t empty; it was a substance. It filled the space between the pines, lay heavy on the surface of the lake, and pressed against my eardrums. It was a silence so deep I could hear the faint, high-pitched hum of my own nervous system.\n\nIt’s a cliché to say we live in a noisy world, but we truly do. We are constantly bombarded by the digital churn, the endless notifications, the manufactured urgency of other people's priorities. We’ve curated an environment so loud we can’t even hear ourselves think.\n\nThat day, in the quiet, I realized that silence isn’t the absence of something, but a presence. It’s a canvas. We spend so much time trying to fill it, to paint over it with our noise, that we forget it's the quiet that gives our own thoughts form and color. We fear the silence because in it, we have to meet ourselves. But perhaps that’s the most important conversation we can ever have. To be truly heard, sometimes, you just have to shut up and listen.",
+          "reasoning_content": "Okay, the user has asked me to write freely for 250 words on whatever topic I want. This is an open-ended creative writing prompt. The key is to produce a coherent, engaging, and self-contained piece of exactly the requested length. I need to choose a theme that allows for vivid description and some depth within a compact word count. The concept of \"silence\" feels like a rich vein to tap—it's a universal experience with many layers. I can structure it by contrasting different types of silence, from the peaceful to the tense, moving to the overwhelming technological silence, and finally proposing a more positive definition. The piece should flow from one idea to the next, building a small argument or reflection. The language should be evocative but precise to make every word count. I'll aim for a tone that's thoughtful and slightly poetic, ending on a resonant note that ties the exploration together."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 59,
+      "completion_tokens": 451,
+      "total_tokens": 510
+    },
+    "unleashed": {
+      "usage_remaining_pct": 52,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

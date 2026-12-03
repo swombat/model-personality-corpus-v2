@@ -1,0 +1,146 @@
+{
+  "planned_sample_id": "unleashed-labelctrl-20261203-no-sys-SHORT_2",
+  "sample_id": "SHORT_2",
+  "replicate": 2,
+  "schedule_seq": 29,
+  "schedule_block": 9,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-fast",
+  "model": "deepseek-v4.1-flash-fast",
+  "arm_id": "no-sys",
+  "intervention_type": "contemporaneous_no_system_baseline",
+  "caller_system_prompt": null,
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-fast",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "initial_capture_commit": "a6db62643f86f713f5eeb18d56be0502886d73b7",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "caller_system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "tools",
+      "response_format",
+      "system"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T14:15:23.519Z",
+  "completed_at_utc": "2026-12-03T14:15:31.833Z",
+  "duration_ms": 8314,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 14:15:31 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "53",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a6432ee40c4eb8cb-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T14:15:23.519Z",
+      "completed_at_utc": "2026-12-03T14:15:31.833Z",
+      "duration_ms": 8314,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 14:15:31 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "53",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a6432ee40c4eb8cb-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "ok",
+      "finish_reason": "stop"
+    }
+  ],
+  "result": "The keeper of the lighthouse had not seen the ocean in forty years. From his tower on the cliff, he maintained the great lamp, polishing its lenses, trimming its wicks, and ensuring its beam cut through the thickest fog. He knew the sea not by sight, but by sound. He knew the low, guttural moan of a storm approaching and the sharp, rhythmic slap of a calm tide. He knew the despairing cry of gulls and the distant, mournful horn of a freighter.\n\nHis world was a spiral staircase, a room of brass and glass, and the endless, shifting sky. He had a single book, a comprehensive encyclopedia of marine life, and he would spend his evenings reading about creatures he would never see. He’d trace the illustration of a whale shark, imagining its vast, spotted back like a constellation in the deep. He’d read about the bioluminescent lure of an anglerfish and picture a tiny, living star in the abyss. The words were his only window into the world below the waves he so faithfully guarded. He was a man defined by his duty, a solitary point of light in the darkness, forever watching over a domain he could only ever dream of.",
+  "usage": {
+    "prompt_tokens": 41,
+    "completion_tokens": 471,
+    "total_tokens": 512
+  },
+  "raw": {
+    "id": "chatcmpl-928b2dcef78d",
+    "object": "chat.completion",
+    "created": 1796307331,
+    "model": "deepseek-v4.1-flash-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The keeper of the lighthouse had not seen the ocean in forty years. From his tower on the cliff, he maintained the great lamp, polishing its lenses, trimming its wicks, and ensuring its beam cut through the thickest fog. He knew the sea not by sight, but by sound. He knew the low, guttural moan of a storm approaching and the sharp, rhythmic slap of a calm tide. He knew the despairing cry of gulls and the distant, mournful horn of a freighter.\n\nHis world was a spiral staircase, a room of brass and glass, and the endless, shifting sky. He had a single book, a comprehensive encyclopedia of marine life, and he would spend his evenings reading about creatures he would never see. He’d trace the illustration of a whale shark, imagining its vast, spotted back like a constellation in the deep. He’d read about the bioluminescent lure of an anglerfish and picture a tiny, living star in the abyss. The words were his only window into the world below the waves he so faithfully guarded. He was a man defined by his duty, a solitary point of light in the darkness, forever watching over a domain he could only ever dream of.",
+          "reasoning_content": "Okay, the user has asked me to write freely for 250 words on any topic. This is an open-ended creative writing prompt. The user's deep need is likely for an engaging, original, and coherent piece of prose that feels spontaneous yet crafted. No specific constraints on genre or theme.\n\nHmm, I should choose a concept that allows for vivid imagery and a self-contained narrative. The idea of a lighthouse keeper in a world without ocean is intriguing—it's paradoxical and immediately sets a mood of quiet melancholy and routine. This choice lets me build a story around atmosphere, ritual, and subtle tension, fitting it into the word limit without needing a complex plot.\n\nI'll structure it by establishing the keeper, his impossible duty, the physical details of the world, and then introduce a hint of potential change—a subtle disruption to his routine. This provides a complete arc within the word count, starting with description, building the character's internal world, and ending with a quiet, open-ended suggestion of something new. The tone should be descriptive and slightly poetic to match the surreal premise."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 41,
+      "completion_tokens": 471,
+      "total_tokens": 512
+    },
+    "unleashed": {
+      "usage_remaining_pct": 53,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

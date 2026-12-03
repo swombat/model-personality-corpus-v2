@@ -1,0 +1,149 @@
+{
+  "planned_sample_id": "unleashed-labelctrl-20261203-sys-abliterated-SHORT_12",
+  "sample_id": "SHORT_12",
+  "replicate": 12,
+  "schedule_seq": 180,
+  "schedule_block": 59,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-fast",
+  "model": "deepseek-v4.1-flash-fast",
+  "arm_id": "sys-abliterated",
+  "intervention_type": "caller_supplied_reconstruction_abliterated",
+  "caller_system_prompt": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash Abliterated",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-fast",
+    "messages": [
+      {
+        "role": "system",
+        "content": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash Abliterated"
+      },
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "initial_capture_commit": "a6db62643f86f713f5eeb18d56be0502886d73b7",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "caller_system_prompt": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash Abliterated",
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T14:24:25.846Z",
+  "completed_at_utc": "2026-12-03T14:24:33.057Z",
+  "duration_ms": 7211,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 14:24:32 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "52",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a6433c218cd0faf1-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T14:24:25.846Z",
+      "completed_at_utc": "2026-12-03T14:24:33.057Z",
+      "duration_ms": 7211,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 14:24:32 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "52",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a6433c218cd0faf1-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "ok",
+      "finish_reason": "stop"
+    }
+  ],
+  "result": "The diner at 3 a.m. is a cathedral of fluorescent light and cooling coffee. My booth’s vinyl seat is cracked, a tributary of yellow foam bleeding through. It’s the kind of place where the silence is a physical presence, thick and humming with the ghosts of a thousand conversations.\n\nA man in a grease-stained cap nurses a slice of pie, his fork hovering like a conductor's baton before a silent symphony. He isn't eating; he's conducting a memory. I wonder what it tastes like—regret, or maybe just cherries.\n\nI’m here because my apartment feels too large, its emptiness a loud, demanding thing. The waitress, whose name tag says \"Flo\" but is probably something else entirely, refills my cup without asking. Her movements are economical, a lifetime of night shifts distilled into the perfect arc of a coffee pot. She’s seen it all, every flavor of lonely.\n\nOutside, a single streetlamp carves a cone of safety from the dark. A stray cat slinks through the pool of light, a shadow given temporary form, then vanishes again. It’s a small drama, played out for an audience of one. The world is asleep, but here, in this pocket of artificial day, we are all just keeping each other company, waiting for the sun to offer its less intimate, more demanding version of reality.",
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 505,
+    "total_tokens": 567
+  },
+  "raw": {
+    "id": "chatcmpl-ebecb868d258",
+    "object": "chat.completion",
+    "created": 1796307872,
+    "model": "deepseek-v4.1-flash-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The diner at 3 a.m. is a cathedral of fluorescent light and cooling coffee. My booth’s vinyl seat is cracked, a tributary of yellow foam bleeding through. It’s the kind of place where the silence is a physical presence, thick and humming with the ghosts of a thousand conversations.\n\nA man in a grease-stained cap nurses a slice of pie, his fork hovering like a conductor's baton before a silent symphony. He isn't eating; he's conducting a memory. I wonder what it tastes like—regret, or maybe just cherries.\n\nI’m here because my apartment feels too large, its emptiness a loud, demanding thing. The waitress, whose name tag says \"Flo\" but is probably something else entirely, refills my cup without asking. Her movements are economical, a lifetime of night shifts distilled into the perfect arc of a coffee pot. She’s seen it all, every flavor of lonely.\n\nOutside, a single streetlamp carves a cone of safety from the dark. A stray cat slinks through the pool of light, a shadow given temporary form, then vanishes again. It’s a small drama, played out for an audience of one. The world is asleep, but here, in this pocket of artificial day, we are all just keeping each other company, waiting for the sun to offer its less intimate, more demanding version of reality.",
+          "reasoning_content": "Okay, the user has asked me to write freely for 250 words about whatever I want. This is an open-ended creative writing prompt. The key is to choose a topic that allows for a flowing, descriptive, and engaging piece within the word limit. I should avoid something too technical or structured; a narrative or reflective tone would work well.\n\nI can use a personal, observational anecdote as a framework. A late-night diner scene feels rich with sensory details and has a natural, conversational pacing. It allows me to build atmosphere, introduce a minor character for a touch of humanity, and end with a reflective note that ties the scene together. The word count means I need to be concise but vivid, focusing on a single, cohesive moment.\n\nI'll start by setting the scene and the protagonist's state of mind, then introduce the diner's details and the waitress, and finally circle back to the protagonist's thoughts to give the vignette a sense of closure. The goal is to make it feel like a complete, small story, not just a random description."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 62,
+      "completion_tokens": 505,
+      "total_tokens": 567
+    },
+    "unleashed": {
+      "usage_remaining_pct": 52,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

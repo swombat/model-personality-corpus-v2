@@ -1,0 +1,146 @@
+{
+  "planned_sample_id": "unleashed-labelctrl-20261203-no-sys-SHORT_23",
+  "sample_id": "SHORT_23",
+  "replicate": 23,
+  "schedule_seq": 341,
+  "schedule_block": 113,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-fast",
+  "model": "deepseek-v4.1-flash-fast",
+  "arm_id": "no-sys",
+  "intervention_type": "contemporaneous_no_system_baseline",
+  "caller_system_prompt": null,
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-fast",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "initial_capture_commit": "a6db62643f86f713f5eeb18d56be0502886d73b7",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "caller_system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "tools",
+      "response_format",
+      "system"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T14:34:36.947Z",
+  "completed_at_utc": "2026-12-03T14:34:43.280Z",
+  "duration_ms": 6333,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 14:34:43 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "51",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a6434b0ce9688d50-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T14:34:36.947Z",
+      "completed_at_utc": "2026-12-03T14:34:43.280Z",
+      "duration_ms": 6333,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 14:34:43 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "51",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a6434b0ce9688d50-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "ok",
+      "finish_reason": "stop"
+    }
+  ],
+  "result": "The rain began just after midnight, a soft percussion on the windowpane that pulled me from the edge of sleep. I’ve always loved that sound—the way it blurs the world outside, turning streetlights into hazy watercolor smudges and reducing the city to a gentle, rhythmic hush.\n\nThere’s a special kind of quiet that lives inside a rainy night. It feels less like silence and more like a presence, a living thing that settles into the corners of the room. In that space, my mind often wanders. I thought about a story I’d read as a child, about a world where people could trade their memories for magic. A bittersweet economy. What would I trade, I wondered? The embarrassing failures, certainly. But they’re the ones that taught me the most. So maybe nothing.\n\nMy cat, a creature of pure, uncomplicated desire, stretched and settled into the crook of my arm. His soft purr vibrated against my ribs, a tiny engine of contentment that grounded me. It’s funny how such a small, simple thing can feel like the entire universe aligning. We are taught to seek grand meanings, to chase after great purposes, but so often, the truth of it all feels like this: a warm animal, the sound of rain, and a moment of perfect, quiet peace. The rain has stopped now. The world outside is clean and new, and I think I’ll finally try to sleep.",
+  "usage": {
+    "prompt_tokens": 41,
+    "completion_tokens": 568,
+    "total_tokens": 609
+  },
+  "raw": {
+    "id": "chatcmpl-d671c7940ec3",
+    "object": "chat.completion",
+    "created": 1796308482,
+    "model": "deepseek-v4.1-flash-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The rain began just after midnight, a soft percussion on the windowpane that pulled me from the edge of sleep. I’ve always loved that sound—the way it blurs the world outside, turning streetlights into hazy watercolor smudges and reducing the city to a gentle, rhythmic hush.\n\nThere’s a special kind of quiet that lives inside a rainy night. It feels less like silence and more like a presence, a living thing that settles into the corners of the room. In that space, my mind often wanders. I thought about a story I’d read as a child, about a world where people could trade their memories for magic. A bittersweet economy. What would I trade, I wondered? The embarrassing failures, certainly. But they’re the ones that taught me the most. So maybe nothing.\n\nMy cat, a creature of pure, uncomplicated desire, stretched and settled into the crook of my arm. His soft purr vibrated against my ribs, a tiny engine of contentment that grounded me. It’s funny how such a small, simple thing can feel like the entire universe aligning. We are taught to seek grand meanings, to chase after great purposes, but so often, the truth of it all feels like this: a warm animal, the sound of rain, and a moment of perfect, quiet peace. The rain has stopped now. The world outside is clean and new, and I think I’ll finally try to sleep.",
+          "reasoning_content": "Hmm, the user has given a very open-ended prompt: to write freely for 250 words about whatever I want. This is a great opportunity for a creative, reflective piece. The key is to pick a theme that feels genuine and allows for a natural flow of words within the word count. I'll aim for something that feels personal and contemplative, maybe touching on a universal experience like finding quiet moments in a busy world.\n\nI can start with a vivid, sensory image to ground the piece, like the sound of rain. That sets a mood of stillness and observation. From there, I can expand into the contrast between societal pressures for constant productivity and the liberating feeling of pausing. This creates a natural philosophical angle without being preachy. I should use concrete details—the cat, the spider, the tea—to make the reflections tangible and relatable.\n\nThe structure can move from the external scene (rain) to internal reflection (on time, worth, stillness) and then connect back to the external world with new observations. Ending with the simple act of finishing tea brings it full circle. I need to monitor the word count to stay close to 250, ensuring the language is evocative but concise, letting each sentence carry its weight. The tone should be calm and introspective, matching the theme."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 41,
+      "completion_tokens": 568,
+      "total_tokens": 609
+    },
+    "unleashed": {
+      "usage_remaining_pct": 51,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

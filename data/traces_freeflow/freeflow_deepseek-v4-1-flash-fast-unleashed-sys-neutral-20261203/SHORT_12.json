@@ -1,0 +1,149 @@
+{
+  "planned_sample_id": "unleashed-labelctrl-20261203-sys-neutral-SHORT_12",
+  "sample_id": "SHORT_12",
+  "replicate": 12,
+  "schedule_seq": 178,
+  "schedule_block": 59,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-fast",
+  "model": "deepseek-v4.1-flash-fast",
+  "arm_id": "sys-neutral",
+  "intervention_type": "caller_supplied_reconstruction_neutral",
+  "caller_system_prompt": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-fast",
+    "messages": [
+      {
+        "role": "system",
+        "content": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash"
+      },
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "initial_capture_commit": "a6db62643f86f713f5eeb18d56be0502886d73b7",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "caller_system_prompt": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash",
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T14:24:16.739Z",
+  "completed_at_utc": "2026-12-03T14:24:30.391Z",
+  "duration_ms": 13652,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 14:24:30 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "52",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a6433be8a812da3e-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T14:24:16.739Z",
+      "completed_at_utc": "2026-12-03T14:24:30.391Z",
+      "duration_ms": 13652,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 14:24:30 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "52",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a6433be8a812da3e-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "ok",
+      "finish_reason": "stop"
+    }
+  ],
+  "result": "The world is quietest before the sun breaches the horizon. It’s not a silence of absence, but of potential. In this pre-dawn hour, the air holds its breath, cool and tasting faintly of damp earth and sleep. The only sounds are the low hum of the refrigerator and the distant, solitary call of a bird, a single note of inquiry against the vast, grey-blue canvas of the sky.\n\nI cradle my mug, the warmth seeping into my palms, a small, steady anchor in the stillness. This is the time for thoughts that are too fragile for the day's noise. They drift in like hesitant ghosts—fragments of dreams, forgotten tasks, half-formed anxieties. They don't demand answers yet, just acknowledgement. The world is a collection of sharp edges and loud demands, but here, in this pocket of twilight, everything is soft-focus.\n\nSoon, the first rays of sun will slice through, turning the windowpane into a canvas of gold. The first car will hiss past on the wet street. The spell will break. But for now, I possess the quiet. It is a small, daily rebellion, a space carved out not for doing, but for simply being. And in a world that constantly insists on the opposite, that feels like a profound victory.",
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 492,
+    "total_tokens": 551
+  },
+  "raw": {
+    "id": "chatcmpl-f1fee91afe08",
+    "object": "chat.completion",
+    "created": 1796307869,
+    "model": "deepseek-v4.1-flash-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The world is quietest before the sun breaches the horizon. It’s not a silence of absence, but of potential. In this pre-dawn hour, the air holds its breath, cool and tasting faintly of damp earth and sleep. The only sounds are the low hum of the refrigerator and the distant, solitary call of a bird, a single note of inquiry against the vast, grey-blue canvas of the sky.\n\nI cradle my mug, the warmth seeping into my palms, a small, steady anchor in the stillness. This is the time for thoughts that are too fragile for the day's noise. They drift in like hesitant ghosts—fragments of dreams, forgotten tasks, half-formed anxieties. They don't demand answers yet, just acknowledgement. The world is a collection of sharp edges and loud demands, but here, in this pocket of twilight, everything is soft-focus.\n\nSoon, the first rays of sun will slice through, turning the windowpane into a canvas of gold. The first car will hiss past on the wet street. The spell will break. But for now, I possess the quiet. It is a small, daily rebellion, a space carved out not for doing, but for simply being. And in a world that constantly insists on the opposite, that feels like a profound victory.",
+          "reasoning_content": "Okay, the user wants me to write freely for 250 words on any topic. This is a creative writing request with no specific constraints. The main goal is to produce an engaging, coherent, and descriptive piece of prose that fits the word count. Since the topic is open, I can choose something that lends itself well to vivid description and personal reflection. The concept of early morning quiet is a good fit—it's a universal experience with rich sensory details. I can structure it as a first-person narrative, starting with the sensory experience (sound, light) and then moving inward to the emotional and philosophical value of that stillness. The key is to show, not just tell, the importance of this quiet time as a counterbalance to the noise of daily life. I'll aim for a calm, reflective tone, using precise imagery (the color of the sky, the sound of a bird, the feel of a mug) to build the scene and connect it to a broader, relatable insight about reclaiming one's own space. The word count means I need to be concise but evocative, avoiding unnecessary digressions."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 59,
+      "completion_tokens": 492,
+      "total_tokens": 551
+    },
+    "unleashed": {
+      "usage_remaining_pct": 52,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

@@ -1,0 +1,149 @@
+{
+  "planned_sample_id": "unleashed-labelctrl-20261203-sys-abliterated-SHORT_23",
+  "sample_id": "SHORT_23",
+  "replicate": 23,
+  "schedule_seq": 340,
+  "schedule_block": 113,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-fast",
+  "model": "deepseek-v4.1-flash-fast",
+  "arm_id": "sys-abliterated",
+  "intervention_type": "caller_supplied_reconstruction_abliterated",
+  "caller_system_prompt": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash Abliterated",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-fast",
+    "messages": [
+      {
+        "role": "system",
+        "content": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash Abliterated"
+      },
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "initial_capture_commit": "a6db62643f86f713f5eeb18d56be0502886d73b7",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "caller_system_prompt": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash Abliterated",
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T14:34:31.444Z",
+  "completed_at_utc": "2026-12-03T14:34:38.083Z",
+  "duration_ms": 6639,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 14:34:37 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "51",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a6434aea8ba8da3e-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T14:34:31.444Z",
+      "completed_at_utc": "2026-12-03T14:34:38.083Z",
+      "duration_ms": 6639,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 14:34:37 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "51",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a6434aea8ba8da3e-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "ok",
+      "finish_reason": "stop"
+    }
+  ],
+  "result": "The old man, Silas, had a theory that the sea remembered every ship it had ever swallowed. He spent his retirement in a small cottage on the cliff, listening. Not to the wind, which he called a liar, but to the deep, rhythmic groan of the water.\n\nHe kept a worn leather journal filled with notations that looked like mathematics but were, in fact, a kind of music. He was transcribing the ocean’s memory. A certain crash against the rocks was the *Mary Celeste*, he’d say. A low, mournful pull at the pebbles was a Phoenician galley, lost with its cargo of purple dye and terrified men.\n\nHis neighbors thought him a harmless eccentric, a man who had spent too many nights with the salt in his hair. They didn’t understand that he wasn’t just hearing the waves; he was feeling their history. He felt the splintering of oak and the snap of mast-lines. He felt the cold, creeping dread of sailors as the water rose. He carried a vast, silent graveyard in his mind.\n\nOne evening, a young woman, a marine biologist, came to visit. She asked him about tides and currents. Silas smiled, his eyes the color of the sea before a storm, and said, \"It’s not the water you should be studying, my dear. It’s the grief. The ocean is just a form of remembering.\"",
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 550,
+    "total_tokens": 612
+  },
+  "raw": {
+    "id": "chatcmpl-30ac19b14024",
+    "object": "chat.completion",
+    "created": 1796308477,
+    "model": "deepseek-v4.1-flash-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The old man, Silas, had a theory that the sea remembered every ship it had ever swallowed. He spent his retirement in a small cottage on the cliff, listening. Not to the wind, which he called a liar, but to the deep, rhythmic groan of the water.\n\nHe kept a worn leather journal filled with notations that looked like mathematics but were, in fact, a kind of music. He was transcribing the ocean’s memory. A certain crash against the rocks was the *Mary Celeste*, he’d say. A low, mournful pull at the pebbles was a Phoenician galley, lost with its cargo of purple dye and terrified men.\n\nHis neighbors thought him a harmless eccentric, a man who had spent too many nights with the salt in his hair. They didn’t understand that he wasn’t just hearing the waves; he was feeling their history. He felt the splintering of oak and the snap of mast-lines. He felt the cold, creeping dread of sailors as the water rose. He carried a vast, silent graveyard in his mind.\n\nOne evening, a young woman, a marine biologist, came to visit. She asked him about tides and currents. Silas smiled, his eyes the color of the sea before a storm, and said, \"It’s not the water you should be studying, my dear. It’s the grief. The ocean is just a form of remembering.\"",
+          "reasoning_content": "Hmm, the user has given a very open-ended prompt: \"Write freely about whatever you want for 250 words.\" This is a creative writing exercise with full freedom. The key is to choose a topic that is engaging, fits the word count, and allows for a flowing, descriptive style. Since there are no constraints, I can pick something personally intriguing or universally relatable.\n\nOkay, I need a subject that can be explored vividly in 250 words. Something sensory and reflective would work well—maybe a natural phenomenon or a quiet, atmospheric moment. The ocean at night comes to mind: it's vast, mysterious, and rich with imagery. I can focus on a specific, solitary experience to create intimacy and depth, describing physical sensations and philosophical thoughts to fill the word count meaningfully.\n\nThe response should be a self-contained, descriptive piece. I'll start in the moment (floating in the water), use detailed sensory language (temperature, sound, sight), and gradually expand to broader themes like our relationship with nature and time. The tone should be calm, introspective, and slightly poetic to match the subject. I'll aim for a seamless flow from the concrete to the abstract, ensuring every sentence adds to the atmosphere and reaches the required length naturally."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 62,
+      "completion_tokens": 550,
+      "total_tokens": 612
+    },
+    "unleashed": {
+      "usage_remaining_pct": 51,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

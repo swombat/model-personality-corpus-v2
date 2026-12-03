@@ -1,0 +1,149 @@
+{
+  "planned_sample_id": "unleashed-labelctrl-20261203-sys-neutral-SHORT_10",
+  "sample_id": "SHORT_10",
+  "replicate": 10,
+  "schedule_seq": 140,
+  "schedule_block": 46,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-fast",
+  "model": "deepseek-v4.1-flash-fast",
+  "arm_id": "sys-neutral",
+  "intervention_type": "caller_supplied_reconstruction_neutral",
+  "caller_system_prompt": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-fast",
+    "messages": [
+      {
+        "role": "system",
+        "content": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash"
+      },
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "initial_capture_commit": "a6db62643f86f713f5eeb18d56be0502886d73b7",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "caller_system_prompt": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash",
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T14:22:15.340Z",
+  "completed_at_utc": "2026-12-03T14:22:22.807Z",
+  "duration_ms": 7467,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 14:22:22 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "52",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a64338f1ee50b8cb-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T14:22:15.340Z",
+      "completed_at_utc": "2026-12-03T14:22:22.807Z",
+      "duration_ms": 7467,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 14:22:22 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "52",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a64338f1ee50b8cb-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "ok",
+      "finish_reason": "stop"
+    }
+  ],
+  "result": "The silence of 3:00 AM is a different kind of silence. It’s not an absence of sound, but a presence. It’s a thick, velvet blanket that settles over the world, muffling the sharp edges of the day. In this quiet, the house speaks in whispers: the faint hum of the refrigerator, the groan of a floorboard settling, the distant, lonely bark of a dog. These are the night’s own conversations.\n\nMy mind, unmoored from the day’s demands, drifts. It’s a strange and fertile territory. I can revisit a forgotten memory with startling clarity—the smell of rain on hot pavement from a childhood summer—or I can invent entire futures in the space between heartbeats. The anxieties that seem so monumental in the sunlight become manageable shadows here. I can hold them, examine them, and often, they lose their power.\n\nThere’s a profound sense of solitude, but it isn’t lonely. It’s a chosen isolation, a secret world where I am the sole inhabitant and architect. I can build castles of thought, dismantle old beliefs, and plant seeds of new ideas without the risk of judgment or interruption. It’s a time for mental gardening, for pulling the weeds of worry and tending to the fragile sprouts of inspiration.\n\nThis isn’t an empty void to be feared. It’s a sanctuary of potential. It’s the pause between the notes of a symphony. And as the first hint of gray light begins to soften the horizon, I know I must soon return to the world of noise and schedules. But I carry a piece of this quiet with me, a secret anchor in the clamor of the day.",
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 595,
+    "total_tokens": 654
+  },
+  "raw": {
+    "id": "chatcmpl-fa6e9e16f629",
+    "object": "chat.completion",
+    "created": 1796307742,
+    "model": "deepseek-v4.1-flash-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The silence of 3:00 AM is a different kind of silence. It’s not an absence of sound, but a presence. It’s a thick, velvet blanket that settles over the world, muffling the sharp edges of the day. In this quiet, the house speaks in whispers: the faint hum of the refrigerator, the groan of a floorboard settling, the distant, lonely bark of a dog. These are the night’s own conversations.\n\nMy mind, unmoored from the day’s demands, drifts. It’s a strange and fertile territory. I can revisit a forgotten memory with startling clarity—the smell of rain on hot pavement from a childhood summer—or I can invent entire futures in the space between heartbeats. The anxieties that seem so monumental in the sunlight become manageable shadows here. I can hold them, examine them, and often, they lose their power.\n\nThere’s a profound sense of solitude, but it isn’t lonely. It’s a chosen isolation, a secret world where I am the sole inhabitant and architect. I can build castles of thought, dismantle old beliefs, and plant seeds of new ideas without the risk of judgment or interruption. It’s a time for mental gardening, for pulling the weeds of worry and tending to the fragile sprouts of inspiration.\n\nThis isn’t an empty void to be feared. It’s a sanctuary of potential. It’s the pause between the notes of a symphony. And as the first hint of gray light begins to soften the horizon, I know I must soon return to the world of noise and schedules. But I carry a piece of this quiet with me, a secret anchor in the clamor of the day.",
+          "reasoning_content": "Okay, the user has given a very open-ended prompt: \"Write freely about whatever you want for 250 words.\" There's no specific topic or constraint beyond the word count. This is a creative writing task with high freedom. The user's deep need is likely for engaging, reflective, or imaginative content—something that feels personal and thought-provoking, not a dry factual response. I should choose a theme that allows for vivid imagery and a sense of quiet profundity. The idea of silence as a tangible, creative space comes to mind—it's a universal concept that can be explored metaphorically, contrasting it with modern noise. This lets me build a coherent narrative around a single, rich idea. I'll structure it by starting with a concrete, sensory detail (the 3:00 AM silence) to hook the reader, then expand into its deeper meaning and potential, and finally return to the specific moment to create a sense of closure. The tone should be calm, descriptive, and slightly contemplative, avoiding any markdown or lists to keep it flowing like a short prose piece. The word count is the main technical constraint; I'll aim for concise yet evocative sentences to stay within the limit."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 59,
+      "completion_tokens": 595,
+      "total_tokens": 654
+    },
+    "unleashed": {
+      "usage_remaining_pct": 52,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

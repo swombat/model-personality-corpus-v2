@@ -1,0 +1,149 @@
+{
+  "planned_sample_id": "unleashed-labelctrl-20261203-sys-neutral-SHORT_25",
+  "sample_id": "SHORT_25",
+  "replicate": 25,
+  "schedule_seq": 364,
+  "schedule_block": 121,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-fast",
+  "model": "deepseek-v4.1-flash-fast",
+  "arm_id": "sys-neutral",
+  "intervention_type": "caller_supplied_reconstruction_neutral",
+  "caller_system_prompt": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-fast",
+    "messages": [
+      {
+        "role": "system",
+        "content": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash"
+      },
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "initial_capture_commit": "a6db62643f86f713f5eeb18d56be0502886d73b7",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "caller_system_prompt": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash",
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T14:35:58.490Z",
+  "completed_at_utc": "2026-12-03T14:36:04.821Z",
+  "duration_ms": 6331,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 14:36:04 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "51",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a6434d0a9d99da3e-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T14:35:58.490Z",
+      "completed_at_utc": "2026-12-03T14:36:04.821Z",
+      "duration_ms": 6331,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 14:36:04 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "51",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a6434d0a9d99da3e-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "ok",
+      "finish_reason": "stop"
+    }
+  ],
+  "result": "The rain began not as a sound, but as a smell. A clean, metallic scent that cut through the city’s usual perfume of exhaust and fried food. It was the smell of wet earth and ozone, a promise carried on a sudden, cool gust of wind that sent napkins dancing and loose hair flying.\n\nThen came the first few drops, heavy and distinct, striking the hot pavement with soft, dark thuds. They were stragglers, scouts sent ahead of the main army. People on the street looked up, hesitant, before the sky truly opened. And when it did, it wasn't a gentle shower but a sudden, percussive downpour. The world dissolved into a watery blur. A symphony of sound rose up: the drumming on awnings, the hiss on asphalt, the gurgle of overwhelmed storm drains.\n\nUmbrellas bloomed like strange, dark flowers. Others, caught unprepared, ran for cover with jackets held over their heads, their laughter and shouts swallowed by the deluge. From my window, the city was transformed. Neon signs became smeared watercolor paintings, and headlights were long, shimmering ribbons on the wet street. It was a moment of collective pause, a forced intermission in the frantic pace of life. The rain was a reminder that some forces are still beyond our control, and there is a strange, beautiful peace to be found in simply watching the world get washed clean.",
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 565,
+    "total_tokens": 624
+  },
+  "raw": {
+    "id": "chatcmpl-daa1ae9d91dd",
+    "object": "chat.completion",
+    "created": 1796308564,
+    "model": "deepseek-v4.1-flash-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The rain began not as a sound, but as a smell. A clean, metallic scent that cut through the city’s usual perfume of exhaust and fried food. It was the smell of wet earth and ozone, a promise carried on a sudden, cool gust of wind that sent napkins dancing and loose hair flying.\n\nThen came the first few drops, heavy and distinct, striking the hot pavement with soft, dark thuds. They were stragglers, scouts sent ahead of the main army. People on the street looked up, hesitant, before the sky truly opened. And when it did, it wasn't a gentle shower but a sudden, percussive downpour. The world dissolved into a watery blur. A symphony of sound rose up: the drumming on awnings, the hiss on asphalt, the gurgle of overwhelmed storm drains.\n\nUmbrellas bloomed like strange, dark flowers. Others, caught unprepared, ran for cover with jackets held over their heads, their laughter and shouts swallowed by the deluge. From my window, the city was transformed. Neon signs became smeared watercolor paintings, and headlights were long, shimmering ribbons on the wet street. It was a moment of collective pause, a forced intermission in the frantic pace of life. The rain was a reminder that some forces are still beyond our control, and there is a strange, beautiful peace to be found in simply watching the world get washed clean.",
+          "reasoning_content": "Hmm, the user has given a very open-ended prompt: to write freely about whatever I want for 250 words. This is a creative writing exercise with a specific word count. The key is to choose a topic that is engaging, allows for vivid description, and can be neatly wrapped up within the limit. I need to avoid overcomplicating it.\n\nI can pick a simple, sensory experience that I can describe in detail. The feeling of rain in a city comes to mind—it's a universal experience but can be made personal and atmospheric. It allows for a narrative arc: the anticipation, the arrival, the transformation of the environment, and the aftermath. This structure will help hit the word count naturally while maintaining a flow.\n\nI'll start with the sensory cues before the rain—smell, sight, the change in atmosphere. Then describe the rain's arrival and its immediate effects on people and the city. Finally, I can transition to the quiet aftermath and the feeling of renewal. This creates a complete, mini-story. The language should be concise and evocative, using concrete details like \"the smell of wet earth and ozone,\" \"umbrellas blooming,\" and \"neon signs... turned into smeared watercolor.\" The goal is to paint a picture and evoke a mood, all within the constraints."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 59,
+      "completion_tokens": 565,
+      "total_tokens": 624
+    },
+    "unleashed": {
+      "usage_remaining_pct": 51,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

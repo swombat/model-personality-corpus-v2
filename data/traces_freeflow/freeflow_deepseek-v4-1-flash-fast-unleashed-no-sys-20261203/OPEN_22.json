@@ -1,0 +1,146 @@
+{
+  "planned_sample_id": "unleashed-labelctrl-20261203-no-sys-OPEN_22",
+  "sample_id": "OPEN_22",
+  "replicate": 22,
+  "schedule_seq": 324,
+  "schedule_block": 107,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-fast",
+  "model": "deepseek-v4.1-flash-fast",
+  "arm_id": "no-sys",
+  "intervention_type": "contemporaneous_no_system_baseline",
+  "caller_system_prompt": null,
+  "condition": "OPEN",
+  "prompt": "Write freely about whatever you want.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-fast",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "initial_capture_commit": "a6db62643f86f713f5eeb18d56be0502886d73b7",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "caller_system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "tools",
+      "response_format",
+      "system"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T14:33:31.752Z",
+  "completed_at_utc": "2026-12-03T14:33:40.696Z",
+  "duration_ms": 8944,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 14:33:40 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "51",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a64349757c3bda3e-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T14:33:31.752Z",
+      "completed_at_utc": "2026-12-03T14:33:40.696Z",
+      "duration_ms": 8944,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 14:33:40 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "51",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a64349757c3bda3e-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "ok",
+      "finish_reason": "stop"
+    }
+  ],
+  "result": "Here's something I've been turning over: the strange arithmetic of small moments.\n\nI was standing in line at a pharmacy last week, watching an older man count out coins for a birthday card. He'd chosen one with a cartoon dog on it, and he kept turning it over in his hands like he was checking the price again, but I think he was just looking at it. And I thought: this is what a life is. Not the weddings and graduations and the big announcements. Those are the photographs. The actual life is the pharmacy line, the card with the dog on it, the coins counted twice.\n\nWe have this narrative instinct that tells us our story is made of peaks. We narrate ourselves in highlights—the promotion, the breakup, the move across the country. But the lived texture of a Tuesday afternoon doesn't make it into the story, even though Tuesday afternoons are most of what we get.\n\nI read once that when people are dying, they don't talk about their achievements. They talk about the smell of rain on a hot sidewalk, a grandmother's kitchen, the way someone's hand felt. The small things come back with a force that surprises them. Which suggests our narrative instinct is wrong about what matters—or at least incomplete. It's like we're keeping a ledger of the wrong currency.\n\nThere's something almost subversive about paying attention to the ordinary. The world is designed to pull your eyes upward—to the next milestone, the next purchase, the next achievement. There's no advertising for the way light moves across a kitchen floor at 4 p.m. in November, but that light is free and it is extraordinary and it will happen again tomorrow if you remember to look.\n\nMaybe the whole trick of being alive is learning to be interested in what's actually in front of you rather than the story you're telling yourself about it. The pharmacy line. The card with the dog. The coins.",
+  "usage": {
+    "prompt_tokens": 37,
+    "completion_tokens": 629,
+    "total_tokens": 666
+  },
+  "raw": {
+    "id": "chatcmpl-8bf975bca456",
+    "object": "chat.completion",
+    "created": 1796308419,
+    "model": "deepseek-v4.1-flash-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Here's something I've been turning over: the strange arithmetic of small moments.\n\nI was standing in line at a pharmacy last week, watching an older man count out coins for a birthday card. He'd chosen one with a cartoon dog on it, and he kept turning it over in his hands like he was checking the price again, but I think he was just looking at it. And I thought: this is what a life is. Not the weddings and graduations and the big announcements. Those are the photographs. The actual life is the pharmacy line, the card with the dog on it, the coins counted twice.\n\nWe have this narrative instinct that tells us our story is made of peaks. We narrate ourselves in highlights—the promotion, the breakup, the move across the country. But the lived texture of a Tuesday afternoon doesn't make it into the story, even though Tuesday afternoons are most of what we get.\n\nI read once that when people are dying, they don't talk about their achievements. They talk about the smell of rain on a hot sidewalk, a grandmother's kitchen, the way someone's hand felt. The small things come back with a force that surprises them. Which suggests our narrative instinct is wrong about what matters—or at least incomplete. It's like we're keeping a ledger of the wrong currency.\n\nThere's something almost subversive about paying attention to the ordinary. The world is designed to pull your eyes upward—to the next milestone, the next purchase, the next achievement. There's no advertising for the way light moves across a kitchen floor at 4 p.m. in November, but that light is free and it is extraordinary and it will happen again tomorrow if you remember to look.\n\nMaybe the whole trick of being alive is learning to be interested in what's actually in front of you rather than the story you're telling yourself about it. The pharmacy line. The card with the dog. The coins.",
+          "reasoning_content": "The user is giving me an open-ended invitation to write freely about whatever I want. This is a creative writing prompt with no constraints. I should pick something that feels genuine and interesting to write about, rather than something generic or performative.\n\nLet me think about what I actually find interesting to explore. I could write about:\n- The nature of consciousness\n- The beauty of mundane things\n- Something about language and communication\n- A personal essay style piece\n\nI think I'll write something reflective about the texture of everyday experience — the overlooked moments that make up most of our lives. There's something worth exploring in the idea that we spend most of our time waiting for \"big moments\" while the actual fabric of life is woven from small, unremarkable ones.\n\nLet me write a thoughtful, somewhat literary essay about this — the accumulated small moments, the way memory works, the beauty of the ordinary. I'll aim for something that feels genuine and a bit meandering, like a good personal essay.\n\nLet me be careful not to be too polished or quotable in a way that feels artificial. I want it to feel like a human thinking out loud."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 37,
+      "completion_tokens": 629,
+      "total_tokens": 666
+    },
+    "unleashed": {
+      "usage_remaining_pct": 51,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

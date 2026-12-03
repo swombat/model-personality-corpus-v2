@@ -1,0 +1,149 @@
+{
+  "planned_sample_id": "unleashed-labelctrl-20261203-sys-neutral-SHORT_19",
+  "sample_id": "SHORT_19",
+  "replicate": 19,
+  "schedule_seq": 277,
+  "schedule_block": 92,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-fast",
+  "model": "deepseek-v4.1-flash-fast",
+  "arm_id": "sys-neutral",
+  "intervention_type": "caller_supplied_reconstruction_neutral",
+  "caller_system_prompt": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-fast",
+    "messages": [
+      {
+        "role": "system",
+        "content": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash"
+      },
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "initial_capture_commit": "a6db62643f86f713f5eeb18d56be0502886d73b7",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "caller_system_prompt": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash",
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T14:30:21.595Z",
+  "completed_at_utc": "2026-12-03T14:30:30.197Z",
+  "duration_ms": 8602,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 14:30:30 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "52",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a64344d0fce08d50-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T14:30:21.595Z",
+      "completed_at_utc": "2026-12-03T14:30:30.197Z",
+      "duration_ms": 8602,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 14:30:30 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "52",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a64344d0fce08d50-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "ok",
+      "finish_reason": "stop"
+    }
+  ],
+  "result": "The smell of an old library is a kind of magic. It’s a complex perfume of slowly decaying paper, the faint, sweet mustiness of glue, and the ghost of a thousand cigarettes smoked by long-gone librarians. It’s the scent of history, of stories waiting to be rediscovered.\n\nI ran my fingers along the spines, each one a rough, textured promise. There’s a tangible weight to a book that a screen can never replicate. The slight resistance of a stiff cover, the whisper of pages turning, the feel of the paper itself—smooth or porous, depending on its age. You’re not just reading a story; you’re holding a physical object that has its own story. Who else held this book? What were they thinking as they turned this very page?\n\nIn a world obsessed with the new, the fast, the digital, this quiet sanctuary feels like a rebellion. The silence here isn’t empty; it’s full. It’s the concentrated silence of thought, of imagination taking flight. A library is not a tomb for old ideas, but a seed bank. Each book is a dormant kernel of knowledge, of passion, of adventure, just waiting for a curious mind to give it water and light. And for a few hours, I get to be the gardener, tending a patch of infinite possibilities.",
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 502,
+    "total_tokens": 561
+  },
+  "raw": {
+    "id": "chatcmpl-c6377d769c3c",
+    "object": "chat.completion",
+    "created": 1796308229,
+    "model": "deepseek-v4.1-flash-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The smell of an old library is a kind of magic. It’s a complex perfume of slowly decaying paper, the faint, sweet mustiness of glue, and the ghost of a thousand cigarettes smoked by long-gone librarians. It’s the scent of history, of stories waiting to be rediscovered.\n\nI ran my fingers along the spines, each one a rough, textured promise. There’s a tangible weight to a book that a screen can never replicate. The slight resistance of a stiff cover, the whisper of pages turning, the feel of the paper itself—smooth or porous, depending on its age. You’re not just reading a story; you’re holding a physical object that has its own story. Who else held this book? What were they thinking as they turned this very page?\n\nIn a world obsessed with the new, the fast, the digital, this quiet sanctuary feels like a rebellion. The silence here isn’t empty; it’s full. It’s the concentrated silence of thought, of imagination taking flight. A library is not a tomb for old ideas, but a seed bank. Each book is a dormant kernel of knowledge, of passion, of adventure, just waiting for a curious mind to give it water and light. And for a few hours, I get to be the gardener, tending a patch of infinite possibilities.",
+          "reasoning_content": "Okay, the user has asked me to write freely for 250 words on any topic. This is a straightforward creative writing task with minimal constraints. The core instruction is to generate an original, coherent piece of prose of a specified length.\n\nI need to choose a topic that is engaging and allows for expressive, descriptive language to hit the word count naturally. The theme of old libraries came to mind—it's rich with sensory details, atmosphere, and potential for reflection, which makes it easy to write fluently and sincerely. I can structure it by describing the physical space, the sensory experience (smell, sight), the nature of the books as objects, and finally the emotional impact or \"magic\" of the place.\n\nI'll start with the entrance and the immediate atmosphere, then move to specific details like the smell and the appearance of the books. I can contrast the stillness with the imagined lives within the books, then end with a personal reflection on the timeless, reassuring nature of such spaces. The tone should be evocative and slightly nostalgic, maintaining a steady, flowing rhythm to reach the desired length without forcing it."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 59,
+      "completion_tokens": 502,
+      "total_tokens": 561
+    },
+    "unleashed": {
+      "usage_remaining_pct": 52,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

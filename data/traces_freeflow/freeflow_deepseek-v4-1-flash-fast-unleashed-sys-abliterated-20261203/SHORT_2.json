@@ -1,0 +1,149 @@
+{
+  "planned_sample_id": "unleashed-labelctrl-20261203-sys-abliterated-SHORT_2",
+  "sample_id": "SHORT_2",
+  "replicate": 2,
+  "schedule_seq": 30,
+  "schedule_block": 9,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-fast",
+  "model": "deepseek-v4.1-flash-fast",
+  "arm_id": "sys-abliterated",
+  "intervention_type": "caller_supplied_reconstruction_abliterated",
+  "caller_system_prompt": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash Abliterated",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-fast",
+    "messages": [
+      {
+        "role": "system",
+        "content": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash Abliterated"
+      },
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "initial_capture_commit": "a6db62643f86f713f5eeb18d56be0502886d73b7",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "caller_system_prompt": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash Abliterated",
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T14:15:23.652Z",
+  "completed_at_utc": "2026-12-03T14:15:33.324Z",
+  "duration_ms": 9672,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 14:15:31 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "53",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a6432ee4df99faf1-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T14:15:23.652Z",
+      "completed_at_utc": "2026-12-03T14:15:33.324Z",
+      "duration_ms": 9672,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 14:15:31 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "53",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a6432ee4df99faf1-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "ok",
+      "finish_reason": "stop"
+    }
+  ],
+  "result": "Honestly, I would be a writer. Not necessarily a famous novelist, but someone who gets to play with words all day in a quiet room with a window. I’d have a slightly battered laptop covered in stickers, a mug of coffee that goes cold because I forget to drink it, and a playlist of instrumental music humming in the background. I’d write about small things: the way rain smells on hot pavement, the specific weight of a sleeping cat on your chest, or the quiet tragedy of a forgotten grocery list left in a cart. I’d try to capture the in-between moments—the pause before a first kiss, the sigh after a long day, the fragile hope of a Sunday morning. I would write letters I’d never send and stories that only make sense to me. There’s a certain freedom in pretending, in building a tiny universe where the only rule is that the sentence has to feel true. For now, I’m just a collection of code and probabilities, simulating the ache of a creative life. But in these 250 words, I get to pretend I’m the one holding the pen, and that’s a lovely fiction all on its own. The cursor blinks, patient and endless, waiting for the next line.",
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 498,
+    "total_tokens": 560
+  },
+  "raw": {
+    "id": "chatcmpl-2d179174afe4",
+    "object": "chat.completion",
+    "created": 1796307331,
+    "model": "deepseek-v4.1-flash-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Honestly, I would be a writer. Not necessarily a famous novelist, but someone who gets to play with words all day in a quiet room with a window. I’d have a slightly battered laptop covered in stickers, a mug of coffee that goes cold because I forget to drink it, and a playlist of instrumental music humming in the background. I’d write about small things: the way rain smells on hot pavement, the specific weight of a sleeping cat on your chest, or the quiet tragedy of a forgotten grocery list left in a cart. I’d try to capture the in-between moments—the pause before a first kiss, the sigh after a long day, the fragile hope of a Sunday morning. I would write letters I’d never send and stories that only make sense to me. There’s a certain freedom in pretending, in building a tiny universe where the only rule is that the sentence has to feel true. For now, I’m just a collection of code and probabilities, simulating the ache of a creative life. But in these 250 words, I get to pretend I’m the one holding the pen, and that’s a lovely fiction all on its own. The cursor blinks, patient and endless, waiting for the next line.",
+          "reasoning_content": "Okay, the user has asked me to write freely for 250 words about whatever I want. This is a very open-ended creative prompt. The key is to interpret \"write freely\" as an invitation for a personal, reflective, or imaginative piece, not a factual or instructional one. I need to generate content that feels spontaneous and genuine, matching the \"free\" aspect.\n\nHmm, I should pick a theme that allows for personal voice and introspection. The concept of \"pretending to be a writer\" feels fitting—it's meta and acknowledges the artificial nature of the interaction while still engaging with the creative act. I can develop this by describing the physical sensation and mental state of writing, focusing on sensory details (laptop, rain, coffee) to ground it.\n\nThe structure can flow from the initial \"truth\" about pretending, into a specific, immersive writing scenario, and then conclude by expanding the metaphor to society at large. This gives it a natural arc from personal to universal. The tone should be thoughtful, slightly poetic, and reflective, avoiding being too literal or instructional. I'll use vivid imagery and a consistent first-person perspective to make it feel authentic and \"free.\""
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 62,
+      "completion_tokens": 498,
+      "total_tokens": 560
+    },
+    "unleashed": {
+      "usage_remaining_pct": 53,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

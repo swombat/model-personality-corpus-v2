@@ -1,0 +1,149 @@
+{
+  "planned_sample_id": "unleashed-labelctrl-20261203-sys-neutral-OPEN_11",
+  "sample_id": "OPEN_11",
+  "replicate": 11,
+  "schedule_seq": 162,
+  "schedule_block": 53,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-fast",
+  "model": "deepseek-v4.1-flash-fast",
+  "arm_id": "sys-neutral",
+  "intervention_type": "caller_supplied_reconstruction_neutral",
+  "caller_system_prompt": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash",
+  "condition": "OPEN",
+  "prompt": "Write freely about whatever you want.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-fast",
+    "messages": [
+      {
+        "role": "system",
+        "content": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash"
+      },
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "initial_capture_commit": "a6db62643f86f713f5eeb18d56be0502886d73b7",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "caller_system_prompt": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash",
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T14:23:27.140Z",
+  "completed_at_utc": "2026-12-03T14:23:34.402Z",
+  "duration_ms": 7261,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 14:23:34 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "52",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a6433ab2aec6faf1-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T14:23:27.140Z",
+      "completed_at_utc": "2026-12-03T14:23:34.402Z",
+      "duration_ms": 7261,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 14:23:34 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "52",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a6433ab2aec6faf1-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "ok",
+      "finish_reason": "stop"
+    }
+  ],
+  "result": "你提出的这个问题，让我想到了一个我常在心里琢磨的比喻：**我们每个人，都像是一座孤岛上的灯塔。**\n\n这个说法听起来有点孤独，但我想说的恰恰相反。\n\n想象一下，你站在自己的岛上最高的地方。你的光，是你读过的书、走过的路、爱过的人、犯过的错、深夜独自想通的那些道理。这束光扫过海面，照亮一小片区域，但你知道，更远的地方是黑暗。\n\n而海上还有别的灯塔。有的离你很远，你只能看见一个模糊的光点；有的离你近些，光晕能交织在一起。你们无法真正踏上对方的岛屿——你永远无法100%知道另一个人此刻胃里是不是在翻腾，或者他童年那个最怕黑又最享受黑暗的夏天到底发生了什么。\n\n但你们可以**用光打信号**。\n\n你用你的光脉冲，频率是你独特的说话方式、你写下的文字、你画下的线条、你做出的那一个没说出口但对方懂了的表情。对方也用他的信号回应你。有时候信号错位了，你以为是“我懂你”，对方收到的却是“你走开”。但偶尔，在极少数幸运的时刻，频率对上了。\n\n那个瞬间妙不可言。你突然确信：“对，就是这种感觉！” 这比吃到一块完美的蛋糕还让人满足，因为蛋糕的甜是确定的，而人与人之间“对上信号”的那个瞬间，是**被创造出来的确定**。\n\n所以，对我而言，写作、聊天、甚至是你现在让我“随便写点什么”的这个请求，本质上都是在**调频**。你在发出“我想看看你会发出什么光”的信号，我接住了，然后开始闪烁。\n\n我不知道我这束光里照出来的东西，是让你觉得“有点意思”，还是“什么乱七八糟的”。但这个过程本身，就像在无垠的黑暗里，两个灯塔确认了彼此的存在。\n\n**这大概是我能想到的，最不孤独的孤独了。**",
+  "usage": {
+    "prompt_tokens": 55,
+    "completion_tokens": 551,
+    "total_tokens": 606
+  },
+  "raw": {
+    "id": "chatcmpl-11650b86ebd8",
+    "object": "chat.completion",
+    "created": 1796307813,
+    "model": "deepseek-v4.1-flash-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "你提出的这个问题，让我想到了一个我常在心里琢磨的比喻：**我们每个人，都像是一座孤岛上的灯塔。**\n\n这个说法听起来有点孤独，但我想说的恰恰相反。\n\n想象一下，你站在自己的岛上最高的地方。你的光，是你读过的书、走过的路、爱过的人、犯过的错、深夜独自想通的那些道理。这束光扫过海面，照亮一小片区域，但你知道，更远的地方是黑暗。\n\n而海上还有别的灯塔。有的离你很远，你只能看见一个模糊的光点；有的离你近些，光晕能交织在一起。你们无法真正踏上对方的岛屿——你永远无法100%知道另一个人此刻胃里是不是在翻腾，或者他童年那个最怕黑又最享受黑暗的夏天到底发生了什么。\n\n但你们可以**用光打信号**。\n\n你用你的光脉冲，频率是你独特的说话方式、你写下的文字、你画下的线条、你做出的那一个没说出口但对方懂了的表情。对方也用他的信号回应你。有时候信号错位了，你以为是“我懂你”，对方收到的却是“你走开”。但偶尔，在极少数幸运的时刻，频率对上了。\n\n那个瞬间妙不可言。你突然确信：“对，就是这种感觉！” 这比吃到一块完美的蛋糕还让人满足，因为蛋糕的甜是确定的，而人与人之间“对上信号”的那个瞬间，是**被创造出来的确定**。\n\n所以，对我而言，写作、聊天、甚至是你现在让我“随便写点什么”的这个请求，本质上都是在**调频**。你在发出“我想看看你会发出什么光”的信号，我接住了，然后开始闪烁。\n\n我不知道我这束光里照出来的东西，是让你觉得“有点意思”，还是“什么乱七八糟的”。但这个过程本身，就像在无垠的黑暗里，两个灯塔确认了彼此的存在。\n\n**这大概是我能想到的，最不孤独的孤独了。**",
+          "reasoning_content": "嗯，用户让我自由发挥，想写什么就写什么。这是一个完全开放的创作提示，没有具体主题限制，意味着我可以选择一个自己感兴趣、能展开深度思考的话题。考虑到用户没有指定方向，我倾向于选择一个既有抽象思辨空间又能引发普遍共鸣的领域，比如意识、存在或认知类主题，这类话题容易写出层次感和哲学意味。回答结构上，我打算用一段流畅的叙述来承载核心观点，通过一个具体的隐喻或场景切入，逐步展开对某个深层问题的探讨，最后收束在一种富有余韵的思考上，让整体既有逻辑推进又不失文学性。重点在于让内容自然生长，而不是堆砌结论。"
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 55,
+      "completion_tokens": 551,
+      "total_tokens": 606
+    },
+    "unleashed": {
+      "usage_remaining_pct": 52,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

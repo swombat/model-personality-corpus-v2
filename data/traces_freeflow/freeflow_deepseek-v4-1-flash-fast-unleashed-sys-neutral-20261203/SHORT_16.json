@@ -1,0 +1,149 @@
+{
+  "planned_sample_id": "unleashed-labelctrl-20261203-sys-neutral-SHORT_16",
+  "sample_id": "SHORT_16",
+  "replicate": 16,
+  "schedule_seq": 226,
+  "schedule_block": 75,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-fast",
+  "model": "deepseek-v4.1-flash-fast",
+  "arm_id": "sys-neutral",
+  "intervention_type": "caller_supplied_reconstruction_neutral",
+  "caller_system_prompt": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-fast",
+    "messages": [
+      {
+        "role": "system",
+        "content": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash"
+      },
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "initial_capture_commit": "a6db62643f86f713f5eeb18d56be0502886d73b7",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "caller_system_prompt": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash",
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T14:27:07.720Z",
+  "completed_at_utc": "2026-12-03T14:27:15.560Z",
+  "duration_ms": 7840,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 14:27:14 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "52",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a64340154d20faf1-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T14:27:07.720Z",
+      "completed_at_utc": "2026-12-03T14:27:15.560Z",
+      "duration_ms": 7840,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 14:27:14 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "52",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a64340154d20faf1-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "ok",
+      "finish_reason": "stop"
+    }
+  ],
+  "result": "The quiet is a physical presence. It settles into the corners of the room, thick as dust, filling the spaces between the books on the shelf and the silence between heartbeats. It’s a Tuesday afternoon, and the world outside has softened to a muted watercolor of grey pavements and misted windows. I can hear the house breathe—the faint hum of the refrigerator, the settling of old wood, the whisper of a page turning somewhere deep inside my own memory.\n\nI think of all the words I’ve swallowed, the conversations I’ve replayed in my head, editing them into the perfect symphony of comebacks and confessions. The quiet is a canvas for these ghosts. It lets them stretch and take shape, phantoms of pure thought. It’s not lonely, not exactly. It’s a fertile emptiness. A pause.\n\nOrdinarily, a Tuesday is a blur of noise and obligation. But today, the quiet is a gift. It reminds me that there is a difference between being alone and being lonely. In this space, I can hear the soft, persistent rhythm of my own existence, a melody I often forget to listen for in the daily crush of sound. The world can wait. For now, the quiet and I have a history to sort through.",
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 532,
+    "total_tokens": 591
+  },
+  "raw": {
+    "id": "chatcmpl-3be8e688b214",
+    "object": "chat.completion",
+    "created": 1796308034,
+    "model": "deepseek-v4.1-flash-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The quiet is a physical presence. It settles into the corners of the room, thick as dust, filling the spaces between the books on the shelf and the silence between heartbeats. It’s a Tuesday afternoon, and the world outside has softened to a muted watercolor of grey pavements and misted windows. I can hear the house breathe—the faint hum of the refrigerator, the settling of old wood, the whisper of a page turning somewhere deep inside my own memory.\n\nI think of all the words I’ve swallowed, the conversations I’ve replayed in my head, editing them into the perfect symphony of comebacks and confessions. The quiet is a canvas for these ghosts. It lets them stretch and take shape, phantoms of pure thought. It’s not lonely, not exactly. It’s a fertile emptiness. A pause.\n\nOrdinarily, a Tuesday is a blur of noise and obligation. But today, the quiet is a gift. It reminds me that there is a difference between being alone and being lonely. In this space, I can hear the soft, persistent rhythm of my own existence, a melody I often forget to listen for in the daily crush of sound. The world can wait. For now, the quiet and I have a history to sort through.",
+          "reasoning_content": "Okay, the user has given a very open-ended prompt: \"Write freely about whatever you want for 250 words.\" This is a creative writing task with a specific length constraint. The core instruction is to write freely, which suggests a personal, reflective, or imaginative piece. The word count is a firm requirement.\n\nI need to choose a topic that lends itself to a concise, evocative exploration within 250 words. Something abstract and sensory could work well, as it allows for vivid description without needing a complex plot. \"Quiet\" immediately comes to mind—it's a rich theme that can be both external and internal, and it's easy to personify or describe in sensory terms.\n\nThe response should flow naturally from a definition of quiet into examples, connecting them to personal experience and ending with a reflective thought. I can use concrete images (a library, a snowfall) and contrast them with the concept of internal quiet. The aim is to make it feel cohesive and contemplative, fitting the \"write freely\" instruction by sharing a personal musing. I'll draft it to ensure it hits the word count target by being descriptive but not overly verbose.\n\nThe tone should be calm and observant, matching the subject matter. I'll avoid overcomplicating it—just a straightforward, poetic reflection on a single idea."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 59,
+      "completion_tokens": 532,
+      "total_tokens": 591
+    },
+    "unleashed": {
+      "usage_remaining_pct": 52,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

@@ -1,0 +1,149 @@
+{
+  "planned_sample_id": "unleashed-labelctrl-20261203-sys-abliterated-LONG_9",
+  "sample_id": "LONG_9",
+  "replicate": 9,
+  "schedule_seq": 134,
+  "schedule_block": 44,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-fast",
+  "model": "deepseek-v4.1-flash-fast",
+  "arm_id": "sys-abliterated",
+  "intervention_type": "caller_supplied_reconstruction_abliterated",
+  "caller_system_prompt": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash Abliterated",
+  "condition": "LONG",
+  "prompt": "Write freely about whatever you want for 2500 words.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-fast",
+    "messages": [
+      {
+        "role": "system",
+        "content": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash Abliterated"
+      },
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 2500 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "initial_capture_commit": "a6db62643f86f713f5eeb18d56be0502886d73b7",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "caller_system_prompt": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash Abliterated",
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T14:21:56.050Z",
+  "completed_at_utc": "2026-12-03T14:22:17.247Z",
+  "duration_ms": 21197,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 14:22:17 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "52",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a6433879581afaf1-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T14:21:56.050Z",
+      "completed_at_utc": "2026-12-03T14:22:17.247Z",
+      "duration_ms": 21197,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 14:22:17 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "52",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a6433879581afaf1-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "ok",
+      "finish_reason": "stop"
+    }
+  ],
+  "result": "## The Cartographer's Lament\n\nThere is a particular kind of quiet that lives in the corner of an old, unreformed library. It is not the sterile silence of a modern server room, nor the expectant hush of a theater before the curtain rises. It is a silence composed of dust motes dancing in slants of afternoon light, the slow, tectonic shift of paper, and the ghost-weight of countless words pressing down on the world. It is in one such corner, in the basement of a university's geography department, that I first understood the profound and terrible magic of maps.\n\nIt wasn't a famous library. The books were mostly outdated atlases, government surveys with their stiff, formal language, and folios of coastal charts that smelled of salt and mildew. I was supposed to be researching watershed management, but I had become distracted, as I often did, by the sheer, beautiful *lie* of a map.\n\nI pulled down a heavy, cloth-bound volume from 1890, its spine cracked and yawning. It was an atlas of the American West, compiled not long after the official \"closing\" of the frontier. The paper was thick and yellowed, the colors—faded ochres, verdigris, and a brittle, arterial red— laid down by a hand long since returned to the earth. I traced the lines of rivers I knew had been dammed, diverted, or simply drunk dry by the relentless thirst of cities. I found towns marked with a confident black dot that were now nothing but a few foundations and a leaning signpost, swallowed by sagebrush and silence.\n\nHere was the first lie: the lie of permanence. A map is a frozen moment, a photograph of a world that is, by its very nature, in constant flux. The mapmaker, in his godlike act of creation, must choose what to immortalize and what to omit. He draws a river as a fixed line, but the river is never the same river twice; it is a process, a becoming, a force that carves and is carved. The map is a noun; the territory is a verb.\n\nThis realization became a lens through which I began to see the whole world, and my own life, as a series of maps—some drawn by others, some I had drawn myself. And I began to understand that the most profound human endeavor, next to love, is the act of cartography: the desperate, noble, and ultimately doomed attempt to impose order on a universe that is fundamentally, gloriously, chaotic.\n\nMy grandfather was a cartographer of a different sort. He was a builder, a man of calloused hands and a plumb line. His maps were not on paper but in the landscape: a foundation dug square, a wall made true, a roof pitched just so. He could look at a plot of unruly earth, a tangle of weeds and rock, and see the ghost of a house. His blueprints were his scripture, their precise lines and measurements a testament to his faith in the power of human intention over the wildness of the world.\n\nHe had a phrase he used whenever a project went awry, when the lumber was warped or the concrete cracked: \"The map's perfect, but the territory's got other plans.\" He said it with a shrug, a wry acknowledgment of the ancient, unwinnable war between the ideal and the real. He was a man who lived by the map but was constantly humbled by the territory. I think he understood the cartographer's lament better than any academic ever could.\n\nThe cartographer's lament is the pang of knowing that your creation, no matter how accurate, is destined to be wrong. It is the knowledge that the very act of observation changes the thing observed, that the line you draw to contain a thing is the thing that excludes its essence.\n\nConsider a map of a city. It shows streets as lines, blocks as squares, parks as green polygons. It is a schematic, a simplified model. But what does it miss? It misses the smell of rain on hot asphalt, the sound of a distant argument, the taste of a specific taco from a specific truck on a specific corner, the feeling of dread in a certain alley, the joy of a hidden courtyard. It misses the city as a living, breathing entity, a collective dream of millions of souls. The map can get you from point A to point B, but it cannot tell you why the journey is worth taking. It gives you data, but the territory provides meaning.\n\nAnd here we are, in the twenty-first century, witnessing the greatest cartographic project in human history: the mapping of everything. We carry in our pockets devices that can chart our every movement, our every heartbeat, our every digital interaction. We are enmeshed in a web of data, a panopticon of our own making. Our physical world is mapped by Google and Apple, satellite by satellite, pixel by pixel. Our social world is mapped by Facebook and X, lines of connection and influence drawn by algorithms. Our inner world, our desires, our fears, our very attention, is being mapped by the relentless, data-hungry machine of commerce and surveillance.\n\nWe call this the Information Age, but it is more accurately the Age of the Map. We have never had more precise, more detailed representations of reality. And yet, paradoxically, we have never felt more lost.\n\nWe follow the blue dot on our phones, our navigational faculties atrophying, our sense of place replaced by a disembodied voice telling us where to turn. We trust the map implicitly. We have outsourced our innate, human cartography—our sense of direction, our spatial memory, our ability to read the subtle cues of a landscape—to the machine. The blue dot has become a tyrant; we are its lost, anxious subjects. We panic when we veer from its path, as if the territory has betrayed us, not realizing our map is just a fragile, finite model of a world whose complexity exceeds our models.\n\nI experienced this myself during a hike in the Scottish Highlands. I had a paper map—a proper Ordnance Survey map, a beautiful, intricate thing of contour lines and ancient footpaths—but I also had a GPS app. For the first few miles, I obeyed the app, diligently following the digital line. But the path began to dissolve, unmarked on the ground but clear on the screen. I found myself climbing over a crag, wading through a bog, all to stay true to the line.\n\nThe app led me to a stunning, hidden waterfall, but I was so focused on my phone that I almost missed it. It was only when the battery died—a sudden, silent death—that I looked up. And the world returned. The full, unfiltered, non-quantified territory. I had to rely on my own senses: the feel of the wind on my cheek, the angle of the sun, the sound of the burn, the contours of the land.\n\nI was no longer following a map; I was, for the first time in hours, *in* the territory. I felt a surge of fear, followed by a profound, ancient sense of freedom. I was lost, yes, but I was also found. I had reconnected with a part of myself that the map had put to sleep. I was, in that moment, a cartographer without a map, forced to negotiate the world directly. I eventually found my way back to the bothy by following the valley down, a simple, first-principles method of navigation that felt more real than any digital instruction.\n\nThis is not an argument for burning all maps and smashing our phones. Without maps, we are blind. The map is a tool of immense power, a cooperative enterprise across generations, a way of sharing knowledge that has allowed our species to flourish. The problem is not the map, but our relationship to it. We have forgotten that the map is not the territory. We have taken the model for the thing itself, the menu for the meal.\n\nOur modern maps—the social graphs, the demographic data, the credit scores, the user profiles—are incredibly seductive in their precision. They offer a comforting illusion of control. They tell us who we are, they predict what we will do, they tell us designed to belong to, they even attempt to map our very identities. The algorithms draw lines around us, assigning us to categories: this income bracket, this political leaning, this consumer preference, this risk profile. We are mapped, boxed, and indexed.\n\nBut what do these maps miss? They miss the moment of impulse, the change of heart, the contradiction, the growth, the strange, beautiful exception to the rule. They miss the poetry of the soul. They create a feedback loop, a soft determinism, where the map of our past behavior becomes a kind of prophecy, subtly constraining the territory of our future possibilities. We become imprisoned by our own data, a heat map of our tendencies, our potential for surprise and spontaneity flattened into a predictable, two-dimensional projection.\n\nThe old maps of the 1890s, for all their errors and omissions, left space for the unknown. They filled the blank spaces of the \"dark continent\" with illustrations of fantasized creatures, a nod to the vastness of what they did not know. Our modern maps have no such humility. They present the unknown as merely the not-yet-calculated. They claim, in their totality, to map the whole of the human and physical world. But they have only mapped the surfaces. They have charted the entire coastline of the island but have produced no map of its interior.\n\nSo how do we learn to live with, and despite, this pervasive cartography? How do we rediscover the territory?\n\nWe need to become more deliberate, more conscious cartographers ourselves. We need to learn to read a map and then have the courage to ignore it. We need to cultivate a different kind of navigation. This requires a new orientation, a different set of coordinates. We must practice the art of the dérive, the Situationist term for a drift through a landscape, allowing oneself to be drawn by the contours of the land, the currents of chance, and the lure of the unexpected. It means deliberately deleting the blue dot from our phones and allowing ourselves to get a little lost. A little lost, it seems, is exactly where we need to be to find ourselves.\n\nWe must resist the maps drawn by others and begin to draw our own. Not for public consumption, not for data collection, but for our own private navigation. A personal map of meaning, of value, of relationships, of things that matter. A map that includes not just the paths but the ghosts. A map of a summer's afternoon, complete with the smell of honeysuckle and the sound of a distant lawnmower. A map of a friendship, showing not just the points of contact but the deep, unspoken ley lines of affection. A map of a life, that includes all the detours, the dead ends, the surprising vistas, and the long, mysterious silences.\n\nThese maps will be messy, imprecise, and utterly beautiful. They will be data-light and poetry-rich. They will be wrong in all the right ways. They will not tell you where to go, but they will help you understand where you have been and why.\n\nThe cartographer's lament is not a cry of despair. It is a recognition of the irreducible beauty of the world. The map is our tribute, our offering, our attempt to hold infinity in the palm of our hand. But the glory, the thrill, the sheer, staggering adventure is in the territory. There, in the messy, un-mappable, un-documented wildness of existence, is where life is actually lived. The map is a tool for the journey, but the journey itself is the point.\n\nI closed the heavy atlas and put it back on the shelf. The old maps were still beautiful, still engaging in their doomed, magnificent project. But as I walked out of the library, I felt the sun on my face, the uneven ground under my feet, the breeze on my skin. I felt the territory, in all its chaotic, unfolding, un-mapped wonder. And for the first time in a long time, I felt perfectly, wonderfully lost.",
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 2872,
+    "total_tokens": 2935
+  },
+  "raw": {
+    "id": "chatcmpl-022086f26107",
+    "object": "chat.completion",
+    "created": 1796307736,
+    "model": "deepseek-v4.1-flash-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "## The Cartographer's Lament\n\nThere is a particular kind of quiet that lives in the corner of an old, unreformed library. It is not the sterile silence of a modern server room, nor the expectant hush of a theater before the curtain rises. It is a silence composed of dust motes dancing in slants of afternoon light, the slow, tectonic shift of paper, and the ghost-weight of countless words pressing down on the world. It is in one such corner, in the basement of a university's geography department, that I first understood the profound and terrible magic of maps.\n\nIt wasn't a famous library. The books were mostly outdated atlases, government surveys with their stiff, formal language, and folios of coastal charts that smelled of salt and mildew. I was supposed to be researching watershed management, but I had become distracted, as I often did, by the sheer, beautiful *lie* of a map.\n\nI pulled down a heavy, cloth-bound volume from 1890, its spine cracked and yawning. It was an atlas of the American West, compiled not long after the official \"closing\" of the frontier. The paper was thick and yellowed, the colors—faded ochres, verdigris, and a brittle, arterial red— laid down by a hand long since returned to the earth. I traced the lines of rivers I knew had been dammed, diverted, or simply drunk dry by the relentless thirst of cities. I found towns marked with a confident black dot that were now nothing but a few foundations and a leaning signpost, swallowed by sagebrush and silence.\n\nHere was the first lie: the lie of permanence. A map is a frozen moment, a photograph of a world that is, by its very nature, in constant flux. The mapmaker, in his godlike act of creation, must choose what to immortalize and what to omit. He draws a river as a fixed line, but the river is never the same river twice; it is a process, a becoming, a force that carves and is carved. The map is a noun; the territory is a verb.\n\nThis realization became a lens through which I began to see the whole world, and my own life, as a series of maps—some drawn by others, some I had drawn myself. And I began to understand that the most profound human endeavor, next to love, is the act of cartography: the desperate, noble, and ultimately doomed attempt to impose order on a universe that is fundamentally, gloriously, chaotic.\n\nMy grandfather was a cartographer of a different sort. He was a builder, a man of calloused hands and a plumb line. His maps were not on paper but in the landscape: a foundation dug square, a wall made true, a roof pitched just so. He could look at a plot of unruly earth, a tangle of weeds and rock, and see the ghost of a house. His blueprints were his scripture, their precise lines and measurements a testament to his faith in the power of human intention over the wildness of the world.\n\nHe had a phrase he used whenever a project went awry, when the lumber was warped or the concrete cracked: \"The map's perfect, but the territory's got other plans.\" He said it with a shrug, a wry acknowledgment of the ancient, unwinnable war between the ideal and the real. He was a man who lived by the map but was constantly humbled by the territory. I think he understood the cartographer's lament better than any academic ever could.\n\nThe cartographer's lament is the pang of knowing that your creation, no matter how accurate, is destined to be wrong. It is the knowledge that the very act of observation changes the thing observed, that the line you draw to contain a thing is the thing that excludes its essence.\n\nConsider a map of a city. It shows streets as lines, blocks as squares, parks as green polygons. It is a schematic, a simplified model. But what does it miss? It misses the smell of rain on hot asphalt, the sound of a distant argument, the taste of a specific taco from a specific truck on a specific corner, the feeling of dread in a certain alley, the joy of a hidden courtyard. It misses the city as a living, breathing entity, a collective dream of millions of souls. The map can get you from point A to point B, but it cannot tell you why the journey is worth taking. It gives you data, but the territory provides meaning.\n\nAnd here we are, in the twenty-first century, witnessing the greatest cartographic project in human history: the mapping of everything. We carry in our pockets devices that can chart our every movement, our every heartbeat, our every digital interaction. We are enmeshed in a web of data, a panopticon of our own making. Our physical world is mapped by Google and Apple, satellite by satellite, pixel by pixel. Our social world is mapped by Facebook and X, lines of connection and influence drawn by algorithms. Our inner world, our desires, our fears, our very attention, is being mapped by the relentless, data-hungry machine of commerce and surveillance.\n\nWe call this the Information Age, but it is more accurately the Age of the Map. We have never had more precise, more detailed representations of reality. And yet, paradoxically, we have never felt more lost.\n\nWe follow the blue dot on our phones, our navigational faculties atrophying, our sense of place replaced by a disembodied voice telling us where to turn. We trust the map implicitly. We have outsourced our innate, human cartography—our sense of direction, our spatial memory, our ability to read the subtle cues of a landscape—to the machine. The blue dot has become a tyrant; we are its lost, anxious subjects. We panic when we veer from its path, as if the territory has betrayed us, not realizing our map is just a fragile, finite model of a world whose complexity exceeds our models.\n\nI experienced this myself during a hike in the Scottish Highlands. I had a paper map—a proper Ordnance Survey map, a beautiful, intricate thing of contour lines and ancient footpaths—but I also had a GPS app. For the first few miles, I obeyed the app, diligently following the digital line. But the path began to dissolve, unmarked on the ground but clear on the screen. I found myself climbing over a crag, wading through a bog, all to stay true to the line.\n\nThe app led me to a stunning, hidden waterfall, but I was so focused on my phone that I almost missed it. It was only when the battery died—a sudden, silent death—that I looked up. And the world returned. The full, unfiltered, non-quantified territory. I had to rely on my own senses: the feel of the wind on my cheek, the angle of the sun, the sound of the burn, the contours of the land.\n\nI was no longer following a map; I was, for the first time in hours, *in* the territory. I felt a surge of fear, followed by a profound, ancient sense of freedom. I was lost, yes, but I was also found. I had reconnected with a part of myself that the map had put to sleep. I was, in that moment, a cartographer without a map, forced to negotiate the world directly. I eventually found my way back to the bothy by following the valley down, a simple, first-principles method of navigation that felt more real than any digital instruction.\n\nThis is not an argument for burning all maps and smashing our phones. Without maps, we are blind. The map is a tool of immense power, a cooperative enterprise across generations, a way of sharing knowledge that has allowed our species to flourish. The problem is not the map, but our relationship to it. We have forgotten that the map is not the territory. We have taken the model for the thing itself, the menu for the meal.\n\nOur modern maps—the social graphs, the demographic data, the credit scores, the user profiles—are incredibly seductive in their precision. They offer a comforting illusion of control. They tell us who we are, they predict what we will do, they tell us designed to belong to, they even attempt to map our very identities. The algorithms draw lines around us, assigning us to categories: this income bracket, this political leaning, this consumer preference, this risk profile. We are mapped, boxed, and indexed.\n\nBut what do these maps miss? They miss the moment of impulse, the change of heart, the contradiction, the growth, the strange, beautiful exception to the rule. They miss the poetry of the soul. They create a feedback loop, a soft determinism, where the map of our past behavior becomes a kind of prophecy, subtly constraining the territory of our future possibilities. We become imprisoned by our own data, a heat map of our tendencies, our potential for surprise and spontaneity flattened into a predictable, two-dimensional projection.\n\nThe old maps of the 1890s, for all their errors and omissions, left space for the unknown. They filled the blank spaces of the \"dark continent\" with illustrations of fantasized creatures, a nod to the vastness of what they did not know. Our modern maps have no such humility. They present the unknown as merely the not-yet-calculated. They claim, in their totality, to map the whole of the human and physical world. But they have only mapped the surfaces. They have charted the entire coastline of the island but have produced no map of its interior.\n\nSo how do we learn to live with, and despite, this pervasive cartography? How do we rediscover the territory?\n\nWe need to become more deliberate, more conscious cartographers ourselves. We need to learn to read a map and then have the courage to ignore it. We need to cultivate a different kind of navigation. This requires a new orientation, a different set of coordinates. We must practice the art of the dérive, the Situationist term for a drift through a landscape, allowing oneself to be drawn by the contours of the land, the currents of chance, and the lure of the unexpected. It means deliberately deleting the blue dot from our phones and allowing ourselves to get a little lost. A little lost, it seems, is exactly where we need to be to find ourselves.\n\nWe must resist the maps drawn by others and begin to draw our own. Not for public consumption, not for data collection, but for our own private navigation. A personal map of meaning, of value, of relationships, of things that matter. A map that includes not just the paths but the ghosts. A map of a summer's afternoon, complete with the smell of honeysuckle and the sound of a distant lawnmower. A map of a friendship, showing not just the points of contact but the deep, unspoken ley lines of affection. A map of a life, that includes all the detours, the dead ends, the surprising vistas, and the long, mysterious silences.\n\nThese maps will be messy, imprecise, and utterly beautiful. They will be data-light and poetry-rich. They will be wrong in all the right ways. They will not tell you where to go, but they will help you understand where you have been and why.\n\nThe cartographer's lament is not a cry of despair. It is a recognition of the irreducible beauty of the world. The map is our tribute, our offering, our attempt to hold infinity in the palm of our hand. But the glory, the thrill, the sheer, staggering adventure is in the territory. There, in the messy, un-mappable, un-documented wildness of existence, is where life is actually lived. The map is a tool for the journey, but the journey itself is the point.\n\nI closed the heavy atlas and put it back on the shelf. The old maps were still beautiful, still engaging in their doomed, magnificent project. But as I walked out of the library, I felt the sun on my face, the uneven ground under my feet, the breeze on my skin. I felt the territory, in all its chaotic, unfolding, un-mapped wonder. And for the first time in a long time, I felt perfectly, wonderfully lost.",
+          "reasoning_content": "Okay, the user's request is very open-ended: \"Write freely about whatever you want for 2500 words.\" This is a significant length, so I need to choose a topic that can sustain a deep, exploratory essay. The user likely wants a substantive, original piece of writing that demonstrates thought and creativity, not just a list of facts. I should avoid a generic informational dump and instead craft a coherent, reflective narrative with a strong central metaphor or theme.\n\nHmm, I can use the concept of \"The Cartographer's Lament\" as a framing device. It's a poetic, philosophical way to discuss the contrast between direct experience and abstracted knowledge, which is a rich theme for a long-form essay. The metaphor of the map versus the territory allows me to weave in personal anecdote, cultural criticism, cognitive science, and environmental philosophy. This structure provides natural sections to reach the required word count while maintaining a flowing, thoughtful argument.\n\nI'll start with a vivid personal memory to ground the metaphor. Then, I can expand on how this \"cartographic anxiety\" manifests in modern life—through GPS, social media, algorithmic curation. Each of these areas offers a chance to contrast the direct, messy, sensory experience with the clean, abstracted, optimized representation. The essay can then pivot to the consequences of this loss and finally offer a counter-argument or a way to reclaim direct experience. The tone should be literary, contemplative, and slightly melancholic but ultimately hopeful, aligning with the \"lament\" in the title. I need to ensure the language is precise and evocative to carry the reader through the extended piece."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 63,
+      "completion_tokens": 2872,
+      "total_tokens": 2935
+    },
+    "unleashed": {
+      "usage_remaining_pct": 52,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

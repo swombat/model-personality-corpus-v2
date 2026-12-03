@@ -1,0 +1,146 @@
+{
+  "planned_sample_id": "unleashed-labelctrl-20261203-no-sys-SHORT_12",
+  "sample_id": "SHORT_12",
+  "replicate": 12,
+  "schedule_seq": 179,
+  "schedule_block": 59,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-fast",
+  "model": "deepseek-v4.1-flash-fast",
+  "arm_id": "no-sys",
+  "intervention_type": "contemporaneous_no_system_baseline",
+  "caller_system_prompt": null,
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-fast",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "initial_capture_commit": "a6db62643f86f713f5eeb18d56be0502886d73b7",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "caller_system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "tools",
+      "response_format",
+      "system"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T14:24:25.221Z",
+  "completed_at_utc": "2026-12-03T14:24:32.897Z",
+  "duration_ms": 7675,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 14:24:32 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "52",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a6433c1dace0b8cb-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T14:24:25.221Z",
+      "completed_at_utc": "2026-12-03T14:24:32.897Z",
+      "duration_ms": 7675,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 14:24:32 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "52",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a6433c1dace0b8cb-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "ok",
+      "finish_reason": "stop"
+    }
+  ],
+  "result": "The dust motes danced in the single shaft of afternoon sun, illuminating the forgotten corner of the used bookstore. That’s where I found it: a slim, leather-bound volume, its spine cracked and faded. It wasn't the title that caught my eye, but the inscription on the inside cover, written in a neat, looping cursive: *For my dearest Elara, may you always find magic in the margins. 1954.*\n\nI bought the book for two dollars. It felt like a rescue mission. That night, I didn't read the words on the page. Instead, I imagined Elara. Was she a young woman when she received it, her heart fluttering with the promise of a life together? Or was it a parting gift, a memory to hold onto? I pictured her reading it in a sunlit garden, or perhaps by a crackling fire, her fingers tracing the same worn edges mine now touched.\n\nThe book became a portal, not to a fictional world, but to a real, vanished life. It was a reminder that every object, no matter how seemingly insignificant, is a vessel for memory. We leave pieces of ourselves everywhere—in a scribbled note, a forgotten photograph, a book given with love. We are all, in a way, archivists of each other’s fleeting moments, and sometimes, the most profound stories are the ones we find hidden in the margins of someone else’s life.",
+  "usage": {
+    "prompt_tokens": 41,
+    "completion_tokens": 546,
+    "total_tokens": 587
+  },
+  "raw": {
+    "id": "chatcmpl-353662388d47",
+    "object": "chat.completion",
+    "created": 1796307872,
+    "model": "deepseek-v4.1-flash-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The dust motes danced in the single shaft of afternoon sun, illuminating the forgotten corner of the used bookstore. That’s where I found it: a slim, leather-bound volume, its spine cracked and faded. It wasn't the title that caught my eye, but the inscription on the inside cover, written in a neat, looping cursive: *For my dearest Elara, may you always find magic in the margins. 1954.*\n\nI bought the book for two dollars. It felt like a rescue mission. That night, I didn't read the words on the page. Instead, I imagined Elara. Was she a young woman when she received it, her heart fluttering with the promise of a life together? Or was it a parting gift, a memory to hold onto? I pictured her reading it in a sunlit garden, or perhaps by a crackling fire, her fingers tracing the same worn edges mine now touched.\n\nThe book became a portal, not to a fictional world, but to a real, vanished life. It was a reminder that every object, no matter how seemingly insignificant, is a vessel for memory. We leave pieces of ourselves everywhere—in a scribbled note, a forgotten photograph, a book given with love. We are all, in a way, archivists of each other’s fleeting moments, and sometimes, the most profound stories are the ones we find hidden in the margins of someone else’s life.",
+          "reasoning_content": "Hmm, the user wants me to write freely about any topic for 250 words. That's a very open-ended creative prompt. I need to choose a subject that allows for a flowing, descriptive, and reflective piece within that length. Something personal and slightly nostalgic could work well, giving room for vivid imagery and a natural narrative arc.\n\nI'm thinking of a quiet, sensory experience that contrasts with modern digital life. A forgotten object like an old book from a used bookstore seems perfect. It's a tangible item that can carry history and trigger imagination. I can describe the physical details—the smell, the texture—to ground the piece. Then, I can pivot to the imagined story of a previous owner, using a simple inscription to create a human connection across time. This structure lets me move from concrete description to a more abstract reflection on memory and the value of slow, tactile experiences.\n\nThe tone should be calm and slightly poetic but not overly flowery. I'll use first-person perspective to make it feel immediate and personal. The ending can circle back to the present moment, emphasizing the quiet fulfillment found in this small discovery, which ties the whole piece together thematically. I'll keep the sentences varied in length to create a pleasant rhythm."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 41,
+      "completion_tokens": 546,
+      "total_tokens": 587
+    },
+    "unleashed": {
+      "usage_remaining_pct": 52,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

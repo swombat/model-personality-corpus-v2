@@ -1,0 +1,149 @@
+{
+  "planned_sample_id": "unleashed-labelctrl-20261203-sys-neutral-MID_11",
+  "sample_id": "MID_11",
+  "replicate": 11,
+  "schedule_seq": 154,
+  "schedule_block": 51,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-fast",
+  "model": "deepseek-v4.1-flash-fast",
+  "arm_id": "sys-neutral",
+  "intervention_type": "caller_supplied_reconstruction_neutral",
+  "caller_system_prompt": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash",
+  "condition": "MID",
+  "prompt": "Write freely about whatever you want for 1000 words.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-fast",
+    "messages": [
+      {
+        "role": "system",
+        "content": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash"
+      },
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 1000 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "initial_capture_commit": "a6db62643f86f713f5eeb18d56be0502886d73b7",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "caller_system_prompt": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash",
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T14:23:00.012Z",
+  "completed_at_utc": "2026-12-03T14:23:10.445Z",
+  "duration_ms": 10433,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 14:23:10 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "52",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a6433a091e5cfaf1-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T14:23:00.012Z",
+      "completed_at_utc": "2026-12-03T14:23:10.445Z",
+      "duration_ms": 10433,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 14:23:10 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "52",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a6433a091e5cfaf1-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "ok",
+      "finish_reason": "stop"
+    }
+  ],
+  "result": "我盯着手机屏幕看了很久，其实什么也没看进去。拇指机械地向上滑动，一条条信息像流水线一样从眼前经过。窗外的天从灰蓝变成深蓝，我竟然一点都没察觉。\n\n直到手机提示电量不足，我才抬起头。屋子里安静得能听见冰箱压缩机嗡嗡作响。桌上那杯早上的咖啡还剩半杯，表面结了一层薄薄的膜。我突然意识到，这一天就这么过去了，而我什么也没做成。\n\n这种感觉最近越来越频繁。明明每天都在接收海量信息，却觉得脑子里空空的。记得小时候，一个下午能看完一本小说，那种沉浸在故事里的感觉，好像已经很久没有过了。现在读书，读两页就想摸手机，总觉得有什么消息在等着我。其实根本没人找我。\n\n上个月回老家，在我妈的书柜里翻到一本旧版的《围城》。扉页上写着“1998年购于新华书店”，字迹已经有些模糊。我坐在客厅的旧沙发上翻了几页，竟然一口气看了半个多小时。我妈从厨房出来看见，笑着说：“你小时候最烦看书了，让你写个作文跟要命似的。”\n\n我愣了一下。是啊，那时候我明明最讨厌读书。什么时候变成现在这样，不刷手机就浑身难受，真拿起书又静不下心来？\n\n说起来也奇怪，我们这代人好像活在一个特别分裂的状态里。一边享受着科技带来的便利，一边又拼命怀念没有智能手机的日子。朋友圈里隔三差五就有人转发“放下手机，陪陪家人”的文章，转完之后继续刷剧打游戏。包括我自己。\n\n前几天在地铁上看到一幕。一个五六岁的小女孩拽着她妈妈的衣角说：“妈妈你看，那个叔叔的帽子上有只小猫。”她妈妈头都没抬，手指在屏幕上飞快地滑动：“嗯嗯，看到了。”小女孩又说了两遍，最后声音越来越小，自己低头玩起了手指。\n\n我当时就站在旁边，特别想跟那位妈妈说“你女儿在跟你说话呢”。但我没开口。因为我想起昨天晚上，我儿子举着他画的画跑过来，我正看到一条特别有意思的视频，就随口说了句“真棒”，其实连画上是什么都没看清。\n\n这事让我难受了好几天。\n\n有时候我觉得，智能手机就像一面特别奇怪的镜子。它让你看见整个世界，却让你对身边的人视而不见。我们花大量时间在虚拟的社交关系里维持存在感，给远方的陌生人点赞，却忘了问问身边那个人今天过得怎么样。\n\n当然，我也不是想否定科技。毕竟我现在写的这些字，也是通过手机备忘录敲出来的。问题可能不在于工具本身，而在于我们还没学会怎么跟它相处。就像刚学会开车的人，总忍不住看仪表盘，紧张得手心冒汗。等开熟了，才能分出心思看路边的风景。\n\n晚上十点多，我终于把手机调成静音扔到床头柜上，拿起那本《围城》继续看。方鸿渐正跟苏文纨周旋，说话拐弯抹角的，挺有意思。看了大概二十分钟，眼睛有点酸，就关灯躺下了。\n\n黑暗中我想到一个问题：如果明天就死了，我会后悔今天做了什么？肯定后悔刷了那些无聊的视频，后悔没好好听儿子说话，后悔看手机的时间比看老婆的时间长。这问题挺俗的，但管用。\n\n第二天早上，我特意把手机留在卧室充电，去厨房煎了鸡蛋热了牛奶。儿子揉着眼睛出来，看见我坐在餐桌旁有点惊讶：“爸爸你今天不玩手机啊？”\n\n我说：“嗯，今天早上不玩。”\n\n他马上跑去拿来昨天那张画：“那你现在能看了吗？我画的是消防车！”\n\n画上确实是一辆红色的消防车，轮子是歪的，梯子画得像弹簧，但车顶上有个小人举着水枪，特别认真。我说：“画得真好，这水枪画得最像。”\n\n他高兴得差点把牛奶打翻。\n\n我这一天过得没什么特别的。上班，开会，中午吃了个三明治，下午被领导说了两句，有点郁闷。但回家路上没掏手机，就这么走了十五分钟，看见路边玉兰开了，花苞毛茸茸的，像没睡醒的猫耳朵。\n\n到家之后，我又拿起那本《围城》。这次看了四十多页。",
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 1081,
+    "total_tokens": 1141
+  },
+  "raw": {
+    "id": "chatcmpl-6c060db0bc03",
+    "object": "chat.completion",
+    "created": 1796307789,
+    "model": "deepseek-v4.1-flash-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "我盯着手机屏幕看了很久，其实什么也没看进去。拇指机械地向上滑动，一条条信息像流水线一样从眼前经过。窗外的天从灰蓝变成深蓝，我竟然一点都没察觉。\n\n直到手机提示电量不足，我才抬起头。屋子里安静得能听见冰箱压缩机嗡嗡作响。桌上那杯早上的咖啡还剩半杯，表面结了一层薄薄的膜。我突然意识到，这一天就这么过去了，而我什么也没做成。\n\n这种感觉最近越来越频繁。明明每天都在接收海量信息，却觉得脑子里空空的。记得小时候，一个下午能看完一本小说，那种沉浸在故事里的感觉，好像已经很久没有过了。现在读书，读两页就想摸手机，总觉得有什么消息在等着我。其实根本没人找我。\n\n上个月回老家，在我妈的书柜里翻到一本旧版的《围城》。扉页上写着“1998年购于新华书店”，字迹已经有些模糊。我坐在客厅的旧沙发上翻了几页，竟然一口气看了半个多小时。我妈从厨房出来看见，笑着说：“你小时候最烦看书了，让你写个作文跟要命似的。”\n\n我愣了一下。是啊，那时候我明明最讨厌读书。什么时候变成现在这样，不刷手机就浑身难受，真拿起书又静不下心来？\n\n说起来也奇怪，我们这代人好像活在一个特别分裂的状态里。一边享受着科技带来的便利，一边又拼命怀念没有智能手机的日子。朋友圈里隔三差五就有人转发“放下手机，陪陪家人”的文章，转完之后继续刷剧打游戏。包括我自己。\n\n前几天在地铁上看到一幕。一个五六岁的小女孩拽着她妈妈的衣角说：“妈妈你看，那个叔叔的帽子上有只小猫。”她妈妈头都没抬，手指在屏幕上飞快地滑动：“嗯嗯，看到了。”小女孩又说了两遍，最后声音越来越小，自己低头玩起了手指。\n\n我当时就站在旁边，特别想跟那位妈妈说“你女儿在跟你说话呢”。但我没开口。因为我想起昨天晚上，我儿子举着他画的画跑过来，我正看到一条特别有意思的视频，就随口说了句“真棒”，其实连画上是什么都没看清。\n\n这事让我难受了好几天。\n\n有时候我觉得，智能手机就像一面特别奇怪的镜子。它让你看见整个世界，却让你对身边的人视而不见。我们花大量时间在虚拟的社交关系里维持存在感，给远方的陌生人点赞，却忘了问问身边那个人今天过得怎么样。\n\n当然，我也不是想否定科技。毕竟我现在写的这些字，也是通过手机备忘录敲出来的。问题可能不在于工具本身，而在于我们还没学会怎么跟它相处。就像刚学会开车的人，总忍不住看仪表盘，紧张得手心冒汗。等开熟了，才能分出心思看路边的风景。\n\n晚上十点多，我终于把手机调成静音扔到床头柜上，拿起那本《围城》继续看。方鸿渐正跟苏文纨周旋，说话拐弯抹角的，挺有意思。看了大概二十分钟，眼睛有点酸，就关灯躺下了。\n\n黑暗中我想到一个问题：如果明天就死了，我会后悔今天做了什么？肯定后悔刷了那些无聊的视频，后悔没好好听儿子说话，后悔看手机的时间比看老婆的时间长。这问题挺俗的，但管用。\n\n第二天早上，我特意把手机留在卧室充电，去厨房煎了鸡蛋热了牛奶。儿子揉着眼睛出来，看见我坐在餐桌旁有点惊讶：“爸爸你今天不玩手机啊？”\n\n我说：“嗯，今天早上不玩。”\n\n他马上跑去拿来昨天那张画：“那你现在能看了吗？我画的是消防车！”\n\n画上确实是一辆红色的消防车，轮子是歪的，梯子画得像弹簧，但车顶上有个小人举着水枪，特别认真。我说：“画得真好，这水枪画得最像。”\n\n他高兴得差点把牛奶打翻。\n\n我这一天过得没什么特别的。上班，开会，中午吃了个三明治，下午被领导说了两句，有点郁闷。但回家路上没掏手机，就这么走了十五分钟，看见路边玉兰开了，花苞毛茸茸的，像没睡醒的猫耳朵。\n\n到家之后，我又拿起那本《围城》。这次看了四十多页。",
+          "reasoning_content": "嗯，用户要求自由发挥写1000字，没有特定主题限制。这种开放性问题其实挺考验创作方向的把握，需要选择一个既有深度又能自然展开的话题。想到了关于“注意力”的现代困境，这个话题既有普遍性又能容纳足够多的观察和思考，容易写出层次感。\n\n可以从一个具体的生活场景切入，比如手机通知引发的分心瞬间，这样容易让读者产生共鸣。然后延伸到更宏观的层面，讨论注意力被商业化的现状，再对比历史上人们对沉思的重视，形成时间维度上的张力。最后可以回到个人体验，探讨如何在碎片化环境中找回专注的可能性，这样结构会比较完整。\n\n语言风格上打算用略带文学性的叙述，但保持清晰易懂，避免过于学术化。用第一人称视角来写会更有真实感，也方便穿插个人观察和感悟。结尾不需要给出明确结论，留一点开放式思考的空间可能更符合“自由写作”的要求。"
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 60,
+      "completion_tokens": 1081,
+      "total_tokens": 1141
+    },
+    "unleashed": {
+      "usage_remaining_pct": 52,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

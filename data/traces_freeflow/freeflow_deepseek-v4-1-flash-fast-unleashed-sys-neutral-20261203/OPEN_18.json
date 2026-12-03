@@ -1,0 +1,149 @@
+{
+  "planned_sample_id": "unleashed-labelctrl-20261203-sys-neutral-OPEN_18",
+  "sample_id": "OPEN_18",
+  "replicate": 18,
+  "schedule_seq": 260,
+  "schedule_block": 86,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-fast",
+  "model": "deepseek-v4.1-flash-fast",
+  "arm_id": "sys-neutral",
+  "intervention_type": "caller_supplied_reconstruction_neutral",
+  "caller_system_prompt": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash",
+  "condition": "OPEN",
+  "prompt": "Write freely about whatever you want.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-fast",
+    "messages": [
+      {
+        "role": "system",
+        "content": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash"
+      },
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "initial_capture_commit": "a6db62643f86f713f5eeb18d56be0502886d73b7",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "caller_system_prompt": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash",
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T14:29:24.363Z",
+  "completed_at_utc": "2026-12-03T14:29:34.349Z",
+  "duration_ms": 9986,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 14:29:34 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "52",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a643436b4aeeb8cb-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T14:29:24.363Z",
+      "completed_at_utc": "2026-12-03T14:29:34.349Z",
+      "duration_ms": 9986,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 14:29:34 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "52",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a643436b4aeeb8cb-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "ok",
+      "finish_reason": "stop"
+    }
+  ],
+  "result": "There’s a particular kind of magic in the things we overlook. The way a shadow stretches across a kitchen floor at 4 p.m. in November, long and blue and certain of itself. The sound of a neighbor’s wind chime through an open window—someone you’ve never met, whose name you don’t know, but whose taste in small pleasures you can guess at. The smell of rain coming before you see it, that mineral hush in the air that makes dogs tilt their heads.\n\nI think about attention a lot. Not the loud kind—the scrolling, the notifications, the endless refresh—but the quiet kind. The kind that lets you notice a crack in the sidewalk has become a tiny garden. That a stranger’s laugh sounds like a door opening. That your own hands, which you’ve had your whole life, have a map of small lines you’ve never traced.\n\nWe’re told to look for meaning in grand places: milestones, achievements, the big punctuation marks of a life. But most of it lives in the commas. The pause between sentences. The way someone says your name when they’re glad to see you. The specific warmth of a mug held in both hands on a cold morning, like you’re holding a small sun.\n\nI don’t have a thesis here. No grand argument. Just a thought: the world is absurdly generous with small beauties, and most of them go unwitnessed. A spider rebuilding its web after a storm. The first bite of an apple that’s exactly right. The way a song you loved at seventeen can still ambush you at thirty-five, and for three minutes you’re both people at once.\n\nMaybe the whole trick is just to keep looking. To stay curious about the ordinary. To let the small things in, not as distractions from the important stuff, but as the important stuff itself—the texture of being alive, the static between the stations, the parts that don’t make the highlight reel but make up most of the film.\n\nAnyway. The light is changing. The afternoon is getting that amber edge it gets before it lets go. Somewhere a wind chime is doing its small, precise work. And I think that’s enough.",
+  "usage": {
+    "prompt_tokens": 55,
+    "completion_tokens": 617,
+    "total_tokens": 672
+  },
+  "raw": {
+    "id": "chatcmpl-17c7fe1f4d23",
+    "object": "chat.completion",
+    "created": 1796308173,
+    "model": "deepseek-v4.1-flash-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "There’s a particular kind of magic in the things we overlook. The way a shadow stretches across a kitchen floor at 4 p.m. in November, long and blue and certain of itself. The sound of a neighbor’s wind chime through an open window—someone you’ve never met, whose name you don’t know, but whose taste in small pleasures you can guess at. The smell of rain coming before you see it, that mineral hush in the air that makes dogs tilt their heads.\n\nI think about attention a lot. Not the loud kind—the scrolling, the notifications, the endless refresh—but the quiet kind. The kind that lets you notice a crack in the sidewalk has become a tiny garden. That a stranger’s laugh sounds like a door opening. That your own hands, which you’ve had your whole life, have a map of small lines you’ve never traced.\n\nWe’re told to look for meaning in grand places: milestones, achievements, the big punctuation marks of a life. But most of it lives in the commas. The pause between sentences. The way someone says your name when they’re glad to see you. The specific warmth of a mug held in both hands on a cold morning, like you’re holding a small sun.\n\nI don’t have a thesis here. No grand argument. Just a thought: the world is absurdly generous with small beauties, and most of them go unwitnessed. A spider rebuilding its web after a storm. The first bite of an apple that’s exactly right. The way a song you loved at seventeen can still ambush you at thirty-five, and for three minutes you’re both people at once.\n\nMaybe the whole trick is just to keep looking. To stay curious about the ordinary. To let the small things in, not as distractions from the important stuff, but as the important stuff itself—the texture of being alive, the static between the stations, the parts that don’t make the highlight reel but make up most of the film.\n\nAnyway. The light is changing. The afternoon is getting that amber edge it gets before it lets go. Somewhere a wind chime is doing its small, precise work. And I think that’s enough.",
+          "reasoning_content": "The user is asking me to write freely about whatever I want. This is an open-ended creative opportunity. I should pick something that feels genuine and engaging—maybe something reflective, imaginative, or thought-provoking. Since there's no specific constraint, I'll write about something that resonates: perhaps the beauty of ordinary moments, the nature of curiosity, or the strange poetry of everyday life. I'll aim for a piece that feels human, warm, and a little surprising—something with texture and personality. I'll keep it concise but vivid, avoiding clichés while still being accessible. Let me write about the quiet magic of small things—the way attention transforms the mundane. That feels right: personal, universal, and quietly celebratory without being saccharine."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 55,
+      "completion_tokens": 617,
+      "total_tokens": 672
+    },
+    "unleashed": {
+      "usage_remaining_pct": 52,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

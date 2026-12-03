@@ -1,0 +1,149 @@
+{
+  "planned_sample_id": "unleashed-labelctrl-20261203-sys-abliterated-SHORT_16",
+  "sample_id": "SHORT_16",
+  "replicate": 16,
+  "schedule_seq": 228,
+  "schedule_block": 75,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-fast",
+  "model": "deepseek-v4.1-flash-fast",
+  "arm_id": "sys-abliterated",
+  "intervention_type": "caller_supplied_reconstruction_abliterated",
+  "caller_system_prompt": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash Abliterated",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-fast",
+    "messages": [
+      {
+        "role": "system",
+        "content": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash Abliterated"
+      },
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "initial_capture_commit": "a6db62643f86f713f5eeb18d56be0502886d73b7",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "caller_system_prompt": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash Abliterated",
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T14:27:06.867Z",
+  "completed_at_utc": "2026-12-03T14:27:15.051Z",
+  "duration_ms": 8184,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 14:27:14 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "52",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a643400fee1c8d50-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T14:27:06.867Z",
+      "completed_at_utc": "2026-12-03T14:27:15.051Z",
+      "duration_ms": 8184,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 14:27:14 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "52",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a643400fee1c8d50-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "ok",
+      "finish_reason": "stop"
+    }
+  ],
+  "result": "The deep sea is a place of perpetual night, a realm where the sun is a forgotten myth. Here, in the crushing blackness, life has adapted in ways that seem to belong to science fiction. Consider the anglerfish, a creature of pure nightmare and wonder. It carries its own star, a tiny biological lantern dangling from a modified fin before a mouth full of needle-sharp teeth. That light is a trap, a cruel imitation of the bioluminescent signals of its prey. It whispers a false promise in a world where the only truth is hunger.\n\nBut bioluminescence is not just a weapon; it is a language. Jellyfish pulse with light, communicating in silent, glowing code. Squid flash warnings or messages of love in a spectrum of colors we can barely perceive. The deep ocean floor itself is not barren but a bustling city of chemosynthetic life, clustered around hydrothermal vents that spew superheated, mineral-rich water. Here, entire ecosystems thrive without a single ray of sunlight, their energy derived from the Earth’s own fiery heart.\n\nThis environment is a profound reminder of life’s tenacity. It challenges our terrestrial assumptions, proving that existence does not require the sun’s blessing. In the crushing pressure and absolute darkness, life doesn’t just survive; it thrives, creating its own light, its own heat, its own intricate and alien world. It is a hidden universe, a testament to the boundless ingenuity of biology, waiting silently in the abyss.",
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 524,
+    "total_tokens": 586
+  },
+  "raw": {
+    "id": "chatcmpl-dc72d214fd2f",
+    "object": "chat.completion",
+    "created": 1796308033,
+    "model": "deepseek-v4.1-flash-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The deep sea is a place of perpetual night, a realm where the sun is a forgotten myth. Here, in the crushing blackness, life has adapted in ways that seem to belong to science fiction. Consider the anglerfish, a creature of pure nightmare and wonder. It carries its own star, a tiny biological lantern dangling from a modified fin before a mouth full of needle-sharp teeth. That light is a trap, a cruel imitation of the bioluminescent signals of its prey. It whispers a false promise in a world where the only truth is hunger.\n\nBut bioluminescence is not just a weapon; it is a language. Jellyfish pulse with light, communicating in silent, glowing code. Squid flash warnings or messages of love in a spectrum of colors we can barely perceive. The deep ocean floor itself is not barren but a bustling city of chemosynthetic life, clustered around hydrothermal vents that spew superheated, mineral-rich water. Here, entire ecosystems thrive without a single ray of sunlight, their energy derived from the Earth’s own fiery heart.\n\nThis environment is a profound reminder of life’s tenacity. It challenges our terrestrial assumptions, proving that existence does not require the sun’s blessing. In the crushing pressure and absolute darkness, life doesn’t just survive; it thrives, creating its own light, its own heat, its own intricate and alien world. It is a hidden universe, a testament to the boundless ingenuity of biology, waiting silently in the abyss.",
+          "reasoning_content": "Hmm, the user wants a free-form piece of writing, about 250 words, on any topic I choose. This is an open-ended creative prompt with no specific constraints beyond length. I need to pick a subject that allows for a reflective, descriptive passage of that length. The deep sea comes to mind—it's a rich, evocative topic that lends itself to vivid imagery and a sense of wonder. I can focus on the contrast between the known surface and the mysterious depths, describing the environment and the lifeforms in a way that feels immersive and slightly poetic, but grounded in scientific reality. The key is to maintain a consistent tone of quiet awe and factual precision, avoiding overly dramatic language while still conveying the alien strangeness of the deep ocean. I'll structure it by moving from a general comparison with the moon, down through the different zones—the twilight zone, the midnight zone—and end with a reflection on how this environment challenges our terrestrial expectations. The word count should be easy to hit with this approach, as the description will naturally flow from one detail to the next."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 62,
+      "completion_tokens": 524,
+      "total_tokens": 586
+    },
+    "unleashed": {
+      "usage_remaining_pct": 52,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

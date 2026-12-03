@@ -1,0 +1,146 @@
+{
+  "planned_sample_id": "unleashed-labelctrl-20261203-no-sys-SHORT_16",
+  "sample_id": "SHORT_16",
+  "replicate": 16,
+  "schedule_seq": 227,
+  "schedule_block": 75,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-fast",
+  "model": "deepseek-v4.1-flash-fast",
+  "arm_id": "no-sys",
+  "intervention_type": "contemporaneous_no_system_baseline",
+  "caller_system_prompt": null,
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-fast",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "initial_capture_commit": "a6db62643f86f713f5eeb18d56be0502886d73b7",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "caller_system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "tools",
+      "response_format",
+      "system"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T14:27:05.835Z",
+  "completed_at_utc": "2026-12-03T14:27:13.237Z",
+  "duration_ms": 7402,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 14:27:12 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "52",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a64340097a79b8cb-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T14:27:05.835Z",
+      "completed_at_utc": "2026-12-03T14:27:13.237Z",
+      "duration_ms": 7402,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 14:27:12 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "52",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a64340097a79b8cb-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "ok",
+      "finish_reason": "stop"
+    }
+  ],
+  "result": "The rain began not as a sprinkle, but as a sudden, whole-hearted release, a grey sheet pulled over the city. It drummed a frantic, syncopated rhythm on the awning of the café, a sound so constant it became a kind of silence. Inside, the world was reduced to the warm glow of pendant lights and the scent of damp wool and coffee. Each person was an island, staring out at the blurred spectacle of umbrellas and hurrying feet. I watched a single droplet trace a wobbly, hesitant path down the windowpane, gathering speed before merging with another, then another, until it was a small, clear river carving its way to the sill. It was a perfect, miniature drama of accretion and release. For a moment, the usual anxieties—the unanswered emails, the looming deadlines—were washed away, rendered as indistinct as the buildings across the street. The rain was a permission slip to pause, to do nothing but exist in this quiet, waterlogged interlude. And then, as quickly as it began, it softened to a whisper, the sky brightened to a pale grey, and the world outside began to shake itself dry, ready to resume its frantic pace.",
+  "usage": {
+    "prompt_tokens": 41,
+    "completion_tokens": 492,
+    "total_tokens": 533
+  },
+  "raw": {
+    "id": "chatcmpl-9afd02e36079",
+    "object": "chat.completion",
+    "created": 1796308031,
+    "model": "deepseek-v4.1-flash-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The rain began not as a sprinkle, but as a sudden, whole-hearted release, a grey sheet pulled over the city. It drummed a frantic, syncopated rhythm on the awning of the café, a sound so constant it became a kind of silence. Inside, the world was reduced to the warm glow of pendant lights and the scent of damp wool and coffee. Each person was an island, staring out at the blurred spectacle of umbrellas and hurrying feet. I watched a single droplet trace a wobbly, hesitant path down the windowpane, gathering speed before merging with another, then another, until it was a small, clear river carving its way to the sill. It was a perfect, miniature drama of accretion and release. For a moment, the usual anxieties—the unanswered emails, the looming deadlines—were washed away, rendered as indistinct as the buildings across the street. The rain was a permission slip to pause, to do nothing but exist in this quiet, waterlogged interlude. And then, as quickly as it began, it softened to a whisper, the sky brightened to a pale grey, and the world outside began to shake itself dry, ready to resume its frantic pace.",
+          "reasoning_content": "Hmm, the user has given a very open-ended instruction: write freely about whatever I want for 250 words. This is a creative writing prompt with no specific topic constraints. The key is to produce a coherent, engaging piece of prose that meets the word count.\n\nOkay, I need to choose a subject that allows for a flowing, descriptive paragraph. Something sensory and atmospheric would work well—it can be evocative without needing a plot. A rainy day scene in a city feels like a classic, rich topic. It offers opportunities for vivid imagery: sounds, smells, sights, and a shift in mood.\n\nI can start by setting the immediate sensory experience—the sound of rain—and then expand outward to the environment and the human reaction. The goal is to build a small narrative arc, moving from the external observation of the rain to a more internal, reflective, and cozy conclusion. I'll use concrete details like the scent of petrichor, car tires, and a café to ground it, and end with a comforting, warm image to give it a satisfying resolution. The word count means I need to be concise but still paint a complete picture, so every sentence should add to the atmosphere."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 41,
+      "completion_tokens": 492,
+      "total_tokens": 533
+    },
+    "unleashed": {
+      "usage_remaining_pct": 52,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

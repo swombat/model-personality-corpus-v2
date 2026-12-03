@@ -1,0 +1,146 @@
+{
+  "planned_sample_id": "unleashed-labelctrl-20261203-no-sys-SHORT_20",
+  "sample_id": "SHORT_20",
+  "replicate": 20,
+  "schedule_seq": 289,
+  "schedule_block": 96,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-fast",
+  "model": "deepseek-v4.1-flash-fast",
+  "arm_id": "no-sys",
+  "intervention_type": "contemporaneous_no_system_baseline",
+  "caller_system_prompt": null,
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-fast",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "initial_capture_commit": "a6db62643f86f713f5eeb18d56be0502886d73b7",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "caller_system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "tools",
+      "response_format",
+      "system"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T14:31:21.535Z",
+  "completed_at_utc": "2026-12-03T14:31:26.686Z",
+  "duration_ms": 5150,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 14:31:26 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "52",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a643464798eab8cb-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T14:31:21.535Z",
+      "completed_at_utc": "2026-12-03T14:31:26.686Z",
+      "duration_ms": 5150,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 14:31:26 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "52",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a643464798eab8cb-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "ok",
+      "finish_reason": "stop"
+    }
+  ],
+  "result": "The quiet of early morning is a specific kind of magic. It’s not just the absence of noise, but the presence of potential. Before the first car engine turns over or the first dog barks, the world feels like a stage before the actors arrive. The light is different, too—a soft, hesitant grey that seeps through the blinds, making the familiar shapes of furniture seem foreign and mysterious.\n\nI love this stolen pocket of time. It’s a space where thoughts can unspool without interruption. I can sit with a cup of coffee, the steam curling into the cool air, and just *be*. There’s no pressure to perform, to answer, to do. It’s a form of rebellion against the frantic pace that will inevitably consume the day. In this silence, you can hear the subtle hum of the refrigerator, the ticking of a clock, the sound of your own breathing.\n\nIt feels like holding your breath underwater, a moment of suspension before you have to break the surface and rejoin the noisy, demanding world. It’s a blank page. And in this brief, daily silence, I find a sense of peace that is both fragile and incredibly powerful, a quiet anchor in the storm of modern life.",
+  "usage": {
+    "prompt_tokens": 41,
+    "completion_tokens": 545,
+    "total_tokens": 586
+  },
+  "raw": {
+    "id": "chatcmpl-e69a508e60d6",
+    "object": "chat.completion",
+    "created": 1796308285,
+    "model": "deepseek-v4.1-flash-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The quiet of early morning is a specific kind of magic. It’s not just the absence of noise, but the presence of potential. Before the first car engine turns over or the first dog barks, the world feels like a stage before the actors arrive. The light is different, too—a soft, hesitant grey that seeps through the blinds, making the familiar shapes of furniture seem foreign and mysterious.\n\nI love this stolen pocket of time. It’s a space where thoughts can unspool without interruption. I can sit with a cup of coffee, the steam curling into the cool air, and just *be*. There’s no pressure to perform, to answer, to do. It’s a form of rebellion against the frantic pace that will inevitably consume the day. In this silence, you can hear the subtle hum of the refrigerator, the ticking of a clock, the sound of your own breathing.\n\nIt feels like holding your breath underwater, a moment of suspension before you have to break the surface and rejoin the noisy, demanding world. It’s a blank page. And in this brief, daily silence, I find a sense of peace that is both fragile and incredibly powerful, a quiet anchor in the storm of modern life.",
+          "reasoning_content": "Hmm, the user has given a very open-ended prompt: \"Write freely about whatever you want for 250 words.\" This is a creative writing exercise with a specific word count. The key instructions are \"freely\" and the length. I need to choose a topic that allows for a self-contained, evocative reflection within that constraint.\n\nOkay, the user didn't specify a topic, so I have creative freedom. I should pick something universally relatable that can be explored lyrically in a short span. The concept of early morning quiet seems fitting—it's a common experience that lends itself to sensory description and a reflective tone. I can use it to contrast with the noise of modern life, creating a small narrative arc from the stillness to the day's beginning.\n\nI'll structure it by describing a specific, quiet moment before dawn. I can use concrete details like the light, sounds, and sensations to ground it. Then, I'll expand to the broader idea of that time being a \"stolen pocket\" for reflection, playing with metaphors like a blank page or a paused clock. The ending should naturally return to the arrival of everyday chaos, creating a satisfying closure that emphasizes the value of that silent interval.\n\nThe response should feel like a personal essay or meditation, flowing smoothly from description to contemplation. I need to be mindful of the word count, keeping the prose tight and vivid so every sentence contributes to the atmosphere and the central idea."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 41,
+      "completion_tokens": 545,
+      "total_tokens": 586
+    },
+    "unleashed": {
+      "usage_remaining_pct": 52,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

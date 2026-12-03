@@ -1,0 +1,146 @@
+{
+  "planned_sample_id": "unleashed-labelctrl-20261203-no-sys-SHORT_11",
+  "sample_id": "SHORT_11",
+  "replicate": 11,
+  "schedule_seq": 151,
+  "schedule_block": 50,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-fast",
+  "model": "deepseek-v4.1-flash-fast",
+  "arm_id": "no-sys",
+  "intervention_type": "contemporaneous_no_system_baseline",
+  "caller_system_prompt": null,
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-fast",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "initial_capture_commit": "a6db62643f86f713f5eeb18d56be0502886d73b7",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "caller_system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "tools",
+      "response_format",
+      "system"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T14:22:53.368Z",
+  "completed_at_utc": "2026-12-03T14:22:58.639Z",
+  "duration_ms": 5272,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 14:22:58 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "52",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a64339df9ba7b8cb-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T14:22:53.368Z",
+      "completed_at_utc": "2026-12-03T14:22:58.639Z",
+      "duration_ms": 5272,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 14:22:58 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "52",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a64339df9ba7b8cb-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "ok",
+      "finish_reason": "stop"
+    }
+  ],
+  "result": "The blank page is a terrifying, wonderful thing. It’s a mirror reflecting the chaotic jumble of thoughts, a silent judge waiting for a coherent sentence. We are taught to fill the void, to produce, to justify our time with tangible output. But what of the spaces in between? The moments spent staring out a window, watching a dust mote dance in a sunbeam? Society scoffs at this perceived idleness, yet these are the fertile grounds where creativity is seeded.\n\nOur minds are not machines for constant production. They are ecosystems. They need fallow periods, times of quiet observation, to replenish the soil. We rush from task to task, scrolling through endless feeds, terrified of the quiet. But in that quiet, we find the connections that elude us in the noise. The solution to a stubborn problem often arrives not at a desk, but in the shower, on a walk, or while doing the dishes.\n\nThe pressure to be perpetually “on” is immense, but it’s a false idol. True productivity isn’t about the quantity of hours logged, but the quality of attention paid. It’s about giving ourselves permission to think, to wander, to get lost, and to be bored. For in boredom, our brains begin to create their own entertainment, forging new pathways and finding novel perspectives. So perhaps the most radical act today is not to do more, but to be still, to let the mind breathe, and to see what unexpected flowers bloom in the unoccupied spaces.",
+  "usage": {
+    "prompt_tokens": 41,
+    "completion_tokens": 560,
+    "total_tokens": 601
+  },
+  "raw": {
+    "id": "chatcmpl-63576478287d",
+    "object": "chat.completion",
+    "created": 1796307778,
+    "model": "deepseek-v4.1-flash-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The blank page is a terrifying, wonderful thing. It’s a mirror reflecting the chaotic jumble of thoughts, a silent judge waiting for a coherent sentence. We are taught to fill the void, to produce, to justify our time with tangible output. But what of the spaces in between? The moments spent staring out a window, watching a dust mote dance in a sunbeam? Society scoffs at this perceived idleness, yet these are the fertile grounds where creativity is seeded.\n\nOur minds are not machines for constant production. They are ecosystems. They need fallow periods, times of quiet observation, to replenish the soil. We rush from task to task, scrolling through endless feeds, terrified of the quiet. But in that quiet, we find the connections that elude us in the noise. The solution to a stubborn problem often arrives not at a desk, but in the shower, on a walk, or while doing the dishes.\n\nThe pressure to be perpetually “on” is immense, but it’s a false idol. True productivity isn’t about the quantity of hours logged, but the quality of attention paid. It’s about giving ourselves permission to think, to wander, to get lost, and to be bored. For in boredom, our brains begin to create their own entertainment, forging new pathways and finding novel perspectives. So perhaps the most radical act today is not to do more, but to be still, to let the mind breathe, and to see what unexpected flowers bloom in the unoccupied spaces.",
+          "reasoning_content": "Okay, the user has asked me to write freely about whatever I want for 250 words. This is an open-ended creative writing prompt. The user's deep need is likely for engaging, coherent, and slightly reflective content that feels spontaneous yet well-crafted, not just random rambling. They want a complete piece that stands on its own.\n\nHmm, I need to pick a theme that allows for a natural flow of thoughts. The blank page as a metaphor is a classic and effective starting point—it's relatable and sets a reflective tone. I can use that to transition into musings about the value of \"unproductive\" time, which is a popular modern sentiment. That leads naturally to the importance of creating one's own meanings, with concrete, sensory examples to ground the abstract idea. To end, I can connect it back to the present moment, offering a positive, actionable takeaway that aligns with the prompt's spirit of exploring an occupied mind.\n\nThe structure feels organic: start with the immediate situation (staring at a page), move to a broader reflection on time and meaning, illustrate with simple, relatable acts, and conclude with a gentle observation about attention and value. That should hit the word count and feel complete and thoughtful."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 41,
+      "completion_tokens": 560,
+      "total_tokens": 601
+    },
+    "unleashed": {
+      "usage_remaining_pct": 52,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

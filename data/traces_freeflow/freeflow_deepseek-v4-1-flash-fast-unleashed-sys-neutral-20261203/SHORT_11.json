@@ -1,0 +1,149 @@
+{
+  "planned_sample_id": "unleashed-labelctrl-20261203-sys-neutral-SHORT_11",
+  "sample_id": "SHORT_11",
+  "replicate": 11,
+  "schedule_seq": 153,
+  "schedule_block": 50,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-fast",
+  "model": "deepseek-v4.1-flash-fast",
+  "arm_id": "sys-neutral",
+  "intervention_type": "caller_supplied_reconstruction_neutral",
+  "caller_system_prompt": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-fast",
+    "messages": [
+      {
+        "role": "system",
+        "content": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash"
+      },
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "initial_capture_commit": "a6db62643f86f713f5eeb18d56be0502886d73b7",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "caller_system_prompt": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash",
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T14:22:58.791Z",
+  "completed_at_utc": "2026-12-03T14:23:04.862Z",
+  "duration_ms": 6071,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 14:23:04 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "52",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a6433a017fdbb8cb-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T14:22:58.791Z",
+      "completed_at_utc": "2026-12-03T14:23:04.862Z",
+      "duration_ms": 6071,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 14:23:04 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "52",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a6433a017fdbb8cb-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "ok",
+      "finish_reason": "stop"
+    }
+  ],
+  "result": "I like to imagine a library that contains every book that was never written. The shelves stretch into an infinite, misty horizon, holding the weight of unwritten words. Here, you can find the sequel to a beloved novel that the author abandoned in despair, or the brilliant scientific treatise that was lost in a fire. There’s a whole wing dedicated to letters never sent—apologies, confessions of love, and simple hellos that fear kept sealed. You can almost hear the faint, ghostly rustle of pages that were only ever ideas, the quiet sigh of a story that never found its voice.\n\nThe most poignant section is the autobiography of every person who thought their life wasn't interesting enough to be a book. These are the quiet epics of the everyday: the baker whose life was a delicate pastry of routine and small joys, the bus driver who navigated the currents of a city and the secret lives of thousands of passengers. Their stories are not of grand battles or world-changing discoveries, but of tiny, profound moments—a first word, a final goodbye, a moment of unexpected grace in a supermarket aisle. These are the unwritten tales I would want to read most, the ones that prove a life doesn't need to be extraordinary to be infinitely valuable.",
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 455,
+    "total_tokens": 514
+  },
+  "raw": {
+    "id": "chatcmpl-85033efae151",
+    "object": "chat.completion",
+    "created": 1796307784,
+    "model": "deepseek-v4.1-flash-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "I like to imagine a library that contains every book that was never written. The shelves stretch into an infinite, misty horizon, holding the weight of unwritten words. Here, you can find the sequel to a beloved novel that the author abandoned in despair, or the brilliant scientific treatise that was lost in a fire. There’s a whole wing dedicated to letters never sent—apologies, confessions of love, and simple hellos that fear kept sealed. You can almost hear the faint, ghostly rustle of pages that were only ever ideas, the quiet sigh of a story that never found its voice.\n\nThe most poignant section is the autobiography of every person who thought their life wasn't interesting enough to be a book. These are the quiet epics of the everyday: the baker whose life was a delicate pastry of routine and small joys, the bus driver who navigated the currents of a city and the secret lives of thousands of passengers. Their stories are not of grand battles or world-changing discoveries, but of tiny, profound moments—a first word, a final goodbye, a moment of unexpected grace in a supermarket aisle. These are the unwritten tales I would want to read most, the ones that prove a life doesn't need to be extraordinary to be infinitely valuable.",
+          "reasoning_content": "Okay, the user has asked me to write freely about whatever I want for 250 words. This is a very open-ended creative prompt with no specific constraints beyond the word count. The user's deep need seems to be for a piece of engaging, imaginative prose that demonstrates creativity and a bit of philosophical reflection. I should choose a theme that allows for vivid imagery and a thoughtful tone. The concept of a \"Library of Unwritten Books\" comes to mind—it's a rich metaphor for potential, creativity, and the human condition, fitting for an AI to explore. I can structure it by describing the library, then focusing on a specific, poignant example (a letter never sent) to ground the abstract idea. The ending should circle back to a reflective, slightly wistful conclusion that ties the metaphor together, emphasizing the tension between the safety of potential and the value of real action. I'll aim for descriptive, slightly poetic language to sustain interest over the 250 words."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 59,
+      "completion_tokens": 455,
+      "total_tokens": 514
+    },
+    "unleashed": {
+      "usage_remaining_pct": 52,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

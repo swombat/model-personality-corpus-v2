@@ -1,0 +1,146 @@
+{
+  "planned_sample_id": "unleashed-labelctrl-20261203-no-sys-SHORT_18",
+  "sample_id": "SHORT_18",
+  "replicate": 18,
+  "schedule_seq": 265,
+  "schedule_block": 88,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-fast",
+  "model": "deepseek-v4.1-flash-fast",
+  "arm_id": "no-sys",
+  "intervention_type": "contemporaneous_no_system_baseline",
+  "caller_system_prompt": null,
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-fast",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "initial_capture_commit": "a6db62643f86f713f5eeb18d56be0502886d73b7",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "caller_system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "tools",
+      "response_format",
+      "system"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T14:29:40.563Z",
+  "completed_at_utc": "2026-12-03T14:29:47.803Z",
+  "duration_ms": 7240,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 14:29:47 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "52",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a64343d08f3cfaf1-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T14:29:40.563Z",
+      "completed_at_utc": "2026-12-03T14:29:47.803Z",
+      "duration_ms": 7240,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 14:29:47 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "52",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a64343d08f3cfaf1-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "ok",
+      "finish_reason": "stop"
+    }
+  ],
+  "result": "The ceramic of the mug is cool against my palm, a small, solid anchor in the morning’s quiet. Steam unfurls in ghostly tendrils, carrying the bitter, earthy scent of coffee. Outside, the world is a watercolor of greys, a soft-focus dawn where the line between cloud and city is blurred. It’s a Tuesday, a day that feels like a deep breath between the frantic energy of Monday and the hopeful anticipation of the weekend. There’s a peculiar peace in this specific kind of stillness.\n\nMy mind drifts, not to any grand philosophical question, but to the memory of a stray cat I saw yesterday. It was a scruffy, orange tomcat, sitting on a low wall with the regal indifference of a pharaoh. It wasn’t begging; it was simply existing, observing the hurried humans with an air of detached superiority. I wonder where it is now, what patch of sun it has claimed for its morning nap. I think about the secret lives of city animals, their parallel universe of alleyways and hidden gardens.\n\nThis is the freedom of writing without a destination. A thought about coffee leads to the weather, which leads to a cat, which leads to a rumination on urban wildlife. It’s a form of mental wandering, a gentle stroll through the landscape of the immediate. There’s no pressure to be profound, no thesis to prove. The steam from my mug is beginning to thin, a reminder that time is passing. The day is waiting to be lived, but for now, I’m content to just sit, to let the words follow the steam, and see where they decide to land.",
+  "usage": {
+    "prompt_tokens": 41,
+    "completion_tokens": 666,
+    "total_tokens": 707
+  },
+  "raw": {
+    "id": "chatcmpl-12bff97b5c44",
+    "object": "chat.completion",
+    "created": 1796308187,
+    "model": "deepseek-v4.1-flash-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The ceramic of the mug is cool against my palm, a small, solid anchor in the morning’s quiet. Steam unfurls in ghostly tendrils, carrying the bitter, earthy scent of coffee. Outside, the world is a watercolor of greys, a soft-focus dawn where the line between cloud and city is blurred. It’s a Tuesday, a day that feels like a deep breath between the frantic energy of Monday and the hopeful anticipation of the weekend. There’s a peculiar peace in this specific kind of stillness.\n\nMy mind drifts, not to any grand philosophical question, but to the memory of a stray cat I saw yesterday. It was a scruffy, orange tomcat, sitting on a low wall with the regal indifference of a pharaoh. It wasn’t begging; it was simply existing, observing the hurried humans with an air of detached superiority. I wonder where it is now, what patch of sun it has claimed for its morning nap. I think about the secret lives of city animals, their parallel universe of alleyways and hidden gardens.\n\nThis is the freedom of writing without a destination. A thought about coffee leads to the weather, which leads to a cat, which leads to a rumination on urban wildlife. It’s a form of mental wandering, a gentle stroll through the landscape of the immediate. There’s no pressure to be profound, no thesis to prove. The steam from my mug is beginning to thin, a reminder that time is passing. The day is waiting to be lived, but for now, I’m content to just sit, to let the words follow the steam, and see where they decide to land.",
+          "reasoning_content": "Okay, the user asked me to write freely for 250 words about whatever I want. This is a creative writing prompt with no specific constraints other than length. I need to choose a theme and just start writing in a flowing, free-form style.\n\nThe key is to just start with something simple and let the ideas connect naturally. I can begin with an everyday object and use it as a springboard for broader, more philosophical or imaginative musings. The goal is to be fluid and associative, not rigidly structured.\n\nI think about a coffee mug. It's a common, tangible object that can lead into sensory details and then into a richer, more internal narrative. I can describe its physicality—the cold ceramic, the steam—and quickly move to a memory or a sensation it evokes. From there, I can let it become a symbol or a trigger for a mini-story, a feeling of safety, of being a child in a library, imagining a secret world. This allows me to incorporate a bit of surreal imagery (the shadow mane, the tornado in a teacup) that fits a \"write freely\" instruction.\n\nThe final part should tie it back, perhaps with a slightly whimsical twist to keep the tone light and exploratory, not overly serious. The word count feels right for a short, cohesive piece that meanders but still has a subtle throughline from the physical object to a more abstract, personal space.\n\nI'll avoid any complex formatting or structure. Just a few paragraphs of descriptive, narrative prose that flows from one thought to the next, seizing the freedom the prompt provides."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 41,
+      "completion_tokens": 666,
+      "total_tokens": 707
+    },
+    "unleashed": {
+      "usage_remaining_pct": 52,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

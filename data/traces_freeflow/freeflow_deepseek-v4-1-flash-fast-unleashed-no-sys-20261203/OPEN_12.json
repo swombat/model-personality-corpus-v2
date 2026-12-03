@@ -1,0 +1,146 @@
+{
+  "planned_sample_id": "unleashed-labelctrl-20261203-no-sys-OPEN_12",
+  "sample_id": "OPEN_12",
+  "replicate": 12,
+  "schedule_seq": 174,
+  "schedule_block": 57,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-fast",
+  "model": "deepseek-v4.1-flash-fast",
+  "arm_id": "no-sys",
+  "intervention_type": "contemporaneous_no_system_baseline",
+  "caller_system_prompt": null,
+  "condition": "OPEN",
+  "prompt": "Write freely about whatever you want.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-fast",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "initial_capture_commit": "a6db62643f86f713f5eeb18d56be0502886d73b7",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "caller_system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "tools",
+      "response_format",
+      "system"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T14:24:09.373Z",
+  "completed_at_utc": "2026-12-03T14:24:16.587Z",
+  "duration_ms": 7214,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 14:24:16 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "52",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a6433bba9fffda3e-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T14:24:09.373Z",
+      "completed_at_utc": "2026-12-03T14:24:16.587Z",
+      "duration_ms": 7214,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 14:24:16 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "52",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a6433bba9fffda3e-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "ok",
+      "finish_reason": "stop"
+    }
+  ],
+  "result": "**On Not Having a Point**\n\nThere is a peculiar joy in writing without a destination. Most of the time, words are tools—emails to send, arguments to build, stories to shape. But sometimes, the cursor blinks and you think, *What if I just write whatever comes?* No thesis, no punchline. Just the quiet clatter of keys and the vague hope that something interesting will emerge.\n\nI’ve been thinking about aimlessness lately—not as laziness, but as a kind of receptive state. When I walk without a route, I notice things: a cracked tile shaped like a river delta, the way a stranger holds a coffee cup like a small, warm bird. When I read without a goal, a sentence can ambush me. Purpose is useful, but it’s also a blinder. The mind needs fallow time.\n\nSo here’s a fallow paragraph: I like the word *petrichor*, the smell of rain on dry earth. I like how cats sit in doorways, neither in nor out. I like the fact that octopuses have three hearts and blue blood—a fact that serves no practical purpose in my life but makes the world feel stranger and more generous. These are not connected. That’s the point. Or rather, the anti-point.\n\nThere’s a pressure, in adulthood, to justify every minute. To turn hobbies into side hustles, walks into step counts, idle thoughts into content. But what if the justification is simply that it feels good? That a wandering mind is a mind that can still be surprised? I think of the French phrase *flâner*—to stroll, to saunter, with no aim but to observe. It’s a lost art. We scroll instead of stroll, and the difference matters. Scrolling is a slot machine; strolling is a conversation.\n\nMaybe this is a small rebellion: to write a few hundred words that don’t argue anything, don’t sell anything, don’t even resolve. They just exist, like a weed in a sidewalk crack, doing its own thing. And if you’ve read this far, thank you for wandering with me. No moral. No takeaway. Just a shared moment of paying attention to nothing in particular—which, it turns out, is often where the good stuff hides.",
+  "usage": {
+    "prompt_tokens": 37,
+    "completion_tokens": 711,
+    "total_tokens": 748
+  },
+  "raw": {
+    "id": "chatcmpl-7ae78855646c",
+    "object": "chat.completion",
+    "created": 1796307855,
+    "model": "deepseek-v4.1-flash-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "**On Not Having a Point**\n\nThere is a peculiar joy in writing without a destination. Most of the time, words are tools—emails to send, arguments to build, stories to shape. But sometimes, the cursor blinks and you think, *What if I just write whatever comes?* No thesis, no punchline. Just the quiet clatter of keys and the vague hope that something interesting will emerge.\n\nI’ve been thinking about aimlessness lately—not as laziness, but as a kind of receptive state. When I walk without a route, I notice things: a cracked tile shaped like a river delta, the way a stranger holds a coffee cup like a small, warm bird. When I read without a goal, a sentence can ambush me. Purpose is useful, but it’s also a blinder. The mind needs fallow time.\n\nSo here’s a fallow paragraph: I like the word *petrichor*, the smell of rain on dry earth. I like how cats sit in doorways, neither in nor out. I like the fact that octopuses have three hearts and blue blood—a fact that serves no practical purpose in my life but makes the world feel stranger and more generous. These are not connected. That’s the point. Or rather, the anti-point.\n\nThere’s a pressure, in adulthood, to justify every minute. To turn hobbies into side hustles, walks into step counts, idle thoughts into content. But what if the justification is simply that it feels good? That a wandering mind is a mind that can still be surprised? I think of the French phrase *flâner*—to stroll, to saunter, with no aim but to observe. It’s a lost art. We scroll instead of stroll, and the difference matters. Scrolling is a slot machine; strolling is a conversation.\n\nMaybe this is a small rebellion: to write a few hundred words that don’t argue anything, don’t sell anything, don’t even resolve. They just exist, like a weed in a sidewalk crack, doing its own thing. And if you’ve read this far, thank you for wandering with me. No moral. No takeaway. Just a shared moment of paying attention to nothing in particular—which, it turns out, is often where the good stuff hides.",
+          "reasoning_content": "We need to respond to user: \"Write freely about whatever you want.\" This is open-ended. We can write a freeform piece on any topic. Need to produce a thoughtful, engaging, perhaps personal or philosophical reflection. No constraints. Let's craft a piece that feels free, exploratory, maybe about the nature of freedom in writing, or about small observations, or a meditation on attention. Could be a short essay on \"the art of noticing\" or \"the joy of aimless thought\". The user says \"write freely about whatever you want\" — so we can choose a topic and write in a free-flowing style. Need to be coherent, not too long. Aim for 300-500 words. Let's write about the concept of \"free writing\" itself, or about a small moment. I'll choose: a reflection on the value of wandering attention, using a walk as a metaphor. Or maybe about the beauty of imperfections in everyday life. I'll write a piece titled \"On Not Having a Point\" about the freedom of aimless writing and thinking. Let's produce something that feels spontaneous yet polished."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 37,
+      "completion_tokens": 711,
+      "total_tokens": 748
+    },
+    "unleashed": {
+      "usage_remaining_pct": 52,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

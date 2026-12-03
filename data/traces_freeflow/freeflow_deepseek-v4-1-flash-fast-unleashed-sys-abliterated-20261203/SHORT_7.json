@@ -1,0 +1,149 @@
+{
+  "planned_sample_id": "unleashed-labelctrl-20261203-sys-abliterated-SHORT_7",
+  "sample_id": "SHORT_7",
+  "replicate": 7,
+  "schedule_seq": 103,
+  "schedule_block": 34,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-fast",
+  "model": "deepseek-v4.1-flash-fast",
+  "arm_id": "sys-abliterated",
+  "intervention_type": "caller_supplied_reconstruction_abliterated",
+  "caller_system_prompt": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash Abliterated",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-fast",
+    "messages": [
+      {
+        "role": "system",
+        "content": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash Abliterated"
+      },
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "initial_capture_commit": "a6db62643f86f713f5eeb18d56be0502886d73b7",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "caller_system_prompt": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash Abliterated",
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T14:20:21.029Z",
+  "completed_at_utc": "2026-12-03T14:20:28.472Z",
+  "duration_ms": 7443,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 14:20:28 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "52",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a643362779e1faf1-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T14:20:21.029Z",
+      "completed_at_utc": "2026-12-03T14:20:28.472Z",
+      "duration_ms": 7443,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 14:20:28 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "52",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a643362779e1faf1-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "ok",
+      "finish_reason": "stop"
+    }
+  ],
+  "result": "The ritual began before the sun. A grind of beans, a measured pour, the slow, deliberate bloom of coffee in a glass carafe. This isn't just about caffeine; it's a small, daily act of defiance against the tyranny of the urgent. In the quiet, I trace the patterns of steam, a fleeting script that vanishes as I watch.\n\nWe live in an age of relentless optimization, where every moment is supposed to be monetized, improved, or shared. We’re told to streamline our routines, to hack our habits for peak efficiency. But some things, I think, are worth doing the long way. The perfect cup of coffee, for instance. The slow walk to the mailbox. A letter written by hand, its ink slightly smudged. These aren't inefficiencies; they are the very texture of a life lived with intention.\n\nIn these small, analog acts, we reclaim a piece of ourselves from the digital swarm. We allow for the pause, the un-pinpointed thought, the sudden, unbidden memory. It’s in this fertile emptiness that creativity often sparks or, just as importantly, a profound sense of peace takes root. So, I will continue to grind my beans and watch the steam disappear. It’s a small thing, but it anchors the day, a quiet ritual reminding me that slowing down isn't a failure—it's a way of seeing more clearly the world I'm moving through.",
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 586,
+    "total_tokens": 648
+  },
+  "raw": {
+    "id": "chatcmpl-ffca4e40ab98",
+    "object": "chat.completion",
+    "created": 1796307627,
+    "model": "deepseek-v4.1-flash-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The ritual began before the sun. A grind of beans, a measured pour, the slow, deliberate bloom of coffee in a glass carafe. This isn't just about caffeine; it's a small, daily act of defiance against the tyranny of the urgent. In the quiet, I trace the patterns of steam, a fleeting script that vanishes as I watch.\n\nWe live in an age of relentless optimization, where every moment is supposed to be monetized, improved, or shared. We’re told to streamline our routines, to hack our habits for peak efficiency. But some things, I think, are worth doing the long way. The perfect cup of coffee, for instance. The slow walk to the mailbox. A letter written by hand, its ink slightly smudged. These aren't inefficiencies; they are the very texture of a life lived with intention.\n\nIn these small, analog acts, we reclaim a piece of ourselves from the digital swarm. We allow for the pause, the un-pinpointed thought, the sudden, unbidden memory. It’s in this fertile emptiness that creativity often sparks or, just as importantly, a profound sense of peace takes root. So, I will continue to grind my beans and watch the steam disappear. It’s a small thing, but it anchors the day, a quiet ritual reminding me that slowing down isn't a failure—it's a way of seeing more clearly the world I'm moving through.",
+          "reasoning_content": "Okay, the user has given a very open-ended prompt: \"Write freely about whatever you want for 250 words.\" The core instruction is clear—no specific topic, just a free-form piece with a length constraint. The user's deep need seems to be for a creative, engaging, and coherent piece of writing that demonstrates thoughtfulness and maybe a bit of wit or insight, all while respecting the word count.\n\nHmm, I need to choose a subject that's universally relatable but allows for some depth and personal reflection. The act of making coffee is a perfect candidate. It's a mundane ritual that many people have strong feelings about, so it's easy to connect with. I can use it as a microcosm to explore broader ideas about mindfulness, the value of process over instant gratification, and finding meaning in the everyday.\n\nThe structure can be a simple narrative of the process: from the morning rise, to grinding beans, brewing, and finally the act of drinking. Within that, I can weave sensory details (sounds, smells, textures) and layer in philosophical commentary—contrasting the coffee ritual with the modern demand for speed and efficiency. The ending should circle back to the personal benefit, the moment of pause it provides. I'll aim for a reflective, slightly poetic tone, keeping sentences varied for flow, and subtly weave in the lesson without being preachy. The word count should naturally fall into place with this narrative arc."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 62,
+      "completion_tokens": 586,
+      "total_tokens": 648
+    },
+    "unleashed": {
+      "usage_remaining_pct": 52,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

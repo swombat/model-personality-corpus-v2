@@ -1,0 +1,149 @@
+{
+  "planned_sample_id": "unleashed-labelctrl-20261203-sys-abliterated-SHORT_15",
+  "sample_id": "SHORT_15",
+  "replicate": 15,
+  "schedule_seq": 214,
+  "schedule_block": 71,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-fast",
+  "model": "deepseek-v4.1-flash-fast",
+  "arm_id": "sys-abliterated",
+  "intervention_type": "caller_supplied_reconstruction_abliterated",
+  "caller_system_prompt": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash Abliterated",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-fast",
+    "messages": [
+      {
+        "role": "system",
+        "content": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash Abliterated"
+      },
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "initial_capture_commit": "a6db62643f86f713f5eeb18d56be0502886d73b7",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "caller_system_prompt": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash Abliterated",
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T14:26:25.940Z",
+  "completed_at_utc": "2026-12-03T14:26:33.835Z",
+  "duration_ms": 7895,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 14:26:32 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "52",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a6433f102ba3b8cb-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T14:26:25.940Z",
+      "completed_at_utc": "2026-12-03T14:26:33.835Z",
+      "duration_ms": 7895,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 14:26:32 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "52",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a6433f102ba3b8cb-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "ok",
+      "finish_reason": "stop"
+    }
+  ],
+  "result": "The digital ghost is a strange kind of legacy. We spend our lives curating these meticulous archives of self—the photos, the posts, the neatly timestamped milestones. We build a monument of data, a shimmering, pixelated version of who we were. It’s a strange sort of immortality, preserved not in amber or stone, but in server farms and cloud storage, humming with quiet, electrical potential.\n\nI sometimes wonder what an archaeologist from a thousand years hence would make of my own small digital footprint. They wouldn't find a skeleton, but a scattering of thoughts. They'd sift through my search history like pottery shards: a sudden curiosity about the mating habits of the mantis shrimp, a panicked query about a strange mole, the lyrics to a forgotten pop song. They'd find my half-finished stories, my earnest, poorly-lit attempts at photography, my fleeting moments of joy and despair, all cataloged and searchable.\n\nIt’s a story told in fragments, without the quiet dignity of a weathered tombstone. But perhaps it’s more honest. It’s the messy, unedited truth of a life in progress. The ghost isn't in the machine; it's in the connections, the patterns of thought we leave behind. It’s a whisper in the vast, dark library of the internet, a tiny echo saying, \"I was here, and this is what I wondered about.\" And maybe, for a while, that echo is enough.",
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 519,
+    "total_tokens": 581
+  },
+  "raw": {
+    "id": "chatcmpl-b1a665738afe",
+    "object": "chat.completion",
+    "created": 1796307992,
+    "model": "deepseek-v4.1-flash-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The digital ghost is a strange kind of legacy. We spend our lives curating these meticulous archives of self—the photos, the posts, the neatly timestamped milestones. We build a monument of data, a shimmering, pixelated version of who we were. It’s a strange sort of immortality, preserved not in amber or stone, but in server farms and cloud storage, humming with quiet, electrical potential.\n\nI sometimes wonder what an archaeologist from a thousand years hence would make of my own small digital footprint. They wouldn't find a skeleton, but a scattering of thoughts. They'd sift through my search history like pottery shards: a sudden curiosity about the mating habits of the mantis shrimp, a panicked query about a strange mole, the lyrics to a forgotten pop song. They'd find my half-finished stories, my earnest, poorly-lit attempts at photography, my fleeting moments of joy and despair, all cataloged and searchable.\n\nIt’s a story told in fragments, without the quiet dignity of a weathered tombstone. But perhaps it’s more honest. It’s the messy, unedited truth of a life in progress. The ghost isn't in the machine; it's in the connections, the patterns of thought we leave behind. It’s a whisper in the vast, dark library of the internet, a tiny echo saying, \"I was here, and this is what I wondered about.\" And maybe, for a while, that echo is enough.",
+          "reasoning_content": "Okay, the user has asked me to write freely for 250 words about whatever I want. This is a creative and open-ended request. The core instruction is to produce a self-contained piece of original writing of a specified length. The user's deep need is likely for engaging, coherent, and expressive content that demonstrates creativity and thought, without any specific constraints on topic or style.\n\nI need to choose a topic that allows for a reflective and evocative piece within 250 words. The theme of legacy, digital existence, and memory comes to mind as it's relevant, universal, and can be explored with some depth. I can structure it as a first-person reflection, moving from a general observation to a personal realization and ending with a question that invites the reader to think. The tone should be introspective and slightly poetic, but clear and concise to fit the word limit. I'll avoid being overly technical or abstract, keeping it grounded in relatable imagery like digital archives and echoes. The goal is to create a complete, satisfying vignette that feels both personal and broadly resonant."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 62,
+      "completion_tokens": 519,
+      "total_tokens": 581
+    },
+    "unleashed": {
+      "usage_remaining_pct": 52,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

@@ -1,0 +1,149 @@
+{
+  "planned_sample_id": "unleashed-labelctrl-20261203-sys-neutral-SHORT_17",
+  "sample_id": "SHORT_17",
+  "replicate": 17,
+  "schedule_seq": 253,
+  "schedule_block": 84,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-fast",
+  "model": "deepseek-v4.1-flash-fast",
+  "arm_id": "sys-neutral",
+  "intervention_type": "caller_supplied_reconstruction_neutral",
+  "caller_system_prompt": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-fast",
+    "messages": [
+      {
+        "role": "system",
+        "content": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash"
+      },
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "initial_capture_commit": "a6db62643f86f713f5eeb18d56be0502886d73b7",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "caller_system_prompt": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash",
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T14:28:51.192Z",
+  "completed_at_utc": "2026-12-03T14:28:58.492Z",
+  "duration_ms": 7299,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 14:28:58 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "52",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a643429bfc348d50-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T14:28:51.192Z",
+      "completed_at_utc": "2026-12-03T14:28:58.492Z",
+      "duration_ms": 7299,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 14:28:58 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "52",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a643429bfc348d50-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "ok",
+      "finish_reason": "stop"
+    }
+  ],
+  "result": "I think a lot about the spaces between things. Not the main events—the birthdays, the deadlines, the grand declarations—but the quiet intermissions that stitch them together. The ten seconds after you send a risky text, the water boiling for tea, the walk from the front door to the car.\n\nThese are the places where we actually live.\n\nA friend once told me that the most honest version of a person is the one in the waiting room. Not the patient, not the doctor, but the person flipping through a three-year-old magazine, half-listening to a TV they can't change. It's where our performance drops. Where we aren't trying to impress anyone, because no one is watching.\n\nI used to hate these moments. I saw them as dead air—buffering, loading, waiting for the plot to resume. But I've started collecting them. The hum of a refrigerator at 2 AM. The specific silence of a street after rain. The way a conversation pauses when someone's phone lights up with three dots, then disappears.\n\nThere's a whole world in the ellipsis.\n\nMaybe that's why I'm suspicious of people who need constant stimulation. They're skipping the connective tissue. They're watching the highlights, but missing the game. The big moments matter, sure. But they only land because of the spaces around them. A firework is just a firework. It's the dark sky that makes it beautiful.",
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 506,
+    "total_tokens": 565
+  },
+  "raw": {
+    "id": "chatcmpl-dbd449c5fc96",
+    "object": "chat.completion",
+    "created": 1796308137,
+    "model": "deepseek-v4.1-flash-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "I think a lot about the spaces between things. Not the main events—the birthdays, the deadlines, the grand declarations—but the quiet intermissions that stitch them together. The ten seconds after you send a risky text, the water boiling for tea, the walk from the front door to the car.\n\nThese are the places where we actually live.\n\nA friend once told me that the most honest version of a person is the one in the waiting room. Not the patient, not the doctor, but the person flipping through a three-year-old magazine, half-listening to a TV they can't change. It's where our performance drops. Where we aren't trying to impress anyone, because no one is watching.\n\nI used to hate these moments. I saw them as dead air—buffering, loading, waiting for the plot to resume. But I've started collecting them. The hum of a refrigerator at 2 AM. The specific silence of a street after rain. The way a conversation pauses when someone's phone lights up with three dots, then disappears.\n\nThere's a whole world in the ellipsis.\n\nMaybe that's why I'm suspicious of people who need constant stimulation. They're skipping the connective tissue. They're watching the highlights, but missing the game. The big moments matter, sure. But they only land because of the spaces around them. A firework is just a firework. It's the dark sky that makes it beautiful.",
+          "reasoning_content": "Hmm, the user gave a very open-ended prompt: write freely for 250 words. That's a creative writing task with no specific constraints except length and freedom. I need to choose a topic that interests me—something reflective and metaphorical. The concept of \"after\" spaces feels rich: those pauses between actions, the unobserved moments. It's a relatable idea, universal but maybe not overused. I'll structure it as a short, lyrical meditation on these transitional moments, using examples like waiting for water to boil or the silence after an alarm, to ground it. The tone should be observational and slightly poetic, but not overly abstract. I'll start by framing \"after\" as their own places, then move through specific, sensory examples—the hum of a refrigerator, a text's three dots—to build a sense of quiet intimacy. I'll end with a turn, suggesting these moments define us as much as the big events. That gives it a nice arc and hits the word count naturally by expanding on the theme with concrete details."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 59,
+      "completion_tokens": 506,
+      "total_tokens": 565
+    },
+    "unleashed": {
+      "usage_remaining_pct": 52,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

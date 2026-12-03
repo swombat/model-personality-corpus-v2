@@ -1,0 +1,146 @@
+{
+  "planned_sample_id": "unleashed-labelctrl-20261203-no-sys-SHORT_21",
+  "sample_id": "SHORT_21",
+  "replicate": 21,
+  "schedule_seq": 302,
+  "schedule_block": 100,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-fast",
+  "model": "deepseek-v4.1-flash-fast",
+  "arm_id": "no-sys",
+  "intervention_type": "contemporaneous_no_system_baseline",
+  "caller_system_prompt": null,
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-fast",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "initial_capture_commit": "a6db62643f86f713f5eeb18d56be0502886d73b7",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "caller_system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "tools",
+      "response_format",
+      "system"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T14:32:12.217Z",
+  "completed_at_utc": "2026-12-03T14:32:19.903Z",
+  "duration_ms": 7685,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 14:32:19 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "51",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a64347845c0eb8cb-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T14:32:12.217Z",
+      "completed_at_utc": "2026-12-03T14:32:19.903Z",
+      "duration_ms": 7685,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 14:32:19 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "51",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a64347845c0eb8cb-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "ok",
+      "finish_reason": "stop"
+    }
+  ],
+  "result": "I think about the quiet spaces between things. The thirty seconds after the coffee maker finishes its gurgling sigh but before the first sip. The pause in a conversation when a word hangs in the air, not yet claimed by either person. These are the moments we often try to fill, to smooth over with noise or action, but they are complete on their own.\n\nThey are the rests in a piece of music, the negative space in a drawing. Without them, the notes would bleed together into a frantic, exhausting wall of sound. The lines of the drawing would become a meaningless tangle. These gaps give shape and definition to the loud, important parts of our lives. They are the silence that makes the song possible.\n\nTo notice them is to find a secret world hiding in plain sight. A spot of sun on the floor that has traveled from the window, a patch of warm gold. The smell of rain before it starts, a cool, mineral scent carried on a gust of wind. The way a stranger’s laugh in a crowd can sound, for just a second, like someone you know. To witness these tiny, perfect moments feels like a form of quiet rebellion. In a world that demands we constantly produce, achieve, and engage, simply noticing becomes a radical act of being. It’s a way to be present.",
+  "usage": {
+    "prompt_tokens": 41,
+    "completion_tokens": 509,
+    "total_tokens": 550
+  },
+  "raw": {
+    "id": "chatcmpl-0a497b8f6e02",
+    "object": "chat.completion",
+    "created": 1796308339,
+    "model": "deepseek-v4.1-flash-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "I think about the quiet spaces between things. The thirty seconds after the coffee maker finishes its gurgling sigh but before the first sip. The pause in a conversation when a word hangs in the air, not yet claimed by either person. These are the moments we often try to fill, to smooth over with noise or action, but they are complete on their own.\n\nThey are the rests in a piece of music, the negative space in a drawing. Without them, the notes would bleed together into a frantic, exhausting wall of sound. The lines of the drawing would become a meaningless tangle. These gaps give shape and definition to the loud, important parts of our lives. They are the silence that makes the song possible.\n\nTo notice them is to find a secret world hiding in plain sight. A spot of sun on the floor that has traveled from the window, a patch of warm gold. The smell of rain before it starts, a cool, mineral scent carried on a gust of wind. The way a stranger’s laugh in a crowd can sound, for just a second, like someone you know. To witness these tiny, perfect moments feels like a form of quiet rebellion. In a world that demands we constantly produce, achieve, and engage, simply noticing becomes a radical act of being. It’s a way to be present.",
+          "reasoning_content": "Okay, the user is asking me to write freely about whatever I want for 250 words. This is a very open-ended creative writing prompt. The key is to choose a coherent theme or subject I can explore within that length. I should aim for something evocative and reflective, not just a random list of thoughts.\n\nHmm, I need a vivid, sensory core idea. The concept of \"quiet spaces\" between actions comes to mind—it's a universal experience I can describe poetically. I can use concrete examples to ground it: a coffee maker, a gust of wind, a moment of consideration. The goal is to turn these mundane pauses into something meaningful, almost cherished.\n\nI should structure it as a single, flowing paragraph that builds from specific examples to a broader reflection. The tone should be calm and slightly contemplative, matching the theme. I'll avoid judgmental language and just describe the scenes and their importance. The final sentence should bring it together, framing these pauses as a form of necessary preservation in a busy world. Let me check the word count as I mentally outline—it seems like a good fit for 250 words without being too sparse or overly detailed."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 41,
+      "completion_tokens": 509,
+      "total_tokens": 550
+    },
+    "unleashed": {
+      "usage_remaining_pct": 51,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

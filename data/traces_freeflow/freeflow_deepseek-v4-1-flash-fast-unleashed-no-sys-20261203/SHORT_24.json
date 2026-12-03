@@ -1,0 +1,146 @@
+{
+  "planned_sample_id": "unleashed-labelctrl-20261203-no-sys-SHORT_24",
+  "sample_id": "SHORT_24",
+  "replicate": 24,
+  "schedule_seq": 353,
+  "schedule_block": 117,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-fast",
+  "model": "deepseek-v4.1-flash-fast",
+  "arm_id": "no-sys",
+  "intervention_type": "contemporaneous_no_system_baseline",
+  "caller_system_prompt": null,
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-fast",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "initial_capture_commit": "a6db62643f86f713f5eeb18d56be0502886d73b7",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "caller_system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "tools",
+      "response_format",
+      "system"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T14:35:09.247Z",
+  "completed_at_utc": "2026-12-03T14:35:19.388Z",
+  "duration_ms": 10141,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 14:35:18 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "51",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a6434bd6c84bda3e-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T14:35:09.247Z",
+      "completed_at_utc": "2026-12-03T14:35:19.388Z",
+      "duration_ms": 10141,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 14:35:18 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "51",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a6434bd6c84bda3e-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "ok",
+      "finish_reason": "stop"
+    }
+  ],
+  "result": "The soft hiss and gurgle of the espresso machine was the only sound in the coffee shop, a comforting white noise against the morning's quiet. Outside, the world was a watercolor smudge of grey, a gentle rain blurring the edges of the city street. I wrapped my hands around the warm ceramic of my mug, letting the heat seep into my palms. Waiting, I've decided, is its own peculiar art form. It’s not merely the absence of action, but a space where anticipation and memory can mingle.\n\nI watched a single raindrop trace a lazy, meandering path down the windowpane, its journey slow and deliberate. It gathered other droplets, growing heavier, until it could no longer defy gravity and vanished in a final, swift descent. A tiny, complete story.\n\nA man in the corner had been waiting for his companion for over twenty minutes. He’d long since finished his coffee, but he didn’t seem impatient. Instead, he was sketching on a napkin, his brow furrowed in concentration. Another woman was waiting for her train, her eyes fixed on the arrivals board, a small, hopeful smile playing on her lips. We were all suspended in our own miniature dramas, yet connected by this shared, passive moment.\n\nThe bell above the door jingled, and my friend arrived, shaking the rain from her coat. The spell was broken, but the quiet peace of the wait lingered.",
+  "usage": {
+    "prompt_tokens": 41,
+    "completion_tokens": 670,
+    "total_tokens": 711
+  },
+  "raw": {
+    "id": "chatcmpl-a3c62cfc6a0d",
+    "object": "chat.completion",
+    "created": 1796308518,
+    "model": "deepseek-v4.1-flash-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The soft hiss and gurgle of the espresso machine was the only sound in the coffee shop, a comforting white noise against the morning's quiet. Outside, the world was a watercolor smudge of grey, a gentle rain blurring the edges of the city street. I wrapped my hands around the warm ceramic of my mug, letting the heat seep into my palms. Waiting, I've decided, is its own peculiar art form. It’s not merely the absence of action, but a space where anticipation and memory can mingle.\n\nI watched a single raindrop trace a lazy, meandering path down the windowpane, its journey slow and deliberate. It gathered other droplets, growing heavier, until it could no longer defy gravity and vanished in a final, swift descent. A tiny, complete story.\n\nA man in the corner had been waiting for his companion for over twenty minutes. He’d long since finished his coffee, but he didn’t seem impatient. Instead, he was sketching on a napkin, his brow furrowed in concentration. Another woman was waiting for her train, her eyes fixed on the arrivals board, a small, hopeful smile playing on her lips. We were all suspended in our own miniature dramas, yet connected by this shared, passive moment.\n\nThe bell above the door jingled, and my friend arrived, shaking the rain from her coat. The spell was broken, but the quiet peace of the wait lingered.",
+          "reasoning_content": "Okay, the user has asked me to write freely about whatever I want for 250 words. This is a straightforward creative writing prompt with no specific constraints on topic, just a word count. The user likely wants to see a coherent, engaging, and self-contained piece of prose that reflects a personal thought or observation.\n\nI need to choose a topic that is universal yet allows for some depth and sensory detail within a short format. The concept of \"waiting\" comes to mind—it's a common human experience with many different contexts, so I can explore it from multiple angles. I can structure it by presenting a few distinct vignettes or examples of waiting to show its variety, then offer a reflective conclusion that ties them together into a broader perspective. This gives the writing a natural flow and provides a satisfying arc.\n\nI'll start with a concrete image, like waiting for coffee, to ground the reader immediately. Then, I can move to other scenes: waiting at a train station, waiting in a hospital. These examples contrast a mundane, communal kind of waiting with more personal, emotional, and solitary kinds. This contrast adds texture. I should use specific, vivid details—like the \"soft hiss and gurgle of the espresso machine\" or the \"sharp, sterile smell of disinfectant\"—to make the scenes feel real and draw the reader in. Finally, I need to wrap it up with some insight to give the piece meaning. The idea that waiting isn't empty but filled with anticipation or dread, and that it shapes our perception of time, feels like a fitting way to conclude. It turns a simple observation into a small meditation on life. The tone should be observational, slightly philosophical, but not overly abstract, staying connected to the everyday examples. That should cover the word count and meet the user's request for a free-form piece."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 41,
+      "completion_tokens": 670,
+      "total_tokens": 711
+    },
+    "unleashed": {
+      "usage_remaining_pct": 51,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

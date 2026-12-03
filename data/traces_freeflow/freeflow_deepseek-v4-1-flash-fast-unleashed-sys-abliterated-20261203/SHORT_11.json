@@ -1,0 +1,149 @@
+{
+  "planned_sample_id": "unleashed-labelctrl-20261203-sys-abliterated-SHORT_11",
+  "sample_id": "SHORT_11",
+  "replicate": 11,
+  "schedule_seq": 152,
+  "schedule_block": 50,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-fast",
+  "model": "deepseek-v4.1-flash-fast",
+  "arm_id": "sys-abliterated",
+  "intervention_type": "caller_supplied_reconstruction_abliterated",
+  "caller_system_prompt": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash Abliterated",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-fast",
+    "messages": [
+      {
+        "role": "system",
+        "content": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash Abliterated"
+      },
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "initial_capture_commit": "a6db62643f86f713f5eeb18d56be0502886d73b7",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "caller_system_prompt": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash Abliterated",
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T14:22:55.067Z",
+  "completed_at_utc": "2026-12-03T14:23:02.472Z",
+  "duration_ms": 7405,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 14:23:02 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "52",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a64339ea2c3eda3e-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T14:22:55.067Z",
+      "completed_at_utc": "2026-12-03T14:23:02.472Z",
+      "duration_ms": 7405,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 14:23:02 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "52",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a64339ea2c3eda3e-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "ok",
+      "finish_reason": "stop"
+    }
+  ],
+  "result": "The job was not listed on any careers website. I found it in a classified ad printed in a font so small it was almost a whisper: *Keeper of the Unsaid.* The address was a lighthouse on a cliff that didn't appear on any map.\n\nMy first day, the previous keeper, a woman with salt-and-pepper hair and eyes the color of the sea before a storm, handed me a brass key and a single instruction: \"Listen to the fog.\"\n\nThe tower wasn't for ships. Its great, rotating lens, a complex kaleidoscope of mirrors and prisms, was designed to catch something else entirely. As the beam swept over the churning water, I began to hear them. The unsaid words of the world. A drowned sailor’s apology to his mother. A poet’s perfect, unwritten line. The confession of love that died on a stranger’s lips in a crowded café. They didn’t arrive as voices, but as feelings—a sudden pang of regret, a surge of pure joy, the heavy weight of a secret.\n\nMy job was to tend the light, to keep it burning so these orphaned sentiments had a place to exist. The lamp was fueled not by oil, but by memory. Each night, I would sit in the watch room and offer up my own forgotten moments—the taste of a childhood cherry popsicle, the scent of rain on hot asphalt—to feed the flame.\n\nSometimes, on the clearest nights, the beam would catch a new arrival. Just last week, a young man stood at the base of the cliff, looking up at my tower. He didn’t see me. He was staring out at the horizon, his phone in his hand, a conversation he was too afraid to start held in his trembling fingers. The beam washed over him, and I felt it: the immense, crushing weight of a future he was too scared to claim. The foghorn sounded, a low, mournful note of understanding. I added another memory to the flame. It’s a lonely job, but someone has to keep the light on for the things we can't bring ourselves to say.",
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 701,
+    "total_tokens": 763
+  },
+  "raw": {
+    "id": "chatcmpl-bb2c03ddda64",
+    "object": "chat.completion",
+    "created": 1796307781,
+    "model": "deepseek-v4.1-flash-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The job was not listed on any careers website. I found it in a classified ad printed in a font so small it was almost a whisper: *Keeper of the Unsaid.* The address was a lighthouse on a cliff that didn't appear on any map.\n\nMy first day, the previous keeper, a woman with salt-and-pepper hair and eyes the color of the sea before a storm, handed me a brass key and a single instruction: \"Listen to the fog.\"\n\nThe tower wasn't for ships. Its great, rotating lens, a complex kaleidoscope of mirrors and prisms, was designed to catch something else entirely. As the beam swept over the churning water, I began to hear them. The unsaid words of the world. A drowned sailor’s apology to his mother. A poet’s perfect, unwritten line. The confession of love that died on a stranger’s lips in a crowded café. They didn’t arrive as voices, but as feelings—a sudden pang of regret, a surge of pure joy, the heavy weight of a secret.\n\nMy job was to tend the light, to keep it burning so these orphaned sentiments had a place to exist. The lamp was fueled not by oil, but by memory. Each night, I would sit in the watch room and offer up my own forgotten moments—the taste of a childhood cherry popsicle, the scent of rain on hot asphalt—to feed the flame.\n\nSometimes, on the clearest nights, the beam would catch a new arrival. Just last week, a young man stood at the base of the cliff, looking up at my tower. He didn’t see me. He was staring out at the horizon, his phone in his hand, a conversation he was too afraid to start held in his trembling fingers. The beam washed over him, and I felt it: the immense, crushing weight of a future he was too scared to claim. The foghorn sounded, a low, mournful note of understanding. I added another memory to the flame. It’s a lonely job, but someone has to keep the light on for the things we can't bring ourselves to say.",
+          "reasoning_content": "Okay, the user wants me to \"write freely about whatever you want for 250 words.\" This is a creative writing prompt with an open-ended instruction. The core requirement is a free-form piece of exactly 250 words. The user's deep need is likely for an engaging, original, and self-contained narrative or vignette that feels complete within the word limit.\n\nI need to choose a topic that allows for vivid imagery and a contained story. Something atmospheric and slightly unconventional could be interesting. The concept of a metaphorical, solitary job in a surreal setting comes to mind—it provides a strong visual and a philosophical undertone without needing complex plot. I can build the entire piece around a single, sustained metaphor.\n\nThe lighthouse keeper for lost things. That's a solid central image. It's lonely, poetic, and allows for concrete sensory details (salt, brass, light) and abstract reflection (memory, loss, preservation). I can structure it by describing the setting, the keeper's task, the artifacts, the light, and then a small, poignant moment of an arrival to give it a narrative beat and emotional close. This structure should naturally hit the word count with descriptive prose and a quiet conclusion. The tone should be melancholic but warm, focusing on the beauty of the discarded."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 62,
+      "completion_tokens": 701,
+      "total_tokens": 763
+    },
+    "unleashed": {
+      "usage_remaining_pct": 52,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

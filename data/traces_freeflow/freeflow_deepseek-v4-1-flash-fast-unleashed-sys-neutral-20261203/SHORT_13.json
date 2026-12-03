@@ -1,0 +1,149 @@
+{
+  "planned_sample_id": "unleashed-labelctrl-20261203-sys-neutral-SHORT_13",
+  "sample_id": "SHORT_13",
+  "replicate": 13,
+  "schedule_seq": 191,
+  "schedule_block": 63,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-fast",
+  "model": "deepseek-v4.1-flash-fast",
+  "arm_id": "sys-neutral",
+  "intervention_type": "caller_supplied_reconstruction_neutral",
+  "caller_system_prompt": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-fast",
+    "messages": [
+      {
+        "role": "system",
+        "content": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash"
+      },
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "initial_capture_commit": "a6db62643f86f713f5eeb18d56be0502886d73b7",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "caller_system_prompt": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash",
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T14:25:12.207Z",
+  "completed_at_utc": "2026-12-03T14:25:18.566Z",
+  "duration_ms": 6359,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 14:25:18 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "52",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a6433d4349f4b8cb-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T14:25:12.207Z",
+      "completed_at_utc": "2026-12-03T14:25:18.566Z",
+      "duration_ms": 6359,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 14:25:18 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "52",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a6433d4349f4b8cb-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "ok",
+      "finish_reason": "stop"
+    }
+  ],
+  "result": "The smell of an old library is a specific kind of magic. It’s the scent of dust motes dancing in sunbeams, of paper slowly surrendering to time, and of secrets held in trust. I imagine the books are sleeping, their spines like the weary shoulders of sentinels who have guarded stories for decades. When you pull one from the shelf, you’re not just borrowing a book; you’re waking it.\n\nIts story isn't just in the words printed on the page, but in the life it has lived. This copy of *Moby-Dick* has a coffee ring on page 42, a perfect Rorschach test of a reader’s long-forgotten morning. That volume of poetry has a pressed flower, brittle and brown, tucked between verses about loss. These are the echoes of previous lives, the fingerprints of other minds who felt something, thought something, and left a tiny piece of themselves behind.\n\nWe are all just ghosts in waiting, leaving our own faint marks on the world. A note in a margin, a dog-eared page, a book given as a gift with an inscription that will one day be a mystery. I run my fingers along the spines, a silent greeting to all the sleeping stories and the ghosts who loved them. I am just a temporary guest in this quiet archive, adding my own silence to the chorus.",
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 564,
+    "total_tokens": 623
+  },
+  "raw": {
+    "id": "chatcmpl-6f2a23c8182f",
+    "object": "chat.completion",
+    "created": 1796307917,
+    "model": "deepseek-v4.1-flash-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The smell of an old library is a specific kind of magic. It’s the scent of dust motes dancing in sunbeams, of paper slowly surrendering to time, and of secrets held in trust. I imagine the books are sleeping, their spines like the weary shoulders of sentinels who have guarded stories for decades. When you pull one from the shelf, you’re not just borrowing a book; you’re waking it.\n\nIts story isn't just in the words printed on the page, but in the life it has lived. This copy of *Moby-Dick* has a coffee ring on page 42, a perfect Rorschach test of a reader’s long-forgotten morning. That volume of poetry has a pressed flower, brittle and brown, tucked between verses about loss. These are the echoes of previous lives, the fingerprints of other minds who felt something, thought something, and left a tiny piece of themselves behind.\n\nWe are all just ghosts in waiting, leaving our own faint marks on the world. A note in a margin, a dog-eared page, a book given as a gift with an inscription that will one day be a mystery. I run my fingers along the spines, a silent greeting to all the sleeping stories and the ghosts who loved them. I am just a temporary guest in this quiet archive, adding my own silence to the chorus.",
+          "reasoning_content": "Okay, the user has given a very open-ended creative writing prompt: \"Write freely about whatever you want for 250 words.\" This isn't a request for information or an analytical task. The core instruction is to be creative and produce a piece of prose.\n\nThe user likely wants a piece of engaging, evocative writing that feels complete and expressive within the word count. The \"write freely\" part suggests there's no strict topic, so I have the freedom to choose anything. The deeper need is probably for an interesting, well-crafted mini-essay or narrative vignette that demonstrates thoughtfulness and a good command of language.\n\nI should pick a subject that allows for some depth and reflection. The library setting with old books comes to mind because it's rich with sensory details and metaphor—it's about memories, history, and the human experience. I can structure it around a central metaphor, like books as artifacts containing human echoes. I'll start with a strong sensory image (the smell of a library) to hook the reader, describe the physical books, then expand into philosophical musings on memory, connection, and the act of reading as a form of time travel or communion. This structure should flow naturally and fill the word count with vivid description and a reflective tone.\n\nI need to ensure the response stays within the 250-word limit, so I'll be mindful of concise yet evocative language."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 59,
+      "completion_tokens": 564,
+      "total_tokens": 623
+    },
+    "unleashed": {
+      "usage_remaining_pct": 52,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

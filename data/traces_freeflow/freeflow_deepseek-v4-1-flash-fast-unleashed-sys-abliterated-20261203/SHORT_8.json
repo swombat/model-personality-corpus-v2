@@ -1,0 +1,149 @@
+{
+  "planned_sample_id": "unleashed-labelctrl-20261203-sys-abliterated-SHORT_8",
+  "sample_id": "SHORT_8",
+  "replicate": 8,
+  "schedule_seq": 117,
+  "schedule_block": 38,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-fast",
+  "model": "deepseek-v4.1-flash-fast",
+  "arm_id": "sys-abliterated",
+  "intervention_type": "caller_supplied_reconstruction_abliterated",
+  "caller_system_prompt": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash Abliterated",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-fast",
+    "messages": [
+      {
+        "role": "system",
+        "content": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash Abliterated"
+      },
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "initial_capture_commit": "a6db62643f86f713f5eeb18d56be0502886d73b7",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "caller_system_prompt": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash Abliterated",
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T14:21:07.765Z",
+  "completed_at_utc": "2026-12-03T14:21:16.615Z",
+  "duration_ms": 8849,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 14:21:15 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "52",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a643374b88768d50-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T14:21:07.765Z",
+      "completed_at_utc": "2026-12-03T14:21:16.615Z",
+      "duration_ms": 8849,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 14:21:15 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "52",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a643374b88768d50-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "ok",
+      "finish_reason": "stop"
+    }
+  ],
+  "result": "The dust motes danced in the single shaft of light, swirling like tiny, silent galaxies. They were the only things moving in the old bookshop. The air was thick with the scent of vanilla and decay, a perfume of slow time. Millions of words, entire worlds, sat quietly on the shelves, their spines a mosaic of faded colors. I ran a finger along them, feeling the roughness of cloth and the smoothness of leather. Each book was a promise, a door waiting to be opened. Some were monuments to forgotten ideas, others quiet confessions. They held the laughter of children long grown, the tears of hearts long broken. In this digital age, with its screaming immediacy, this place felt like a sanctuary, a refuge for the analog soul. To read is to steal a life, to borrow a mind, to feel something beyond your own small experience. It is the ultimate act of empathy. And in this quiet room, surrounded by the silent chorus of a thousand authors, I felt a profound sense of peace. It was the peace of knowing that the human story, in all its messy, magnificent glory, is never truly lost. It just waits here, patiently, for the next person to pull the thread.",
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 498,
+    "total_tokens": 560
+  },
+  "raw": {
+    "id": "chatcmpl-9ce48568f13a",
+    "object": "chat.completion",
+    "created": 1796307675,
+    "model": "deepseek-v4.1-flash-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The dust motes danced in the single shaft of light, swirling like tiny, silent galaxies. They were the only things moving in the old bookshop. The air was thick with the scent of vanilla and decay, a perfume of slow time. Millions of words, entire worlds, sat quietly on the shelves, their spines a mosaic of faded colors. I ran a finger along them, feeling the roughness of cloth and the smoothness of leather. Each book was a promise, a door waiting to be opened. Some were monuments to forgotten ideas, others quiet confessions. They held the laughter of children long grown, the tears of hearts long broken. In this digital age, with its screaming immediacy, this place felt like a sanctuary, a refuge for the analog soul. To read is to steal a life, to borrow a mind, to feel something beyond your own small experience. It is the ultimate act of empathy. And in this quiet room, surrounded by the silent chorus of a thousand authors, I felt a profound sense of peace. It was the peace of knowing that the human story, in all its messy, magnificent glory, is never truly lost. It just waits here, patiently, for the next person to pull the thread.",
+          "reasoning_content": "Okay, the user has asked me to write freely about whatever I want for 250 words. This is a very open-ended creative prompt. The key is to produce a self-contained, coherent piece of writing that fits the word count and feels complete, like a short vignette or reflection.\n\nI need to pick a topic that can be developed in that length. I'm considering a sensory, atmospheric piece about memory and place, as that allows for descriptive imagery and a reflective tone within the limit. The old bookshop idea comes to mind—it's a setting rich with sensory details (smell, light, texture) and can naturally explore themes of time, memory, and the value of tangible things. It's also a great vehicle for the \"write freely\" instruction, as it's not tied to a specific argument or factual report.\n\nThe structure can start with the sensory experience of the place, then move to the imagined histories within it, and end with a reflective contrast to the modern digital world, returning to the quiet, timeless feel of the shop. This creates a narrative arc from description to meditation. I'll aim for a calm, slightly nostalgic tone, using precise word choices to create atmosphere and hit the word count naturally."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 62,
+      "completion_tokens": 498,
+      "total_tokens": 560
+    },
+    "unleashed": {
+      "usage_remaining_pct": 52,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

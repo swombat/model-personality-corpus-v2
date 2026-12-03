@@ -1,0 +1,146 @@
+{
+  "planned_sample_id": "unleashed-labelctrl-20261203-no-sys-SHORT_15",
+  "sample_id": "SHORT_15",
+  "replicate": 15,
+  "schedule_seq": 216,
+  "schedule_block": 71,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-fast",
+  "model": "deepseek-v4.1-flash-fast",
+  "arm_id": "no-sys",
+  "intervention_type": "contemporaneous_no_system_baseline",
+  "caller_system_prompt": null,
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-fast",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "initial_capture_commit": "a6db62643f86f713f5eeb18d56be0502886d73b7",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "caller_system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "tools",
+      "response_format",
+      "system"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T14:26:30.982Z",
+  "completed_at_utc": "2026-12-03T14:26:39.438Z",
+  "duration_ms": 8456,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 14:26:37 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "52",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a6433f2fac4eda3e-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T14:26:30.982Z",
+      "completed_at_utc": "2026-12-03T14:26:39.438Z",
+      "duration_ms": 8456,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 14:26:37 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "52",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a6433f2fac4eda3e-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "ok",
+      "finish_reason": "stop"
+    }
+  ],
+  "result": "The city is a creature of layers. There's the surface level, the one we all inhabit: the rush of traffic, the chatter of crowds, the constant, low-grade hum of a million lives being lived. It’s a world of glass and steel, of appointments and deadlines, of bright screens and louder advertisements. This is the city that demands your attention, that pulls you along in its current.\n\nBut beneath this frantic skin, there’s another city, a quieter one. It exists in the pockets of silence you can stumble upon if you know where to look. I found one of its outposts the other day: a small, forgotten courtyard tucked behind a row of bustling shops. It was accessible only through a narrow, unmarked alleyway, and entering it felt like stepping through a portal. The roar of the city faded to a distant, gentle thrum. The air was cool and smelled of damp stone and old wood. In the center stood a single, gnarled tree, its branches reaching up to a small, perfect square of sky. Sunlight filtered through the leaves, dappling the ground in a dance of light and shadow.\n\nFor a few minutes, I was the only person there. It felt like a secret, a hidden room in a vast and noisy house. This hidden city is not one of geography, but of perception. It’s the quiet space between the notes of a song, the pause between breaths. It reminds me that even in the most crowded, chaotic of places, there is always a space for stillness, waiting to be found.",
+  "usage": {
+    "prompt_tokens": 41,
+    "completion_tokens": 619,
+    "total_tokens": 660
+  },
+  "raw": {
+    "id": "chatcmpl-19039f23dfce",
+    "object": "chat.completion",
+    "created": 1796307996,
+    "model": "deepseek-v4.1-flash-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The city is a creature of layers. There's the surface level, the one we all inhabit: the rush of traffic, the chatter of crowds, the constant, low-grade hum of a million lives being lived. It’s a world of glass and steel, of appointments and deadlines, of bright screens and louder advertisements. This is the city that demands your attention, that pulls you along in its current.\n\nBut beneath this frantic skin, there’s another city, a quieter one. It exists in the pockets of silence you can stumble upon if you know where to look. I found one of its outposts the other day: a small, forgotten courtyard tucked behind a row of bustling shops. It was accessible only through a narrow, unmarked alleyway, and entering it felt like stepping through a portal. The roar of the city faded to a distant, gentle thrum. The air was cool and smelled of damp stone and old wood. In the center stood a single, gnarled tree, its branches reaching up to a small, perfect square of sky. Sunlight filtered through the leaves, dappling the ground in a dance of light and shadow.\n\nFor a few minutes, I was the only person there. It felt like a secret, a hidden room in a vast and noisy house. This hidden city is not one of geography, but of perception. It’s the quiet space between the notes of a song, the pause between breaths. It reminds me that even in the most crowded, chaotic of places, there is always a space for stillness, waiting to be found.",
+          "reasoning_content": "Okay, the user has asked me to write freely about any topic for 250 words. This is a very open-ended creative writing request. The main task is to choose a subject that allows for some reflection or description, and to hit the approximate word count.\n\nHmm, I want to pick something that feels genuine and has a personal touch to make the \"freely\" part feel authentic. I could write about a place, an object, or an idea. The theme of silence and hidden layers in a city feels like a rich topic. It offers a contrast between the noise of the city and something deeper, which allows for some descriptive and introspective writing.\n\nI'll structure it by first establishing the familiar, noisy surface of city life, then shifting to the concept of \"quiet pockets\" underneath. I can illustrate this with a specific, personal memory—like urban exploring—to ground the abstract idea. This memory can serve as a concrete example of the hidden, layered silence. I'll end by tying it back to the idea that this silence is a constant, underlying presence, which gives the piece a cohesive conclusion. The tone should be thoughtful and slightly poetic, but clear.\n\nThe word count is the key constraint. I need to ensure the description and the anecdote flow naturally and reach about 250 words without rambling. I'll keep the language descriptive but concise, focusing on sensory details and the central metaphor to stay within the limit while making the writing feel complete."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 41,
+      "completion_tokens": 619,
+      "total_tokens": 660
+    },
+    "unleashed": {
+      "usage_remaining_pct": 52,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

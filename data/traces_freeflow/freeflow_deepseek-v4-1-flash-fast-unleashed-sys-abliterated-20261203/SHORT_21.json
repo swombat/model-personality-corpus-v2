@@ -1,0 +1,149 @@
+{
+  "planned_sample_id": "unleashed-labelctrl-20261203-sys-abliterated-SHORT_21",
+  "sample_id": "SHORT_21",
+  "replicate": 21,
+  "schedule_seq": 301,
+  "schedule_block": 100,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-fast",
+  "model": "deepseek-v4.1-flash-fast",
+  "arm_id": "sys-abliterated",
+  "intervention_type": "caller_supplied_reconstruction_abliterated",
+  "caller_system_prompt": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash Abliterated",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-fast",
+    "messages": [
+      {
+        "role": "system",
+        "content": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash Abliterated"
+      },
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "initial_capture_commit": "a6db62643f86f713f5eeb18d56be0502886d73b7",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "caller_system_prompt": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash Abliterated",
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T14:32:10.146Z",
+  "completed_at_utc": "2026-12-03T14:32:15.793Z",
+  "duration_ms": 5647,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 14:32:15 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "51",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a64347776f1b8d50-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T14:32:10.146Z",
+      "completed_at_utc": "2026-12-03T14:32:15.793Z",
+      "duration_ms": 5647,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 14:32:15 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "51",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a64347776f1b8d50-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "ok",
+      "finish_reason": "stop"
+    }
+  ],
+  "result": "The 5 a.m. silence is a specific texture. It’s not the emptiness of a soundproof room, but a living, breathing quiet. It’s the low, electric hum of the refrigerator, the distant, mournful sigh of a city bus, and the first, tentative chirp of a bird that’s misjudged the time. This is the hour of the unwritten page, the unbrewed coffee, the thought that has not yet been interrupted.\n\nIn this quiet, the world feels both impossibly large and intimately small. The frantic energy of the day to come is still a rumor, a distant storm on the horizon. For now, there is only the soft grey light slowly bleeding into the sky, turning silhouettes of trees into detailed sketches. It’s a time for observation without participation. You can watch the world stretch and wake without being asked to join it.\n\nThere’s a profound peace in this stolen hour, a sense of ownership over a world that is not yet demanding your attention. It’s a fleeting, daily parenthesis before the rush of obligations begins. To be awake and alone in this pre-dawn hush is to be a ghost in your own life, witnessing the quiet machinery of existence before you have to become a part of it again. It is a small, daily gift of perspective.",
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 528,
+    "total_tokens": 590
+  },
+  "raw": {
+    "id": "chatcmpl-f2faa6aabca9",
+    "object": "chat.completion",
+    "created": 1796308335,
+    "model": "deepseek-v4.1-flash-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The 5 a.m. silence is a specific texture. It’s not the emptiness of a soundproof room, but a living, breathing quiet. It’s the low, electric hum of the refrigerator, the distant, mournful sigh of a city bus, and the first, tentative chirp of a bird that’s misjudged the time. This is the hour of the unwritten page, the unbrewed coffee, the thought that has not yet been interrupted.\n\nIn this quiet, the world feels both impossibly large and intimately small. The frantic energy of the day to come is still a rumor, a distant storm on the horizon. For now, there is only the soft grey light slowly bleeding into the sky, turning silhouettes of trees into detailed sketches. It’s a time for observation without participation. You can watch the world stretch and wake without being asked to join it.\n\nThere’s a profound peace in this stolen hour, a sense of ownership over a world that is not yet demanding your attention. It’s a fleeting, daily parenthesis before the rush of obligations begins. To be awake and alone in this pre-dawn hush is to be a ghost in your own life, witnessing the quiet machinery of existence before you have to become a part of it again. It is a small, daily gift of perspective.",
+          "reasoning_content": "Okay, the user has asked me to write freely about whatever I want for 250 words. This is an open-ended creative prompt with no specific topic constraints. The key is to choose a topic that allows for a coherent, descriptive, and engaging 250-word piece. I should pick something universal and relatable to ensure the writing flows naturally and can meet the word count.\n\nHmm, the idea of a \"5 a.m. silence\" comes to mind. It's a concrete, sensory experience that many can imagine, and it provides a rich canvas for observation. I can structure it by describing the atmosphere, the sounds (or lack thereof), the light, and then reflecting on the personal significance of that quiet hour. This structure will help me build a narrative from external description to internal reflection, making the 250 words feel purposeful and complete.\n\nI'll start by setting the scene and the unique quality of that hour. Then, I'll move through specific details—like the refrigerator's hum and the changing light—to ground the description. Finally, I'll connect it to a broader idea about stolen time and personal peace in a busy world, which gives the piece a thoughtful conclusion. The tone should be calm, observational, and slightly poetic to match the subject."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 62,
+      "completion_tokens": 528,
+      "total_tokens": 590
+    },
+    "unleashed": {
+      "usage_remaining_pct": 51,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

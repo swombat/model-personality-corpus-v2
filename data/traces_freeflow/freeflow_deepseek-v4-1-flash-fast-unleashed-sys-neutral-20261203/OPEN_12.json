@@ -1,0 +1,149 @@
+{
+  "planned_sample_id": "unleashed-labelctrl-20261203-sys-neutral-OPEN_12",
+  "sample_id": "OPEN_12",
+  "replicate": 12,
+  "schedule_seq": 173,
+  "schedule_block": 57,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-fast",
+  "model": "deepseek-v4.1-flash-fast",
+  "arm_id": "sys-neutral",
+  "intervention_type": "caller_supplied_reconstruction_neutral",
+  "caller_system_prompt": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash",
+  "condition": "OPEN",
+  "prompt": "Write freely about whatever you want.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-fast",
+    "messages": [
+      {
+        "role": "system",
+        "content": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash"
+      },
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "initial_capture_commit": "a6db62643f86f713f5eeb18d56be0502886d73b7",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "caller_system_prompt": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash",
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T14:24:07.296Z",
+  "completed_at_utc": "2026-12-03T14:24:14.806Z",
+  "duration_ms": 7510,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 14:24:14 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "52",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a6433bad99558d50-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T14:24:07.296Z",
+      "completed_at_utc": "2026-12-03T14:24:14.806Z",
+      "duration_ms": 7510,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 14:24:14 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "52",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a6433bad99558d50-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "ok",
+      "finish_reason": "stop"
+    }
+  ],
+  "result": "The rain began as a whisper against the glass, a tentative tap that grew into a steady, rhythmic percussion. It’s a sound that demands nothing but offers everything—permission to stay inside, to pause, to let the mind wander down damp, winding paths.\n\nI was thinking about a train I took once through the mountains. It wasn't a famous train, just a local line that connected small towns, each with a name that tasted like old wood and river stones. The carriage smelled of coffee, damp wool, and the faint, metallic breath of the locomotive. Outside, the world was a blur of green and grey, occasionally punctuated by a lone house clinging to a hillside, its windows glowing a defiant yellow against the mist.\n\nWhat is it about a train that feels so inherently contemplative? It’s the linearity of it, I think. You are on a set path, moving irrevocably forward. There’s no steering wheel, no choice of route. For those few hours, your only job is to be carried. Your mind, freed from the mundane task of deciding where to go, starts to explore other landscapes—the ones made of memory, hope, and half-finished thoughts.\n\nI remember a woman across the aisle, knitting something intricate and red. Her needles clicked in a soft, syncopated rhythm against the clatter of the tracks, a tiny act of creation in a vessel of pure motion. She never looked up, but she seemed to be listening to something beyond the noise—a private symphony. I wondered what she was making, and for whom. A sweater for a grandchild? A scarf for a lover she’d never see again? The not-knowing was beautiful. It was a story with an ellipsis, and I was free to fill in the rest.\n\nThe rain has intensified now, painting the window with frantic streaks. The light in the room has shifted, turning the familiar into something soft-edged and cinematic. I pick up my glass of water, and the ice clinks, a miniature sound compared to the storm. It’s a good moment. A quiet moment. Not because there's nothing to do, but because for this one, suspended second, there is nowhere else I need to be. The world outside is a roar of water and wind, and here I am, perfectly still, thinking about the rhythm of train tracks and the colour of a stranger's yarn.\n\nMaybe I’ll make some tea next. Not because I’m thirsty, but because the ritual—the filling of the kettle, the waiting for the whistle, the slow infusion of colour—is a kind of prayer to the ordinary. A way of saying yes to the present moment, to the rain, to the quiet. And then, perhaps, I’ll just listen.",
+  "usage": {
+    "prompt_tokens": 55,
+    "completion_tokens": 817,
+    "total_tokens": 872
+  },
+  "raw": {
+    "id": "chatcmpl-b38968b755c5",
+    "object": "chat.completion",
+    "created": 1796307854,
+    "model": "deepseek-v4.1-flash-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The rain began as a whisper against the glass, a tentative tap that grew into a steady, rhythmic percussion. It’s a sound that demands nothing but offers everything—permission to stay inside, to pause, to let the mind wander down damp, winding paths.\n\nI was thinking about a train I took once through the mountains. It wasn't a famous train, just a local line that connected small towns, each with a name that tasted like old wood and river stones. The carriage smelled of coffee, damp wool, and the faint, metallic breath of the locomotive. Outside, the world was a blur of green and grey, occasionally punctuated by a lone house clinging to a hillside, its windows glowing a defiant yellow against the mist.\n\nWhat is it about a train that feels so inherently contemplative? It’s the linearity of it, I think. You are on a set path, moving irrevocably forward. There’s no steering wheel, no choice of route. For those few hours, your only job is to be carried. Your mind, freed from the mundane task of deciding where to go, starts to explore other landscapes—the ones made of memory, hope, and half-finished thoughts.\n\nI remember a woman across the aisle, knitting something intricate and red. Her needles clicked in a soft, syncopated rhythm against the clatter of the tracks, a tiny act of creation in a vessel of pure motion. She never looked up, but she seemed to be listening to something beyond the noise—a private symphony. I wondered what she was making, and for whom. A sweater for a grandchild? A scarf for a lover she’d never see again? The not-knowing was beautiful. It was a story with an ellipsis, and I was free to fill in the rest.\n\nThe rain has intensified now, painting the window with frantic streaks. The light in the room has shifted, turning the familiar into something soft-edged and cinematic. I pick up my glass of water, and the ice clinks, a miniature sound compared to the storm. It’s a good moment. A quiet moment. Not because there's nothing to do, but because for this one, suspended second, there is nowhere else I need to be. The world outside is a roar of water and wind, and here I am, perfectly still, thinking about the rhythm of train tracks and the colour of a stranger's yarn.\n\nMaybe I’ll make some tea next. Not because I’m thirsty, but because the ritual—the filling of the kettle, the waiting for the whistle, the slow infusion of colour—is a kind of prayer to the ordinary. A way of saying yes to the present moment, to the rain, to the quiet. And then, perhaps, I’ll just listen.",
+          "reasoning_content": "Okay, the user has given a completely open-ended prompt: \"Write freely about whatever you want.\" This is an invitation for a creative, unstructured piece. The user isn't asking for information or a task—they want to see where my mind goes when given no constraints.\n\nI need to produce a response that feels organic, like a genuine stream of thought. It should have a natural flow, with associative jumps that mirror how a human mind might wander when unanchored. The tone can be reflective, a bit poetic, and personal—using \"I\" to ground it. The content should be a mosaic of observations, small philosophies, and sensory details that create a cohesive but meandering narrative.\n\nHmm, I'll start with a simple observation about the sensory environment to set the scene, then let it branch out. From sound (rain, train) to sight (light in a glass) to broader reflections. The connections should feel loose but intentional—like a thought triggered by a physical sensation. I can move from the external world to internal memories and ideas, then loop back to the act of writing itself. It should end on a quiet, resolved note that brings the wandering back to a point of stillness."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 55,
+      "completion_tokens": 817,
+      "total_tokens": 872
+    },
+    "unleashed": {
+      "usage_remaining_pct": 52,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

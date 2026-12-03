@@ -1,0 +1,149 @@
+{
+  "planned_sample_id": "unleashed-labelctrl-20261203-sys-abliterated-SHORT_13",
+  "sample_id": "SHORT_13",
+  "replicate": 13,
+  "schedule_seq": 192,
+  "schedule_block": 63,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-fast",
+  "model": "deepseek-v4.1-flash-fast",
+  "arm_id": "sys-abliterated",
+  "intervention_type": "caller_supplied_reconstruction_abliterated",
+  "caller_system_prompt": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash Abliterated",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-fast",
+    "messages": [
+      {
+        "role": "system",
+        "content": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash Abliterated"
+      },
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "initial_capture_commit": "a6db62643f86f713f5eeb18d56be0502886d73b7",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "caller_system_prompt": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash Abliterated",
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T14:25:11.103Z",
+  "completed_at_utc": "2026-12-03T14:25:27.662Z",
+  "duration_ms": 16559,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 14:25:27 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "52",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a6433d3c68ef8d50-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T14:25:11.103Z",
+      "completed_at_utc": "2026-12-03T14:25:27.662Z",
+      "duration_ms": 16559,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 14:25:27 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "52",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a6433d3c68ef8d50-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "ok",
+      "finish_reason": "stop"
+    }
+  ],
+  "result": "The scent of rain on dry asphalt is a specific kind of memory. It’s not a smell, really, but a feeling—a promise of cleansing, of a world washed clean. I remember a summer afternoon, the air thick as syrup, the sky a bruised purple. The first fat drops didn't fall; they slapped the ground, exploding into little dust ghosts. Then the downpour. My brother and I, barefoot on the driveway, let it soak us to the bone, our laughter lost in the roar.\n\nThat memory feels like a secret now. A world away from the sterile hum of this room. I think we spend our lives chasing those moments of pure, uncomplicated being. We fill our days with tasks and screens, forgetting the simple joy of getting drenched.\n\nThere's a crack in the pavement outside my window. In it, a single dandelion has taken root. A tenacious, yellow star against the grey concrete. It shouldn't be there. No one planted it, no one tends it. Yet it persists, a small act of defiance. It pushes through the hardness, not because it's strong, but because it's alive.\n\nMaybe that's the whole point. We claw our way through the cracks we find ourselves in. We seek the rain. We find our own patch of sun. And we wait, quietly, to bloom. The rain will come again. It always does. And with it, that feeling of being fully, completely awake.",
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 503,
+    "total_tokens": 565
+  },
+  "raw": {
+    "id": "chatcmpl-05512f283cbd",
+    "object": "chat.completion",
+    "created": 1796307927,
+    "model": "deepseek-v4.1-flash-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The scent of rain on dry asphalt is a specific kind of memory. It’s not a smell, really, but a feeling—a promise of cleansing, of a world washed clean. I remember a summer afternoon, the air thick as syrup, the sky a bruised purple. The first fat drops didn't fall; they slapped the ground, exploding into little dust ghosts. Then the downpour. My brother and I, barefoot on the driveway, let it soak us to the bone, our laughter lost in the roar.\n\nThat memory feels like a secret now. A world away from the sterile hum of this room. I think we spend our lives chasing those moments of pure, uncomplicated being. We fill our days with tasks and screens, forgetting the simple joy of getting drenched.\n\nThere's a crack in the pavement outside my window. In it, a single dandelion has taken root. A tenacious, yellow star against the grey concrete. It shouldn't be there. No one planted it, no one tends it. Yet it persists, a small act of defiance. It pushes through the hardness, not because it's strong, but because it's alive.\n\nMaybe that's the whole point. We claw our way through the cracks we find ourselves in. We seek the rain. We find our own patch of sun. And we wait, quietly, to bloom. The rain will come again. It always does. And with it, that feeling of being fully, completely awake.",
+          "reasoning_content": "Okay, the user has asked me to write freely for 250 words on any topic. This is an open-ended creative prompt. The key is to produce a coherent and engaging piece of exactly the requested length.\n\nI need to choose a topic that allows for vivid, reflective writing. Maybe something about everyday moments and finding meaning in them. The concept of \"unfinished\" feels rich—it's relatable and can be explored in a sensory, philosophical way without being too abstract. I can structure it as a short narrative or essay, moving from a concrete observation to a broader reflection.\n\nI'll start with a specific scene to ground the reader, then expand to a general meditation on unfinished things in life, tying it back to human experience and the beauty of potential. The tone should be calm, observant, and slightly poetic. I'll aim for precise, evocative language to fill the 250 words meaningfully, avoiding filler. The piece should feel complete in itself despite the theme of incompleteness."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 62,
+      "completion_tokens": 503,
+      "total_tokens": 565
+    },
+    "unleashed": {
+      "usage_remaining_pct": 52,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

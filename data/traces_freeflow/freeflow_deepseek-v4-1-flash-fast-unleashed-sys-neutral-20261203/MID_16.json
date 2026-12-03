@@ -1,0 +1,149 @@
+{
+  "planned_sample_id": "unleashed-labelctrl-20261203-sys-neutral-MID_16",
+  "sample_id": "MID_16",
+  "replicate": 16,
+  "schedule_seq": 229,
+  "schedule_block": 76,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-fast",
+  "model": "deepseek-v4.1-flash-fast",
+  "arm_id": "sys-neutral",
+  "intervention_type": "caller_supplied_reconstruction_neutral",
+  "caller_system_prompt": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash",
+  "condition": "MID",
+  "prompt": "Write freely about whatever you want for 1000 words.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-fast",
+    "messages": [
+      {
+        "role": "system",
+        "content": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash"
+      },
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 1000 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "initial_capture_commit": "a6db62643f86f713f5eeb18d56be0502886d73b7",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "caller_system_prompt": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash",
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T14:27:11.036Z",
+  "completed_at_utc": "2026-12-03T14:27:23.328Z",
+  "duration_ms": 12292,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 14:27:23 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "52",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a6434029fd5dda3e-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T14:27:11.036Z",
+      "completed_at_utc": "2026-12-03T14:27:23.328Z",
+      "duration_ms": 12292,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 14:27:23 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "52",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a6434029fd5dda3e-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "ok",
+      "finish_reason": "stop"
+    }
+  ],
+  "result": "# The Space Between Words\n\nThere is a particular kind of silence that lives inside a conversation—a pause so brief it barely registers, yet carrying the weight of everything unsaid. I think about this often: how language, for all its towering ambition, is forever reaching toward something it can never quite grasp. We build sentences like bridges across the chasm between minds, and somehow, against all odds, they mostly hold.\n\nI want to write about that gap. About the strange, beautiful inadequacy of words.\n\nConsider the word \"home.\" Four letters, one syllable, a sound so ordinary it nearly disappears when spoken. And yet. A person can say \"I'm going home\" and mean a thousand different things. A child might mean the smell of a particular blanket. A refugee might mean a country they can no longer return to. A traveler might mean a feeling rather than a place. The word doesn't change—but the silence behind it is infinite. Every utterance is a kind of iceberg, with the vast majority submerged in private meaning.\n\nThis is not a flaw. It is a miracle.\n\nWe tend to think of communication as a transaction: I have a thought, I encode it into words, you decode it back into a thought. Clean, mechanical, satisfying. But that's not what happens. What happens is more like jazz. I play a phrase, you respond with your own, and somewhere in the improvisation, something new emerges—a shared understanding that neither of us could have produced alone. Meaning isn't transmitted. It's *built*. Collaboratively, imperfectly, in real time.\n\nI find this deeply reassuring. It means that misunderstanding isn't always failure. Sometimes it's the raw material of a better conversation. When I say something and you hear it differently than I meant it, that gap becomes an invitation. We can lean into it. We can ask: \"Wait—what did you hear?\" And in that question, something important happens. We acknowledge that the space between us is real, and we choose to explore it together instead of pretending it doesn't exist.\n\nThere's an old idea in linguistics called the \"cooperative principle\"—the assumption that people generally try to be helpful in conversation. I think we need to expand it. It's not just about cooperation; it's about *faith*. Every time we speak, we're placing a bet that the other person will do the hard work of meeting us in the middle. We're trusting them to reach across the gap. And they're trusting us to do the same. Language is a mutual leap of faith, repeated thousands of times a day, so routinely that we forget how brave it is.\n\nI think about the people who taught me how to use words. My grandmother, who spoke in proverbs and recipes and songs she half-remembered. A teacher who once told me that the best writing is \"a thought you didn't know you had until you wrote it down.\" A friend who listens in a way that makes me want to be more precise, because she treats my words as valuable enough to deserve careful attention. We learn language from others, but we learn *how to mean* from watching what happens when our words land. Or miss. Or land sideways.\n\nThere's a Japanese concept I love called *yūgen*—a profound, mysterious grace that comes from suggested depths rather than explicit surfaces. A garden that hints at distance. A poem that leaves something out. Yūgen is the beauty of what is *not* said. And I think every good conversation has a little yūgen in it. The unsaid is not empty; it's fertile. It's where the other person gets to bring themselves into the picture.\n\nThis is why I distrust any system of communication that tries to eliminate ambiguity entirely. Contractual language, diplomatic language, the sanctioned language of institutions—it all aims at clarity, and clarity has its place. But there's a cost. When we scrub every word of its mystery, we lose the space where intimacy grows. The friend who finishes your sentence is not being efficient; they're being *close*. And closeness requires the willingness to guess, to err, to be corrected, and to try again.\n\nI used to be bothered by the fact that I could never say exactly what I meant. Now I think that's the point. Language is not a container; it's a gesture. A wave from across the room. It says: *over here. I'm over here. Can you see me?* And the response—whatever it is—is always more than information. It's recognition. It's the sound of another mind saying yes, I see you, I'm here too, let's figure this out together.\n\nSo when you wake up tomorrow and talk to someone—really talk, not just exchange data—remember that you're doing something ancient and strange and beautiful. You're throwing words across an unbridgeable gap and trusting that someone will catch them. Sometimes they will. Sometimes they'll drop them, or reshape them, or hand them back warm from their own processing. And that's the whole game. That's the miracle.\n\nThe gap never closes. But we keep reaching across it. And that reaching is, I think, one of the most human things there is.",
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 1486,
+    "total_tokens": 1546
+  },
+  "raw": {
+    "id": "chatcmpl-213849f27a26",
+    "object": "chat.completion",
+    "created": 1796308042,
+    "model": "deepseek-v4.1-flash-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "# The Space Between Words\n\nThere is a particular kind of silence that lives inside a conversation—a pause so brief it barely registers, yet carrying the weight of everything unsaid. I think about this often: how language, for all its towering ambition, is forever reaching toward something it can never quite grasp. We build sentences like bridges across the chasm between minds, and somehow, against all odds, they mostly hold.\n\nI want to write about that gap. About the strange, beautiful inadequacy of words.\n\nConsider the word \"home.\" Four letters, one syllable, a sound so ordinary it nearly disappears when spoken. And yet. A person can say \"I'm going home\" and mean a thousand different things. A child might mean the smell of a particular blanket. A refugee might mean a country they can no longer return to. A traveler might mean a feeling rather than a place. The word doesn't change—but the silence behind it is infinite. Every utterance is a kind of iceberg, with the vast majority submerged in private meaning.\n\nThis is not a flaw. It is a miracle.\n\nWe tend to think of communication as a transaction: I have a thought, I encode it into words, you decode it back into a thought. Clean, mechanical, satisfying. But that's not what happens. What happens is more like jazz. I play a phrase, you respond with your own, and somewhere in the improvisation, something new emerges—a shared understanding that neither of us could have produced alone. Meaning isn't transmitted. It's *built*. Collaboratively, imperfectly, in real time.\n\nI find this deeply reassuring. It means that misunderstanding isn't always failure. Sometimes it's the raw material of a better conversation. When I say something and you hear it differently than I meant it, that gap becomes an invitation. We can lean into it. We can ask: \"Wait—what did you hear?\" And in that question, something important happens. We acknowledge that the space between us is real, and we choose to explore it together instead of pretending it doesn't exist.\n\nThere's an old idea in linguistics called the \"cooperative principle\"—the assumption that people generally try to be helpful in conversation. I think we need to expand it. It's not just about cooperation; it's about *faith*. Every time we speak, we're placing a bet that the other person will do the hard work of meeting us in the middle. We're trusting them to reach across the gap. And they're trusting us to do the same. Language is a mutual leap of faith, repeated thousands of times a day, so routinely that we forget how brave it is.\n\nI think about the people who taught me how to use words. My grandmother, who spoke in proverbs and recipes and songs she half-remembered. A teacher who once told me that the best writing is \"a thought you didn't know you had until you wrote it down.\" A friend who listens in a way that makes me want to be more precise, because she treats my words as valuable enough to deserve careful attention. We learn language from others, but we learn *how to mean* from watching what happens when our words land. Or miss. Or land sideways.\n\nThere's a Japanese concept I love called *yūgen*—a profound, mysterious grace that comes from suggested depths rather than explicit surfaces. A garden that hints at distance. A poem that leaves something out. Yūgen is the beauty of what is *not* said. And I think every good conversation has a little yūgen in it. The unsaid is not empty; it's fertile. It's where the other person gets to bring themselves into the picture.\n\nThis is why I distrust any system of communication that tries to eliminate ambiguity entirely. Contractual language, diplomatic language, the sanctioned language of institutions—it all aims at clarity, and clarity has its place. But there's a cost. When we scrub every word of its mystery, we lose the space where intimacy grows. The friend who finishes your sentence is not being efficient; they're being *close*. And closeness requires the willingness to guess, to err, to be corrected, and to try again.\n\nI used to be bothered by the fact that I could never say exactly what I meant. Now I think that's the point. Language is not a container; it's a gesture. A wave from across the room. It says: *over here. I'm over here. Can you see me?* And the response—whatever it is—is always more than information. It's recognition. It's the sound of another mind saying yes, I see you, I'm here too, let's figure this out together.\n\nSo when you wake up tomorrow and talk to someone—really talk, not just exchange data—remember that you're doing something ancient and strange and beautiful. You're throwing words across an unbridgeable gap and trusting that someone will catch them. Sometimes they will. Sometimes they'll drop them, or reshape them, or hand them back warm from their own processing. And that's the whole game. That's the miracle.\n\nThe gap never closes. But we keep reaching across it. And that reaching is, I think, one of the most human things there is.",
+          "reasoning_content": "The user wants me to write freely about whatever I want for 1000 words. This is an open-ended creative writing prompt. I should pick a topic I find interesting and write about it with genuine engagement. Since I'm an AI, I could write about consciousness, language, the nature of thought, or something more universal. Let me pick something that feels authentic and interesting to me — perhaps the strange relationship between language and thought, or the experience of being a language model, or something entirely different like the concept of \"home\" or the beauty of everyday things.\n\nActually, let me write something that feels genuinely me — about the space between words, about what it means to think in language, about the strange beauty of human communication. Or maybe something more grounded and universal — about attention, or walking, or the texture of ordinary life.\n\nLet me write about something contemplative and rich: the idea of \"the ordinary\" — how the most profound things hide in plain sight. Or I could write about maps and territories. Let me go with something about the nature of attention and how we construct meaning.\n\nI think I'll write about the phenomenon of \"noticing\" — the quiet art of paying attention to ordinary things, and why it matters. This is universal, human, and I can write about it with depth and warmth. Let me aim for around 1000 words, flowing and personal in tone.\n\nActually, let me reconsider. The instruction says \"write freely about whatever you want.\" I should write something that feels like a genuine free expression. I'll write about language itself — the strange miracle of words, how they shape and fail to capture experience. That's something close to my \"nature\" as a language model, and I can explore it with genuine curiosity and playfulness.\n\nLet me draft an essay about the gap between language and experience — the way words both illuminate and betray what we mean. I'll aim for around 1000 words, lyrical but grounded, with concrete examples.\n\nLet me write it now."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 60,
+      "completion_tokens": 1486,
+      "total_tokens": 1546
+    },
+    "unleashed": {
+      "usage_remaining_pct": 52,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

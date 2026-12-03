@@ -1,0 +1,149 @@
+{
+  "planned_sample_id": "unleashed-labelctrl-20261203-sys-abliterated-SHORT_24",
+  "sample_id": "SHORT_24",
+  "replicate": 24,
+  "schedule_seq": 352,
+  "schedule_block": 117,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-fast",
+  "model": "deepseek-v4.1-flash-fast",
+  "arm_id": "sys-abliterated",
+  "intervention_type": "caller_supplied_reconstruction_abliterated",
+  "caller_system_prompt": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash Abliterated",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-fast",
+    "messages": [
+      {
+        "role": "system",
+        "content": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash Abliterated"
+      },
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "initial_capture_commit": "a6db62643f86f713f5eeb18d56be0502886d73b7",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "caller_system_prompt": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash Abliterated",
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T14:35:02.323Z",
+  "completed_at_utc": "2026-12-03T14:35:09.258Z",
+  "duration_ms": 6935,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 14:35:09 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "51",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a6434bab8f18faf1-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T14:35:02.323Z",
+      "completed_at_utc": "2026-12-03T14:35:09.258Z",
+      "duration_ms": 6935,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 14:35:09 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "51",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a6434bab8f18faf1-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "ok",
+      "finish_reason": "stop"
+    }
+  ],
+  "result": "The house is quiet in a way that feels deeper than silence. It’s a presence, a thick blanket of stillness that settles over the rooms at 3 a.m. The only light is the moon’s pale wash through the window, painting the familiar furniture in shades of silver and shadow. The ticking of the clock on the mantelpiece isn't a sound to be ignored; it's the heartbeat of the night itself, a steady, patient rhythm. This is the time for the unwritten thoughts, the ones that are too honest for the daylight. They drift in like ghosts—a memory of a forgotten promise, the echo of a distant laugh, a worry that has no name. It's a strange kind of company. The world outside is asleep, a great beast breathing slowly, and in this pocket of wakefulness, there is a profound sense of peace. It’s not a lonely feeling, but a solitary one. Here, in the quiet, you can finally hear yourself think. The anxieties of the day, the noise of other people's expectations, all of it fades into the background. There is only the cool air, the ticking clock, and the simple, radical act of being awake while the rest of the world dreams.",
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 488,
+    "total_tokens": 550
+  },
+  "raw": {
+    "id": "chatcmpl-6bd53afdb222",
+    "object": "chat.completion",
+    "created": 1796308508,
+    "model": "deepseek-v4.1-flash-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The house is quiet in a way that feels deeper than silence. It’s a presence, a thick blanket of stillness that settles over the rooms at 3 a.m. The only light is the moon’s pale wash through the window, painting the familiar furniture in shades of silver and shadow. The ticking of the clock on the mantelpiece isn't a sound to be ignored; it's the heartbeat of the night itself, a steady, patient rhythm. This is the time for the unwritten thoughts, the ones that are too honest for the daylight. They drift in like ghosts—a memory of a forgotten promise, the echo of a distant laugh, a worry that has no name. It's a strange kind of company. The world outside is asleep, a great beast breathing slowly, and in this pocket of wakefulness, there is a profound sense of peace. It’s not a lonely feeling, but a solitary one. Here, in the quiet, you can finally hear yourself think. The anxieties of the day, the noise of other people's expectations, all of it fades into the background. There is only the cool air, the ticking clock, and the simple, radical act of being awake while the rest of the world dreams.",
+          "reasoning_content": "Okay, the user has asked me to write freely for 250 words about whatever I want. This is a completely open-ended creative prompt. The key is to \"write freely,\" which suggests a stream-of-consciousness or reflective style, not a structured essay. I need to pick a topic that feels genuine and allows for a thoughtful, somewhat poetic exploration within the word limit.\n\nI should choose a theme that feels personal and allows for sensory detail and philosophical musing. The small hours of the night—a time of quietness and introspection—seems like a fitting subject. It's a universal experience that can be described vividly. I can structure it by painting the atmosphere first (the quiet, the light), then connecting it to a larger idea about modern life and the need for stillness, finally ending with a sense of reclaimed personal peace. The tone should be calm, observational, and slightly lyrical to match the subject.\n\nThe response should flow naturally from description to reflection, staying within the 250-word limit. I'll avoid any markdown or lists, just a cohesive paragraph of prose. The goal is to create a brief, evocative vignette that feels complete."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 62,
+      "completion_tokens": 488,
+      "total_tokens": 550
+    },
+    "unleashed": {
+      "usage_remaining_pct": 51,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

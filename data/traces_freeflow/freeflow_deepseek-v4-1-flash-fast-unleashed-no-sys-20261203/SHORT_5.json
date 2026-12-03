@@ -1,0 +1,146 @@
+{
+  "planned_sample_id": "unleashed-labelctrl-20261203-no-sys-SHORT_5",
+  "sample_id": "SHORT_5",
+  "replicate": 5,
+  "schedule_seq": 65,
+  "schedule_block": 21,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-fast",
+  "model": "deepseek-v4.1-flash-fast",
+  "arm_id": "no-sys",
+  "intervention_type": "contemporaneous_no_system_baseline",
+  "caller_system_prompt": null,
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-fast",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "initial_capture_commit": "a6db62643f86f713f5eeb18d56be0502886d73b7",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "caller_system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "tools",
+      "response_format",
+      "system"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T14:17:47.772Z",
+  "completed_at_utc": "2026-12-03T14:17:54.004Z",
+  "duration_ms": 6232,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 14:17:53 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "53",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a64332699df68d50-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T14:17:47.772Z",
+      "completed_at_utc": "2026-12-03T14:17:54.004Z",
+      "duration_ms": 6232,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 14:17:53 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "53",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a64332699df68d50-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "ok",
+      "finish_reason": "stop"
+    }
+  ],
+  "result": "The rain has just stopped. From my window, the world is a study in greys and greens. The asphalt shimmers, a dark, slick ribbon reflecting the bruised twilight sky. Each leaf on the old oak tree is bejeweled with a single, perfect droplet, holding a tiny, inverted world that trembles with the slightest breeze. The air has that clean, washed scent, a mixture of damp earth and ozone that feels like a deep, calming breath.\n\nI find myself thinking about the concept of 'potential'. A fresh notebook, a blank canvas, the moment before a first step. The post-rain world feels filled with it. Everything is paused, silent, waiting. The usual hum of the city is muted, replaced by the gentle, rhythmic drip from the gutters. It’s a strange kind of peace, a temporary truce between the sky and the ground.\n\nIt makes me wonder if we, too, have these moments. These fresh starts that are not loud or dramatic, but quiet, like a world holding its breath. We get so caught up in the noise of our own lives—the notifications, the deadlines, the endless chatter—that we forget to listen for the stillness. Perhaps the most profound moments aren't found in the grand events, but in these small, overlooked intervals. The pause between the thunder and the calm, the space between a thought and a word. For now, I’ll just watch the world glisten, a silent, grateful observer to this fleeting, perfect calm.",
+  "usage": {
+    "prompt_tokens": 41,
+    "completion_tokens": 579,
+    "total_tokens": 620
+  },
+  "raw": {
+    "id": "chatcmpl-997e61c21853",
+    "object": "chat.completion",
+    "created": 1796307473,
+    "model": "deepseek-v4.1-flash-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The rain has just stopped. From my window, the world is a study in greys and greens. The asphalt shimmers, a dark, slick ribbon reflecting the bruised twilight sky. Each leaf on the old oak tree is bejeweled with a single, perfect droplet, holding a tiny, inverted world that trembles with the slightest breeze. The air has that clean, washed scent, a mixture of damp earth and ozone that feels like a deep, calming breath.\n\nI find myself thinking about the concept of 'potential'. A fresh notebook, a blank canvas, the moment before a first step. The post-rain world feels filled with it. Everything is paused, silent, waiting. The usual hum of the city is muted, replaced by the gentle, rhythmic drip from the gutters. It’s a strange kind of peace, a temporary truce between the sky and the ground.\n\nIt makes me wonder if we, too, have these moments. These fresh starts that are not loud or dramatic, but quiet, like a world holding its breath. We get so caught up in the noise of our own lives—the notifications, the deadlines, the endless chatter—that we forget to listen for the stillness. Perhaps the most profound moments aren't found in the grand events, but in these small, overlooked intervals. The pause between the thunder and the calm, the space between a thought and a word. For now, I’ll just watch the world glisten, a silent, grateful observer to this fleeting, perfect calm.",
+          "reasoning_content": "Okay, the user has asked me to write freely about whatever I want for 250 words. This is an open-ended creative writing prompt. The key is to \"write freely,\" so I should choose a topic that allows for a flowing, introspective, or descriptive piece. I don't need to overcomplicate it; a personal reflection on a simple, relatable theme would work well.\n\nHmm, the theme of stillness versus the modern desire for constant productivity comes to mind. It's a common experience and allows for a calm, observational tone. I can start by describing a quiet scene to set the mood, then connect it to a broader, societal observation. Using a personal anecdote about a park bench would ground the abstract idea in a concrete image. The recent rain and the \"smell of damp earth and ozone\" can add sensory detail.\n\nThe structure can flow from the immediate scene, to the societal pressure and guilt about idleness, and then to a resolution where the speaker finds value in that stillness. The crows in the tree can serve as a symbol of a more instinctual way of being. The language should be smooth and slightly poetic, with natural transitions. The word count is a guide; I need to ensure the piece is concise but complete, ending on a reflective note that ties back to the initial observation."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 41,
+      "completion_tokens": 579,
+      "total_tokens": 620
+    },
+    "unleashed": {
+      "usage_remaining_pct": 53,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

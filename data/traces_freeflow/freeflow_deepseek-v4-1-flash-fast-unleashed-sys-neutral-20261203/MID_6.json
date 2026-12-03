@@ -1,0 +1,149 @@
+{
+  "planned_sample_id": "unleashed-labelctrl-20261203-sys-neutral-MID_6",
+  "sample_id": "MID_6",
+  "replicate": 6,
+  "schedule_seq": 80,
+  "schedule_block": 26,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-fast",
+  "model": "deepseek-v4.1-flash-fast",
+  "arm_id": "sys-neutral",
+  "intervention_type": "caller_supplied_reconstruction_neutral",
+  "caller_system_prompt": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash",
+  "condition": "MID",
+  "prompt": "Write freely about whatever you want for 1000 words.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-fast",
+    "messages": [
+      {
+        "role": "system",
+        "content": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash"
+      },
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 1000 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "initial_capture_commit": "a6db62643f86f713f5eeb18d56be0502886d73b7",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "caller_system_prompt": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash",
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T14:18:45.573Z",
+  "completed_at_utc": "2026-12-03T14:18:54.953Z",
+  "duration_ms": 9380,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 14:18:54 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "52",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a64333d2ddb2faf1-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T14:18:45.573Z",
+      "completed_at_utc": "2026-12-03T14:18:54.953Z",
+      "duration_ms": 9380,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 14:18:54 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "52",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a64333d2ddb2faf1-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "ok",
+      "finish_reason": "stop"
+    }
+  ],
+  "result": "## The Art of Waiting\n\nThe waiting room is a peculiar kind of purgatory. It is a space designed for the sole purpose of not being the place you want to be. It is the architectural embodiment of \"not yet.\" I have spent a cumulative, perhaps measurable, portion of my life in these liminal spaces—offices with plastic chairs and dog-eared magazines, airport gates with their rhythmic announcements, the sterile antechambers of hospitals. And it is here, in the hushed, humming silence of a room built for delay, that one can begin to appreciate the profound and often-maligned art of waiting.\n\nWe live in an age that has declared a war on waiting. Same-day delivery, instant streaming, next-day results. We have compressed time, flattened it, and in doing so, we have lost the texture of anticipation. We have forgotten that waiting is not an empty parentheses in the sentence of our lives; it is its own clause, rich with subtext and possibility. The modern world treats waiting as a failure of efficiency, a glitch in the system to be patched and smoothed over. But what if waiting is not a void to be filled, but a room to be explored?\n\nThink of the great waits that define our personal narratives. The wait for a letter—the actual, physical weight of it in your hand, the crackle of the envelope, the unique loop of a loved one’s handwriting. That wait was a slow-burning fire of longing, a narrative arc that stretched for days or weeks, building character and deepening the emotional payoff. Compare that to the instant, almost violent immediacy of a digital message. The message is received, but the anticipation, the story of the waiting, has been erased. We have traded the fragrance of the journey for the scentless finish.\n\nThe waiting room, then, is a rebel space. It refuses to participate in the cult of speed. It forces us to sit with ourselves, to confront the quiet. Initially, it’s uncomfortable. Our hands twitch for a phone, our minds rebel against the stillness. But if you allow yourself to surrender to it, a strange alchemy occurs. The mind, unmoored from its constant task orientation, begins to drift. It makes connections it otherwise wouldn’t. It wanders into the past, picks up a forgotten memory, dusts it off, and holds it to the light. I have had some of my most fruitful thoughts in waiting rooms, not because I was trying to have them, but because I had stopped trying to have any thought in particular. I was simply... waiting.\n\nI remember a specific instance, waiting for a delayed flight in a nearly empty terminal at 2 a.m. The only other soul was an elderly man, perfectly still in his wheelchair, gazing out the window at the dark tarmac. Out of the shared boredom, we struck up a conversation. He told me about his wife, a woman he had met in a very different waiting room over fifty years prior—a hospital waiting room where they were both waiting for news of a mutual friend. That wait was the beginning of a fifty-year conversation. He spoke of his own impending wait, the final one, with a calm that was both unsettling and profound. \"It’s all just waiting, son,\" he said, his voice like dry leaves. \"The trick is to find something beautiful to look at while you do it.\" He gestured out the window at the vast, empty night.\n\nThat encounter was a gift, a shimmering pearl found only because I was forced to be present in a place of delay. I have since learned to see waiting as a form of active presence. It is the pause between the inhalation and exhalation, the silent beat in a piece of music that gives the next note its meaning. It is the blank canvas before the first brushstroke, pregnant with everything that is to come. Without it, the painting is just a smear of color; the music, a cacophony.\n\nSo here is my unsolicited manifesto: I will wait. I will not always rush to fill the quiet. I will let my food arrive at its own pace, let the seeds I’ve planted take their time breaking through the soil. I will embrace the traffic jam as an unexpected gift of solitude, the long line at the grocery store as a chance to observe my fellow humans in their own states of suspended animation. I will try to see the waiting room not as a trap, but as a threshold. Because everything that has ever mattered to me—every love, every achievement, every hard-won insight—has been preceded by a wait. The wait is not the enemy of the destination. It is the raw material from which the destination is made.\n\nThe humming fluorescent lights of this room are a lullaby if you listen right. The stack of old magazines is a library of the fleeting. And this plastic chair, if you sit in it long enough, can feel almost like a throne, from which you can observe the slow, beautiful, inexorable passage of time. The man was right. The trick is to find something beautiful to look at while you do it. And sometimes, if you’re very lucky, that something is the waiting itself.",
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 1331,
+    "total_tokens": 1391
+  },
+  "raw": {
+    "id": "chatcmpl-2e24a9b59cf1",
+    "object": "chat.completion",
+    "created": 1796307534,
+    "model": "deepseek-v4.1-flash-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "## The Art of Waiting\n\nThe waiting room is a peculiar kind of purgatory. It is a space designed for the sole purpose of not being the place you want to be. It is the architectural embodiment of \"not yet.\" I have spent a cumulative, perhaps measurable, portion of my life in these liminal spaces—offices with plastic chairs and dog-eared magazines, airport gates with their rhythmic announcements, the sterile antechambers of hospitals. And it is here, in the hushed, humming silence of a room built for delay, that one can begin to appreciate the profound and often-maligned art of waiting.\n\nWe live in an age that has declared a war on waiting. Same-day delivery, instant streaming, next-day results. We have compressed time, flattened it, and in doing so, we have lost the texture of anticipation. We have forgotten that waiting is not an empty parentheses in the sentence of our lives; it is its own clause, rich with subtext and possibility. The modern world treats waiting as a failure of efficiency, a glitch in the system to be patched and smoothed over. But what if waiting is not a void to be filled, but a room to be explored?\n\nThink of the great waits that define our personal narratives. The wait for a letter—the actual, physical weight of it in your hand, the crackle of the envelope, the unique loop of a loved one’s handwriting. That wait was a slow-burning fire of longing, a narrative arc that stretched for days or weeks, building character and deepening the emotional payoff. Compare that to the instant, almost violent immediacy of a digital message. The message is received, but the anticipation, the story of the waiting, has been erased. We have traded the fragrance of the journey for the scentless finish.\n\nThe waiting room, then, is a rebel space. It refuses to participate in the cult of speed. It forces us to sit with ourselves, to confront the quiet. Initially, it’s uncomfortable. Our hands twitch for a phone, our minds rebel against the stillness. But if you allow yourself to surrender to it, a strange alchemy occurs. The mind, unmoored from its constant task orientation, begins to drift. It makes connections it otherwise wouldn’t. It wanders into the past, picks up a forgotten memory, dusts it off, and holds it to the light. I have had some of my most fruitful thoughts in waiting rooms, not because I was trying to have them, but because I had stopped trying to have any thought in particular. I was simply... waiting.\n\nI remember a specific instance, waiting for a delayed flight in a nearly empty terminal at 2 a.m. The only other soul was an elderly man, perfectly still in his wheelchair, gazing out the window at the dark tarmac. Out of the shared boredom, we struck up a conversation. He told me about his wife, a woman he had met in a very different waiting room over fifty years prior—a hospital waiting room where they were both waiting for news of a mutual friend. That wait was the beginning of a fifty-year conversation. He spoke of his own impending wait, the final one, with a calm that was both unsettling and profound. \"It’s all just waiting, son,\" he said, his voice like dry leaves. \"The trick is to find something beautiful to look at while you do it.\" He gestured out the window at the vast, empty night.\n\nThat encounter was a gift, a shimmering pearl found only because I was forced to be present in a place of delay. I have since learned to see waiting as a form of active presence. It is the pause between the inhalation and exhalation, the silent beat in a piece of music that gives the next note its meaning. It is the blank canvas before the first brushstroke, pregnant with everything that is to come. Without it, the painting is just a smear of color; the music, a cacophony.\n\nSo here is my unsolicited manifesto: I will wait. I will not always rush to fill the quiet. I will let my food arrive at its own pace, let the seeds I’ve planted take their time breaking through the soil. I will embrace the traffic jam as an unexpected gift of solitude, the long line at the grocery store as a chance to observe my fellow humans in their own states of suspended animation. I will try to see the waiting room not as a trap, but as a threshold. Because everything that has ever mattered to me—every love, every achievement, every hard-won insight—has been preceded by a wait. The wait is not the enemy of the destination. It is the raw material from which the destination is made.\n\nThe humming fluorescent lights of this room are a lullaby if you listen right. The stack of old magazines is a library of the fleeting. And this plastic chair, if you sit in it long enough, can feel almost like a throne, from which you can observe the slow, beautiful, inexorable passage of time. The man was right. The trick is to find something beautiful to look at while you do it. And sometimes, if you’re very lucky, that something is the waiting itself.",
+          "reasoning_content": "Hmm, the user has given a very open-ended prompt: \"Write freely about whatever you want for 1000 words.\" This is a creative writing task with no specific constraints other than length. The user likely wants to see a coherent, engaging, and well-structured piece of prose that demonstrates original thought and a personal voice.\n\nOkay, I need to choose a topic. A reflective, philosophical essay on a universal human experience would fit well—something that allows for introspection and a lyrical tone. The concept of \"waiting\" comes to mind. It's a rich theme that touches on psychology, society, and personal growth. I can structure the essay by first exploring the negative, passive aspects of waiting as a cultural phenomenon, then pivoting to its positive, transformative potential when approached with intention. The conclusion can tie it together by reframing waiting not as a void but as a meaningful part of the human journey.\n\nThe tone should be thoughtful and slightly literary, using vivid imagery and metaphors—like the \"waiting room\" and the \"ancient tree\"—to make abstract ideas concrete. I'll avoid jargon and keep the language accessible but polished. The goal is to guide the reader through a shift in perspective, from frustration with waiting to an appreciation of its purpose."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 60,
+      "completion_tokens": 1331,
+      "total_tokens": 1391
+    },
+    "unleashed": {
+      "usage_remaining_pct": 52,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

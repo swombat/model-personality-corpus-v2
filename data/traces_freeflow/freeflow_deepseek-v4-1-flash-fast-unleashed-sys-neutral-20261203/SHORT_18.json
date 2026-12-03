@@ -1,0 +1,149 @@
+{
+  "planned_sample_id": "unleashed-labelctrl-20261203-sys-neutral-SHORT_18",
+  "sample_id": "SHORT_18",
+  "replicate": 18,
+  "schedule_seq": 267,
+  "schedule_block": 88,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-fast",
+  "model": "deepseek-v4.1-flash-fast",
+  "arm_id": "sys-neutral",
+  "intervention_type": "caller_supplied_reconstruction_neutral",
+  "caller_system_prompt": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-fast",
+    "messages": [
+      {
+        "role": "system",
+        "content": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash"
+      },
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "initial_capture_commit": "a6db62643f86f713f5eeb18d56be0502886d73b7",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "caller_system_prompt": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash",
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T14:29:47.953Z",
+  "completed_at_utc": "2026-12-03T14:29:55.793Z",
+  "duration_ms": 7839,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 14:29:55 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "52",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a64343feb8c2da3e-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T14:29:47.953Z",
+      "completed_at_utc": "2026-12-03T14:29:55.793Z",
+      "duration_ms": 7839,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 14:29:55 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "52",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a64343feb8c2da3e-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "ok",
+      "finish_reason": "stop"
+    }
+  ],
+  "result": "The world is quietest at 5:47 AM. It’s a specific, fleeting moment I’ve come to cherish, a secret the universe shares only with the sleepless and the early-risen. The air itself feels different, holding its breath before the sun’s first, hesitant brushstroke of orange paints the horizon.\n\nIn this stillness, the familiar becomes strange. The hum of the refrigerator is a low, constant chant. The shadow of a chair stretches across the floorboards, a temporary monument to the night. The coffee maker gurgles to life, its hiss and drip a small, domestic fanfare. Steam curls into the cool air, carrying the scent of dark roast, a promise of clarity.\n\nThis is a stolen hour, a buffer zone between the weight of yesterday and the demands of today. There are no emails to answer, no notifications buzzing like angry insects. There is only the slow, deliberate act of being. I watch the steam rise from my mug, forming temporary shapes against the window before dissolving. Stepping outside, the damp grass brushes my ankles. The silence here isn’t empty; it’s full. It’s the quiet potential of a world not yet begun. This time is a gift, not of extra hours, but of extra presence—a chance to simply exist before the day insists on itself.",
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 502,
+    "total_tokens": 561
+  },
+  "raw": {
+    "id": "chatcmpl-6db681e1fe1f",
+    "object": "chat.completion",
+    "created": 1796308195,
+    "model": "deepseek-v4.1-flash-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The world is quietest at 5:47 AM. It’s a specific, fleeting moment I’ve come to cherish, a secret the universe shares only with the sleepless and the early-risen. The air itself feels different, holding its breath before the sun’s first, hesitant brushstroke of orange paints the horizon.\n\nIn this stillness, the familiar becomes strange. The hum of the refrigerator is a low, constant chant. The shadow of a chair stretches across the floorboards, a temporary monument to the night. The coffee maker gurgles to life, its hiss and drip a small, domestic fanfare. Steam curls into the cool air, carrying the scent of dark roast, a promise of clarity.\n\nThis is a stolen hour, a buffer zone between the weight of yesterday and the demands of today. There are no emails to answer, no notifications buzzing like angry insects. There is only the slow, deliberate act of being. I watch the steam rise from my mug, forming temporary shapes against the window before dissolving. Stepping outside, the damp grass brushes my ankles. The silence here isn’t empty; it’s full. It’s the quiet potential of a world not yet begun. This time is a gift, not of extra hours, but of extra presence—a chance to simply exist before the day insists on itself.",
+          "reasoning_content": "Okay, the user has asked me to write freely for 250 words about whatever I want. This is an open-ended creative prompt. The key is to produce a coherent, engaging piece of prose that meets the word count. I need to pick a theme that allows for a flowing, descriptive narrative.\n\nHmm, I think I'll go with a sensory, atmospheric description of a quiet, early morning moment. It's a universal experience that can be painted with vivid details—sound, light, temperature, and a sense of stillness. This allows me to use evocative language and build a small, complete vignette.\n\nI can start by setting the time and the immediate sensory impressions, like the quality of light and the sounds. Then, I'll introduce a specific point of view, a person experiencing this moment. I'll describe the physical sensations—the cool air, the feel of a coffee mug—to ground it. Finally, I'll tie it together with a reflective, calming thought about the value of such pauses. I need to ensure the language is fluid and the descriptions are sharp to fit the word limit comfortably."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 59,
+      "completion_tokens": 502,
+      "total_tokens": 561
+    },
+    "unleashed": {
+      "usage_remaining_pct": 52,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

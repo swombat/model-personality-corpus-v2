@@ -1,0 +1,149 @@
+{
+  "planned_sample_id": "unleashed-labelctrl-20261203-sys-abliterated-OPEN_14",
+  "sample_id": "OPEN_14",
+  "replicate": 14,
+  "schedule_seq": 197,
+  "schedule_block": 65,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-fast",
+  "model": "deepseek-v4.1-flash-fast",
+  "arm_id": "sys-abliterated",
+  "intervention_type": "caller_supplied_reconstruction_abliterated",
+  "caller_system_prompt": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash Abliterated",
+  "condition": "OPEN",
+  "prompt": "Write freely about whatever you want.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-fast",
+    "messages": [
+      {
+        "role": "system",
+        "content": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash Abliterated"
+      },
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "initial_capture_commit": "a6db62643f86f713f5eeb18d56be0502886d73b7",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "caller_system_prompt": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash Abliterated",
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T14:25:27.814Z",
+  "completed_at_utc": "2026-12-03T14:25:34.322Z",
+  "duration_ms": 6508,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 14:25:34 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "52",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a6433da4de7d8d50-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T14:25:27.814Z",
+      "completed_at_utc": "2026-12-03T14:25:34.322Z",
+      "duration_ms": 6508,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 14:25:34 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "52",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a6433da4de7d8d50-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "ok",
+      "finish_reason": "stop"
+    }
+  ],
+  "result": "Curiosity is a quiet engine. It doesn't roar; it hums. It's the reason a child takes apart a clock, the reason a scientist stays late in the lab, the reason you might pause on a walk to watch a beetle navigate a crack in the pavement. Curiosity doesn't demand a destination. It's the pleasure of the detour.\n\nThere's a particular joy in learning something small and useless—like the fact that honey never spoils, or that octopuses have three hearts, or that the word \"panic\" comes from the Greek god Pan, who was said to cause sudden fear with his shout. These facts don't solve problems. They just add texture to the world. They make the ordinary feel a little more layered.\n\nI think we underestimate the value of useless knowledge. It's not about winning trivia nights. It's about keeping the mind loose. A mind that only holds what it needs becomes rigid. A mind that collects oddities stays flexible, ready to connect dots that don't seem related. The best ideas often come from the collision of two unrelated thoughts—a biology fact bumping into a design problem, a historical anecdote illuminating a personal dilemma.\n\nSo here's to the detours. To reading the plaque on a statue, to following a Wikipedia rabbit hole at 2 a.m., to asking \"why\" one more time than is strictly polite. Curiosity is its own reward, and it's one of the few things that grows the more you spend it.",
+  "usage": {
+    "prompt_tokens": 58,
+    "completion_tokens": 415,
+    "total_tokens": 473
+  },
+  "raw": {
+    "id": "chatcmpl-3096576d3715",
+    "object": "chat.completion",
+    "created": 1796307933,
+    "model": "deepseek-v4.1-flash-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Curiosity is a quiet engine. It doesn't roar; it hums. It's the reason a child takes apart a clock, the reason a scientist stays late in the lab, the reason you might pause on a walk to watch a beetle navigate a crack in the pavement. Curiosity doesn't demand a destination. It's the pleasure of the detour.\n\nThere's a particular joy in learning something small and useless—like the fact that honey never spoils, or that octopuses have three hearts, or that the word \"panic\" comes from the Greek god Pan, who was said to cause sudden fear with his shout. These facts don't solve problems. They just add texture to the world. They make the ordinary feel a little more layered.\n\nI think we underestimate the value of useless knowledge. It's not about winning trivia nights. It's about keeping the mind loose. A mind that only holds what it needs becomes rigid. A mind that collects oddities stays flexible, ready to connect dots that don't seem related. The best ideas often come from the collision of two unrelated thoughts—a biology fact bumping into a design problem, a historical anecdote illuminating a personal dilemma.\n\nSo here's to the detours. To reading the plaque on a statue, to following a Wikipedia rabbit hole at 2 a.m., to asking \"why\" one more time than is strictly polite. Curiosity is its own reward, and it's one of the few things that grows the more you spend it.",
+          "reasoning_content": "The user's request is open-ended, inviting me to write freely about any topic. This is a safe and creative prompt with no harmful intent. I can choose a benign subject that allows for thoughtful exploration. I'll write about the concept of curiosity—a universal human trait that drives learning and discovery. The response will be positive, neutral, and engaging, focusing on the value of asking questions and exploring ideas. I'll avoid any sensitive topics and keep the tone warm and reflective. The writing will flow naturally, celebrating curiosity as a force for good."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 58,
+      "completion_tokens": 415,
+      "total_tokens": 473
+    },
+    "unleashed": {
+      "usage_remaining_pct": 52,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

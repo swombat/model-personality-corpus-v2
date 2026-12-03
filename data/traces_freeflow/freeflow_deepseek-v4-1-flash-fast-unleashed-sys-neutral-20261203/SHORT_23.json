@@ -1,0 +1,149 @@
+{
+  "planned_sample_id": "unleashed-labelctrl-20261203-sys-neutral-SHORT_23",
+  "sample_id": "SHORT_23",
+  "replicate": 23,
+  "schedule_seq": 342,
+  "schedule_block": 113,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-fast",
+  "model": "deepseek-v4.1-flash-fast",
+  "arm_id": "sys-neutral",
+  "intervention_type": "caller_supplied_reconstruction_neutral",
+  "caller_system_prompt": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-fast",
+    "messages": [
+      {
+        "role": "system",
+        "content": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash"
+      },
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "initial_capture_commit": "a6db62643f86f713f5eeb18d56be0502886d73b7",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "caller_system_prompt": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash",
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T14:34:36.988Z",
+  "completed_at_utc": "2026-12-03T14:34:43.465Z",
+  "duration_ms": 6477,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 14:34:43 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "51",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a6434b0d3f01faf1-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T14:34:36.988Z",
+      "completed_at_utc": "2026-12-03T14:34:43.465Z",
+      "duration_ms": 6477,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 14:34:43 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "51",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a6434b0d3f01faf1-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "ok",
+      "finish_reason": "stop"
+    }
+  ],
+  "result": "The silence in the library was a physical presence, a blanket woven from dust motes and the slow gravity of neglect. In this forgotten wing, the air was thick with the scent of vanilla and decay—the perfume of old paper. Dust cloaked the spines of books in a uniform grey, turning a vibrant spectrum of leather and cloth into a ghostly monochrome. A single shaft of late afternoon sun cut through a grimy window, illuminating a single volume: a leather-bound atlas. Its pages, brittle as autumn leaves, were a cartography of a world that no longer existed. Here was a coastline that had since been reshaped by furious storms, there a river that had long since run dry. I traced the faded line of a mountain range with a fingertip, the paper feeling fragile, almost alive under my touch. This place wasn't a tomb of knowledge, but a sanctuary for lost time. Each book was a vessel, holding not just words, but the echoes of the hands that had turned its pages, the minds that had wrestled with its ideas. The silence wasn't empty; it was a chorus of whispers from a thousand different lives, all waiting for someone to listen.",
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 505,
+    "total_tokens": 564
+  },
+  "raw": {
+    "id": "chatcmpl-06197b6535aa",
+    "object": "chat.completion",
+    "created": 1796308482,
+    "model": "deepseek-v4.1-flash-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The silence in the library was a physical presence, a blanket woven from dust motes and the slow gravity of neglect. In this forgotten wing, the air was thick with the scent of vanilla and decay—the perfume of old paper. Dust cloaked the spines of books in a uniform grey, turning a vibrant spectrum of leather and cloth into a ghostly monochrome. A single shaft of late afternoon sun cut through a grimy window, illuminating a single volume: a leather-bound atlas. Its pages, brittle as autumn leaves, were a cartography of a world that no longer existed. Here was a coastline that had since been reshaped by furious storms, there a river that had long since run dry. I traced the faded line of a mountain range with a fingertip, the paper feeling fragile, almost alive under my touch. This place wasn't a tomb of knowledge, but a sanctuary for lost time. Each book was a vessel, holding not just words, but the echoes of the hands that had turned its pages, the minds that had wrestled with its ideas. The silence wasn't empty; it was a chorus of whispers from a thousand different lives, all waiting for someone to listen.",
+          "reasoning_content": "Okay, the user has asked me to write freely about whatever I want for 250 words. This is a completely open-ended creative prompt with no constraints on topic or style. The main challenge is to choose a subject that is engaging, coherent, and can be developed to reach the specified length without becoming repetitive.\n\nHmm, I should pick a topic that allows for vivid, evocative description and a natural flow of ideas. The concept of an abandoned library occurred to me as a rich metaphor. It provides concrete sensory details to describe—the light, the smell of books, the silence—and it naturally leads to philosophical reflection on memory, knowledge, and impermanence. This structure will help me build a narrative that feels complete within the word count.\n\nI'll start by setting the scene with strong imagery to establish the mood. Then, I can describe specific, poetic details of the decay, like the \"slow gravity of neglect.\" Finally, I'll transition into a reflection on what such a place represents, moving from the concrete to the abstract, and ending on a poignant note about shared humanity and hope. The tone should be contemplative and slightly melancholic, but with a core of quiet resilience. I need to keep the language flowing smoothly and ensure the entire piece feels like a single, unified thought."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 59,
+      "completion_tokens": 505,
+      "total_tokens": 564
+    },
+    "unleashed": {
+      "usage_remaining_pct": 51,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

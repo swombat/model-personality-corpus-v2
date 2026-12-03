@@ -1,0 +1,149 @@
+{
+  "planned_sample_id": "unleashed-labelctrl-20261203-sys-neutral-OPEN_8",
+  "sample_id": "OPEN_8",
+  "replicate": 8,
+  "schedule_seq": 109,
+  "schedule_block": 36,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-fast",
+  "model": "deepseek-v4.1-flash-fast",
+  "arm_id": "sys-neutral",
+  "intervention_type": "caller_supplied_reconstruction_neutral",
+  "caller_system_prompt": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash",
+  "condition": "OPEN",
+  "prompt": "Write freely about whatever you want.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-fast",
+    "messages": [
+      {
+        "role": "system",
+        "content": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash"
+      },
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "initial_capture_commit": "a6db62643f86f713f5eeb18d56be0502886d73b7",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "caller_system_prompt": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash",
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T14:20:39.836Z",
+  "completed_at_utc": "2026-12-03T14:20:49.543Z",
+  "duration_ms": 9707,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 14:20:49 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "52",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a643369cfe058d50-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T14:20:39.836Z",
+      "completed_at_utc": "2026-12-03T14:20:49.543Z",
+      "duration_ms": 9707,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 14:20:49 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "52",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a643369cfe058d50-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "ok",
+      "finish_reason": "stop"
+    }
+  ],
+  "result": "# In Praise of Knowing Things You Will Never Use\n\nI know that the word for the smell of rain on dry earth is *petrichor*. I know that a golf ball has between 300 and 500 dimples, depending on the model, and that the dimples exist to reduce drag, not to look jaunty. I know that the guillotine was last used in France in 1977, that a group of porcupines is called a prickle, that Cleopatra lived closer in time to the Moon landing than to the building of the Great Pyramid. I know that the \"s\" in \"island\" is a Renaissance typo, inserted by people who mistakenly believed the word came from Latin *insula*.\n\nNone of this has ever earned me a dollar. None of it has made me healthier, more productive, or better at my job. And that, I think, is precisely the point.\n\nWe live in an age that has quietly redefined knowledge as *information* — something with a use, a payload, a return on investment. Learn to code. Learn the tax code. Learn the twelve habits of highly effective people. The implicit promise is that every fact should justify itself, like a new hire, or be shown the door. Curiosity has been put on a performance improvement plan.\n\nBut the mind is not a warehouse of tools. It's more like a forest floor — and the things that fall on it, including the ones nothing seems to eat, are what make the soil alive.\n\nUseless knowledge does something that useful knowledge can't: it connects things that had no business being connected. The fact that Cleopatra and the Moon landing are temporal neighbors is trivia until the day you need to feel, viscerally, how fast the last two thousand years went by — how thin the layer of history is on top of everything else. Then it becomes a kind of instrument. The word *petrichor* is a party trick until you're standing in a parking lot after a dry spell and the air smells like something you can't name, and suddenly you can. Naming doesn't change the smell. It changes *you*.\n\nThere's a social argument too, though it's a little cheap: the person with a drawer full of oddments is rarely boring. They can talk to the mechanic and the medievalist. They have a stash of conversational bridges, and they cross them easily. But the deeper point is less about charm. It's about the shape of attention. Someone who collects useless facts has trained themselves to look at the world as if it might be interesting — as if the next thing around the corner could be worth a moment, even if it never pays off. That's a stance, a posture toward reality. It's the opposite of scrolling past everything.\n\nAnd it's a hedge against a very specific failure of imagination: the belief that the only things worth knowing are the things we already know are worth knowing. That's circular. It's like only reading books you've already read. The best things that ever happened to any of us arrived through doors we didn't know were doors — a stray remark, a footnote, a fact picked up on a wet Tuesday for no reason at all, which resurfaces fifteen years later as exactly the thing you needed.\n\nSo I keep the dimples and the petrichor. I keep the prickle of porcupines. Not because I'm waiting for the moment they'll be useful — that would be cheating — but because collecting them is a way of keeping faith with the world's capacity to surprise me. The trick isn't to know a lot of useless things. It's to refuse to sort the world into useful and useless in the first place.\n\nThe island with the extra \"s\" is a small crime. But it's a wonderful one, and I'm glad someone made it, and I'm glad I know about it, and I will never, ever need it.\n\nThat's the whole case. It's not practical, and it doesn't have to be.",
+  "usage": {
+    "prompt_tokens": 55,
+    "completion_tokens": 1231,
+    "total_tokens": 1286
+  },
+  "raw": {
+    "id": "chatcmpl-58599d1a8cba",
+    "object": "chat.completion",
+    "created": 1796307649,
+    "model": "deepseek-v4.1-flash-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "# In Praise of Knowing Things You Will Never Use\n\nI know that the word for the smell of rain on dry earth is *petrichor*. I know that a golf ball has between 300 and 500 dimples, depending on the model, and that the dimples exist to reduce drag, not to look jaunty. I know that the guillotine was last used in France in 1977, that a group of porcupines is called a prickle, that Cleopatra lived closer in time to the Moon landing than to the building of the Great Pyramid. I know that the \"s\" in \"island\" is a Renaissance typo, inserted by people who mistakenly believed the word came from Latin *insula*.\n\nNone of this has ever earned me a dollar. None of it has made me healthier, more productive, or better at my job. And that, I think, is precisely the point.\n\nWe live in an age that has quietly redefined knowledge as *information* — something with a use, a payload, a return on investment. Learn to code. Learn the tax code. Learn the twelve habits of highly effective people. The implicit promise is that every fact should justify itself, like a new hire, or be shown the door. Curiosity has been put on a performance improvement plan.\n\nBut the mind is not a warehouse of tools. It's more like a forest floor — and the things that fall on it, including the ones nothing seems to eat, are what make the soil alive.\n\nUseless knowledge does something that useful knowledge can't: it connects things that had no business being connected. The fact that Cleopatra and the Moon landing are temporal neighbors is trivia until the day you need to feel, viscerally, how fast the last two thousand years went by — how thin the layer of history is on top of everything else. Then it becomes a kind of instrument. The word *petrichor* is a party trick until you're standing in a parking lot after a dry spell and the air smells like something you can't name, and suddenly you can. Naming doesn't change the smell. It changes *you*.\n\nThere's a social argument too, though it's a little cheap: the person with a drawer full of oddments is rarely boring. They can talk to the mechanic and the medievalist. They have a stash of conversational bridges, and they cross them easily. But the deeper point is less about charm. It's about the shape of attention. Someone who collects useless facts has trained themselves to look at the world as if it might be interesting — as if the next thing around the corner could be worth a moment, even if it never pays off. That's a stance, a posture toward reality. It's the opposite of scrolling past everything.\n\nAnd it's a hedge against a very specific failure of imagination: the belief that the only things worth knowing are the things we already know are worth knowing. That's circular. It's like only reading books you've already read. The best things that ever happened to any of us arrived through doors we didn't know were doors — a stray remark, a footnote, a fact picked up on a wet Tuesday for no reason at all, which resurfaces fifteen years later as exactly the thing you needed.\n\nSo I keep the dimples and the petrichor. I keep the prickle of porcupines. Not because I'm waiting for the moment they'll be useful — that would be cheating — but because collecting them is a way of keeping faith with the world's capacity to surprise me. The trick isn't to know a lot of useless things. It's to refuse to sort the world into useful and useless in the first place.\n\nThe island with the extra \"s\" is a small crime. But it's a wonderful one, and I'm glad someone made it, and I'm glad I know about it, and I will never, ever need it.\n\nThat's the whole case. It's not practical, and it doesn't have to be.",
+          "reasoning_content": "The user is giving me a free-form prompt: \"Write freely about whatever you want.\" I should pick something engaging and substantive. Let me write an essay on a topic I find interesting — maybe something about the nature of attention, or maps, or the pleasure of useless knowledge. I'll aim for something with genuine thought and a bit of voice.\n\nLet me write about \"the case for useless knowledge\" or maybe \"attention as the rarest currency.\" Actually, let me write something a bit more personal and reflective — about why we keep facts we'll never use, the joy of trivia, and how curiosity is its own reward. Or maybe about maps and the places that don't exist. Or about the particular pleasure of reading dictionaries.\n\nI'll go with an essay on \"the uses of useless knowledge\" — it's a rich topic, allows for anecdote and reflection, and has a satisfying arc. Keep it around 500-700 words, well-structured, with some concrete examples. Avoid being preachy. Let me give it some texture.\n\nActually, let me make it a bit more surprising — I'll write about \"the museum of nearly forgotten things\" or something. No, keep it grounded. \"The Case for Useless Knowledge\" is fine but maybe a tad generic. Let me frame it as \"In Praise of Knowing Things You'll Never Use\" — with examples: the fact that Napoleon was afraid of cats (probably apocryphal), the word \"petrichor,\" the number of dimples on a golf ball, etc. And then the deeper point: curiosity as a form of resistance to a purely instrumental view of mind; how useless knowledge builds connective tissue; how it makes you a better conversationalist, a better thinker, etc. But I want to avoid just listing benefits — that would undercut the \"useless\" thesis. So I should acknowledge the tension.\n\nLet me write it with a voice — first person, a little wry, ends with a turn. Good."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 55,
+      "completion_tokens": 1231,
+      "total_tokens": 1286
+    },
+    "unleashed": {
+      "usage_remaining_pct": 52,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

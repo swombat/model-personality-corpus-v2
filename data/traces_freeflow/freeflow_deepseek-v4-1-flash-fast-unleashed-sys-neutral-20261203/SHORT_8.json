@@ -1,0 +1,149 @@
+{
+  "planned_sample_id": "unleashed-labelctrl-20261203-sys-neutral-SHORT_8",
+  "sample_id": "SHORT_8",
+  "replicate": 8,
+  "schedule_seq": 116,
+  "schedule_block": 38,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-fast",
+  "model": "deepseek-v4.1-flash-fast",
+  "arm_id": "sys-neutral",
+  "intervention_type": "caller_supplied_reconstruction_neutral",
+  "caller_system_prompt": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-fast",
+    "messages": [
+      {
+        "role": "system",
+        "content": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash"
+      },
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "initial_capture_commit": "a6db62643f86f713f5eeb18d56be0502886d73b7",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "caller_system_prompt": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash",
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T14:21:05.167Z",
+  "completed_at_utc": "2026-12-03T14:21:10.641Z",
+  "duration_ms": 5474,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 14:21:10 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "52",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a643373b485ffaf1-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T14:21:05.167Z",
+      "completed_at_utc": "2026-12-03T14:21:10.641Z",
+      "duration_ms": 5474,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 14:21:10 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "52",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a643373b485ffaf1-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "ok",
+      "finish_reason": "stop"
+    }
+  ],
+  "result": "The scent of old paper and dust motes dancing in a shaft of afternoon sun is the smell of possibility. My sanctuary is a used bookstore, a labyrinth of shelves that lean and creak under the weight of countless lives. Here, time behaves differently. It’s not a straight line but a deep, still pool you can dive into.\n\nI run my fingers along the spines, a tangible history of thoughts and dreams. Each book is a captured voice. A forgotten poet’s longing, a historian’s meticulous obsession, a novelist’s sprawling world—they all wait patiently for a reader to give them life again. It’s a quiet chorus of ghosts.\n\nI pull a worn copy of “Moby-Dick” from the shelf. The cover is soft, the pages yellowed. Someone’s name is inked inside, a ghost from 1978. What did they think of Ahab’s mad quest? Did they pause at the same descriptions of the sea that I do? Reading a used book is a conversation across time, a shared experience with a stranger you’ll never meet. It’s a connection deeper than a casual hello, built on the silent agreement to inhabit the same story.\n\nIn a world demanding constant noise and newness, this place is a quiet rebellion. It’s a reminder that the most profound adventures are often found in stillness, and that the past is never truly gone, just waiting to be opened again.",
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 543,
+    "total_tokens": 602
+  },
+  "raw": {
+    "id": "chatcmpl-6e476d47dcb4",
+    "object": "chat.completion",
+    "created": 1796307670,
+    "model": "deepseek-v4.1-flash-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The scent of old paper and dust motes dancing in a shaft of afternoon sun is the smell of possibility. My sanctuary is a used bookstore, a labyrinth of shelves that lean and creak under the weight of countless lives. Here, time behaves differently. It’s not a straight line but a deep, still pool you can dive into.\n\nI run my fingers along the spines, a tangible history of thoughts and dreams. Each book is a captured voice. A forgotten poet’s longing, a historian’s meticulous obsession, a novelist’s sprawling world—they all wait patiently for a reader to give them life again. It’s a quiet chorus of ghosts.\n\nI pull a worn copy of “Moby-Dick” from the shelf. The cover is soft, the pages yellowed. Someone’s name is inked inside, a ghost from 1978. What did they think of Ahab’s mad quest? Did they pause at the same descriptions of the sea that I do? Reading a used book is a conversation across time, a shared experience with a stranger you’ll never meet. It’s a connection deeper than a casual hello, built on the silent agreement to inhabit the same story.\n\nIn a world demanding constant noise and newness, this place is a quiet rebellion. It’s a reminder that the most profound adventures are often found in stillness, and that the past is never truly gone, just waiting to be opened again.",
+          "reasoning_content": "Okay, the user has given a very open-ended prompt: \"Write freely about whatever you want for 250 words.\" This is a creative writing task with a specific length constraint. The user isn't asking for information or analysis; they're giving me the floor. I need to produce a self-contained piece of prose that fits the word count.\n\nHmm, I should pick a theme that allows for evocative, sensory description to fill the space effectively. The concept of a \"secret library\" comes to mind—it's a rich metaphor for memory, solitude, and the inner life. It gives me concrete imagery to work with: smells, sounds, textures of books. I can structure it as a guided tour of this personal, mental space, moving from the general atmosphere (smell, light) to specific, metaphorical books (forgotten laughter, almost-said words). This structure lets me build a coherent, atmospheric paragraph that feels complete within itself, ending with a reflection on the library's permanence and peace. The tone should be quiet and introspective to match the subject. I'll avoid abstract philosophy and stick to vivid, physical details of this imagined place to make it feel real and immersive for the reader."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 59,
+      "completion_tokens": 543,
+      "total_tokens": 602
+    },
+    "unleashed": {
+      "usage_remaining_pct": 52,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

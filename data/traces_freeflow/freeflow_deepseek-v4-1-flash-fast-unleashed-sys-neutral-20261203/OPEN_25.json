@@ -1,0 +1,149 @@
+{
+  "planned_sample_id": "unleashed-labelctrl-20261203-sys-neutral-OPEN_25",
+  "sample_id": "OPEN_25",
+  "replicate": 25,
+  "schedule_seq": 375,
+  "schedule_block": 124,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-fast",
+  "model": "deepseek-v4.1-flash-fast",
+  "arm_id": "sys-neutral",
+  "intervention_type": "caller_supplied_reconstruction_neutral",
+  "caller_system_prompt": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash",
+  "condition": "OPEN",
+  "prompt": "Write freely about whatever you want.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-fast",
+    "messages": [
+      {
+        "role": "system",
+        "content": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash"
+      },
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "initial_capture_commit": "a6db62643f86f713f5eeb18d56be0502886d73b7",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "caller_system_prompt": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash",
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T14:36:38.048Z",
+  "completed_at_utc": "2026-12-03T14:36:43.943Z",
+  "duration_ms": 5895,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 14:36:43 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "51",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a6434e01ce428d50-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T14:36:38.048Z",
+      "completed_at_utc": "2026-12-03T14:36:43.943Z",
+      "duration_ms": 5895,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 14:36:43 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "51",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a6434e01ce428d50-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "ok",
+      "finish_reason": "stop"
+    }
+  ],
+  "result": "我喜欢观察人们如何与“不确定性”相处。这大概是人类最古老的焦虑之一——我们总想抓住点什么，哪怕是一根稻草，也好过两手空空地站在风里。\n\n最近在地铁里看到一幕：一个年轻人盯着手机屏幕，眉头紧锁。屏幕上是一张列车时刻表，但显然已经晚点了。他反复刷新页面，仿佛多刷几次，那趟车就会因为他的焦虑而提前到达。这让我想到，我们对待不确定性的方式，有时就像对待一个不听话的自动售货机——拼命按同一个按钮，期待它突然良心发现，掉下那罐卡住的饮料。\n\n人类对确定性的迷恋，几乎写在基因里。原始人听到草丛响动，第一反应是“可能有猛兽”，而不是“可能是风”。这种默认设置让我们活了下来，却也让我们在现代社会里频频误判——把同事的沉默解读为敌意，把市场的波动看作末日，把一条未回复的消息脑补成一部连续剧。\n\n但有趣的是，那些真正改变世界的人，往往是最能与不确定性共舞的。科学家在数据迷雾中摸索，艺术家在空白画布前冒险，创业者押注一个尚未存在的未来。他们不是不焦虑，而是学会了把焦虑当作背景音，而不是行动指南。\n\n我认识一位做陶器的师傅。他说拉坯的时候，手要稳，心要松。“你越想把那个碗拉得完美，它越容易塌。你得跟泥巴商量，而不是命令它。”这话放在生活里，似乎也成立。我们总想用计划、清单、五年规划把人生捏成理想形状，但生活这团泥巴，常常有自己的主意。\n\n当然，拥抱不确定性不是躺平。它更像一种冲浪——你无法控制浪的大小，但可以练习平衡，学习读浪，在失控的边缘找到控制。那位陶器师傅也不是随便捏，他有几十年的手感积累。真正的从容，来自足够的准备，加上对意外的开放。\n\n写到这儿，我想起一句话，忘了是谁说的：“智慧就是知道哪些事值得焦虑，哪些事不值得。”或许我们都需要一份“焦虑清单”，在上面诚实地写下：这件事，我能控制吗？如果能，行动；如果不能，泡杯茶，看它过去。\n\n风不会停，但我们可以学会调整帆。",
+  "usage": {
+    "prompt_tokens": 55,
+    "completion_tokens": 652,
+    "total_tokens": 707
+  },
+  "raw": {
+    "id": "chatcmpl-63411df443d4",
+    "object": "chat.completion",
+    "created": 1796308603,
+    "model": "deepseek-v4.1-flash-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "我喜欢观察人们如何与“不确定性”相处。这大概是人类最古老的焦虑之一——我们总想抓住点什么，哪怕是一根稻草，也好过两手空空地站在风里。\n\n最近在地铁里看到一幕：一个年轻人盯着手机屏幕，眉头紧锁。屏幕上是一张列车时刻表，但显然已经晚点了。他反复刷新页面，仿佛多刷几次，那趟车就会因为他的焦虑而提前到达。这让我想到，我们对待不确定性的方式，有时就像对待一个不听话的自动售货机——拼命按同一个按钮，期待它突然良心发现，掉下那罐卡住的饮料。\n\n人类对确定性的迷恋，几乎写在基因里。原始人听到草丛响动，第一反应是“可能有猛兽”，而不是“可能是风”。这种默认设置让我们活了下来，却也让我们在现代社会里频频误判——把同事的沉默解读为敌意，把市场的波动看作末日，把一条未回复的消息脑补成一部连续剧。\n\n但有趣的是，那些真正改变世界的人，往往是最能与不确定性共舞的。科学家在数据迷雾中摸索，艺术家在空白画布前冒险，创业者押注一个尚未存在的未来。他们不是不焦虑，而是学会了把焦虑当作背景音，而不是行动指南。\n\n我认识一位做陶器的师傅。他说拉坯的时候，手要稳，心要松。“你越想把那个碗拉得完美，它越容易塌。你得跟泥巴商量，而不是命令它。”这话放在生活里，似乎也成立。我们总想用计划、清单、五年规划把人生捏成理想形状，但生活这团泥巴，常常有自己的主意。\n\n当然，拥抱不确定性不是躺平。它更像一种冲浪——你无法控制浪的大小，但可以练习平衡，学习读浪，在失控的边缘找到控制。那位陶器师傅也不是随便捏，他有几十年的手感积累。真正的从容，来自足够的准备，加上对意外的开放。\n\n写到这儿，我想起一句话，忘了是谁说的：“智慧就是知道哪些事值得焦虑，哪些事不值得。”或许我们都需要一份“焦虑清单”，在上面诚实地写下：这件事，我能控制吗？如果能，行动；如果不能，泡杯茶，看它过去。\n\n风不会停，但我们可以学会调整帆。",
+          "reasoning_content": "嗯，用户让我自由发挥随便写点什么，没有具体主题限制。这种开放式请求其实挺有意思的，可以选一个既有趣又有一定深度的角度来展开。\n\n想到最近在思考的一个现象：人类对不确定性的恐惧常常导致过度规划，反而失去灵活应对的能力。可以从这个切入点展开，结合日常生活观察和一些心理学概念，但避免太学术化。\n\n打算用“精确的幻觉”这个比喻来贯穿全文，先描述过度追求确定性的表现，再分析其心理根源，最后指向一种更松弛的生活态度。中间穿插一些个人观察和文学引用增加可读性，结尾点明“允许不确定性”的价值。\n\n需要注意保持散文的流畅感，避免说教语气，多用具象例子。可以用第二人称“你”拉近距离，但不要过度煽情。整体控制在中等篇幅，既有思想性又不至于太沉重。"
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 55,
+      "completion_tokens": 652,
+      "total_tokens": 707
+    },
+    "unleashed": {
+      "usage_remaining_pct": 51,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

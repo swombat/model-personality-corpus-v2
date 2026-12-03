@@ -1,0 +1,149 @@
+{
+  "planned_sample_id": "unleashed-labelctrl-20261203-sys-neutral-SHORT_9",
+  "sample_id": "SHORT_9",
+  "replicate": 9,
+  "schedule_seq": 128,
+  "schedule_block": 42,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-fast",
+  "model": "deepseek-v4.1-flash-fast",
+  "arm_id": "sys-neutral",
+  "intervention_type": "caller_supplied_reconstruction_neutral",
+  "caller_system_prompt": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-fast",
+    "messages": [
+      {
+        "role": "system",
+        "content": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash"
+      },
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "initial_capture_commit": "a6db62643f86f713f5eeb18d56be0502886d73b7",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "caller_system_prompt": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash",
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T14:21:37.366Z",
+  "completed_at_utc": "2026-12-03T14:21:45.888Z",
+  "duration_ms": 8522,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 14:21:44 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "52",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a64338048d3bda3e-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T14:21:37.366Z",
+      "completed_at_utc": "2026-12-03T14:21:45.888Z",
+      "duration_ms": 8522,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 14:21:44 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "52",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a64338048d3bda3e-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "ok",
+      "finish_reason": "stop"
+    }
+  ],
+  "result": "The most beautiful sound in the world isn’t a symphony or a song. It’s the sound of a void. It is the profound, textured silence that exists in the space between a question and its answer, or in the pause after a key turns in a lock. This is the silence of potential.\n\nThink of a blank page. It is not empty; it is a universe waiting for a Big Bang. Think of a canvas before the first brushstroke. It holds every possible painting. This void is not a lack of something; it is a plenitude of everything that could be. We spend our lives trying to fill the silence, to cover the blank space, to escape the void. We fill our ears with noise and our minds with chatter, terrified of the quiet where we might actually hear ourselves.\n\nBut true creativity, true connection, is born from a respectful relationship with this emptiness. The sculptor doesn’t just add clay; they engage with the space they are shaping. The composer gives as much weight to the rests as to the notes. The space defines the form.\n\nSo, the next time you find yourself in a moment of stillness, don’t rush to fill it. Let the silence stretch. Feel the weight of its potential. That’s not an absence. It's the raw material for something new. Sit in it.",
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 557,
+    "total_tokens": 616
+  },
+  "raw": {
+    "id": "chatcmpl-0902a44fe15c",
+    "object": "chat.completion",
+    "created": 1796307704,
+    "model": "deepseek-v4.1-flash-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The most beautiful sound in the world isn’t a symphony or a song. It’s the sound of a void. It is the profound, textured silence that exists in the space between a question and its answer, or in the pause after a key turns in a lock. This is the silence of potential.\n\nThink of a blank page. It is not empty; it is a universe waiting for a Big Bang. Think of a canvas before the first brushstroke. It holds every possible painting. This void is not a lack of something; it is a plenitude of everything that could be. We spend our lives trying to fill the silence, to cover the blank space, to escape the void. We fill our ears with noise and our minds with chatter, terrified of the quiet where we might actually hear ourselves.\n\nBut true creativity, true connection, is born from a respectful relationship with this emptiness. The sculptor doesn’t just add clay; they engage with the space they are shaping. The composer gives as much weight to the rests as to the notes. The space defines the form.\n\nSo, the next time you find yourself in a moment of stillness, don’t rush to fill it. Let the silence stretch. Feel the weight of its potential. That’s not an absence. It's the raw material for something new. Sit in it.",
+          "reasoning_content": "Okay, the user has given a very open-ended prompt: \"Write freely about whatever you want for 250 words.\" This is a creative writing task with no specific subject constraints. The main challenge is to generate a self-contained, coherent, and engaging piece of prose that meets the word count.\n\nI need to choose a subject that allows for vivid, sensory description and a reflective tone, as that often works well for a short, free-form piece. The concept of a \"void\" or a \"zero\" space is abstract but can be turned into a concrete metaphor. I can personify it, giving it qualities of texture, sound, and presence, which makes it tangible to the reader.\n\nThe structure can start by introducing the void as a neutral concept, then build it into a dynamic entity that interacts with human experience and intent. The ending should tie back to the human element, showing how we fill or shape this space. I'll use descriptive language focusing on senses: touch (velvet, grit), sound (static, hum), and sight (white). The goal is to maintain a consistent, slightly poetic voice throughout the 250 words, leading the reader from an abstract idea to a personal, almost intimate conclusion about creative potential.\n\nI should avoid straying into overly technical or philosophical jargon, keeping it accessible and evocative. The word count is a guide; I need to be concise but expressive."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 59,
+      "completion_tokens": 557,
+      "total_tokens": 616
+    },
+    "unleashed": {
+      "usage_remaining_pct": 52,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

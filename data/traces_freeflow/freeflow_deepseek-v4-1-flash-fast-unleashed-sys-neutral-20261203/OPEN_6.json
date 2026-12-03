@@ -1,0 +1,149 @@
+{
+  "planned_sample_id": "unleashed-labelctrl-20261203-sys-neutral-OPEN_6",
+  "sample_id": "OPEN_6",
+  "replicate": 6,
+  "schedule_seq": 87,
+  "schedule_block": 28,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-fast",
+  "model": "deepseek-v4.1-flash-fast",
+  "arm_id": "sys-neutral",
+  "intervention_type": "caller_supplied_reconstruction_neutral",
+  "caller_system_prompt": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash",
+  "condition": "OPEN",
+  "prompt": "Write freely about whatever you want.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-fast",
+    "messages": [
+      {
+        "role": "system",
+        "content": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash"
+      },
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "initial_capture_commit": "a6db62643f86f713f5eeb18d56be0502886d73b7",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "caller_system_prompt": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash",
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T14:19:11.354Z",
+  "completed_at_utc": "2026-12-03T14:19:18.371Z",
+  "duration_ms": 7017,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 14:19:17 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "52",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a6433473f813b8cb-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T14:19:11.354Z",
+      "completed_at_utc": "2026-12-03T14:19:18.371Z",
+      "duration_ms": 7017,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 14:19:17 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "52",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a6433473f813b8cb-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "ok",
+      "finish_reason": "stop"
+    }
+  ],
+  "result": "最近我注意到一个有趣的现象：越来越多的人开始在日常生活中主动创造“暂停时刻”。比如在咖啡店排队时，有人会特意放下手机，只是安静地看着咖啡师操作咖啡机；地铁上有人会闭上眼睛，专注地听三站路的播客；甚至有人会在下班回家前，在车里坐五分钟，什么都不做。\n\n这些看似微小的停顿，其实是在对抗一种无形的压力——那种“每一分钟都必须有用”的焦虑。我们被效率文化训练得太久，以至于休息时也要刷知识类视频，散步时也要听行业分析，连发呆都要找个“正念冥想”的由头。但人不是永动机，那些看似“浪费”的时间，恰恰是让精神得以喘息的缝隙。\n\n我有个朋友最近开始练习“无目的散步”——不戴耳机，不设步数目标，就随便走。他说第一次这样做时，脑子里像开了弹幕一样涌出各种待办事项，走了二十分钟才慢慢安静下来。现在他每周会走两三次，不为锻炼，就为了“看看树是怎么长的，云是怎么动的”。\n\n这种微小的抵抗或许正是我们需要的。不是辞职去大理，也不是彻底断网，而是在日常的缝隙里给自己留一点“无用”的空间。毕竟，生活不是待优化的项目，而是一场需要留白的体验。",
+  "usage": {
+    "prompt_tokens": 55,
+    "completion_tokens": 432,
+    "total_tokens": 487
+  },
+  "raw": {
+    "id": "chatcmpl-8be4b2d36e6d",
+    "object": "chat.completion",
+    "created": 1796307556,
+    "model": "deepseek-v4.1-flash-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "最近我注意到一个有趣的现象：越来越多的人开始在日常生活中主动创造“暂停时刻”。比如在咖啡店排队时，有人会特意放下手机，只是安静地看着咖啡师操作咖啡机；地铁上有人会闭上眼睛，专注地听三站路的播客；甚至有人会在下班回家前，在车里坐五分钟，什么都不做。\n\n这些看似微小的停顿，其实是在对抗一种无形的压力——那种“每一分钟都必须有用”的焦虑。我们被效率文化训练得太久，以至于休息时也要刷知识类视频，散步时也要听行业分析，连发呆都要找个“正念冥想”的由头。但人不是永动机，那些看似“浪费”的时间，恰恰是让精神得以喘息的缝隙。\n\n我有个朋友最近开始练习“无目的散步”——不戴耳机，不设步数目标，就随便走。他说第一次这样做时，脑子里像开了弹幕一样涌出各种待办事项，走了二十分钟才慢慢安静下来。现在他每周会走两三次，不为锻炼，就为了“看看树是怎么长的，云是怎么动的”。\n\n这种微小的抵抗或许正是我们需要的。不是辞职去大理，也不是彻底断网，而是在日常的缝隙里给自己留一点“无用”的空间。毕竟，生活不是待优化的项目，而是一场需要留白的体验。",
+          "reasoning_content": "嗯，用户只给了一个非常开放的指令“写自由”，没有指定主题或方向。这需要我主动选择一个能引发共鸣的切入点，最好从日常生活中的小现象入手，既贴近真实又容易展开。\n\n想到了最近观察到的“暂停”现象——人们用各种微小仪式对抗效率至上的压力。这个角度既有普遍性，又能带出一点人文思考。可以从具体场景描写开始，比如咖啡店、地铁、手机使用，让画面感强一些。\n\n然后自然过渡到对这种行为意义的分析，不需要太学术，用比喻和日常语言就好。最后收尾时轻轻点出这种微小抵抗的价值，保持温和但有深度的语气。整体结构就按现象描述、意义阐释、温和总结来走，避免说教感。"
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 55,
+      "completion_tokens": 432,
+      "total_tokens": 487
+    },
+    "unleashed": {
+      "usage_remaining_pct": 52,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

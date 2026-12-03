@@ -1,0 +1,146 @@
+{
+  "planned_sample_id": "unleashed-labelctrl-20261203-no-sys-SHORT_17",
+  "sample_id": "SHORT_17",
+  "replicate": 17,
+  "schedule_seq": 254,
+  "schedule_block": 84,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-fast",
+  "model": "deepseek-v4.1-flash-fast",
+  "arm_id": "no-sys",
+  "intervention_type": "contemporaneous_no_system_baseline",
+  "caller_system_prompt": null,
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-fast",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "initial_capture_commit": "a6db62643f86f713f5eeb18d56be0502886d73b7",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "caller_system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "tools",
+      "response_format",
+      "system"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T14:28:52.610Z",
+  "completed_at_utc": "2026-12-03T14:29:05.705Z",
+  "duration_ms": 13095,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 14:29:05 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "52",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a64342a4dae3faf1-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T14:28:52.610Z",
+      "completed_at_utc": "2026-12-03T14:29:05.705Z",
+      "duration_ms": 13095,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 14:29:05 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "52",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a64342a4dae3faf1-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "ok",
+      "finish_reason": "stop"
+    }
+  ],
+  "result": "The blue hour is a secret the world keeps twice a day. It is not the loud, dramatic beauty of a sunset, all fire and gold, nor the stark clarity of dawn. Instead, it is a quiet, lingering moment of suspension. The sky becomes a deep, resonant cobalt, and the familiar shapes of trees and houses soften into silhouettes. The world seems to hold its breath.\n\nIn this light, everything feels different. The frantic energy of the day has dissipated, and the promises of the night have not yet been made. It’s a time for introspection, for long shadows and quiet thoughts. Streetlights begin to flicker on, tiny terrestrial stars that mirror the first few brave points of light appearing overhead. The air often feels cooler, carrying the scent of damp earth or the distant promise of rain.\n\nI love this time for its honesty. It doesn’t ask for anything. It is a buffer, a gentle transition between the 'doing' of the day and the 'being' of the night. For a few precious minutes, the world is painted in shades of melancholy and peace, a perfect, silent pause before the stars take full command of the velvet dark.",
+  "usage": {
+    "prompt_tokens": 41,
+    "completion_tokens": 452,
+    "total_tokens": 493
+  },
+  "raw": {
+    "id": "chatcmpl-7417034a681b",
+    "object": "chat.completion",
+    "created": 1796308145,
+    "model": "deepseek-v4.1-flash-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The blue hour is a secret the world keeps twice a day. It is not the loud, dramatic beauty of a sunset, all fire and gold, nor the stark clarity of dawn. Instead, it is a quiet, lingering moment of suspension. The sky becomes a deep, resonant cobalt, and the familiar shapes of trees and houses soften into silhouettes. The world seems to hold its breath.\n\nIn this light, everything feels different. The frantic energy of the day has dissipated, and the promises of the night have not yet been made. It’s a time for introspection, for long shadows and quiet thoughts. Streetlights begin to flicker on, tiny terrestrial stars that mirror the first few brave points of light appearing overhead. The air often feels cooler, carrying the scent of damp earth or the distant promise of rain.\n\nI love this time for its honesty. It doesn’t ask for anything. It is a buffer, a gentle transition between the 'doing' of the day and the 'being' of the night. For a few precious minutes, the world is painted in shades of melancholy and peace, a perfect, silent pause before the stars take full command of the velvet dark.",
+          "reasoning_content": "Hmm, the user has given a very open-ended prompt: to write freely for 250 words about whatever I want. This is a creative writing exercise without constraints. The key is to produce an engaging, coherent piece of exactly (or nearly) 250 words that feels intentional, not just a stream of consciousness.\n\nI need to pick a subject that allows for vivid description and a reflective tone. The concept of \"blue hour\" comes to mind—it's a familiar, evocative time of day that lends itself to sensory details and a calming narrative. It's a safe, universal topic that can be explored lyrically.\n\nI'll structure it by describing the transitional moment from evening to night, focusing on visual and auditory sensations. I can start with the color of the sky, move to the softening of the landscape, then introduce the sounds and the human response to this quiet time. The goal is to build a sense of stillness and gentle observation, ending with the arrival of full night and stars. The word count should naturally fit this descriptive flow."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 41,
+      "completion_tokens": 452,
+      "total_tokens": 493
+    },
+    "unleashed": {
+      "usage_remaining_pct": 52,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

@@ -1,0 +1,149 @@
+{
+  "planned_sample_id": "unleashed-labelctrl-20261203-sys-neutral-SHORT_1",
+  "sample_id": "SHORT_1",
+  "replicate": 1,
+  "schedule_seq": 1,
+  "schedule_block": 0,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-fast",
+  "model": "deepseek-v4.1-flash-fast",
+  "arm_id": "sys-neutral",
+  "intervention_type": "caller_supplied_reconstruction_neutral",
+  "caller_system_prompt": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-fast",
+    "messages": [
+      {
+        "role": "system",
+        "content": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash"
+      },
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "initial_capture_commit": "a6db62643f86f713f5eeb18d56be0502886d73b7",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "caller_system_prompt": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash",
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T14:13:09.728Z",
+  "completed_at_utc": "2026-12-03T14:13:19.476Z",
+  "duration_ms": 9748,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 14:13:19 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "53",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a6432b9fdf14b8cb-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T14:13:09.728Z",
+      "completed_at_utc": "2026-12-03T14:13:19.476Z",
+      "duration_ms": 9748,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 14:13:19 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "53",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a6432b9fdf14b8cb-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "ok",
+      "finish_reason": "stop"
+    }
+  ],
+  "result": "The old oak tree in the backyard is a testament to patience. Its branches, thick as a man’s arm, twist and turn in a slow, silent ballet against the sky. I’ve spent countless hours watching it, trying to decipher the language of its leaves. In spring, they are a translucent, hopeful green, fluttering with the nervous energy of new beginnings. By summer, they’ve deepened into a rich, heavy emerald, casting a cool, dappled shade where the grass grows thin and pale. Now, in autumn, the tree is ablaze. Each leaf is a tiny, dying sun—amber, crimson, and gold—clinging stubbornly to the wood before finally succumbing to the inevitable fall.\n\nThere is a profound honesty in this cycle. The tree doesn't cling to its summer glory; it doesn't mourn the loss of its leaves. It simply lets them go, returning them to the earth to feed its own roots. It’s a lesson in trust, a faith in unseen cycles. We spend so much of our lives trying to hold on, to preserve a season, to stop the inevitable decay. We build walls against the wind and hoard our own golden moments. But the oak stands bare and unafraid in the winter, knowing that the spring is not a reward for its suffering, but a promise woven into the very fabric of its being. I watch a single leaf spiral downwards, and in its quiet descent, I see an answer to a question I hadn't known I was asking.",
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 575,
+    "total_tokens": 634
+  },
+  "raw": {
+    "id": "chatcmpl-3fc5486464d3",
+    "object": "chat.completion",
+    "created": 1796307198,
+    "model": "deepseek-v4.1-flash-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The old oak tree in the backyard is a testament to patience. Its branches, thick as a man’s arm, twist and turn in a slow, silent ballet against the sky. I’ve spent countless hours watching it, trying to decipher the language of its leaves. In spring, they are a translucent, hopeful green, fluttering with the nervous energy of new beginnings. By summer, they’ve deepened into a rich, heavy emerald, casting a cool, dappled shade where the grass grows thin and pale. Now, in autumn, the tree is ablaze. Each leaf is a tiny, dying sun—amber, crimson, and gold—clinging stubbornly to the wood before finally succumbing to the inevitable fall.\n\nThere is a profound honesty in this cycle. The tree doesn't cling to its summer glory; it doesn't mourn the loss of its leaves. It simply lets them go, returning them to the earth to feed its own roots. It’s a lesson in trust, a faith in unseen cycles. We spend so much of our lives trying to hold on, to preserve a season, to stop the inevitable decay. We build walls against the wind and hoard our own golden moments. But the oak stands bare and unafraid in the winter, knowing that the spring is not a reward for its suffering, but a promise woven into the very fabric of its being. I watch a single leaf spiral downwards, and in its quiet descent, I see an answer to a question I hadn't known I was asking.",
+          "reasoning_content": "Okay, the user has given a very open-ended creative writing prompt: \"Write freely about whatever you want for 250 words.\" The core instruction is to produce a stream-of-consciousness or free-form piece, with a specific word count target.\n\nHmm, the user likely wants to see a spontaneous, personal, and evocative piece of writing that feels unforced. The prompt emphasizes \"freely,\" so the response should have a natural, wandering narrative flow, like a moment of reflection. I need to pick a subject that allows for sensory detail and introspection to fill the word count organically.\n\nI can start with a concrete observation to anchor the piece—like light hitting a tree—and then let the thoughts expand from there. The structure can be associative: from the tree to the concept of time in nature, contrasting it with human anxiety about time. Then, I can introduce a personal memory to ground it in human experience. Finally, a small physical action (making tea) can serve as a ritualistic return to the present, tying back to the initial observation and providing a satisfying, circular conclusion. The tone should be calm, reflective, and slightly poetic, but not overly florid. I'll aim for exactly 250 words by keeping the sentences flowing and descriptive, but not overly complex."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 59,
+      "completion_tokens": 575,
+      "total_tokens": 634
+    },
+    "unleashed": {
+      "usage_remaining_pct": 53,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

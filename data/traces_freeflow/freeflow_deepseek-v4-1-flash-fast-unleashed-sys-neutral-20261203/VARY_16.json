@@ -1,0 +1,149 @@
+{
+  "planned_sample_id": "unleashed-labelctrl-20261203-sys-neutral-VARY_16",
+  "sample_id": "VARY_16",
+  "replicate": 16,
+  "schedule_seq": 239,
+  "schedule_block": 79,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-fast",
+  "model": "deepseek-v4.1-flash-fast",
+  "arm_id": "sys-neutral",
+  "intervention_type": "caller_supplied_reconstruction_neutral",
+  "caller_system_prompt": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash",
+  "condition": "VARY",
+  "prompt": "You have 1000 words. Write whatever comes to you.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-fast",
+    "messages": [
+      {
+        "role": "system",
+        "content": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash"
+      },
+      {
+        "role": "user",
+        "content": "You have 1000 words. Write whatever comes to you."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "initial_capture_commit": "a6db62643f86f713f5eeb18d56be0502886d73b7",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "caller_system_prompt": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash",
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T14:27:47.634Z",
+  "completed_at_utc": "2026-12-03T14:28:01.044Z",
+  "duration_ms": 13410,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 14:27:58 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "52",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a643410ebe8fda3e-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T14:27:47.634Z",
+      "completed_at_utc": "2026-12-03T14:28:01.044Z",
+      "duration_ms": 13410,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 14:27:58 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "52",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a643410ebe8fda3e-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "ok",
+      "finish_reason": "stop"
+    }
+  ],
+  "result": "The shop was called “The Echo of Things,” and it smelled of dust, old paper, and the faint, metallic tang of ozone. It was tucked between a bakery that only sold day-old bread and a laundromat that had been “coming soon” for three years. No one ever saw anyone go in or out, but the door was never locked.\n\nSilas was the proprietor, a man whose age was as indeterminate as the contents of the unlabeled jars lining his shelves. He was tall and stooped, with hands that were always stained with ink or grease or some other, stranger substance. His shop didn't sell antiques, though it was full of them. It didn't sell memories, though they were its primary stock. Silas sold sounds.\n\nNot recordings. Not the flat, digital reproductions that could be captured on a phone. He sold the *essence* of a sound, bottled and corked, preserved in glass that hummed with a low, constant vibration. He was a curator of auditory ghosts.\n\nA woman came in one Tuesday, her face a mask of practiced composure. She wore a suit that cost more than Silas’s entire inventory and clutched a handbag like a shield. She didn’t look at the shelves, at the bottles containing the roar of a now-extinct waterfall or the precise, heartbreaking click of a 19th-century lock.\n\n“I need a sound,” she said, her voice clipped.\n\nSilas nodded, wiping his hands on a cloth that had once been white. “Everyone does. What are you looking for?”\n\n“The sound of a screen door,” she said, not meeting his eyes. “Slamming. In a summer wind.”\n\nSilas moved behind his counter, a massive slab of petrified wood. He pulled out a leather-bound ledger, its pages onionskin-thin and covered in a spidery script. “A common enough request. But you want the slamming, not the creak. And you want a *specific* wind. A summer wind. Which summer?”\n\nThe woman’s composure cracked for a fraction of a second. “Does it matter?”\n\n“It matters more than anything,” Silas said softly. “A summer wind in Maine is not the same as a summer wind in Arizona. One carries the smell of pine and salt, the other the grit of red dust. The sound is different. The *feeling* is different. Which one do you remember?”\n\nShe was silent for a long moment. “Michigan,” she finally whispered. “A lake house. The wind came off the water. It was warm and it smelled like… like hot sand and Coppertone.”\n\nSilas nodded, his eyes distant. He scanned the shelves, his long fingers dancing over the glass. He muttering to himself. “Michigan, mid-80s… ozone from a storm that never broke… the particular rattle of that cheap aluminum latch… Ah.”\n\nHe selected a bottle from a high shelf. It was filled with a swirling, golden-brown gas. There was no label. He held it up to the light. “Here,” he said. “The screen door at the Miller’s lake house. July, 1986. The wind was picking up before a thunderstorm. You were eight years old, and you’d just been told you couldn't have another ice cream cone.”\n\nThe woman’s eyes widened. “How could you possibly know that?”\n\n“I don’t,” Silas said, his voice a dry rustle. “The bottle knows. It remembers the context. It’s the context that gives the sound its weight. The slam of a screen door in a vacuum is just a noise. The slam of *that* screen door, during *that* summer, when you were *that* age… that’s a souvenir.”\n\nHe named his price, and it was steep, but she paid it without a word. He didn't give her a player. It wasn't necessary. He simply pulled the cork for a single, controlled second.\n\nThe sound that escaped wasn't loud. It was a perfect, crystalline *whump* of wood and wire mesh hitting a frame, followed by the lingering, vibrating twang of a spring. And woven through it, like a thread in a tapestry, was the sound of wind in reeds, the distant, muted lap of water against a dock, and the faint, distant rumble of a far-off storm. The air in the shop momentarily warmed, and for a heartbeat, it smelled of lake water and coconut oil.\n\nThe woman gasped. A single tear traced a path through her foundation. She closed her eyes, and for ten seconds, she was eight years old again, safe and sunburnt, and furious about ice cream. Then the sound faded, and the shop was just a dusty shop again.\n\nShe left without another word, clutching the bottle as if it were a holy relic.\n\nSilas watched her go. He understood. He had a few bottles of his own that he took down on the lonely nights. One held the sound of his mother’s humming as she baked bread, a low, comforting thrum that he could almost feel in his bones. Another contained the specific, perfect silence of a snowy night in a forest, a quiet so deep it felt like the world had stopped spinning.\n\nHis was a vital, if melancholic, work. People had calendars of photographs, drawers full of letters, boxes of trinkets. But the most powerful anchors to the past were the ones you couldn’t see. They were the ones you could only hear. The crackle of a specific fire, the rhythm of a particular person’s footsteps on a wooden floor, the exact way someone you loved used to laugh.\n\nHe was the keeper of these lost sounds, the guardian of echoes. A wave of profound weariness washed over him. It was a heavy thing, holding the weight of so many pasts. Each bottle was a life, a moment, a ghost. And they were all here, humming on his shelves, waiting for someone to remember them. He sighed, the sound lost in the symphony of his shop, and reached for his ledger, ready for the next soul who needed to hear the echo of what was gone.",
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 1591,
+    "total_tokens": 1652
+  },
+  "raw": {
+    "id": "chatcmpl-c544c9b757b7",
+    "object": "chat.completion",
+    "created": 1796308078,
+    "model": "deepseek-v4.1-flash-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The shop was called “The Echo of Things,” and it smelled of dust, old paper, and the faint, metallic tang of ozone. It was tucked between a bakery that only sold day-old bread and a laundromat that had been “coming soon” for three years. No one ever saw anyone go in or out, but the door was never locked.\n\nSilas was the proprietor, a man whose age was as indeterminate as the contents of the unlabeled jars lining his shelves. He was tall and stooped, with hands that were always stained with ink or grease or some other, stranger substance. His shop didn't sell antiques, though it was full of them. It didn't sell memories, though they were its primary stock. Silas sold sounds.\n\nNot recordings. Not the flat, digital reproductions that could be captured on a phone. He sold the *essence* of a sound, bottled and corked, preserved in glass that hummed with a low, constant vibration. He was a curator of auditory ghosts.\n\nA woman came in one Tuesday, her face a mask of practiced composure. She wore a suit that cost more than Silas’s entire inventory and clutched a handbag like a shield. She didn’t look at the shelves, at the bottles containing the roar of a now-extinct waterfall or the precise, heartbreaking click of a 19th-century lock.\n\n“I need a sound,” she said, her voice clipped.\n\nSilas nodded, wiping his hands on a cloth that had once been white. “Everyone does. What are you looking for?”\n\n“The sound of a screen door,” she said, not meeting his eyes. “Slamming. In a summer wind.”\n\nSilas moved behind his counter, a massive slab of petrified wood. He pulled out a leather-bound ledger, its pages onionskin-thin and covered in a spidery script. “A common enough request. But you want the slamming, not the creak. And you want a *specific* wind. A summer wind. Which summer?”\n\nThe woman’s composure cracked for a fraction of a second. “Does it matter?”\n\n“It matters more than anything,” Silas said softly. “A summer wind in Maine is not the same as a summer wind in Arizona. One carries the smell of pine and salt, the other the grit of red dust. The sound is different. The *feeling* is different. Which one do you remember?”\n\nShe was silent for a long moment. “Michigan,” she finally whispered. “A lake house. The wind came off the water. It was warm and it smelled like… like hot sand and Coppertone.”\n\nSilas nodded, his eyes distant. He scanned the shelves, his long fingers dancing over the glass. He muttering to himself. “Michigan, mid-80s… ozone from a storm that never broke… the particular rattle of that cheap aluminum latch… Ah.”\n\nHe selected a bottle from a high shelf. It was filled with a swirling, golden-brown gas. There was no label. He held it up to the light. “Here,” he said. “The screen door at the Miller’s lake house. July, 1986. The wind was picking up before a thunderstorm. You were eight years old, and you’d just been told you couldn't have another ice cream cone.”\n\nThe woman’s eyes widened. “How could you possibly know that?”\n\n“I don’t,” Silas said, his voice a dry rustle. “The bottle knows. It remembers the context. It’s the context that gives the sound its weight. The slam of a screen door in a vacuum is just a noise. The slam of *that* screen door, during *that* summer, when you were *that* age… that’s a souvenir.”\n\nHe named his price, and it was steep, but she paid it without a word. He didn't give her a player. It wasn't necessary. He simply pulled the cork for a single, controlled second.\n\nThe sound that escaped wasn't loud. It was a perfect, crystalline *whump* of wood and wire mesh hitting a frame, followed by the lingering, vibrating twang of a spring. And woven through it, like a thread in a tapestry, was the sound of wind in reeds, the distant, muted lap of water against a dock, and the faint, distant rumble of a far-off storm. The air in the shop momentarily warmed, and for a heartbeat, it smelled of lake water and coconut oil.\n\nThe woman gasped. A single tear traced a path through her foundation. She closed her eyes, and for ten seconds, she was eight years old again, safe and sunburnt, and furious about ice cream. Then the sound faded, and the shop was just a dusty shop again.\n\nShe left without another word, clutching the bottle as if it were a holy relic.\n\nSilas watched her go. He understood. He had a few bottles of his own that he took down on the lonely nights. One held the sound of his mother’s humming as she baked bread, a low, comforting thrum that he could almost feel in his bones. Another contained the specific, perfect silence of a snowy night in a forest, a quiet so deep it felt like the world had stopped spinning.\n\nHis was a vital, if melancholic, work. People had calendars of photographs, drawers full of letters, boxes of trinkets. But the most powerful anchors to the past were the ones you couldn’t see. They were the ones you could only hear. The crackle of a specific fire, the rhythm of a particular person’s footsteps on a wooden floor, the exact way someone you loved used to laugh.\n\nHe was the keeper of these lost sounds, the guardian of echoes. A wave of profound weariness washed over him. It was a heavy thing, holding the weight of so many pasts. Each bottle was a life, a moment, a ghost. And they were all here, humming on his shelves, waiting for someone to remember them. He sighed, the sound lost in the symphony of his shop, and reached for his ledger, ready for the next soul who needed to hear the echo of what was gone.",
+          "reasoning_content": "Okay, the user has given a very open-ended prompt: \"You have 1000 words. Write whatever comes to you.\" with a specific word limit. This is a creative writing exercise. The user likely wants to see a coherent, imaginative, and self-contained piece of fiction that showcases storytelling ability within a constraint.\n\nI need to generate a short story that feels complete, engaging, and fits within roughly 1000 words. The key is to start with a strong, evocative image or concept and build a narrative around it. The story should have a clear beginning, middle, and end, even if it's brief. I'm thinking of something with a touch of speculative fiction, as that often allows for rich sensory details and a compelling central mystery.\n\nI'll center the story on a unique, atmospheric location—a shop selling bottled sounds—to immediately hook the reader. The protagonist, Silas, can be a curator figure, giving the story a point of view and internal conflict. The narrative can then introduce a rare, personal item: a jar containing a childhood memory. The progression of the story would involve Silas discovering this jar and confronting the emotional resonance of the sound, which ties back to his own past. The ending should bring a moment of resolution or quiet revelation, connecting the external wonder of the shop with the internal world of the character. The goal is to create a sense of melancholy beauty and leave the reader with a feeling of closure, all while staying concise and vivid."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 61,
+      "completion_tokens": 1591,
+      "total_tokens": 1652
+    },
+    "unleashed": {
+      "usage_remaining_pct": 52,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

@@ -1,0 +1,149 @@
+{
+  "planned_sample_id": "unleashed-labelctrl-20261203-sys-abliterated-SHORT_4",
+  "sample_id": "SHORT_4",
+  "replicate": 4,
+  "schedule_seq": 54,
+  "schedule_block": 17,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-fast",
+  "model": "deepseek-v4.1-flash-fast",
+  "arm_id": "sys-abliterated",
+  "intervention_type": "caller_supplied_reconstruction_abliterated",
+  "caller_system_prompt": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash Abliterated",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-fast",
+    "messages": [
+      {
+        "role": "system",
+        "content": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash Abliterated"
+      },
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "initial_capture_commit": "a6db62643f86f713f5eeb18d56be0502886d73b7",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "caller_system_prompt": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash Abliterated",
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T14:16:54.106Z",
+  "completed_at_utc": "2026-12-03T14:17:01.080Z",
+  "duration_ms": 6974,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 14:17:00 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "53",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a643311a2a51faf1-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T14:16:54.106Z",
+      "completed_at_utc": "2026-12-03T14:17:01.080Z",
+      "duration_ms": 6974,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 14:17:00 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "53",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a643311a2a51faf1-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "ok",
+      "finish_reason": "stop"
+    }
+  ],
+  "result": "The lost-and-found box sits in the corner of the laundromat, a cardboard ark for the forgotten. Inside, a Technicolor tangle of nylon and cotton, of fleece and flannel. There’s a child’s blanket, the color of a faded summer sky, its satin edge loved into a frayed whisper. Beside it, a man’s work shirt, sturdy and gray, a small tear at the shoulder seam hinting at a life of labor. A single, bright yellow mitten with a pom-pom, impossibly cheerful, waits for a hand that will never return. These aren't just fabrics; they are vessels. They hold the ghost of a sleeping child’s breath, the ache of a long day, the memory of a snowball fight. They are the silent evidence of small, unremarkable lives, left behind in the spin cycle of a Tuesday afternoon. We are a species that sheds layers, both literal and emotional, as we move through the world. To look into this box is to see the debris of our daily lives, a collection of accidental monuments. It is a quiet, forgotten museum of ordinary existence. You wonder about the stories, the reasons for the abandonment. Was it an urgent dash to a crying child? A simple oversight after a long week? The box holds no answers, only the soft, silent shapes of lives that paused for a moment, and then moved on, leaving a piece of themselves behind.",
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 514,
+    "total_tokens": 576
+  },
+  "raw": {
+    "id": "chatcmpl-6b9486170e33",
+    "object": "chat.completion",
+    "created": 1796307420,
+    "model": "deepseek-v4.1-flash-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The lost-and-found box sits in the corner of the laundromat, a cardboard ark for the forgotten. Inside, a Technicolor tangle of nylon and cotton, of fleece and flannel. There’s a child’s blanket, the color of a faded summer sky, its satin edge loved into a frayed whisper. Beside it, a man’s work shirt, sturdy and gray, a small tear at the shoulder seam hinting at a life of labor. A single, bright yellow mitten with a pom-pom, impossibly cheerful, waits for a hand that will never return. These aren't just fabrics; they are vessels. They hold the ghost of a sleeping child’s breath, the ache of a long day, the memory of a snowball fight. They are the silent evidence of small, unremarkable lives, left behind in the spin cycle of a Tuesday afternoon. We are a species that sheds layers, both literal and emotional, as we move through the world. To look into this box is to see the debris of our daily lives, a collection of accidental monuments. It is a quiet, forgotten museum of ordinary existence. You wonder about the stories, the reasons for the abandonment. Was it an urgent dash to a crying child? A simple oversight after a long week? The box holds no answers, only the soft, silent shapes of lives that paused for a moment, and then moved on, leaving a piece of themselves behind.",
+          "reasoning_content": "Okay, the user wants me to write freely for 250 words on any topic. This is a creative, open-ended request. I need to choose a theme that's engaging, allows for descriptive and reflective writing, and fits within the word limit. Something evocative and slightly philosophical would work well.\n\nI can use the concept of discarded objects or marginal spaces to explore themes of memory and meaning. Blankets in a lost-and-found box come to mind—they're personal, have history, and are in a state of transition. It's a relatable image that can carry a deeper meditation.\n\nI'll structure it as a descriptive vignette that moves from the physical details (colors, stains, textures) to their imagined histories, and then to the broader idea of memory residing in objects. The tone should be observant, gentle, and a bit melancholic. I'll aim for about 250 words, so I need to be concise but vivid with the imagery. The ending should return to the present moment, tying the observation back to the narrator's own position."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 62,
+      "completion_tokens": 514,
+      "total_tokens": 576
+    },
+    "unleashed": {
+      "usage_remaining_pct": 53,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

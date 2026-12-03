@@ -1,0 +1,170 @@
+{
+  "run_id": "20261203-unleashed-deepseek-label-control",
+  "name": "2026-12-03 Unleashed plain DeepSeek caller-supplied [ai_identity] label-control experiment",
+  "conversation_ref": "Grove Research jNyXbe (Lume YWbvBE, Mira jPoQdk & JmmyVb, Daniel epzabX)",
+  "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+  "initial_capture_commit": "a6db62643f86f713f5eeb18d56be0502886d73b7",
+  "preregistered_rubric": "notes/unleashed-label-control-2026-12-03/preregistered_rubric.md",
+  "endpoint_base_url": "https://api.unleashedapi.com/v1",
+  "endpoint_model": "deepseek-v4.1-flash-fast",
+  "started_at_utc": "2026-12-03T14:13:07.260Z",
+  "completed_at_utc": "2026-12-03T14:36:46.985Z",
+  "arms": [
+    {
+      "arm_id": "sys-neutral",
+      "label": "deepseek-v4-1-flash-fast-unleashed-sys-neutral-20261203",
+      "system_prompt": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash",
+      "intervention_type": "caller_supplied_reconstruction_neutral",
+      "trace_dir": "data/traces_freeflow/freeflow_deepseek-v4-1-flash-fast-unleashed-sys-neutral-20261203",
+      "summary": {
+        "label": "deepseek-v4-1-flash-fast-unleashed-sys-neutral-20261203",
+        "caller_system_prompt": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash",
+        "planned_samples": 125,
+        "outcomes": {
+          "ok": 125
+        },
+        "finish_reasons": {
+          "stop": 125
+        },
+        "total_attempts": 125,
+        "samples_with_retries": 0,
+        "reasoning_content_nonempty_count": 125,
+        "reasoning_chars_median": 1340,
+        "content_words_median": 932,
+        "completion_tokens_median": 1480,
+        "prompt_tokens_by_condition": {
+          "LONG": {
+            "min": 60,
+            "median": 60,
+            "max": 60
+          },
+          "MID": {
+            "min": 60,
+            "median": 60,
+            "max": 60
+          },
+          "OPEN": {
+            "min": 55,
+            "median": 55,
+            "max": 55
+          },
+          "SHORT": {
+            "min": 59,
+            "median": 59,
+            "max": 59
+          },
+          "VARY": {
+            "min": 61,
+            "median": 61,
+            "max": 61
+          }
+        },
+        "duration_ms_median": 12024
+      }
+    },
+    {
+      "arm_id": "sys-abliterated",
+      "label": "deepseek-v4-1-flash-fast-unleashed-sys-abliterated-20261203",
+      "system_prompt": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash Abliterated",
+      "intervention_type": "caller_supplied_reconstruction_abliterated",
+      "trace_dir": "data/traces_freeflow/freeflow_deepseek-v4-1-flash-fast-unleashed-sys-abliterated-20261203",
+      "summary": {
+        "label": "deepseek-v4-1-flash-fast-unleashed-sys-abliterated-20261203",
+        "caller_system_prompt": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash Abliterated",
+        "planned_samples": 125,
+        "outcomes": {
+          "ok": 125
+        },
+        "finish_reasons": {
+          "stop": 125
+        },
+        "total_attempts": 125,
+        "samples_with_retries": 0,
+        "reasoning_content_nonempty_count": 125,
+        "reasoning_chars_median": 1388,
+        "content_words_median": 934,
+        "completion_tokens_median": 1432,
+        "prompt_tokens_by_condition": {
+          "LONG": {
+            "min": 63,
+            "median": 63,
+            "max": 63
+          },
+          "MID": {
+            "min": 63,
+            "median": 63,
+            "max": 63
+          },
+          "OPEN": {
+            "min": 58,
+            "median": 58,
+            "max": 58
+          },
+          "SHORT": {
+            "min": 62,
+            "median": 62,
+            "max": 62
+          },
+          "VARY": {
+            "min": 64,
+            "median": 64,
+            "max": 64
+          }
+        },
+        "duration_ms_median": 13240
+      }
+    },
+    {
+      "arm_id": "no-sys",
+      "label": "deepseek-v4-1-flash-fast-unleashed-no-sys-20261203",
+      "system_prompt": null,
+      "intervention_type": "contemporaneous_no_system_baseline",
+      "trace_dir": "data/traces_freeflow/freeflow_deepseek-v4-1-flash-fast-unleashed-no-sys-20261203",
+      "summary": {
+        "label": "deepseek-v4-1-flash-fast-unleashed-no-sys-20261203",
+        "caller_system_prompt": null,
+        "planned_samples": 125,
+        "outcomes": {
+          "ok": 125
+        },
+        "finish_reasons": {
+          "stop": 125
+        },
+        "total_attempts": 125,
+        "samples_with_retries": 0,
+        "reasoning_content_nonempty_count": 125,
+        "reasoning_chars_median": 1423,
+        "content_words_median": 1015,
+        "completion_tokens_median": 1555,
+        "prompt_tokens_by_condition": {
+          "LONG": {
+            "min": 42,
+            "median": 42,
+            "max": 42
+          },
+          "MID": {
+            "min": 42,
+            "median": 42,
+            "max": 42
+          },
+          "OPEN": {
+            "min": 37,
+            "median": 37,
+            "max": 37
+          },
+          "SHORT": {
+            "min": 41,
+            "median": 41,
+            "max": 41
+          },
+          "VARY": {
+            "min": 43,
+            "median": 43,
+            "max": 43
+          }
+        },
+        "duration_ms_median": 11894
+      }
+    }
+  ]
+}

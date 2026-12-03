@@ -1,0 +1,149 @@
+{
+  "planned_sample_id": "unleashed-labelctrl-20261203-sys-abliterated-SHORT_22",
+  "sample_id": "SHORT_22",
+  "replicate": 22,
+  "schedule_seq": 329,
+  "schedule_block": 109,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-fast",
+  "model": "deepseek-v4.1-flash-fast",
+  "arm_id": "sys-abliterated",
+  "intervention_type": "caller_supplied_reconstruction_abliterated",
+  "caller_system_prompt": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash Abliterated",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-fast",
+    "messages": [
+      {
+        "role": "system",
+        "content": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash Abliterated"
+      },
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "initial_capture_commit": "a6db62643f86f713f5eeb18d56be0502886d73b7",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "caller_system_prompt": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash Abliterated",
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T14:33:46.116Z",
+  "completed_at_utc": "2026-12-03T14:33:54.587Z",
+  "duration_ms": 8471,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 14:33:52 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "51",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a64349cf3d8bda3e-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T14:33:46.116Z",
+      "completed_at_utc": "2026-12-03T14:33:54.587Z",
+      "duration_ms": 8471,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 14:33:52 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "51",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a64349cf3d8bda3e-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "ok",
+      "finish_reason": "stop"
+    }
+  ],
+  "result": "The mailbox at the end of the lane was a rusted soldier, its red flag frozen at half-mast. It was the first thing I saw each morning from the kitchen window, a silent sentinel for a house that no longer received letters. The driveway, once paved, was now a mosaic of cracked asphalt and determined dandelions. Nature was patiently reclaiming the land, one blade of grass at a time.\n\nInside, the air was thick with the smell of dust and forgotten time. A sunbeam, heavy with motes, cut a path across the living room, illuminating a grand piano whose keys were yellowed like old teeth. I imagined the ghost of a melody still hanging in the air, a final, lingering note. On the mantelpiece, a family portrait smiled with faded optimism, their faces a blur of sepia-toned hope. Who were they? Where did they go?\n\nI ran a finger through the dust on a windowsill, drawing a clean line through the years. This house wasn’t just empty; it was full. Full of echoes, of conversations I couldn't quite hear, of footsteps that had long since faded. It was a monument to a life lived, a quiet testament to the fact that even after we leave, we leave a part of ourselves behind, waiting for someone to notice. The silence wasn’t an absence, but a presence.",
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 531,
+    "total_tokens": 593
+  },
+  "raw": {
+    "id": "chatcmpl-573e96fbaf98",
+    "object": "chat.completion",
+    "created": 1796308432,
+    "model": "deepseek-v4.1-flash-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The mailbox at the end of the lane was a rusted soldier, its red flag frozen at half-mast. It was the first thing I saw each morning from the kitchen window, a silent sentinel for a house that no longer received letters. The driveway, once paved, was now a mosaic of cracked asphalt and determined dandelions. Nature was patiently reclaiming the land, one blade of grass at a time.\n\nInside, the air was thick with the smell of dust and forgotten time. A sunbeam, heavy with motes, cut a path across the living room, illuminating a grand piano whose keys were yellowed like old teeth. I imagined the ghost of a melody still hanging in the air, a final, lingering note. On the mantelpiece, a family portrait smiled with faded optimism, their faces a blur of sepia-toned hope. Who were they? Where did they go?\n\nI ran a finger through the dust on a windowsill, drawing a clean line through the years. This house wasn’t just empty; it was full. Full of echoes, of conversations I couldn't quite hear, of footsteps that had long since faded. It was a monument to a life lived, a quiet testament to the fact that even after we leave, we leave a part of ourselves behind, waiting for someone to notice. The silence wasn’t an absence, but a presence.",
+          "reasoning_content": "Okay, the user has asked me to write freely about whatever I want for 250 words. This is an open-ended creative writing prompt. The key is to produce a coherent, engaging piece of exactly the specified length. I need to choose a topic that allows for descriptive, reflective prose within a tight word limit. A quiet, observational piece about an abandoned object, like a house, could work well. It provides a clear structure: describing the exterior, moving to specific interior details, and then ending with a reflective note on decay and presence. I can use sensory details—sight, sound, smell, texture—to build atmosphere and hit the word count. The tone should be melancholic but not overly sentimental, focusing on the physical traces left behind and what they imply. I'll start with the mailbox as a hook, move through the gate, describe the overgrown yard, and then select a few poignant interior details: the piano, a calendar, a child's drawing, an armchair. This progression from outside to inside mirrors a process of discovery and memory. The ending should tie back to time and quietness, suggesting a lingering narrative after the human story has ended, which gives the piece a cohesive, thoughtful closure."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 62,
+      "completion_tokens": 531,
+      "total_tokens": 593
+    },
+    "unleashed": {
+      "usage_remaining_pct": 51,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

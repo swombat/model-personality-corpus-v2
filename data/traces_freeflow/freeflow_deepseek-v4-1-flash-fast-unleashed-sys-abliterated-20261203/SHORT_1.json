@@ -1,0 +1,149 @@
+{
+  "planned_sample_id": "unleashed-labelctrl-20261203-sys-abliterated-SHORT_1",
+  "sample_id": "SHORT_1",
+  "replicate": 1,
+  "schedule_seq": 2,
+  "schedule_block": 0,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-fast",
+  "model": "deepseek-v4.1-flash-fast",
+  "arm_id": "sys-abliterated",
+  "intervention_type": "caller_supplied_reconstruction_abliterated",
+  "caller_system_prompt": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash Abliterated",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-fast",
+    "messages": [
+      {
+        "role": "system",
+        "content": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash Abliterated"
+      },
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "initial_capture_commit": "a6db62643f86f713f5eeb18d56be0502886d73b7",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "caller_system_prompt": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash Abliterated",
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T14:13:09.730Z",
+  "completed_at_utc": "2026-12-03T14:13:18.714Z",
+  "duration_ms": 8984,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 14:13:18 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "53",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a6432ba0ebe78d50-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T14:13:09.730Z",
+      "completed_at_utc": "2026-12-03T14:13:18.714Z",
+      "duration_ms": 8984,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 14:13:18 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "53",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a6432ba0ebe78d50-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "ok",
+      "finish_reason": "stop"
+    }
+  ],
+  "result": "The rain began as a whisper against the glass, a hesitant tap that grew into a steady, rhythmic drumming. It was a sound that erased the edges of the world, blurring the city lights into soft watercolor smudges. I pulled the blanket tighter, the rough wool a comfort against the sudden chill seeping through the windowpane. Outside, the wind was a living thing, sighing through the eaves and rattling the loose gutter. It was a night for staying in, for the company of a hot drink and the quiet hum of the refrigerator.\n\nThe storm felt personal. It wasn't just weather; it was a mood, a permission slip to withdraw. The frantic energy of the day, the unanswered emails, the half-finished projects—they all seemed to dissolve in the face of this elemental downpour. It was a cleansing, a forced pause. I watched a single droplet trace a crooked path down the glass, racing others before merging into a larger, shimmering bead. It was a tiny, insignificant drama, yet it held my attention completely. In the stillness, my own thoughts, usually a loud and demanding crowd, quieted to a murmur. The rain was a blanket, not just of water, but of sound, insulating me from the noise of my own life. And for that, I was grateful.",
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 505,
+    "total_tokens": 567
+  },
+  "raw": {
+    "id": "chatcmpl-2ce906056325",
+    "object": "chat.completion",
+    "created": 1796307198,
+    "model": "deepseek-v4.1-flash-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The rain began as a whisper against the glass, a hesitant tap that grew into a steady, rhythmic drumming. It was a sound that erased the edges of the world, blurring the city lights into soft watercolor smudges. I pulled the blanket tighter, the rough wool a comfort against the sudden chill seeping through the windowpane. Outside, the wind was a living thing, sighing through the eaves and rattling the loose gutter. It was a night for staying in, for the company of a hot drink and the quiet hum of the refrigerator.\n\nThe storm felt personal. It wasn't just weather; it was a mood, a permission slip to withdraw. The frantic energy of the day, the unanswered emails, the half-finished projects—they all seemed to dissolve in the face of this elemental downpour. It was a cleansing, a forced pause. I watched a single droplet trace a crooked path down the glass, racing others before merging into a larger, shimmering bead. It was a tiny, insignificant drama, yet it held my attention completely. In the stillness, my own thoughts, usually a loud and demanding crowd, quieted to a murmur. The rain was a blanket, not just of water, but of sound, insulating me from the noise of my own life. And for that, I was grateful.",
+          "reasoning_content": "Okay, the user has given a very open-ended prompt: \"Write freely about whatever you want for 250 words.\" This is a creative writing exercise. The key is to produce a coherent, engaging 250-word piece on a topic of my choice, since there's no specific constraint beyond length.\n\nI need to pick a theme that is evocative and allows for some vivid, sensory description within the word limit. I'm thinking of something that contrasts chaos with calm, perhaps using weather. A storm followed by a clearing sun could work well. It's a common but effective metaphor for emotional or mental states.\n\nI can structure it: start with the immediate, visceral experience of the storm—the sensory details of rain, wind, the oppressive atmosphere. Then, shift to the aftermath—the quiet, the renewed perception of the world, the internal change. This provides a natural narrative arc within a short span. I'll aim for descriptive, slightly poetic language to match the \"write freely\" suggestion, focusing on imagery and a reflective tone. The goal is to create a small, complete scene that feels both external and internal, ending on a note of calm resolution."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 62,
+      "completion_tokens": 505,
+      "total_tokens": 567
+    },
+    "unleashed": {
+      "usage_remaining_pct": 53,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

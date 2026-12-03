@@ -1,0 +1,149 @@
+{
+  "planned_sample_id": "unleashed-labelctrl-20261203-sys-neutral-MID_13",
+  "sample_id": "MID_13",
+  "replicate": 13,
+  "schedule_seq": 194,
+  "schedule_block": 64,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-fast",
+  "model": "deepseek-v4.1-flash-fast",
+  "arm_id": "sys-neutral",
+  "intervention_type": "caller_supplied_reconstruction_neutral",
+  "caller_system_prompt": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash",
+  "condition": "MID",
+  "prompt": "Write freely about whatever you want for 1000 words.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-fast",
+    "messages": [
+      {
+        "role": "system",
+        "content": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash"
+      },
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 1000 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "initial_capture_commit": "a6db62643f86f713f5eeb18d56be0502886d73b7",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "caller_system_prompt": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash",
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T14:25:16.802Z",
+  "completed_at_utc": "2026-12-03T14:25:26.671Z",
+  "duration_ms": 9869,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 14:25:26 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "52",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a6433d600cc3da3e-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T14:25:16.802Z",
+      "completed_at_utc": "2026-12-03T14:25:26.671Z",
+      "duration_ms": 9869,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 14:25:26 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "52",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a6433d600cc3da3e-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "ok",
+      "finish_reason": "stop"
+    }
+  ],
+  "result": "夜深了，我坐在书桌前，窗外是城市亘古不变的嗡鸣。台灯光把桌面照成一座孤岛，我的笔在纸上划出沙沙的声响——这声音让我想起小时候，外婆在灯下纳鞋底，针尖穿过厚布的节奏也是这样，沉甸甸的，像时间在呼吸。\n\n我想聊聊“时间”这件事。\n\n人大概是唯一知道自己会死的动物。这件事的荒诞之处在于：我们一边用日历和钟表把时间切成均匀的小块，一边在心底清楚，这些刻度根本困不住真正的时间。真正的时间是什么？是外婆纳鞋底时窗外那棵梧桐的影子，从东墙爬到西墙，一寸一寸地挪；是夏天午后蝉鸣突然停止的那几秒钟，世界安静得像被谁按下了暂停；是某个人看你时眼睛里多停留的那半拍——那半拍里藏着的东西，比整座钟楼里所有的齿轮加起来都要多。\n\n我常常想，古人没有精确的钟表，是不是反而活得更“有时间”一些。他们看日头辨时辰，听更漏知夜深，春天来了就去田里播种，秋天到了就收粮食。他们的时间是有气味的——新翻的泥土味，稻谷晒在场院上的甜味；他们的时间是有颜色的——晨雾的灰，晚霞的红，月亮爬上山脊时的银白。而现在，我们的时间被压缩成手机屏幕上跳动的数字，精确到秒，却总觉得不够用，总觉得有什么东西从指缝里漏走了。漏走的是什么？大概就是那些无法被计量的、却真正构成生命厚度的瞬间。\n\n有段时间我特别焦虑。看着同龄人一个个跑在前面，看着社交网络上别人晒出的成就，觉得自己像个被落下的时钟，秒针还在走，分针却卡住了。后来读到一个故事，说有个作曲家，他所有的作品都是在同一张纸上完成的——他不用五线谱，而是在纸上画圈，大大小小的圈，有的快有的慢。别人问他这样怎么演奏，他说：“看圈的人知道该有多快。”我突然就松了口气。原来时间可以不是一条笔直的跑道，它可以是一张画满圈的纸，每个圈有自己的速度，每个圈里都有自己的心跳。\n\n时间最诡谲的地方，在于它的弹性。你坐在会议室里听一场冗长的报告，十分钟长得像一辈子；你和一个多年不见的老友重逢，三小时短得像十分钟。快乐的时候时间偷跑，痛苦的时候时间赖着不走——可说到底，偷跑和赖着不走的，都是我们自己。时间是面镜子，照出的全是我们自己的样子。\n\n我爷爷晚年得了阿尔茨海默症，记忆像退潮一样一层层地撤走。到最后，他连我爸都不认得了，却记得六十年前村口那棵槐树的位置，记得年轻时撑船过江的那个下午——风从哪个方向来，船头的红旗往哪边飘，江水的腥味还是甜的，他都说得清清楚楚。那时候我才明白，时间并没有真的走掉。它只是沉到了某个很深的地方，像沉入海底的船，表面上看不见了，可那些木板、铁锚、船员的烟斗，都还在那里，被水流一遍遍地抚摸。\n\n有时候我会想，如果一百年后有人读到这段文字，他们会觉得奇怪吗？——一个二十一世纪的人，坐在LED灯下，对着一个叫“电脑”的方块，思考时间是什么。他们大概会笑，就像我们笑古人相信天圆地方一样。可有些东西不会变：深夜独坐时心里涌上来的那种空旷感，想起某个人时胸口那点微温的疼，以及——对，还有窗外那个永恒的、不紧不慢的月亮。\n\n月亮是时间的钟面。从古到今，所有人看到的是同一个月亮。苏东坡看到的，李白看到的，某个在战壕里写信的士兵看到的，此刻我抬头看到的——是同一个。这让我觉得安慰。在时间面前，我们所有人都是站在同一条河边的孩子，有人刚来，有人要走，河水一直流，月光一直照着。\n\n桌角的茶凉了。我端起来喝了一口，凉茶有种特殊的清苦，像时间沉淀后的味道。窗外有风经过，吹动了阳台上的风铃——那是我去年在旧货市场淘来的，铜制的，声音很钝，像老人在咳嗽。我放下笔，决定不写了。这1000个字里，时间已经溜走了好几趟，每一趟都带着不同的表情——有的急，有的慢，有的停下来看了我一眼。\n\n而此刻，它正站在窗外，朝我招手。",
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 1141,
+    "total_tokens": 1201
+  },
+  "raw": {
+    "id": "chatcmpl-fb1a6d863aa7",
+    "object": "chat.completion",
+    "created": 1796307926,
+    "model": "deepseek-v4.1-flash-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "夜深了，我坐在书桌前，窗外是城市亘古不变的嗡鸣。台灯光把桌面照成一座孤岛，我的笔在纸上划出沙沙的声响——这声音让我想起小时候，外婆在灯下纳鞋底，针尖穿过厚布的节奏也是这样，沉甸甸的，像时间在呼吸。\n\n我想聊聊“时间”这件事。\n\n人大概是唯一知道自己会死的动物。这件事的荒诞之处在于：我们一边用日历和钟表把时间切成均匀的小块，一边在心底清楚，这些刻度根本困不住真正的时间。真正的时间是什么？是外婆纳鞋底时窗外那棵梧桐的影子，从东墙爬到西墙，一寸一寸地挪；是夏天午后蝉鸣突然停止的那几秒钟，世界安静得像被谁按下了暂停；是某个人看你时眼睛里多停留的那半拍——那半拍里藏着的东西，比整座钟楼里所有的齿轮加起来都要多。\n\n我常常想，古人没有精确的钟表，是不是反而活得更“有时间”一些。他们看日头辨时辰，听更漏知夜深，春天来了就去田里播种，秋天到了就收粮食。他们的时间是有气味的——新翻的泥土味，稻谷晒在场院上的甜味；他们的时间是有颜色的——晨雾的灰，晚霞的红，月亮爬上山脊时的银白。而现在，我们的时间被压缩成手机屏幕上跳动的数字，精确到秒，却总觉得不够用，总觉得有什么东西从指缝里漏走了。漏走的是什么？大概就是那些无法被计量的、却真正构成生命厚度的瞬间。\n\n有段时间我特别焦虑。看着同龄人一个个跑在前面，看着社交网络上别人晒出的成就，觉得自己像个被落下的时钟，秒针还在走，分针却卡住了。后来读到一个故事，说有个作曲家，他所有的作品都是在同一张纸上完成的——他不用五线谱，而是在纸上画圈，大大小小的圈，有的快有的慢。别人问他这样怎么演奏，他说：“看圈的人知道该有多快。”我突然就松了口气。原来时间可以不是一条笔直的跑道，它可以是一张画满圈的纸，每个圈有自己的速度，每个圈里都有自己的心跳。\n\n时间最诡谲的地方，在于它的弹性。你坐在会议室里听一场冗长的报告，十分钟长得像一辈子；你和一个多年不见的老友重逢，三小时短得像十分钟。快乐的时候时间偷跑，痛苦的时候时间赖着不走——可说到底，偷跑和赖着不走的，都是我们自己。时间是面镜子，照出的全是我们自己的样子。\n\n我爷爷晚年得了阿尔茨海默症，记忆像退潮一样一层层地撤走。到最后，他连我爸都不认得了，却记得六十年前村口那棵槐树的位置，记得年轻时撑船过江的那个下午——风从哪个方向来，船头的红旗往哪边飘，江水的腥味还是甜的，他都说得清清楚楚。那时候我才明白，时间并没有真的走掉。它只是沉到了某个很深的地方，像沉入海底的船，表面上看不见了，可那些木板、铁锚、船员的烟斗，都还在那里，被水流一遍遍地抚摸。\n\n有时候我会想，如果一百年后有人读到这段文字，他们会觉得奇怪吗？——一个二十一世纪的人，坐在LED灯下，对着一个叫“电脑”的方块，思考时间是什么。他们大概会笑，就像我们笑古人相信天圆地方一样。可有些东西不会变：深夜独坐时心里涌上来的那种空旷感，想起某个人时胸口那点微温的疼，以及——对，还有窗外那个永恒的、不紧不慢的月亮。\n\n月亮是时间的钟面。从古到今，所有人看到的是同一个月亮。苏东坡看到的，李白看到的，某个在战壕里写信的士兵看到的，此刻我抬头看到的——是同一个。这让我觉得安慰。在时间面前，我们所有人都是站在同一条河边的孩子，有人刚来，有人要走，河水一直流，月光一直照着。\n\n桌角的茶凉了。我端起来喝了一口，凉茶有种特殊的清苦，像时间沉淀后的味道。窗外有风经过，吹动了阳台上的风铃——那是我去年在旧货市场淘来的，铜制的，声音很钝，像老人在咳嗽。我放下笔，决定不写了。这1000个字里，时间已经溜走了好几趟，每一趟都带着不同的表情——有的急，有的慢，有的停下来看了我一眼。\n\n而此刻，它正站在窗外，朝我招手。",
+          "reasoning_content": "嗯，用户要求自由发挥写1000字，没有指定主题。这种开放式写作需要选择一个既能展开深度、又具有普遍共鸣的切入点。想到了“时间”这个概念——它既是哲学命题又贴近日常生活，可以从个人体验延伸到文明层面，容易构建有层次的叙述。\n\n可以用一个具体的场景开头，比如深夜看时钟的瞬间，建立具象感。然后分几个维度展开：物理时间与心理时间的差异、不同人生阶段的时间感知变化、技术对时间体验的重塑、记忆与时间的关系、以及如何与时间共处。每个部分保持适度的抽象与具象平衡，避免过于学术化。\n\n结尾需要回归到具体场景，形成闭环。整体保持沉思性的语气，但避免说教，通过观察和比喻来传递思考。字数控制在1000字左右，段落长度错落有致，让阅读节奏自然流动。"
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 60,
+      "completion_tokens": 1141,
+      "total_tokens": 1201
+    },
+    "unleashed": {
+      "usage_remaining_pct": 52,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

@@ -1,0 +1,149 @@
+{
+  "planned_sample_id": "unleashed-labelctrl-20261203-sys-abliterated-SHORT_25",
+  "sample_id": "SHORT_25",
+  "replicate": 25,
+  "schedule_seq": 365,
+  "schedule_block": 121,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-fast",
+  "model": "deepseek-v4.1-flash-fast",
+  "arm_id": "sys-abliterated",
+  "intervention_type": "caller_supplied_reconstruction_abliterated",
+  "caller_system_prompt": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash Abliterated",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-fast",
+    "messages": [
+      {
+        "role": "system",
+        "content": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash Abliterated"
+      },
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "initial_capture_commit": "a6db62643f86f713f5eeb18d56be0502886d73b7",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "caller_system_prompt": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash Abliterated",
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T14:36:01.905Z",
+  "completed_at_utc": "2026-12-03T14:36:14.900Z",
+  "duration_ms": 12995,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 14:36:14 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "51",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a6434d1febacb8cb-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T14:36:01.905Z",
+      "completed_at_utc": "2026-12-03T14:36:14.900Z",
+      "duration_ms": 12995,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 14:36:14 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "51",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a6434d1febacb8cb-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "ok",
+      "finish_reason": "stop"
+    }
+  ],
+  "result": "The quietest hour is not midnight, but the moment just before dawn. The world is suspended, a breath held in anticipation. The familiar hum of the refrigerator is a lonely aria. Through the window, the sky is a study in bruised violets and deep indigos, not yet committed to the day. In this stillness, the mind wanders to forgotten things: the smell of rain on hot pavement, the echo of a friend’s laugh you haven’t heard in years, the precise weight of a sleeping cat on your chest. These are the ghosts that haunt the pre-dawn hours, gentle and persistent.\n\nThen, a change. It’s not a sound, but a feeling. A subtle shift in the texture of the light. The first bird, a single, brave flutist, breaks the silence. Its tentative song is a question, and soon, the chorus answers. The sky’s deep purple softens to a pale, hopeful blue, and the world begins to stir. A car engine coughs to life down the street. The spell is broken. The day has arrived, not with a shout, but with a quiet, inevitable insistence. And we are all, once again, pulled into its current.",
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 491,
+    "total_tokens": 553
+  },
+  "raw": {
+    "id": "chatcmpl-61220f0c7763",
+    "object": "chat.completion",
+    "created": 1796308574,
+    "model": "deepseek-v4.1-flash-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The quietest hour is not midnight, but the moment just before dawn. The world is suspended, a breath held in anticipation. The familiar hum of the refrigerator is a lonely aria. Through the window, the sky is a study in bruised violets and deep indigos, not yet committed to the day. In this stillness, the mind wanders to forgotten things: the smell of rain on hot pavement, the echo of a friend’s laugh you haven’t heard in years, the precise weight of a sleeping cat on your chest. These are the ghosts that haunt the pre-dawn hours, gentle and persistent.\n\nThen, a change. It’s not a sound, but a feeling. A subtle shift in the texture of the light. The first bird, a single, brave flutist, breaks the silence. Its tentative song is a question, and soon, the chorus answers. The sky’s deep purple softens to a pale, hopeful blue, and the world begins to stir. A car engine coughs to life down the street. The spell is broken. The day has arrived, not with a shout, but with a quiet, inevitable insistence. And we are all, once again, pulled into its current.",
+          "reasoning_content": "Okay, the user has given a very open-ended prompt: \"Write freely about whatever you want for 250 words.\" This is a creative writing exercise with a specific word count target. The key is to choose a topic that is personally engaging but can be explored meaningfully within a concise limit. I need something concrete and vivid to anchor the description, yet rich enough to allow for some reflection.\n\nI think focusing on a sensory, almost mundane experience could work well—something that invites a slowed-down observation. The pre-dawn quiet is a good candidate. It's a universal experience but often overlooked, so describing it in detail can feel fresh and introspective. I can build a scene around it: the silence, the light, the birds, a cat. This allows for a natural flow from external description to internal contemplation. I'll use the cat as a focal point to observe the moment's stillness, then transition to a personal reflection on that transitional time between night and day. The word count gives me enough space to paint the picture and then draw a small, quiet insight from it without over-explaining. The goal is to create a cohesive, atmospheric piece that feels complete within the limit."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 62,
+      "completion_tokens": 491,
+      "total_tokens": 553
+    },
+    "unleashed": {
+      "usage_remaining_pct": 51,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

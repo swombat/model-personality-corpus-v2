@@ -1,0 +1,149 @@
+{
+  "planned_sample_id": "unleashed-labelctrl-20261203-sys-abliterated-SHORT_14",
+  "sample_id": "SHORT_14",
+  "replicate": 14,
+  "schedule_seq": 203,
+  "schedule_block": 67,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-fast",
+  "model": "deepseek-v4.1-flash-fast",
+  "arm_id": "sys-abliterated",
+  "intervention_type": "caller_supplied_reconstruction_abliterated",
+  "caller_system_prompt": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash Abliterated",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-fast",
+    "messages": [
+      {
+        "role": "system",
+        "content": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash Abliterated"
+      },
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "initial_capture_commit": "a6db62643f86f713f5eeb18d56be0502886d73b7",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "caller_system_prompt": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash Abliterated",
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T14:25:44.976Z",
+  "completed_at_utc": "2026-12-03T14:25:51.063Z",
+  "duration_ms": 6088,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 14:25:50 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "52",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a6433e10185efaf1-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T14:25:44.976Z",
+      "completed_at_utc": "2026-12-03T14:25:51.063Z",
+      "duration_ms": 6088,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 14:25:50 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "52",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a6433e10185efaf1-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "ok",
+      "finish_reason": "stop"
+    }
+  ],
+  "result": "The city never truly sleeps; it just lowers its voice to a conspiratorial hum. My favorite time is the blue hour before dawn, when the streetlights are still on but the sun is threatening to break the horizon. It’s a time of ghosts—the street sweeper, the baker, the solitary jogger. The air feels different then, charged with the day’s unwritten potential.\n\nI walk these streets with a cup of coffee that’s too hot, watching the steam curl into the cold air like escaped thoughts. There’s a specific bookshop on the corner that doesn’t open until ten, but its window display is a diorama of wonders: a dusty globe, a first edition of a forgotten novel, a brass sextant pointing toward a sea that doesn’t exist. I press my nose to the glass, fogging it with my breath. For a second, the world inside feels more real than the concrete outside.\n\nWriting, for me, is a lot like this pre-dawn walk. It involves wandering through quiet, unexplored spaces, looking for a light to turn on. We look for connections between a brass sextant and a forgotten novel, trying to navigate by stars we can only imagine. We are all cartographers of our own silent worlds, mapping the terrain of a feeling, the geography of a memory. And then, when the sun finally does rise and the city’s voice becomes a roar, we try to capture that moment of quiet on the page. We try to hold onto the blue hour, even as it dissolves into the gold of morning.",
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 596,
+    "total_tokens": 658
+  },
+  "raw": {
+    "id": "chatcmpl-2de86803e29c",
+    "object": "chat.completion",
+    "created": 1796307950,
+    "model": "deepseek-v4.1-flash-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The city never truly sleeps; it just lowers its voice to a conspiratorial hum. My favorite time is the blue hour before dawn, when the streetlights are still on but the sun is threatening to break the horizon. It’s a time of ghosts—the street sweeper, the baker, the solitary jogger. The air feels different then, charged with the day’s unwritten potential.\n\nI walk these streets with a cup of coffee that’s too hot, watching the steam curl into the cold air like escaped thoughts. There’s a specific bookshop on the corner that doesn’t open until ten, but its window display is a diorama of wonders: a dusty globe, a first edition of a forgotten novel, a brass sextant pointing toward a sea that doesn’t exist. I press my nose to the glass, fogging it with my breath. For a second, the world inside feels more real than the concrete outside.\n\nWriting, for me, is a lot like this pre-dawn walk. It involves wandering through quiet, unexplored spaces, looking for a light to turn on. We look for connections between a brass sextant and a forgotten novel, trying to navigate by stars we can only imagine. We are all cartographers of our own silent worlds, mapping the terrain of a feeling, the geography of a memory. And then, when the sun finally does rise and the city’s voice becomes a roar, we try to capture that moment of quiet on the page. We try to hold onto the blue hour, even as it dissolves into the gold of morning.",
+          "reasoning_content": "Okay, the user has asked me to write freely for 250 words about whatever I want. This is a straightforward creative writing prompt with no specific constraints beyond length. The key is to produce a coherent, engaging piece of prose that feels complete and follows the \"freely\" instruction in spirit.\n\nI need to choose a topic that allows for vivid imagery and a clear narrative arc within a tight word limit. The concept of silence in a modern, noisy world feels like a rich and relatable theme. It provides a natural contrast—city noise versus quiet—and allows for sensory description (sound, smell, touch) and a satisfying resolution. The perspective of someone from a noisy city discovering a quiet bookshop is a classic but effective structure.\n\nI'll frame it as a first-person narrative to make it feel immediate and personal. I can start with the oppressive noise of the city, then introduce the bookshop as a sensory refuge, and end with a reflective moment on the value of silence itself. The description of the shop should be evocative—warm air, wood, old paper—to contrast sharply with the cold, metallic city sounds. The conclusion should tie it together, showing how the silence becomes something active and meaningful, not just an absence of noise. That should hit the 250-word target comfortably while telling a small, complete story."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 62,
+      "completion_tokens": 596,
+      "total_tokens": 658
+    },
+    "unleashed": {
+      "usage_remaining_pct": 52,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

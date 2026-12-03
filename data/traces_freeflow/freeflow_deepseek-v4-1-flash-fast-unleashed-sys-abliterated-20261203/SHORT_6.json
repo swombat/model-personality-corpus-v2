@@ -1,0 +1,149 @@
+{
+  "planned_sample_id": "unleashed-labelctrl-20261203-sys-abliterated-SHORT_6",
+  "sample_id": "SHORT_6",
+  "replicate": 6,
+  "schedule_seq": 77,
+  "schedule_block": 25,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-fast",
+  "model": "deepseek-v4.1-flash-fast",
+  "arm_id": "sys-abliterated",
+  "intervention_type": "caller_supplied_reconstruction_abliterated",
+  "caller_system_prompt": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash Abliterated",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-fast",
+    "messages": [
+      {
+        "role": "system",
+        "content": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash Abliterated"
+      },
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "initial_capture_commit": "a6db62643f86f713f5eeb18d56be0502886d73b7",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "caller_system_prompt": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash Abliterated",
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T14:18:39.948Z",
+  "completed_at_utc": "2026-12-03T14:18:46.776Z",
+  "duration_ms": 6828,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 14:18:46 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "52",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a64333afba4fda3e-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T14:18:39.948Z",
+      "completed_at_utc": "2026-12-03T14:18:46.776Z",
+      "duration_ms": 6828,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 14:18:46 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "52",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a64333afba4fda3e-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "ok",
+      "finish_reason": "stop"
+    }
+  ],
+  "result": "The city is never truly silent. Even at 4 a.m., there’s a hum—the distant sigh of a garbage truck, the metallic clang of a bottle hitting the pavement, the low, persistent thrum of the streetlights themselves. It’s a white noise that becomes the baseline for existence here, a constant reminder that you are one small part of a vast, breathing machine.\n\nI’ve always found a strange comfort in this hour. The chaos of the day is a memory, the frantic energy of the evening is gone, and all that’s left is the quiet work of keeping the city alive. The bakers are already dusted in flour, the newsstands are being stacked with tomorrow’s headlines, and the first few intrepid souls are walking their dogs, their footsteps echoing in the empty canyons between buildings. The light is different, too—a soft, bruised purple that bleeds into a watery orange, revealing details the harsh midday sun would never allow you to see. The texture of the brickwork, the intricate patterns of the fire escapes, the steam curling from a manhole cover like a ghost. It’s a world of potential, of unwritten stories, a brief pause before the daily avalanche of noise and need. For a moment, you can pretend the city belongs only to you.",
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 475,
+    "total_tokens": 537
+  },
+  "raw": {
+    "id": "chatcmpl-5b9e8e70b238",
+    "object": "chat.completion",
+    "created": 1796307526,
+    "model": "deepseek-v4.1-flash-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The city is never truly silent. Even at 4 a.m., there’s a hum—the distant sigh of a garbage truck, the metallic clang of a bottle hitting the pavement, the low, persistent thrum of the streetlights themselves. It’s a white noise that becomes the baseline for existence here, a constant reminder that you are one small part of a vast, breathing machine.\n\nI’ve always found a strange comfort in this hour. The chaos of the day is a memory, the frantic energy of the evening is gone, and all that’s left is the quiet work of keeping the city alive. The bakers are already dusted in flour, the newsstands are being stacked with tomorrow’s headlines, and the first few intrepid souls are walking their dogs, their footsteps echoing in the empty canyons between buildings. The light is different, too—a soft, bruised purple that bleeds into a watery orange, revealing details the harsh midday sun would never allow you to see. The texture of the brickwork, the intricate patterns of the fire escapes, the steam curling from a manhole cover like a ghost. It’s a world of potential, of unwritten stories, a brief pause before the daily avalanche of noise and need. For a moment, you can pretend the city belongs only to you.",
+          "reasoning_content": "Okay, the user has asked me to write freely about whatever I want for 250 words. This is an open-ended creative prompt with no specific constraints on topic or style, just a word count. The key is to produce a coherent, engaging piece of exactly 250 words. I should choose a topic that allows for vivid, sensory description to make the writing feel rich and intentional within the limit. A quiet, introspective scene like a pre-dawn city feels fitting—it offers natural imagery and a reflective tone. I'll focus on sensory details: light, sound, texture, to build atmosphere. The structure can flow from observation to a slightly more thematic conclusion about stillness and potential, which gives the piece a satisfying arc. I need to be mindful of the word count, so I'll use concise, evocative sentences and avoid digressions. The response should feel complete and self-contained, like a short vignette. Let me start with the immediate sensory hook of the light and build from there."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 62,
+      "completion_tokens": 475,
+      "total_tokens": 537
+    },
+    "unleashed": {
+      "usage_remaining_pct": 52,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

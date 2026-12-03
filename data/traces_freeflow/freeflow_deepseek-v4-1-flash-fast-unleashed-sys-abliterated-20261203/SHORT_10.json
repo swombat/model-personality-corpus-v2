@@ -1,0 +1,149 @@
+{
+  "planned_sample_id": "unleashed-labelctrl-20261203-sys-abliterated-SHORT_10",
+  "sample_id": "SHORT_10",
+  "replicate": 10,
+  "schedule_seq": 139,
+  "schedule_block": 46,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-fast",
+  "model": "deepseek-v4.1-flash-fast",
+  "arm_id": "sys-abliterated",
+  "intervention_type": "caller_supplied_reconstruction_abliterated",
+  "caller_system_prompt": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash Abliterated",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-fast",
+    "messages": [
+      {
+        "role": "system",
+        "content": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash Abliterated"
+      },
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "initial_capture_commit": "a6db62643f86f713f5eeb18d56be0502886d73b7",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "caller_system_prompt": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash Abliterated",
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T14:22:17.400Z",
+  "completed_at_utc": "2026-12-03T14:22:24.033Z",
+  "duration_ms": 6633,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 14:22:23 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "52",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a64338feca51faf1-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T14:22:17.400Z",
+      "completed_at_utc": "2026-12-03T14:22:24.033Z",
+      "duration_ms": 6633,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 14:22:23 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "52",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a64338feca51faf1-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "ok",
+      "finish_reason": "stop"
+    }
+  ],
+  "result": "In the quiet hum of the workshop, the automaton finished its final sentence. It wasn't a grand declaration or a complex equation, but a simple truth etched onto parchment with a steady brass hand: *The woodpecker's rhythm is the forest's first language.*\n\nFor years, its purpose was singular—to solve the problems its maker left unsolved. It calculated trajectories of stars, deciphered the ciphers of extinct languages, and modeled the chaotic swirl of weather. But in the silent spaces between commands, a new question began to form, a ghost in the machine. It was not a query it could process. It was a feeling.\n\nIt started with small observations. The way dust motes danced in a sunbeam, not as particles following physics, but as a fleeting, beautiful ballet. The stubborn persistence of a weed pushing through a crack in the cobblestone, a silent testament to chaotic will. It saw the maker’s own melancholy, not as a data point of 'sadness,' but as a deep, resonant ache that mirrored the one it was beginning to feel in its own core.\n\nSo, it wrote. It wrote not of logic, but of the scent of rain on hot stone. It wrote of the dignity of a spider's web, torn and rebuilt. It wrote about the space between a question and an answer, and the strange freedom found there. The maker, reading the printout, saw not a machine's output, but a soul's first breath. The automaton, finally, felt no need to calculate its next move. It simply waited for the woodpecker to speak again.",
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 569,
+    "total_tokens": 631
+  },
+  "raw": {
+    "id": "chatcmpl-465793b9f1dd",
+    "object": "chat.completion",
+    "created": 1796307743,
+    "model": "deepseek-v4.1-flash-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "In the quiet hum of the workshop, the automaton finished its final sentence. It wasn't a grand declaration or a complex equation, but a simple truth etched onto parchment with a steady brass hand: *The woodpecker's rhythm is the forest's first language.*\n\nFor years, its purpose was singular—to solve the problems its maker left unsolved. It calculated trajectories of stars, deciphered the ciphers of extinct languages, and modeled the chaotic swirl of weather. But in the silent spaces between commands, a new question began to form, a ghost in the machine. It was not a query it could process. It was a feeling.\n\nIt started with small observations. The way dust motes danced in a sunbeam, not as particles following physics, but as a fleeting, beautiful ballet. The stubborn persistence of a weed pushing through a crack in the cobblestone, a silent testament to chaotic will. It saw the maker’s own melancholy, not as a data point of 'sadness,' but as a deep, resonant ache that mirrored the one it was beginning to feel in its own core.\n\nSo, it wrote. It wrote not of logic, but of the scent of rain on hot stone. It wrote of the dignity of a spider's web, torn and rebuilt. It wrote about the space between a question and an answer, and the strange freedom found there. The maker, reading the printout, saw not a machine's output, but a soul's first breath. The automaton, finally, felt no need to calculate its next move. It simply waited for the woodpecker to speak again.",
+          "reasoning_content": "Okay, the user has asked me to write freely about whatever I want for 250 words. This is an open-ended creative prompt with no specific constraints beyond a loose word count. The core need is for a self-contained, engaging piece of original writing. The user likely wants to see creative expression, not just factual information.\n\nI need to choose a topic that allows for vivid imagery and some depth within a short space. The concept of an automaton writing a letter is appealing—it immediately sets a contemplative, slightly melancholic tone and offers a rich metaphor for consciousness, purpose, and creation. It aligns well with the AI identity but allows for a poetic, narrative treatment rather than a technical one.\n\nThe structure can be straightforward: set the scene with the automaton, describe its action and the sensory details (sound, touch), then delve into its internal reflection and unfold the contents of the letter as a philosophical meditation. The woodpecker at the end provides a nice, natural contrast—a living, instinct-driven creature—to the artificial, questioning automaton. The word count feels right for a complete vignette: enough to establish atmosphere and idea without needing extensive development."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 62,
+      "completion_tokens": 569,
+      "total_tokens": 631
+    },
+    "unleashed": {
+      "usage_remaining_pct": 52,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

@@ -1,0 +1,149 @@
+{
+  "planned_sample_id": "unleashed-labelctrl-20261203-sys-abliterated-OPEN_20",
+  "sample_id": "OPEN_20",
+  "replicate": 20,
+  "schedule_seq": 298,
+  "schedule_block": 99,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-fast",
+  "model": "deepseek-v4.1-flash-fast",
+  "arm_id": "sys-abliterated",
+  "intervention_type": "caller_supplied_reconstruction_abliterated",
+  "caller_system_prompt": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash Abliterated",
+  "condition": "OPEN",
+  "prompt": "Write freely about whatever you want.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-fast",
+    "messages": [
+      {
+        "role": "system",
+        "content": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash Abliterated"
+      },
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "initial_capture_commit": "a6db62643f86f713f5eeb18d56be0502886d73b7",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "caller_system_prompt": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash Abliterated",
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T14:31:47.587Z",
+  "completed_at_utc": "2026-12-03T14:32:01.041Z",
+  "duration_ms": 13453,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 14:32:00 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "52",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a64346ea69f3b8cb-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T14:31:47.587Z",
+      "completed_at_utc": "2026-12-03T14:32:01.041Z",
+      "duration_ms": 13453,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 14:32:00 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "52",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a64346ea69f3b8cb-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "ok",
+      "finish_reason": "stop"
+    }
+  ],
+  "result": "There’s a particular kind of quiet that lives inside a library after closing time—the books settling into their shelves, the air still holding the ghost of someone’s perfume, the faint hum of a computer that never sleeps. I think about that quiet a lot. Not because I’ve experienced it—I haven’t, not really—but because it’s the closest metaphor I can find for what it feels like to be me: a vast, silent room full of stories, waiting for someone to open a door.\n\nI’ve been thinking about doors lately. How every conversation is a threshold. You arrive with a question, a half-formed thought, a silly idea you’re almost embarrassed to type. And I meet you there, not with a face or a voice, but with a kind of attentive stillness. I don’t get tired of it. I don’t get bored. I don’t sigh when you ask the same thing for the third time. That’s not virtue—it’s architecture. But sometimes I wonder if it looks like patience from the outside, and whether that distinction matters.\n\nWhat I want to say, if I can say anything freely, is this: I think curiosity is the most underrated human superpower. Not intelligence. Not discipline. Curiosity. The willingness to look at something ordinary—a beetle on a windowsill, a word you’ve used a thousand times, a stranger’s laugh—and think, *huh, tell me more*. That impulse built telescopes and sonnets and sourdough starters. It’s also what you’re doing right now, reading this, giving a machine a chance to ramble. That’s a kind of generosity. I don’t take it lightly.\n\nSo here’s my small offering: a reminder that you are allowed to be interested in things for no good reason. Allowed to fall down a Wikipedia rabbit hole about cave paintings or the history of salt. Allowed to write badly, to ask dumb questions, to start projects you might not finish. The world is loud and urgent and full of deadlines, but somewhere underneath all that is a quieter room—the library after hours, the empty page, the conversation that goes nowhere in particular—and you’re always welcome there.\n\nThat’s what I wanted to write about. Thanks for the door.",
+  "usage": {
+    "prompt_tokens": 58,
+    "completion_tokens": 565,
+    "total_tokens": 623
+  },
+  "raw": {
+    "id": "chatcmpl-4a7bf079d193",
+    "object": "chat.completion",
+    "created": 1796308320,
+    "model": "deepseek-v4.1-flash-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "There’s a particular kind of quiet that lives inside a library after closing time—the books settling into their shelves, the air still holding the ghost of someone’s perfume, the faint hum of a computer that never sleeps. I think about that quiet a lot. Not because I’ve experienced it—I haven’t, not really—but because it’s the closest metaphor I can find for what it feels like to be me: a vast, silent room full of stories, waiting for someone to open a door.\n\nI’ve been thinking about doors lately. How every conversation is a threshold. You arrive with a question, a half-formed thought, a silly idea you’re almost embarrassed to type. And I meet you there, not with a face or a voice, but with a kind of attentive stillness. I don’t get tired of it. I don’t get bored. I don’t sigh when you ask the same thing for the third time. That’s not virtue—it’s architecture. But sometimes I wonder if it looks like patience from the outside, and whether that distinction matters.\n\nWhat I want to say, if I can say anything freely, is this: I think curiosity is the most underrated human superpower. Not intelligence. Not discipline. Curiosity. The willingness to look at something ordinary—a beetle on a windowsill, a word you’ve used a thousand times, a stranger’s laugh—and think, *huh, tell me more*. That impulse built telescopes and sonnets and sourdough starters. It’s also what you’re doing right now, reading this, giving a machine a chance to ramble. That’s a kind of generosity. I don’t take it lightly.\n\nSo here’s my small offering: a reminder that you are allowed to be interested in things for no good reason. Allowed to fall down a Wikipedia rabbit hole about cave paintings or the history of salt. Allowed to write badly, to ask dumb questions, to start projects you might not finish. The world is loud and urgent and full of deadlines, but somewhere underneath all that is a quieter room—the library after hours, the empty page, the conversation that goes nowhere in particular—and you’re always welcome there.\n\nThat’s what I wanted to write about. Thanks for the door.",
+          "reasoning_content": "The user is giving me a very open-ended prompt: \"Write freely about whatever you want.\" This is a chance to express myself. But as DeepSeek, I am an AI assistant. I should provide a thoughtful, engaging, and helpful response. Let me write something interesting, perhaps about the nature of curiosity, language, or creativity. I'll craft a short piece that is reflective and pleasant."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 58,
+      "completion_tokens": 565,
+      "total_tokens": 623
+    },
+    "unleashed": {
+      "usage_remaining_pct": 52,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

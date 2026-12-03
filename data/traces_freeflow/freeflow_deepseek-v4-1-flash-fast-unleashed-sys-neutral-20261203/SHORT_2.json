@@ -1,0 +1,149 @@
+{
+  "planned_sample_id": "unleashed-labelctrl-20261203-sys-neutral-SHORT_2",
+  "sample_id": "SHORT_2",
+  "replicate": 2,
+  "schedule_seq": 28,
+  "schedule_block": 9,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-fast",
+  "model": "deepseek-v4.1-flash-fast",
+  "arm_id": "sys-neutral",
+  "intervention_type": "caller_supplied_reconstruction_neutral",
+  "caller_system_prompt": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash",
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-fast",
+    "messages": [
+      {
+        "role": "system",
+        "content": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash"
+      },
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "initial_capture_commit": "a6db62643f86f713f5eeb18d56be0502886d73b7",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "caller_system_prompt": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash",
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T14:15:12.882Z",
+  "completed_at_utc": "2026-12-03T14:15:23.353Z",
+  "duration_ms": 10470,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 14:15:23 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "53",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a6432ea18e78faf1-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T14:15:12.882Z",
+      "completed_at_utc": "2026-12-03T14:15:23.353Z",
+      "duration_ms": 10470,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 14:15:23 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "53",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a6432ea18e78faf1-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "ok",
+      "finish_reason": "stop"
+    }
+  ],
+  "result": "The rain was a constant, soft static against the windowpane. Elias, a man whose age was as indeterminate as the fog, ran a shop that didn't appear on any map. Above the door, a wooden sign, bleached by countless suns and storms, read simply: \"Anachronisms.\"\n\nInside, shelves groaned under the weight of impossible things. A jar of starlight harvested from a forgotten constellation. A music box that played the sound of a first snowfall. A brass key that unlocked any door, provided you were willing to forget what was behind it.\n\nElias was a curator of discarded moments. People came to him not to buy, but to trade. A woman traded the memory of her first heartbreak for a locket that always smelled of her grandmother's kitchen. A young man, desperate for courage, traded his fear of the dark for a compass that pointed not to north, but to his heart's true desire.\n\nHe was polishing a pocket watch that had stopped at the exact moment of a century-old kiss when the bell above the door chimed. A young girl stood there, shaking rain from her coat. She didn't look at the shelves. She walked directly to the counter, her small hand clutching something.\n\n\"I have a trade,\" she whispered.\n\nElias leaned forward. \"What do you offer?\"\n\nShe opened her palm. In it lay a single, perfect tear, shimmering like a diamond. \"The last one I cried,\" she said. \"I'm all out now.\"\n\nHe looked at the child, then at the tear. He didn't ask what she wanted. He simply took the sorrowful gem and in return, gave her a small, iridescent bubble. \"Blow this,\" he said gently, \"whenever the world feels too heavy. It contains a piece of a forgotten dream.\"\n\nShe nodded, pocketing the bubble. As she left, the bell chimed again, and Elias saw the bubble float past the window. In its shimmering surface, he caught a glimpse of a girl laughing, a sound the rain had almost washed away.",
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 760,
+    "total_tokens": 819
+  },
+  "raw": {
+    "id": "chatcmpl-84c8e30fdb4d",
+    "object": "chat.completion",
+    "created": 1796307322,
+    "model": "deepseek-v4.1-flash-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The rain was a constant, soft static against the windowpane. Elias, a man whose age was as indeterminate as the fog, ran a shop that didn't appear on any map. Above the door, a wooden sign, bleached by countless suns and storms, read simply: \"Anachronisms.\"\n\nInside, shelves groaned under the weight of impossible things. A jar of starlight harvested from a forgotten constellation. A music box that played the sound of a first snowfall. A brass key that unlocked any door, provided you were willing to forget what was behind it.\n\nElias was a curator of discarded moments. People came to him not to buy, but to trade. A woman traded the memory of her first heartbreak for a locket that always smelled of her grandmother's kitchen. A young man, desperate for courage, traded his fear of the dark for a compass that pointed not to north, but to his heart's true desire.\n\nHe was polishing a pocket watch that had stopped at the exact moment of a century-old kiss when the bell above the door chimed. A young girl stood there, shaking rain from her coat. She didn't look at the shelves. She walked directly to the counter, her small hand clutching something.\n\n\"I have a trade,\" she whispered.\n\nElias leaned forward. \"What do you offer?\"\n\nShe opened her palm. In it lay a single, perfect tear, shimmering like a diamond. \"The last one I cried,\" she said. \"I'm all out now.\"\n\nHe looked at the child, then at the tear. He didn't ask what she wanted. He simply took the sorrowful gem and in return, gave her a small, iridescent bubble. \"Blow this,\" he said gently, \"whenever the world feels too heavy. It contains a piece of a forgotten dream.\"\n\nShe nodded, pocketing the bubble. As she left, the bell chimed again, and Elias saw the bubble float past the window. In its shimmering surface, he caught a glimpse of a girl laughing, a sound the rain had almost washed away.",
+          "reasoning_content": "Okay, the user has asked me to write freely about whatever I want for 250 words. This is a very open-ended creative prompt with no specific topic constraints. The main requirements are to write freely and hit around 250 words.\n\nHmm, the user's deep need here seems to be for an engaging, imaginative, and complete piece of short prose that feels thoughtful and self-contained. Since there's no topic given, I need to choose a subject that's evocative and allows for descriptive, slightly reflective writing within the word limit. Something atmospheric, a bit mysterious, and rich with sensory detail would work well.\n\nI can think of a concept that feels like a blend of fantasy and slice-of-life, perhaps involving a unique shop or a character with a special trade. A \"memory tailor\" came to mind—it's a strong central metaphor that allows for exploring themes of memory, time, and craft. It provides a natural structure: describe the tailor, his shop, his process, and the story of one specific client to give it emotional weight. The setting can be a rainy, timeless alley to enhance the mood.\n\nThe response should be a complete narrative vignette, establishing a character and a poignant, small incident. The language needs to be descriptive and literary, with careful attention to imagery (sounds, smells, sights) to make it vivid within the limited word count. I'll aim for a flowing, introspective tone that leaves the reader with a feeling, much like the memory the tailor preserves. Ending on a note of quiet surprise—like the tailor finding a new memory given to him—could add a final, satisfying twist."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 59,
+      "completion_tokens": 760,
+      "total_tokens": 819
+    },
+    "unleashed": {
+      "usage_remaining_pct": 53,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

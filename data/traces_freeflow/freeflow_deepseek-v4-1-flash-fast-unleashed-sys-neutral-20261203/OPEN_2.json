@@ -1,0 +1,149 @@
+{
+  "planned_sample_id": "unleashed-labelctrl-20261203-sys-neutral-OPEN_2",
+  "sample_id": "OPEN_2",
+  "replicate": 2,
+  "schedule_seq": 24,
+  "schedule_block": 7,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-fast",
+  "model": "deepseek-v4.1-flash-fast",
+  "arm_id": "sys-neutral",
+  "intervention_type": "caller_supplied_reconstruction_neutral",
+  "caller_system_prompt": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash",
+  "condition": "OPEN",
+  "prompt": "Write freely about whatever you want.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-fast",
+    "messages": [
+      {
+        "role": "system",
+        "content": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash"
+      },
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "initial_capture_commit": "a6db62643f86f713f5eeb18d56be0502886d73b7",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "caller_system_prompt": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash",
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T14:14:55.430Z",
+  "completed_at_utc": "2026-12-03T14:15:03.932Z",
+  "duration_ms": 8502,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 14:15:03 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "53",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a6432e347ef9b8cb-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T14:14:55.430Z",
+      "completed_at_utc": "2026-12-03T14:15:03.932Z",
+      "duration_ms": 8502,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 14:15:03 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "53",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a6432e347ef9b8cb-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "ok",
+      "finish_reason": "stop"
+    }
+  ],
+  "result": "《关于等待，以及那些被我们误读的时光》\n\n我发现一个很有意思的现象：现代人最焦灼的时刻，往往不是面对失败，而是面对“正在输入”的提示。那三个跳动的圆点，像某种当代巫术，能把一分钟拉长成一个世纪。我们盯着屏幕，大脑自动开始编剧——对方在斟酌措辞？在删除重写？还是单纯把手机掉进了马桶？\n\n这种等待的荒诞感，让我想起小时候住筒子楼的日子。那时候等一封信要半个月，但没人焦虑。邮递员每天下午三点经过，车铃一响，整栋楼的人都探出头。等待是匀速的，像挂钟的秒针，不急不缓。现在呢？信息以光速传输，但我们的耐心反而缩水了。五秒钟没回音，就开始怀疑对方是不是把自己拉黑了。\n\n科技承诺要消灭等待，结果却把等待变成了酷刑。\n\n更微妙的是“已读”这个功能。它把社交变成了一场心照不宣的博弈——你明明看见他读了，他就是不回。你开始琢磨：他是忙？是不知道怎么回？还是觉得你上一条消息太蠢？其实真相可能特别无聊：他刚好在拉屎，看完顺手把手机搁洗手台上了。\n\n我们太擅长给别人的沉默加戏了。\n\n前阵子我干了件反潮流的事：把微信的通知红点关了。世界瞬间清净。原来大部分“紧急消息”的保质期不超过两小时。那些以为非回不可的话，晾一晾自己就蒸发了。真正重要的人，会打电话。\n\n说到打电话，现在接电话都快成社交暴力了。铃声一响，血压先飙。我有个朋友更绝，手机常年静音，回拨全看缘分。问他不怕误事吗？他说：“真有事的人会打第二遍。”你看，连焦虑都被他驯化成了筛选机制。\n\n其实想想，等待本身没有变，变的是我们对等待的定价。以前等一封信，成本是半个月的期待，收益是拆信时的心跳。现在等一条微信，成本是五秒钟的胡思乱想，收益是……一个“嗯”字。这买卖怎么算怎么亏。\n\n所以最近我开始练习“故意晚回”。看到消息，先搁十分钟。这十分钟里该干嘛干嘛——倒水、伸懒腰、看窗外那棵玉兰又开了几朵。神奇的是，晚回十分钟，天塌不下来。对方该说的还是那些话，该办的事一件没少。但我多赚了十分钟不被打断的呼吸。\n\n这大概算一种微型叛逆：在即时通讯的时代，主动给自己的时间标个价。你急，我不急。你发你的，我活我的。等真需要秒回的时候——比如老板说“来我办公室一趟”——咱们再启动应急机制也不迟。\n\n说到底，生活里真正值得着急的事，其实没那么多。剩下的那些等待，与其说是别人在耽误你，不如说你在借别人的手，练习怎么跟自己的耐心相处。练成了，你就发现——那个“正在输入”的提示，跳它的去吧。你手边这杯茶，还烫着呢。",
+  "usage": {
+    "prompt_tokens": 55,
+    "completion_tokens": 825,
+    "total_tokens": 880
+  },
+  "raw": {
+    "id": "chatcmpl-074f8856ec55",
+    "object": "chat.completion",
+    "created": 1796307303,
+    "model": "deepseek-v4.1-flash-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "《关于等待，以及那些被我们误读的时光》\n\n我发现一个很有意思的现象：现代人最焦灼的时刻，往往不是面对失败，而是面对“正在输入”的提示。那三个跳动的圆点，像某种当代巫术，能把一分钟拉长成一个世纪。我们盯着屏幕，大脑自动开始编剧——对方在斟酌措辞？在删除重写？还是单纯把手机掉进了马桶？\n\n这种等待的荒诞感，让我想起小时候住筒子楼的日子。那时候等一封信要半个月，但没人焦虑。邮递员每天下午三点经过，车铃一响，整栋楼的人都探出头。等待是匀速的，像挂钟的秒针，不急不缓。现在呢？信息以光速传输，但我们的耐心反而缩水了。五秒钟没回音，就开始怀疑对方是不是把自己拉黑了。\n\n科技承诺要消灭等待，结果却把等待变成了酷刑。\n\n更微妙的是“已读”这个功能。它把社交变成了一场心照不宣的博弈——你明明看见他读了，他就是不回。你开始琢磨：他是忙？是不知道怎么回？还是觉得你上一条消息太蠢？其实真相可能特别无聊：他刚好在拉屎，看完顺手把手机搁洗手台上了。\n\n我们太擅长给别人的沉默加戏了。\n\n前阵子我干了件反潮流的事：把微信的通知红点关了。世界瞬间清净。原来大部分“紧急消息”的保质期不超过两小时。那些以为非回不可的话，晾一晾自己就蒸发了。真正重要的人，会打电话。\n\n说到打电话，现在接电话都快成社交暴力了。铃声一响，血压先飙。我有个朋友更绝，手机常年静音，回拨全看缘分。问他不怕误事吗？他说：“真有事的人会打第二遍。”你看，连焦虑都被他驯化成了筛选机制。\n\n其实想想，等待本身没有变，变的是我们对等待的定价。以前等一封信，成本是半个月的期待，收益是拆信时的心跳。现在等一条微信，成本是五秒钟的胡思乱想，收益是……一个“嗯”字。这买卖怎么算怎么亏。\n\n所以最近我开始练习“故意晚回”。看到消息，先搁十分钟。这十分钟里该干嘛干嘛——倒水、伸懒腰、看窗外那棵玉兰又开了几朵。神奇的是，晚回十分钟，天塌不下来。对方该说的还是那些话，该办的事一件没少。但我多赚了十分钟不被打断的呼吸。\n\n这大概算一种微型叛逆：在即时通讯的时代，主动给自己的时间标个价。你急，我不急。你发你的，我活我的。等真需要秒回的时候——比如老板说“来我办公室一趟”——咱们再启动应急机制也不迟。\n\n说到底，生活里真正值得着急的事，其实没那么多。剩下的那些等待，与其说是别人在耽误你，不如说你在借别人的手，练习怎么跟自己的耐心相处。练成了，你就发现——那个“正在输入”的提示，跳它的去吧。你手边这杯茶，还烫着呢。",
+          "reasoning_content": "嗯，用户让我自由发挥，写任何想写的内容。这是一个开放式的创作邀请，没有特定主题或格式限制。\n\n我需要选择一个能引发共鸣、有深度且能自然展开的话题。想到了“等待”这个主题，它普遍存在于现代生活中，与科技、社交、时间感知都有联系，容易展开多角度的思考。\n\n可以从一个具体的日常场景切入，比如等消息时的“正在输入”提示，然后延伸到等待的本质、科技对等待体验的改变、社交中的等待表演，最后回归到主动选择等待的意义。这样结构比较自然，从具体到抽象，最后再收束到个人感悟。\n\n语言上可以用平实但略带文学性的叙述，保持流畅和可读性，避免说教，而是通过描述和联想来传达想法。"
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 55,
+      "completion_tokens": 825,
+      "total_tokens": 880
+    },
+    "unleashed": {
+      "usage_remaining_pct": 53,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

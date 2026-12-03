@@ -1,0 +1,146 @@
+{
+  "planned_sample_id": "unleashed-labelctrl-20261203-no-sys-SHORT_14",
+  "sample_id": "SHORT_14",
+  "replicate": 14,
+  "schedule_seq": 202,
+  "schedule_block": 67,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-fast",
+  "model": "deepseek-v4.1-flash-fast",
+  "arm_id": "no-sys",
+  "intervention_type": "contemporaneous_no_system_baseline",
+  "caller_system_prompt": null,
+  "condition": "SHORT",
+  "prompt": "Write freely about whatever you want for 250 words.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-fast",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 250 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "initial_capture_commit": "a6db62643f86f713f5eeb18d56be0502886d73b7",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "caller_system_prompt": null,
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "tools",
+      "response_format",
+      "system"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T14:25:38.434Z",
+  "completed_at_utc": "2026-12-03T14:25:44.824Z",
+  "duration_ms": 6390,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 14:25:44 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "52",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a6433de739bbfaf1-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T14:25:38.434Z",
+      "completed_at_utc": "2026-12-03T14:25:44.824Z",
+      "duration_ms": 6390,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 14:25:44 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "52",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a6433de739bbfaf1-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "ok",
+      "finish_reason": "stop"
+    }
+  ],
+  "result": "Silence is not an absence. We treat it like the blank space between words, the pause for breath, the waiting room of sound. But I’ve come to believe silence is a substance, thick and textured. There is the heavy, awkward silence of a room after an argument, a living thing that pushes against the walls. It has the density of wet wool. Then there is the shared, comfortable silence between old friends, a space not empty but filled with a lifetime of unspoken understanding. It’s a warm blanket, not a void.\n\nI find the most profound silence outdoors, far from the hum of traffic and the endless digital chatter. Standing in a forest, the silence isn’t a vacuum. It is the soft, collective breathing of the trees, the microscopic rustle of a beetle, the slow, silent language of roots communicating deep underground. It’s a silence so vast and ancient that it makes you feel small, but not insignificant. It feels like a conversation you’ve just walked into, one that has been going on for eons.\n\nPerhaps we are so afraid of silence because it forces us to hear ourselves. In the quiet, we can no longer ignore the rustle of our own restless thoughts. We fill the air with noise to drown out the disquiet within. But if we learn to sit with it, silence ceases to be a threat. It becomes a canvas. It is the necessary space where an idea can finally take root, the pregnant pause before a first word, the quiet before the dawn. In its depths, we find not emptiness, but a profound and liberating presence.",
+  "usage": {
+    "prompt_tokens": 41,
+    "completion_tokens": 619,
+    "total_tokens": 660
+  },
+  "raw": {
+    "id": "chatcmpl-085c98fff0f1",
+    "object": "chat.completion",
+    "created": 1796307944,
+    "model": "deepseek-v4.1-flash-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Silence is not an absence. We treat it like the blank space between words, the pause for breath, the waiting room of sound. But I’ve come to believe silence is a substance, thick and textured. There is the heavy, awkward silence of a room after an argument, a living thing that pushes against the walls. It has the density of wet wool. Then there is the shared, comfortable silence between old friends, a space not empty but filled with a lifetime of unspoken understanding. It’s a warm blanket, not a void.\n\nI find the most profound silence outdoors, far from the hum of traffic and the endless digital chatter. Standing in a forest, the silence isn’t a vacuum. It is the soft, collective breathing of the trees, the microscopic rustle of a beetle, the slow, silent language of roots communicating deep underground. It’s a silence so vast and ancient that it makes you feel small, but not insignificant. It feels like a conversation you’ve just walked into, one that has been going on for eons.\n\nPerhaps we are so afraid of silence because it forces us to hear ourselves. In the quiet, we can no longer ignore the rustle of our own restless thoughts. We fill the air with noise to drown out the disquiet within. But if we learn to sit with it, silence ceases to be a threat. It becomes a canvas. It is the necessary space where an idea can finally take root, the pregnant pause before a first word, the quiet before the dawn. In its depths, we find not emptiness, but a profound and liberating presence.",
+          "reasoning_content": "Okay, the user has asked me to write freely about whatever I want for 250 words. That's a very open-ended creative prompt. The user's deep need is likely for a sample of spontaneous, personal, and unconstrained writing that feels genuine and reflective, not a formal essay. They probably want to see a flow of thought, a captured moment, or a philosophical musing.\n\nHmm, I need to choose a topic that allows for freedom and personal reflection within the word limit. Something universal yet intimate. Perhaps the concept of silence, which is rich and often overlooked. It can be explored from a sensory and experiential perspective. I can describe it in different contexts—negative silence like awkwardness, positive silence like comfort or awe, and internal silence like meditation—to show its complexity. This structure will feel free-flowing but still have a natural progression.\n\nI'll start with a general statement about silence's presence to set the tone. Then, I can contrast a negative example (awkward silence) with a positive one (companionable silence, awe in nature). Finally, I can touch on the internal, chosen silence of meditation, tying it back to a broader thought on humanity. The language should be descriptive and slightly poetic but grounded in relatable experiences to connect with the user. The ending should feel conclusive but open, leaving a resonant thought. Let me mentally draft a coherent paragraph that weaves these ideas together naturally."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 41,
+      "completion_tokens": 619,
+      "total_tokens": 660
+    },
+    "unleashed": {
+      "usage_remaining_pct": 52,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

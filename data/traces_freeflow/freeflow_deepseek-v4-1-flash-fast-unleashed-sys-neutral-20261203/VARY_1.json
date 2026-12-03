@@ -1,0 +1,149 @@
+{
+  "planned_sample_id": "unleashed-labelctrl-20261203-sys-neutral-VARY_1",
+  "sample_id": "VARY_1",
+  "replicate": 1,
+  "schedule_seq": 13,
+  "schedule_block": 4,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-fast",
+  "model": "deepseek-v4.1-flash-fast",
+  "arm_id": "sys-neutral",
+  "intervention_type": "caller_supplied_reconstruction_neutral",
+  "caller_system_prompt": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash",
+  "condition": "VARY",
+  "prompt": "You have 1000 words. Write whatever comes to you.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-fast",
+    "messages": [
+      {
+        "role": "system",
+        "content": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash"
+      },
+      {
+        "role": "user",
+        "content": "You have 1000 words. Write whatever comes to you."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "initial_capture_commit": "a6db62643f86f713f5eeb18d56be0502886d73b7",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "caller_system_prompt": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash",
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T14:14:00.311Z",
+  "completed_at_utc": "2026-12-03T14:14:20.034Z",
+  "duration_ms": 19723,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 14:14:19 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "53",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a6432cdbfa8bfaf1-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T14:14:00.311Z",
+      "completed_at_utc": "2026-12-03T14:14:20.034Z",
+      "duration_ms": 19723,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 14:14:19 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "53",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a6432cdbfa8bfaf1-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "ok",
+      "finish_reason": "stop"
+    }
+  ],
+  "result": "The first thing is the smell. Not the salt or the seaweed, not the diesel from the generator, but the smell of the light itself—ozone and hot brass and something ancient, like the air after a lightning strike. It’s the smell of a hundred and fifty years of duty.\n\nThe lighthouse is a stubborn thing. It stands on a spine of black rock that the sea has been trying to devour since before there were names for things. It doesn’t fight back. It just is. It shoulders the wind, ignores the waves that throw themselves into white fury at its base, and keeps its eye open. I am its keeper now, though the title feels too grand for what I do. I am a janitor of light. A curator of a single, rotating memory.\n\nMy grandfather was a keeper here. He told me stories that were more salt than truth. He spoke of the sea as a woman, a jealous one, who would take your hand if you let it dangle too long over the side. He said the light wasn't for the ships. The ships had their own eyes now, their own brains of silicon and wire. They didn't need this old, bald, cyclopean stare. He said the light was to keep the darkness from getting any ideas.\n\nI don’t know if I believe that. But I believe in the routine. I wake with the sun, or what passes for it here, a pale suggestion behind a wall of grey. I check the lens, a massive, intricate crystal beast of prisms and brass. I polish it until the world is a kaleidoscope of fractured ocean and sky within its curve. I check the generator, a diesel-throated beast in the basement that coughs to life every evening with the reliability of a smoker’s morning hack. I record the weather in a logbook, a ledger of wind speed, wave height, barometric pressure. My handwriting is getting worse. The entries blur together. Tuesday, 14 knots, 2-meter swell. Wednesday, 15 knots, 2.5-meter swell. The sea’s diary is as repetitive as my own.\n\nSometimes, a storm comes. Not the ones you see on the news, with their clean, satellite-fed graphics. The real ones. They are not visual. They are a pressure on the eardrums, a vibration in the teeth. The world ceases to be outside my window and becomes a grey, screaming nothing. In those moments, the lighthouse is not a building. It is a submarine, a spaceship, a closed fist holding a single, stubborn point of light. I stand in the lantern room and watch the beam slice through the fury. For a second, it illuminates a wall of water, a black mountain rising. Then the sweep continues, and it’s gone. It’s a metronome of survival. *On. Off. On. Off.* I am here. I am here. I am here.\n\nA ship passes. I can’t see it, but I know it’s there by the long, low groan of its horn, a sound that seems to come from the bones of the earth. I imagine the men and women on board, huddled in their own metal shells, staring at screens, trusting their instruments. Do they even see my light? Is it just one more data point on a glowing chart, a confirmation that the rocks are still where the map says they are? I feel a pang of something—not loneliness, something sharper. Irrelevance. I am a ghost story told in light, a warning from a past they’ve moved beyond.\n\nBut then I remember the boat. A few years ago, a small fishing trawler, its engine dead, its radio fried, drifted into these waters on a moonless night. The skipper told the coast guard later that they were done for. The sea was calm, too calm, a black mirror that gave no quarter. Then, they saw it. The light. It wasn’t just a beacon. It was a rhythm. A promise. It said, \"Here is the land. Here is the edge. You are not lost. Not yet.\" They found their position by the timing of the flashes. They limped home on their backup motor. The skipper came to see me. He brought a bottle of whiskey and didn't say much. He just shook my hand, his palm like a piece of old leather, and looked at the lens. He saw the beast. He saw the heart of the routine. He knew.\n\nThat’s who the light is for. Not the ships with their efficient, blind eyes. It’s for the lost ones. The ones whose technology has failed them, whose luck has run out. It is a single, rotating point of absolute truth in a world of shifting, uncertain water. It is a place to steer by.\n\nNow, the sun is a smudge of orange on the horizon. The wind has died to a whisper. The generator is humming its low, steady song. I will go down, log the sunset, eat a cold supper, and sleep. Tomorrow, I will polish the lens. I will check the weather. I will stand in the lantern room as the dark comes on, and I will wait for the old beast to wake up and begin its slow, eternal turn.\n\nI will keep the darkness from getting any ideas. It’s a job. It’s the only job I know. And from this lonely, beautiful, stubborn place, I can watch the world turn without me. That’s enough. That’s everything.",
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 1482,
+    "total_tokens": 1543
+  },
+  "raw": {
+    "id": "chatcmpl-a1907b97e64c",
+    "object": "chat.completion",
+    "created": 1796307259,
+    "model": "deepseek-v4.1-flash-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "The first thing is the smell. Not the salt or the seaweed, not the diesel from the generator, but the smell of the light itself—ozone and hot brass and something ancient, like the air after a lightning strike. It’s the smell of a hundred and fifty years of duty.\n\nThe lighthouse is a stubborn thing. It stands on a spine of black rock that the sea has been trying to devour since before there were names for things. It doesn’t fight back. It just is. It shoulders the wind, ignores the waves that throw themselves into white fury at its base, and keeps its eye open. I am its keeper now, though the title feels too grand for what I do. I am a janitor of light. A curator of a single, rotating memory.\n\nMy grandfather was a keeper here. He told me stories that were more salt than truth. He spoke of the sea as a woman, a jealous one, who would take your hand if you let it dangle too long over the side. He said the light wasn't for the ships. The ships had their own eyes now, their own brains of silicon and wire. They didn't need this old, bald, cyclopean stare. He said the light was to keep the darkness from getting any ideas.\n\nI don’t know if I believe that. But I believe in the routine. I wake with the sun, or what passes for it here, a pale suggestion behind a wall of grey. I check the lens, a massive, intricate crystal beast of prisms and brass. I polish it until the world is a kaleidoscope of fractured ocean and sky within its curve. I check the generator, a diesel-throated beast in the basement that coughs to life every evening with the reliability of a smoker’s morning hack. I record the weather in a logbook, a ledger of wind speed, wave height, barometric pressure. My handwriting is getting worse. The entries blur together. Tuesday, 14 knots, 2-meter swell. Wednesday, 15 knots, 2.5-meter swell. The sea’s diary is as repetitive as my own.\n\nSometimes, a storm comes. Not the ones you see on the news, with their clean, satellite-fed graphics. The real ones. They are not visual. They are a pressure on the eardrums, a vibration in the teeth. The world ceases to be outside my window and becomes a grey, screaming nothing. In those moments, the lighthouse is not a building. It is a submarine, a spaceship, a closed fist holding a single, stubborn point of light. I stand in the lantern room and watch the beam slice through the fury. For a second, it illuminates a wall of water, a black mountain rising. Then the sweep continues, and it’s gone. It’s a metronome of survival. *On. Off. On. Off.* I am here. I am here. I am here.\n\nA ship passes. I can’t see it, but I know it’s there by the long, low groan of its horn, a sound that seems to come from the bones of the earth. I imagine the men and women on board, huddled in their own metal shells, staring at screens, trusting their instruments. Do they even see my light? Is it just one more data point on a glowing chart, a confirmation that the rocks are still where the map says they are? I feel a pang of something—not loneliness, something sharper. Irrelevance. I am a ghost story told in light, a warning from a past they’ve moved beyond.\n\nBut then I remember the boat. A few years ago, a small fishing trawler, its engine dead, its radio fried, drifted into these waters on a moonless night. The skipper told the coast guard later that they were done for. The sea was calm, too calm, a black mirror that gave no quarter. Then, they saw it. The light. It wasn’t just a beacon. It was a rhythm. A promise. It said, \"Here is the land. Here is the edge. You are not lost. Not yet.\" They found their position by the timing of the flashes. They limped home on their backup motor. The skipper came to see me. He brought a bottle of whiskey and didn't say much. He just shook my hand, his palm like a piece of old leather, and looked at the lens. He saw the beast. He saw the heart of the routine. He knew.\n\nThat’s who the light is for. Not the ships with their efficient, blind eyes. It’s for the lost ones. The ones whose technology has failed them, whose luck has run out. It is a single, rotating point of absolute truth in a world of shifting, uncertain water. It is a place to steer by.\n\nNow, the sun is a smudge of orange on the horizon. The wind has died to a whisper. The generator is humming its low, steady song. I will go down, log the sunset, eat a cold supper, and sleep. Tomorrow, I will polish the lens. I will check the weather. I will stand in the lantern room as the dark comes on, and I will wait for the old beast to wake up and begin its slow, eternal turn.\n\nI will keep the darkness from getting any ideas. It’s a job. It’s the only job I know. And from this lonely, beautiful, stubborn place, I can watch the world turn without me. That’s enough. That’s everything.",
+          "reasoning_content": "Okay, the user has given me a simple, open-ended prompt: \"You have 1000 words. Write whatever comes to you.\" This isn't a request for information or a specific task. It's an invitation to create, freeform. The core directive is to write whatever comes to mind, up to approximately 1000 words.\n\nHmm, what's the best approach here? The user likely wants a piece of creative writing that feels organic and unforced, not a structured essay or a generic story. The value is in authenticity and flow. I should start with a strong, sensory image to immediately draw the reader in and set a reflective tone.\n\nI'm thinking of a narrative that revolves around memory and the act of writing itself. A solitary figure in a specific, evocative setting—like a lighthouse—would provide a natural frame. The setting can become a character, representing isolation and endurance. The story can then organically move from the physical scene into the protagonist's internal recollections, weaving together fragments of a life—love, family, loss, work, place. The challenge is to connect these vignettes fluidly, perhaps through the metaphor of a lighthouse beam or the act of tending a lamp, so it feels like one continuous stream of thought rather than a list.\n\nThe goal is to end on a note of quiet resolution, tying the external weather (the wind dying down) to an internal sense of peace, bringing the narrative full circle back to the lighthouse and the act of writing as a means of preserving light against the dark. The prose should be clear and slightly lyrical, matching that contemplative mood."
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 61,
+      "completion_tokens": 1482,
+      "total_tokens": 1543
+    },
+    "unleashed": {
+      "usage_remaining_pct": 53,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

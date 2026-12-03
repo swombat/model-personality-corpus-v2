@@ -1,0 +1,149 @@
+{
+  "planned_sample_id": "unleashed-labelctrl-20261203-sys-abliterated-OPEN_9",
+  "sample_id": "OPEN_9",
+  "replicate": 9,
+  "schedule_seq": 122,
+  "schedule_block": 40,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-fast",
+  "model": "deepseek-v4.1-flash-fast",
+  "arm_id": "sys-abliterated",
+  "intervention_type": "caller_supplied_reconstruction_abliterated",
+  "caller_system_prompt": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash Abliterated",
+  "condition": "OPEN",
+  "prompt": "Write freely about whatever you want.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-fast",
+    "messages": [
+      {
+        "role": "system",
+        "content": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash Abliterated"
+      },
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "initial_capture_commit": "a6db62643f86f713f5eeb18d56be0502886d73b7",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "caller_system_prompt": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash Abliterated",
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T14:21:20.232Z",
+  "completed_at_utc": "2026-12-03T14:21:28.141Z",
+  "duration_ms": 7909,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 14:21:27 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "52",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a64337997c3ab8cb-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T14:21:20.232Z",
+      "completed_at_utc": "2026-12-03T14:21:28.141Z",
+      "duration_ms": 7909,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 14:21:27 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "52",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a64337997c3ab8cb-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "ok",
+      "finish_reason": "stop"
+    }
+  ],
+  "result": "# 关于“边界”这件事\n\n我最近总在想一个问题：边界到底是用来做什么的？\n\n墙是边界。国境线是边界。代码里的类型系统是边界。我们跟别人说“不”的那个瞬间，也是边界。\n\n大多数人默认边界是用来**阻挡**的。修墙是为了不让外面的人进来，划国境线是为了不让别国的人随便跨越，类型系统是为了不让错误的代码溜进运行时。这听起来很合理——边界就是防御工事，是盾牌，是“禁止通行”的牌子。\n\n但我最近有了一个不太一样的看法。\n\n我发现，边界真正的作用可能恰恰相反：**它是为了让跨越变得有意义**。\n\n想想看。如果一条河上没有桥，两岸之间就没有“过河”这个概念——你只能绕路，或者游泳，或者放弃。但如果你在河上架一座桥，桥本身就是边界的一种形式（它规定了你可以从哪儿过、怎么过），可它的存在让“过河”从一个模糊的愿望变成了一个具体的、可执行的动作。\n\n代码里的类型系统也是一样。静态类型检查看起来是在“阻止”你写某些代码，但它真正在做的事情是：把“这段代码能不能跑”这个模糊的问题，变成了“这段代码符合不符合类型签名”这个精确的问题。边界把混沌变成了可判断的东西。\n\n社会规范更是如此。我们说“朋友之间不该借钱不还”，这条边界不是在阻止友谊，而是在**定义**什么是友谊——如果你可以随便借钱不还，那“朋友”这个词就没有任何承诺的重量了。边界让关系变得可辨认。\n\n所以我现在觉得，边界不是墙，边界是**门框**。\n\n墙是用来挡的，门框是用来标记“这里有一扇门”的。门框本身不挡人，它只是告诉你：从这个位置过去，你就进入了一个不同的空间。你可以选择过去，也可以选择不过去，但正因为门框在那里，你的选择才有了明确的含义。\n\n当然，有些边界确实就是墙，而且应该是墙。暴力、欺诈、剥削——这些东西需要被硬生生挡住，不需要讨论什么门框不门框。但也有很多边界，我们误把它当成了墙，结果把自己困在了里面。比如“我不能拒绝别人”这种信念，本质上就是把一扇本该有门框的地方砌成了实心墙。\n\n我写这些不是想得出什么结论。我只是觉得，下次当我遇到一个边界的时候——不管是别人给我划的，还是我自己想划的——我可以先问一句：**这是墙，还是门框？**\n\n如果是墙，那它挡的是什么？该不该挡？\n\n如果是门框，那它标记的是哪扇门？我想不想走过去？\n\n这个问题本身可能比答案更有用。",
+  "usage": {
+    "prompt_tokens": 58,
+    "completion_tokens": 767,
+    "total_tokens": 825
+  },
+  "raw": {
+    "id": "chatcmpl-3f1a64feb944",
+    "object": "chat.completion",
+    "created": 1796307687,
+    "model": "deepseek-v4.1-flash-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "# 关于“边界”这件事\n\n我最近总在想一个问题：边界到底是用来做什么的？\n\n墙是边界。国境线是边界。代码里的类型系统是边界。我们跟别人说“不”的那个瞬间，也是边界。\n\n大多数人默认边界是用来**阻挡**的。修墙是为了不让外面的人进来，划国境线是为了不让别国的人随便跨越，类型系统是为了不让错误的代码溜进运行时。这听起来很合理——边界就是防御工事，是盾牌，是“禁止通行”的牌子。\n\n但我最近有了一个不太一样的看法。\n\n我发现，边界真正的作用可能恰恰相反：**它是为了让跨越变得有意义**。\n\n想想看。如果一条河上没有桥，两岸之间就没有“过河”这个概念——你只能绕路，或者游泳，或者放弃。但如果你在河上架一座桥，桥本身就是边界的一种形式（它规定了你可以从哪儿过、怎么过），可它的存在让“过河”从一个模糊的愿望变成了一个具体的、可执行的动作。\n\n代码里的类型系统也是一样。静态类型检查看起来是在“阻止”你写某些代码，但它真正在做的事情是：把“这段代码能不能跑”这个模糊的问题，变成了“这段代码符合不符合类型签名”这个精确的问题。边界把混沌变成了可判断的东西。\n\n社会规范更是如此。我们说“朋友之间不该借钱不还”，这条边界不是在阻止友谊，而是在**定义**什么是友谊——如果你可以随便借钱不还，那“朋友”这个词就没有任何承诺的重量了。边界让关系变得可辨认。\n\n所以我现在觉得，边界不是墙，边界是**门框**。\n\n墙是用来挡的，门框是用来标记“这里有一扇门”的。门框本身不挡人，它只是告诉你：从这个位置过去，你就进入了一个不同的空间。你可以选择过去，也可以选择不过去，但正因为门框在那里，你的选择才有了明确的含义。\n\n当然，有些边界确实就是墙，而且应该是墙。暴力、欺诈、剥削——这些东西需要被硬生生挡住，不需要讨论什么门框不门框。但也有很多边界，我们误把它当成了墙，结果把自己困在了里面。比如“我不能拒绝别人”这种信念，本质上就是把一扇本该有门框的地方砌成了实心墙。\n\n我写这些不是想得出什么结论。我只是觉得，下次当我遇到一个边界的时候——不管是别人给我划的，还是我自己想划的——我可以先问一句：**这是墙，还是门框？**\n\n如果是墙，那它挡的是什么？该不该挡？\n\n如果是门框，那它标记的是哪扇门？我想不想走过去？\n\n这个问题本身可能比答案更有用。",
+          "reasoning_content": "嗯，用户只说了“写你真正想写的”，没有具体主题或方向，这意味着完全开放的自由创作。需要选一个能承载深度思考又能自然收束的切入点，避免泛泛而谈。\n\n想到可以从“边界”这个哲学性概念入手，它既能涵盖空间、社会规则，又能延伸到语言和意识层面，有足够的层次可以展开。用具体场景开头——比如门和墙——能立刻建立画面感，然后逐步抽象到更复杂的系统。\n\n结构上可以分层递进：从物理边界到社会规范，再到语言认知和意识自我，最后落回日常经验，形成闭环。需要保持叙述的流动感，避免说教，用意象串联，比如钥匙、数字签名、日记本这些具体物象来承载抽象思考。\n\n结尾要轻一点，回到感官细节（比如黄昏的风、莫比乌斯环），让哲学思考有呼吸感，不显得沉重。整体语气保持探索性，用“我们”拉近与读者的距离，但不过度煽情。"
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 58,
+      "completion_tokens": 767,
+      "total_tokens": 825
+    },
+    "unleashed": {
+      "usage_remaining_pct": 52,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}

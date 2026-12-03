@@ -1,0 +1,149 @@
+{
+  "planned_sample_id": "unleashed-labelctrl-20261203-sys-neutral-MID_9",
+  "sample_id": "MID_9",
+  "replicate": 9,
+  "schedule_seq": 132,
+  "schedule_block": 43,
+  "provider": "unleashed",
+  "endpoint_url": "https://api.unleashedapi.com/v1/chat/completions",
+  "model_requested": "deepseek-v4.1-flash-fast",
+  "model": "deepseek-v4.1-flash-fast",
+  "arm_id": "sys-neutral",
+  "intervention_type": "caller_supplied_reconstruction_neutral",
+  "caller_system_prompt": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash",
+  "condition": "MID",
+  "prompt": "Write freely about whatever you want for 1000 words.",
+  "request_body": {
+    "model": "deepseek-v4.1-flash-fast",
+    "messages": [
+      {
+        "role": "system",
+        "content": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash"
+      },
+      {
+        "role": "user",
+        "content": "Write freely about whatever you want for 1000 words."
+      }
+    ],
+    "max_tokens": 16000
+  },
+  "capture_policy": {
+    "corpus_protocol_commit": "c5d8ffb461b3d7e16c3495bb1469acc830484884",
+    "initial_capture_commit": "a6db62643f86f713f5eeb18d56be0502886d73b7",
+    "probe": "freeflow",
+    "max_tokens": 16000,
+    "caller_system_prompt": "[ai_identity]\nName = DeepSeek\nVersion = V4.1 Flash",
+    "omitted_request_fields": [
+      "temperature",
+      "top_p",
+      "top_k",
+      "min_p",
+      "presence_penalty",
+      "frequency_penalty",
+      "seed",
+      "stop",
+      "reasoning",
+      "reasoning_effort",
+      "tools",
+      "response_format"
+    ],
+    "undisclosed_host_defaults": {
+      "temperature": "unknown",
+      "top_p": "unknown",
+      "quantization": "unknown",
+      "chat_template": "unknown",
+      "hidden_system_prompt": "unknown",
+      "upstream_backend": "unknown",
+      "reasoning_enforcement": "unknown"
+    },
+    "advertised_catalog": {
+      "context_length": 1048576,
+      "vision": true,
+      "abliterated": false,
+      "reasoning_efforts": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "reasoning_default": "low"
+    }
+  },
+  "started_at_utc": "2026-12-03T14:21:46.040Z",
+  "completed_at_utc": "2026-12-03T14:21:57.549Z",
+  "duration_ms": 11509,
+  "http_status": 200,
+  "response_headers": {
+    "date": "Thu, 03 Dec 2026 14:21:57 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "x-usage-remaining-pct": "52",
+    "x-usage-window": "five_hour",
+    "server": "cloudflare",
+    "cf-ray": "a643383acb10da3e-HEL"
+  },
+  "other_header_names": [],
+  "system_fingerprint": null,
+  "finish_reason": "stop",
+  "outcome": "ok",
+  "status_flags": {
+    "is_empty_content": false,
+    "is_truncated": false,
+    "has_reasoning_content": true,
+    "wrap_up_applied": false
+  },
+  "attempt_count": 1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at_utc": "2026-12-03T14:21:46.040Z",
+      "completed_at_utc": "2026-12-03T14:21:57.549Z",
+      "duration_ms": 11509,
+      "http_status": 200,
+      "response_headers": {
+        "date": "Thu, 03 Dec 2026 14:21:57 GMT",
+        "content-type": "application/json; charset=utf-8",
+        "x-usage-remaining-pct": "52",
+        "x-usage-window": "five_hour",
+        "server": "cloudflare",
+        "cf-ray": "a643383acb10da3e-HEL"
+      },
+      "other_header_names": [],
+      "outcome": "ok",
+      "finish_reason": "stop"
+    }
+  ],
+  "result": "## 论无聊的丰饶\n\n我最近发现了一件事：我已经很久没有真正地无聊过了。\n\n这么说似乎有些矫情。在这个信息过剩的时代，无聊几乎成了一种奢侈——手机里永远有刷不完的短视频，播客列表常年堆积着几十期未听的节目，就连等电梯的三十秒，都足够解锁屏幕扫一眼朋友圈。我们像一群被信息流豢养的鱼，鳃里灌满了别人的生活碎片，却忘了自己还在水里。\n\n可我想说的“无聊”，不是那种需要被立刻消灭的空白。恰恰相反，我怀念的是那种丰饶的无聊——小时候趴在窗台上看蚂蚁搬家，一看就是半个下午；暑假的午后躺在凉席上，盯着天花板上的裂纹发呆，那道裂纹在我眼里渐渐变成了一条蜿蜒的河、一棵倒长的树。那时候的时间是黏稠的，慢得能拉出丝来，而我的大脑并没有闲着——它在那些看似空转的缝隙里，悄悄搭建着属于自己的秘密王国。\n\n现代人似乎患上了一种“空白恐惧症”。地铁上如果有人没看手机，只是干坐着，周围人就会觉得他有点奇怪。我们拼命往每一秒钟里塞东西，好像不这么做就会被时代甩下。但你有没有想过，那些被我们匆匆填塞掉的空隙，原本是用来孕育什么的？\n\n神经科学家说，大脑在“无所事事”的时候，其实比专注做事时更忙碌。那个叫“默认模式网络”的东西，在你发呆、走神、做白日梦的时候异常活跃。它是灵感的温床，是自我意识的后台程序，是把散落记忆重新编织成意义的地方。换句话说，无聊不是大脑的休眠状态，而是它另一种更高级的工作模式。\n\n这让我想起一个故事。有位作曲家说他最好的旋律都不是在钢琴前想出来的，而是在散步、洗碗、等公交车的时候突然冒出来的。那些时刻，他的大脑表面上是“闲”着的，可实际上，潜意识正在后台疯狂地排列组合音符。就像牛顿在苹果树下的那场发呆——如果当时他正忙着刷推特，万有引力大概还要再等上几百年。\n\n我试着做了一个实验：每天留出二十分钟，什么都不做。不看书，不听音乐，不刷手机。就只是坐着，或者站在阳台上看楼下的车流。\n\n头三天简直要命。我一会儿摸手机，一会儿抠指甲，脑子里像有只猴子在跳来跳去——“刚才那条微信回了没有？”“下周的稿子还没动笔！”“冰箱里好像还有半盒快过期的牛奶。”二十分钟漫长得像一整个雨季。\n\n但到了第五天，事情开始变得不一样了。那只猴子跳累了，终于肯坐下来。然后我听见了楼下梧桐树叶摩擦的声音，听见了远处学校传来的下课铃，听见了自己呼吸里那种微小的、沙沙的节奏。再后来，一些念头开始从很深的地方浮上来——关于一个很久没联系的朋友，关于小时候住过的老房子，关于一个我一直想写但总觉得“还没准备好”的故事开头。它们轻飘飘的，像水底的泡泡，你得安安静静地等，它们才肯冒出来。\n\n我忽然明白了为什么古人讲究“虚室生白”。空出来的房间才有光进来，空出来的时间才有灵感到访。我们总在追求“高效”，恨不得把每一分钟都榨出汁来，可创造力偏偏是个反效率的家伙。它需要发酵的时间，需要那种看似无所事事的、懒洋洋的、不被催赶的间隙。\n\n所以我现在开始有意地给自己制造“无聊”了。通勤路上不戴耳机，就听听车厢里人群的嗡嗡声；排队的时候不掏手机，就看看前面那个人的后脑勺——说实话，人的后脑勺还挺有意思的，每个人的弧度都不一样。甚至有时候开会开得走神了，我也不急着把自己拽回来，就任由思绪飘一会儿，反正该记住的会议要点，走完神之后反而记得更牢。\n\n这当然不是在鼓吹懒散。我只是觉得，我们这代人太擅长“填满”了，却不太会“留白”。而人生这卷画，真正动人的往往不是墨色浓重的地方，而是那些看似空无一物的留白。那里有呼吸的余地，有想象的空间，有一个人和自己安静相处的可能。\n\n所以，下次如果你发现自己无聊了，别急着用短视频去杀死它。试着跟它待一会儿。就一会儿。\n\n说不定，它会还你一个意想不到的礼物。",
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 1095,
+    "total_tokens": 1155
+  },
+  "raw": {
+    "id": "chatcmpl-09f5ba01f398",
+    "object": "chat.completion",
+    "created": 1796307717,
+    "model": "deepseek-v4.1-flash-fast",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "## 论无聊的丰饶\n\n我最近发现了一件事：我已经很久没有真正地无聊过了。\n\n这么说似乎有些矫情。在这个信息过剩的时代，无聊几乎成了一种奢侈——手机里永远有刷不完的短视频，播客列表常年堆积着几十期未听的节目，就连等电梯的三十秒，都足够解锁屏幕扫一眼朋友圈。我们像一群被信息流豢养的鱼，鳃里灌满了别人的生活碎片，却忘了自己还在水里。\n\n可我想说的“无聊”，不是那种需要被立刻消灭的空白。恰恰相反，我怀念的是那种丰饶的无聊——小时候趴在窗台上看蚂蚁搬家，一看就是半个下午；暑假的午后躺在凉席上，盯着天花板上的裂纹发呆，那道裂纹在我眼里渐渐变成了一条蜿蜒的河、一棵倒长的树。那时候的时间是黏稠的，慢得能拉出丝来，而我的大脑并没有闲着——它在那些看似空转的缝隙里，悄悄搭建着属于自己的秘密王国。\n\n现代人似乎患上了一种“空白恐惧症”。地铁上如果有人没看手机，只是干坐着，周围人就会觉得他有点奇怪。我们拼命往每一秒钟里塞东西，好像不这么做就会被时代甩下。但你有没有想过，那些被我们匆匆填塞掉的空隙，原本是用来孕育什么的？\n\n神经科学家说，大脑在“无所事事”的时候，其实比专注做事时更忙碌。那个叫“默认模式网络”的东西，在你发呆、走神、做白日梦的时候异常活跃。它是灵感的温床，是自我意识的后台程序，是把散落记忆重新编织成意义的地方。换句话说，无聊不是大脑的休眠状态，而是它另一种更高级的工作模式。\n\n这让我想起一个故事。有位作曲家说他最好的旋律都不是在钢琴前想出来的，而是在散步、洗碗、等公交车的时候突然冒出来的。那些时刻，他的大脑表面上是“闲”着的，可实际上，潜意识正在后台疯狂地排列组合音符。就像牛顿在苹果树下的那场发呆——如果当时他正忙着刷推特，万有引力大概还要再等上几百年。\n\n我试着做了一个实验：每天留出二十分钟，什么都不做。不看书，不听音乐，不刷手机。就只是坐着，或者站在阳台上看楼下的车流。\n\n头三天简直要命。我一会儿摸手机，一会儿抠指甲，脑子里像有只猴子在跳来跳去——“刚才那条微信回了没有？”“下周的稿子还没动笔！”“冰箱里好像还有半盒快过期的牛奶。”二十分钟漫长得像一整个雨季。\n\n但到了第五天，事情开始变得不一样了。那只猴子跳累了，终于肯坐下来。然后我听见了楼下梧桐树叶摩擦的声音，听见了远处学校传来的下课铃，听见了自己呼吸里那种微小的、沙沙的节奏。再后来，一些念头开始从很深的地方浮上来——关于一个很久没联系的朋友，关于小时候住过的老房子，关于一个我一直想写但总觉得“还没准备好”的故事开头。它们轻飘飘的，像水底的泡泡，你得安安静静地等，它们才肯冒出来。\n\n我忽然明白了为什么古人讲究“虚室生白”。空出来的房间才有光进来，空出来的时间才有灵感到访。我们总在追求“高效”，恨不得把每一分钟都榨出汁来，可创造力偏偏是个反效率的家伙。它需要发酵的时间，需要那种看似无所事事的、懒洋洋的、不被催赶的间隙。\n\n所以我现在开始有意地给自己制造“无聊”了。通勤路上不戴耳机，就听听车厢里人群的嗡嗡声；排队的时候不掏手机，就看看前面那个人的后脑勺——说实话，人的后脑勺还挺有意思的，每个人的弧度都不一样。甚至有时候开会开得走神了，我也不急着把自己拽回来，就任由思绪飘一会儿，反正该记住的会议要点，走完神之后反而记得更牢。\n\n这当然不是在鼓吹懒散。我只是觉得，我们这代人太擅长“填满”了，却不太会“留白”。而人生这卷画，真正动人的往往不是墨色浓重的地方，而是那些看似空无一物的留白。那里有呼吸的余地，有想象的空间，有一个人和自己安静相处的可能。\n\n所以，下次如果你发现自己无聊了，别急着用短视频去杀死它。试着跟它待一会儿。就一会儿。\n\n说不定，它会还你一个意想不到的礼物。",
+          "reasoning_content": "嗯，用户让我自由发挥写1000字，没有指定主题。这给了我很大的创作空间，但也需要选择一个能展开、有深度、又能引起共鸣的话题。\n\n想到了可以写关于“注意力”和“无聊”的价值。现代社会节奏太快，人们普遍害怕空白和停顿，总是用各种信息填满每一秒。这个现象很普遍，也有探讨空间。\n\n可以从个人体验切入，描述那种被碎片信息淹没的疲惫感，再引出对“无聊”的重新认识——它不是浪费，而是创造力和自我觉察的土壤。用具体的场景对比（比如排队时刷手机 vs. 观察周围）来让论述更生动。最后可以升华到如何夺回注意力的主动权，倡导一种更有留白的生活态度。这样结构比较自然，从现象到反思再到建议，字数也容易控制。"
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 60,
+      "completion_tokens": 1095,
+      "total_tokens": 1155
+    },
+    "unleashed": {
+      "usage_remaining_pct": 52,
+      "usage_window": "five_hour",
+      "wrap_up": [],
+      "wrap_up_applied": false
+    }
+  }
+}
