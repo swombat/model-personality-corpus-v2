@@ -54,7 +54,7 @@ MODELS = [
             "q8-0", "q6-k", "q5-k-m", "q4-k-m",
             "q3-k-m", "q3-k-m-nb0-s101", "q3-k-m-nb0-v2-s101", "q3-k-m-rb1024-s101",
             "q2-k", "q2-k-nb0-s101", "q2-k-nb0-v2-s101", "q2-k-rb1024-s101",
-            "q2-k-im-s101", "q2-k-im-v2-s101",
+            "q2-k-im-s101", "q2-k-im-v2-s101", "q2-k-im-rb1024-v2-s101",
             "iq2-xxs", "iq1-s",
         ],
     ),

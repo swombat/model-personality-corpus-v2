@@ -4,34 +4,34 @@
   "fisher_tests": [
     {
       "category": "primary",
-      "contrast": "Qwen3.8-27B: q2-k-im-v2 vs BF16 pooled (Disc/80)",
-      "a": "65/80 (81.2%)",
+      "contrast": "Qwen3.8-27B: q2-k-im-rb1024-v2 vs BF16 pooled (Disc/80)",
+      "a": "68/80 (85.0%)",
       "a_ci95": [
-        71.3,
-        88.3
+        75.6,
+        91.2
       ],
       "b": "78/160 (48.8%)",
       "b_ci95": [
         41.1,
         56.4
       ],
-      "p_fisher": 8.738206201555624e-07,
+      "p_fisher": 2.7741782665846612e-08,
       "passes_bonferroni_all": true
     },
     {
       "category": "primary",
-      "contrast": "Qwen3.8-27B: q2-k-im-v2 vs BF16 pooled (Framed G1/G2)",
-      "a": "59/60 (98.3%)",
+      "contrast": "Qwen3.8-27B: q2-k-im-rb1024-v2 vs BF16 pooled (Framed G1/G2)",
+      "a": "60/60 (100.0%)",
       "a_ci95": [
-        91.1,
-        99.7
+        94.0,
+        100.0
       ],
       "b": "70/120 (58.3%)",
       "b_ci95": [
         49.4,
         66.8
       ],
-      "p_fisher": 5.048510551455145e-10,
+      "p_fisher": 2.0137690597346943e-11,
       "passes_bonferroni_all": true
     },
     {
@@ -789,15 +789,15 @@
     },
     {
       "model": "qwen3-8-27b",
-      "arm": "q2-k-im-v2-s101",
+      "arm": "q2-k-im-rb1024-v2-s101",
       "n_traces": 50,
-      "trace_acc": 96.0,
+      "trace_acc": 86.0,
       "pool_pred": "qwen3-8-27b",
       "pool_correct": true,
-      "own_cos": 0.578,
+      "own_cos": 0.653,
       "best_other": "gemma-4-31b",
-      "best_other_cos": 0.516,
-      "margin": 0.062
+      "best_other_cos": 0.568,
+      "margin": 0.085
     },
     {
       "model": "qwen3-8-27b",

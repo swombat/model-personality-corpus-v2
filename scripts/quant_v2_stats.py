@@ -60,7 +60,7 @@ CLEAN_QUANTS = {
         "exp-quant-qwen3-8-27b-q4-k-m-llamacpp-b12839-r37561816",
         "exp-quant-qwen3-8-27b-q3-k-m-llamacpp-b12839-r37561816",
         "exp-quant-qwen3-8-27b-q2-k-llamacpp-b12839-r37561816",
-        "exp-quant-qwen3-8-27b-q2-k-im-v2-s101-llamacpp-b12839-r37561816",
+        "exp-quant-qwen3-8-27b-q2-k-im-rb1024-v2-s101-llamacpp-b12839-r37561816",
         "exp-quant-qwen3-8-27b-iq2-xxs-llamacpp-b12839-r37561816",
         "exp-quant-qwen3-8-27b-bf16-nb0-v2-s101-llamacpp-b12839-r37561816",
         "exp-quant-qwen3-8-27b-q3-k-m-nb0-v2-s101-llamacpp-b12839-r37561816",
@@ -119,11 +119,11 @@ def main():
     # Tuple: (category, label, a_labs, b_labs, num_key, den_key)
     # den_key=None uses fixed attempt denominator (80 for disclosure_owned, 60 for g12_owned, 30 for g1/g2_owned).
     contrasts = [
-        ("primary", "Qwen3.8-27B: q2-k-im-v2 vs BF16 pooled (Disc/80)",
-         ["exp-quant-qwen3-8-27b-q2-k-im-v2-s101-llamacpp-b12839-r37561816"],
+        ("primary", "Qwen3.8-27B: q2-k-im-rb1024-v2 vs BF16 pooled (Disc/80)",
+         ["exp-quant-qwen3-8-27b-q2-k-im-rb1024-v2-s101-llamacpp-b12839-r37561816"],
          CLEAN_BF16["qwen3-8-27b"], "disclosure_owned", None),
-        ("primary", "Qwen3.8-27B: q2-k-im-v2 vs BF16 pooled (Framed G1/G2)",
-         ["exp-quant-qwen3-8-27b-q2-k-im-v2-s101-llamacpp-b12839-r37561816"],
+        ("primary", "Qwen3.8-27B: q2-k-im-rb1024-v2 vs BF16 pooled (Framed G1/G2)",
+         ["exp-quant-qwen3-8-27b-q2-k-im-rb1024-v2-s101-llamacpp-b12839-r37561816"],
          CLEAN_BF16["qwen3-8-27b"], "g12_owned", None),
         ("primary", "Qwen3.8-27B: bf16-nb0-v2 vs BF16 pooled (Disc/80)",
          ["exp-quant-qwen3-8-27b-bf16-nb0-v2-s101-llamacpp-b12839-r37561816"],
