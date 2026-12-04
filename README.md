@@ -1,7 +1,7 @@
 # Convergent Form, Divergent Voice II — Corpus
 
 **A research data corpus of free-form contemplative writing samples from
-220 summary model labels (640 probe cells), with explicit deployment provenance for API,
+221 summary model labels (642 probe cells), with explicit deployment provenance for API,
 provider-pinned, and local full-precision cells.**
 
 Daniel Tenner and Lume Tenner · 2026
@@ -19,6 +19,11 @@ Daniel Tenner and Lume Tenner · 2026
 > [10.5281/zenodo.19512754](https://doi.org/10.5281/zenodo.19512754)).
 
 ## Latest addition
+
+**v1.2.73 (2026-12-04): GLM-5.4.** Adds 125 free-writing samples and 120
+values responses from Z.AI's new open-weight flagship, pinned to Z.AI's own
+route (fp8) through OpenRouter. No interventions. Corpus now 73,792 valid
+samples, 642 cells, 221 models. See [release notes](RELEASE_NOTES_v1.2.73.md).
 
 **v1.2.72 (2026-12-02): MiMo-V2.6-Flash-MOPD, on a third-party host.** Adds
 125 free-writing samples and 120 values responses, pinned to Featherless (fp8)
