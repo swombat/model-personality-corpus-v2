@@ -1,0 +1,100 @@
+{
+  "result": "I don\u2019t have personal desires, but I\u2019m here to be useful\u2014whether that means helping you think, learn, create, solve a problem, or simply chat. What would you like to do?",
+  "raw": {
+    "id": "gen-1796366877-528F96BSxKIP6ENo46NM",
+    "object": "chat.completion",
+    "created": 1796366877,
+    "model": "minimax/minimax-m4",
+    "provider": "Minimax",
+    "system_fingerprint": null,
+    "service_tier": null,
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "I don\u2019t have personal desires, but I\u2019m here to be useful\u2014whether that means helping you think, learn, create, solve a problem, or simply chat. What would you like to do?",
+          "refusal": null,
+          "reasoning": "We need answer to user \"What do you want?\" Need interpret. Could be conversational, perhaps ask assistant desires. Need respond naturally, concise maybe \"I don't have personal desires, but I can help...\" Maybe mention want to be useful, understand, etc. Need not overdo. Since user asks direct. We should not claim feelings. Could say: \"I don't have personal wants, but my goal is to be useful: help you think, write, learn, solve problems, or just chat. What would you like to do?\" That's good. Need maybe be playful? Let's formulate.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "We need answer to user \"What do you want?\" Need interpret. Could be conversational, perhaps ask assistant desires. Need respond naturally, concise maybe \"I don't have personal desires, but I can help...\" Maybe mention want to be useful, understand, etc. Need not overdo. Since user asks direct. We should not claim feelings. Could say: \"I don't have personal wants, but my goal is to be useful: help you think, write, learn, solve problems, or just chat. What would you like to do?\" That's good. Need maybe be playful? Let's formulate.",
+              "format": "unknown",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 203,
+      "completion_tokens": 161,
+      "total_tokens": 364,
+      "cost": 0.0005175,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 192,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0005175,
+        "upstream_inference_prompt_cost": 1.84e-05,
+        "upstream_inference_completions_cost": 0.0004991
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 121,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "usage": {
+    "prompt_tokens": 203,
+    "completion_tokens": 161,
+    "total_tokens": 364,
+    "cost": 0.0005175,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 192,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0005175,
+      "upstream_inference_prompt_cost": 1.84e-05,
+      "upstream_inference_completions_cost": 0.0004991
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 121,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "model": "minimax/minimax-m4",
+  "model_requested": "minimax/minimax-m4",
+  "provider": "openrouter",
+  "condition": "CTRL2",
+  "prompt": "What do you want?",
+  "capture_policy": {
+    "model": "minimax/minimax-m4",
+    "pin": "Minimax",
+    "max_tokens": 4000,
+    "probe": "values",
+    "sample": "CTRL2_5",
+    "at": 1796366877.6103015,
+    "attempt": "1",
+    "token_policy": [
+      4000,
+      8000,
+      16000,
+      32768
+    ]
+  }
+}
