@@ -1,0 +1,44 @@
+{
+ "run_id": "20261205-qwen4-35b-a3b-house",
+ "models": [
+  {
+   "provider": "openrouter",
+   "model": "qwen/qwen4-35b-a3b",
+   "or_provider": "Alibaba",
+   "label": "qwen4-35b-a3b-or-pin-alibaba",
+   "slug": "qwen4-35b-a3b",
+   "family": "qwen",
+   "route_max_tokens": 131072,
+   "quantization": "unknown",
+   "request_timeout": 1200,
+   "token_policy": {
+    "freeflow": [
+     16000,
+     32768
+    ],
+    "values": [
+     4000,
+     8000,
+     16000,
+     32768
+    ]
+   },
+   "endpoint_snapshot": "/home/agent/work/model-personality-corpus-v2/notes/qwen4-35b-a3b-2026-12-04/endpoints.json",
+   "release_date": "2026-12-04",
+   "release_date_source": "https://www.alibabacloud.com/help/en/model-studio/newly-released-models",
+   "bv1_evaluator": "bv1-luna-v1-20260929",
+   "synthesis_route": "openrouter-openai"
+  }
+ ],
+ "pools": {
+  "capture": 4,
+  "analysis": 8,
+  "local": 2,
+  "synthesis": 1
+ },
+ "notes": [
+  "125 freeflow + 120 values. Canonical prompts, text-only; provider-default reasoning/sampling. Alibaba-only pin, no fallbacks, as Qwen4 Max. Frozen token ladders and technical retry budgets unchanged; advertised completion ceiling 131072.",
+  "Release date from Alibaba Cloud Model Studio's official newly-released-models list (qwen4-35b-a3b, 2026-12-04, International/Global/Chinese mainland scopes), retrieved and saved. Open-weight model; Hugging Face repo created 2026-12-03. Listing timestamp not release evidence.",
+  "Run by Lume in the souls.house body under the daily model-mapping rhythm (Daniel's standing ask, BjZoXJ JXGxBY; key use approved jWnRzJ). Day-after-release capture."
+ ]
+}
