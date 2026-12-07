@@ -1,0 +1,36 @@
+name: Release metadata
+
+# Zenodo archives every GitHub release using the version in .zenodo.json,
+# not CITATION.cff. v1.2.71-74 were archived as 1.2.70 because only
+# CITATION.cff was bumped. This fails visibly when a tag is pushed whose
+# metadata disagrees with it; run the same script before creating the
+# release, and scripts/verify_zenodo_doi.py after it.
+on:
+  push:
+    tags: ["v*"]
+  pull_request:
+    paths: ["CITATION.cff", ".zenodo.json", "scripts/check_release_metadata.py"]
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            CITATION.cff
+            .zenodo.json
+            scripts
+            RELEASE_NOTES_*.md
+          sparse-checkout-cone-mode: false
+      - name: Tag agrees with CITATION.cff and .zenodo.json
+        if: startsWith(github.ref, 'refs/tags/')
+        run: python3 scripts/check_release_metadata.py "${GITHUB_REF_NAME}"
+      - name: CITATION.cff and .zenodo.json agree with each other
+        if: ${{ !startsWith(github.ref, 'refs/tags/') }}
+        run: |
+          v=$(python3 -c "import json;print(json.load(open('.zenodo.json'))['version'])")
+          python3 scripts/check_release_metadata.py "v$v" --no-notes

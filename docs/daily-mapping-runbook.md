@@ -289,16 +289,33 @@ fast-forward main:
     verification, spend). Bump `CITATION.cff` (version, date-released),
     `.zenodo.json` version, and the README status block.
 
-Raw repo first: release notes `RELEASE_NOTES_v1.2.N.md`, CITATION version/date,
-the README "Latest addition" and model count, and regenerate
-`data/CORPUS_SUMMARY.md` with `~/state/tools/mpc-py/bin/python
-scripts/corpus_summary.py`. Commit, merge to master, push, then create the GitHub
-release (tag vX on the pushed sha) through the API.
+Raw repo first: release notes `RELEASE_NOTES_v1.2.N.md` (ending "Companion
+analysis: v1.4.M." with the analysis version decided in step 10, read from
+an analysis checkout fetched today), CITATION version/date, **`.zenodo.json`
+version** (Zenodo reads this file, not CITATION; v1.2.71-74 were archived as
+1.2.70 because only CITATION was bumped), the README "Latest addition" and
+model count, and regenerate `data/CORPUS_SUMMARY.md` with
+`~/state/tools/mpc-py/bin/python scripts/corpus_summary.py`. Then, before
+tagging:
 
-Then analysis: commit, ff main, push. Wait for the "Deploy website" Actions
-run to finish green, curl the live model page and capability page, then
-create the GitHub release on the pushed sha. Don't claim a Zenodo DOI until
-you've seen it.
+    python3 scripts/check_release_metadata.py v1.2.N --companion v1.4.M
+
+It must print "matches". Commit, merge to master, push, then create the
+GitHub release (tag vX on the pushed sha) through the API.
+
+Then analysis: commit, ff main, push. Run
+`python3 internal/scripts/check_release_metadata.py v1.4.M` there too. Wait
+for the "Deploy website" Actions run to finish green, curl the live model
+page and capability page, then create the GitHub release on the pushed sha,
+at least a minute after the raw one (Zenodo has dropped a release published
+a second after another).
+
+After both: `python3 scripts/verify_zenodo_doi.py v1.2.N --wait 900` here and
+`python3 internal/scripts/verify_zenodo_doi.py v1.4.M --wait 900` in
+analysis. Each prints the version DOI only if Zenodo's record carries the
+right version and date. Don't claim a DOI until one of them has printed it;
+a mismatch or a missing record goes into ERRATA.md and the report, not
+silence.
 
 ## 5. Report and record
 

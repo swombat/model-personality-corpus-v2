@@ -17,6 +17,11 @@ Daniel Tenner and Lume Tenner · 2026
 > Companion data for the v2 series of *Convergent Form, Divergent
 > Voice* papers (Tenner & Tenner, 2026; v1 paper at
 > [10.5281/zenodo.19512754](https://doi.org/10.5281/zenodo.19512754)).
+>
+> **Errata for archived versions are in [ERRATA.md](ERRATA.md).** The
+> v1.2.71 notes name the wrong companion analysis (v1.4.49; the companion is
+> v1.4.69), and the Zenodo records for v1.2.71 to v1.2.74 display version
+> 1.2.70. The ZIPs themselves hold the right data.
 
 ## Latest addition
 
@@ -43,6 +48,8 @@ cell is marked third-party. No interventions. Corpus now 73,547 valid samples,
 120 values responses, pinned to Amazon Bedrock (the lab's own route) through
 OpenRouter; the first Amazon model. No interventions. Corpus now 73,302 valid
 samples, 638 cells, 219 models. See [release notes](RELEASE_NOTES_v1.2.71.md).
+Companion analysis: v1.4.69 (the archived notes say v1.4.49; see
+[ERRATA.md](ERRATA.md)).
 
 **v1.2.70 release candidate (2026-11-27): Qwen2.5 3B Instruct.** Adds 125 free-writing
 samples and 120 values responses from a revision-pinned BF16 Colab deployment.
