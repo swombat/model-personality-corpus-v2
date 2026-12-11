@@ -25,6 +25,11 @@ Daniel Tenner and Lume Tenner · 2026
 
 ## Latest addition
 
+**v1.2.75 (2026-12-11): GPT-6.3 Astra.** Adds 125 freeflow samples and
+120 values responses from standard GPT-6.3 Astra, pinned to OpenAI through
+OpenRouter. Corpus now 74,527 valid samples, 648 cells, 224 models. See
+[release notes](RELEASE_NOTES_v1.2.75.md).
+
 **v1.2.74 (2026-12-05): MiniMax M4 and Qwen4 35B A3B.** Adds 125
 free-writing samples and 120 values responses from each, pinned to the lab's
 own route through OpenRouter (Minimax; Alibaba). One intervention: eight
