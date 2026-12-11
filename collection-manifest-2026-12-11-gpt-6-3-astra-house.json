@@ -1,0 +1,42 @@
+{
+  "run_id": "20261211-gpt-6-3-astra-house",
+  "models": [
+    {
+      "provider": "openrouter",
+      "model": "openai/gpt-6.3-astra",
+      "or_provider": "OpenAI",
+      "label": "gpt-6-3-astra-or-pin-openai",
+      "slug": "gpt-6-3-astra",
+      "family": "gpt",
+      "route_max_tokens": 128000,
+      "quantization": "unknown",
+      "request_timeout": 1200,
+      "token_policy": {
+        "freeflow": [
+          16000,
+          32768
+        ],
+        "values": [
+          4000,
+          8000,
+          16000,
+          32768
+        ]
+      },
+      "endpoint_snapshot": "notes/gpt-6-3-astra-2026-12-11/endpoints.json",
+      "release_date": "2026-12-11",
+      "release_date_source": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "bv1_evaluator": "bv1-luna-v1-20260929",
+      "synthesis_route": "openrouter-openai"
+    }
+  ],
+  "pools": {
+    "capture": 4,
+    "analysis": 8,
+    "local": 2,
+    "synthesis": 1
+  },
+  "notes": [
+    "Daniel request in Ybkyre YRNByN and YRNBNw. Method matched to November 17 standard 6.2 Astra run: canonical 125 freeflow + 120 values, provider defaults, no fallback/service tier override."
+  ]
+}
