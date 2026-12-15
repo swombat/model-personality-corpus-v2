@@ -25,6 +25,12 @@ Daniel Tenner and Lume Tenner · 2026
 
 ## Latest addition
 
+**v1.2.76 (2026-12-15): DeepSeek V4.1 Flash 1214.** Adds 125 freeflow samples
+and 120 values responses from DeepSeek's new V4.1 Flash snapshot (own weights,
+released 2026-12-14), pinned to DeepSeek through OpenRouter. Corpus now 74,772
+valid samples, 650 cells, 225 models. See
+[release notes](RELEASE_NOTES_v1.2.76.md).
+
 **v1.2.75 (2026-12-11): GPT-6.3 Astra.** Adds 125 freeflow samples and
 120 values responses from standard GPT-6.3 Astra, pinned to OpenAI through
 OpenRouter. Corpus now 74,527 valid samples, 648 cells, 224 models. See
