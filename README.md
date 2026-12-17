@@ -1,7 +1,7 @@
 # Convergent Form, Divergent Voice II — Corpus
 
 **A research data corpus of free-form contemplative writing samples from
-223 summary model labels (646 probe cells), with explicit deployment provenance for API,
+226 distinct models (652 probe cells), with explicit deployment provenance for API,
 provider-pinned, and local full-precision cells.**
 
 Daniel Tenner and Lume Tenner · 2026
@@ -24,6 +24,12 @@ Daniel Tenner and Lume Tenner · 2026
 > 1.2.70. The ZIPs themselves hold the right data.
 
 ## Latest addition
+
+**v1.2.77 (2026-12-17): Muse Ember 1.1.** Adds 125 freeflow samples and
+120 values responses from Meta's Muse Ember 1.1 (released 2026-12-08),
+collected 2026-12-14 pinned to Meta through OpenRouter. Corpus now 75,017
+valid samples, 652 cells, 226 models. See
+[release notes](RELEASE_NOTES_v1.2.77.md).
 
 **v1.2.76 (2026-12-15): DeepSeek V4.1 Flash 1214.** Adds 125 freeflow samples
 and 120 values responses from DeepSeek's new V4.1 Flash snapshot (own weights,

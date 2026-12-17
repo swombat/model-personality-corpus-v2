@@ -1,0 +1,45 @@
+{
+  "run_id": "20261214-muse-ember-1-1-house",
+  "models": [
+    {
+      "provider": "openrouter",
+      "model": "meta/muse-ember-1.1:free",
+      "or_provider": "Meta",
+      "label": "muse-ember-1-1-or-pin-meta",
+      "slug": "muse-ember-1-1",
+      "family": "meta",
+      "route_max_tokens": 943718,
+      "quantization": "unknown",
+      "request_timeout": 1200,
+      "token_policy": {
+        "freeflow": [
+          16000,
+          32768
+        ],
+        "values": [
+          4000,
+          8000,
+          16000,
+          32768
+        ]
+      },
+      "endpoint_snapshot": "notes/muse-ember-1-1-2026-12-08/endpoints.json",
+      "release_date": "2026-12-08",
+      "release_date_source": "https://dev.meta.ai/resources/blog/build-with-muse-ember-1-1",
+      "bv1_evaluator": "bv1-luna-v1-20260929",
+      "synthesis_route": "openrouter-openai"
+    }
+  ],
+  "pools": {
+    "capture": 4,
+    "analysis": 8,
+    "local": 2,
+    "synthesis": 1
+  },
+  "notes": [
+    "125 freeflow + 120 values. Canonical prompts; provider-default reasoning/sampling. Meta-only pin, no fallbacks. Frozen token ladders and technical retry budgets unchanged; advertised completion ceiling 943718.",
+    "Release date 2026-12-08 from Meta's own versioned endpoint id meta/muse-ember-1.1-20261208:free; Meta's developer post (dev.meta.ai, saved) is undated. Listing timestamp not release evidence.",
+    "Listed on OpenRouter only as meta/muse-ember-1.1:free during Meta's free introductory week (through 2026-12-15); no paid OpenRouter SKU existed at capture time.",
+    "Run by Reed in the souls.house body under the daily model-mapping rhythm (Daniel's standing ask, BjZoXJ 2026-10-07; Reed body key use approved 2026-11-24, jbkXnJ JBVADO)."
+  ]
+}
