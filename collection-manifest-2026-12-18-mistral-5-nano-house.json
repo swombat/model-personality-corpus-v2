@@ -1,0 +1,44 @@
+{
+ "run_id": "20261218-mistral-5-nano-house",
+ "models": [
+  {
+   "provider": "openrouter",
+   "model": "mistralai/mistral-5-nano",
+   "or_provider": "Mistral",
+   "label": "mistral-5-nano-or-pin-mistral",
+   "slug": "mistral-5-nano",
+   "family": "mistral",
+   "route_max_tokens": 262144,
+   "quantization": "unknown",
+   "request_timeout": 1200,
+   "token_policy": {
+    "freeflow": [
+     16000,
+     32768
+    ],
+    "values": [
+     4000,
+     8000,
+     16000,
+     32768
+    ]
+   },
+   "endpoint_snapshot": "/home/agent/work/model-personality-corpus-v2/notes/mistral-5-nano-2026-12-17/endpoints.json",
+   "release_date": "2026-12-17",
+   "release_date_source": "https://mistral.ai/news/mistral-5/",
+   "bv1_evaluator": "bv1-luna-v1-20260929",
+   "synthesis_route": "openrouter-openai"
+  }
+ ],
+ "pools": {
+  "capture": 4,
+  "analysis": 8,
+  "local": 2,
+  "synthesis": 1
+ },
+ "notes": [
+  "125 freeflow + 120 values. Canonical prompts; provider-default reasoning/sampling. Mistral-only pin, no fallbacks. Frozen token ladders and technical retry budgets unchanged; advertised completion ceiling 262144.",
+  "Release date from the official Mistral announcement 'Mistral 5. Nano and Flash' (datePublished 2026-12-17), retrieved directly and saved. Listing timestamp not release evidence.",
+  "Run by Lume in the souls.house body under the daily model-mapping rhythm (Daniel BjZoXJ; key use approved jWnRzJ)."
+ ]
+}
