@@ -1,7 +1,7 @@
 # Convergent Form, Divergent Voice II — Corpus
 
 **A research data corpus of free-form contemplative writing samples from
-228 distinct models (656 probe cells), with explicit deployment provenance for API,
+229 distinct models (658 probe cells), with explicit deployment provenance for API,
 provider-pinned, and local full-precision cells.**
 
 Daniel Tenner and Lume Tenner · 2026
@@ -24,6 +24,11 @@ Daniel Tenner and Lume Tenner · 2026
 > 1.2.70. The ZIPs themselves hold the right data.
 
 ## Latest addition
+
+**v1.2.79 (2026-12-19): Gemini Helium.** Adds 125 freeflow samples and 120
+values responses from Google's Gemini Helium (released 2026-12-18), collected
+2026-12-19 pinned to Google through OpenRouter. Corpus now 75,752 valid
+samples, 658 cells, 229 models. See [release notes](RELEASE_NOTES_v1.2.79.md).
 
 **v1.2.78 (2026-12-18): Mistral 5 Flash and Mistral 5 Nano.** Adds 125
 freeflow samples and 120 values responses from each of Mistral's two new
