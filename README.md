@@ -1,7 +1,7 @@
 # Convergent Form, Divergent Voice II — Corpus
 
 **A research data corpus of free-form contemplative writing samples from
-229 distinct models (658 probe cells), with explicit deployment provenance for API,
+230 distinct models (660 probe cells), with explicit deployment provenance for API,
 provider-pinned, and local full-precision cells.**
 
 Daniel Tenner and Lume Tenner · 2026
@@ -24,6 +24,12 @@ Daniel Tenner and Lume Tenner · 2026
 > 1.2.70. The ZIPs themselves hold the right data.
 
 ## Latest addition
+
+**v1.2.80 (2026-12-20): Muse Glimmer 1.5.** Adds 125 freeflow samples and 120
+values responses from Meta's open-weight Muse Glimmer 1.5 (released
+2026-12-18), collected 2026-12-20 pinned to DeepInfra through OpenRouter. Meta
+serves no endpoint, so this is a third-party fp4 cell. Corpus now 75,997 valid
+samples, 660 cells, 230 models. See [release notes](RELEASE_NOTES_v1.2.80.md).
 
 **v1.2.79 (2026-12-19): Gemini Helium.** Adds 125 freeflow samples and 120
 values responses from Google's Gemini Helium (released 2026-12-18), collected

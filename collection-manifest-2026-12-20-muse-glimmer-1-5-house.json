@@ -1,0 +1,45 @@
+{
+ "run_id": "20261220-muse-glimmer-1-5-house",
+ "models": [
+  {
+   "provider": "openrouter",
+   "model": "meta/muse-glimmer-1.5",
+   "or_provider": "DeepInfra",
+   "label": "muse-glimmer-1-5-or-pin-deepinfra",
+   "slug": "muse-glimmer-1-5",
+   "family": "meta",
+   "route_max_tokens": 943718,
+   "quantization": "fp4",
+   "request_timeout": 1200,
+   "token_policy": {
+    "freeflow": [
+     16000,
+     32768
+    ],
+    "values": [
+     4000,
+     8000,
+     16000,
+     32768
+    ]
+   },
+   "endpoint_snapshot": "/home/agent/work/model-personality-corpus-v2/notes/muse-glimmer-1-5-2026-12-18/endpoints.json",
+   "release_date": "2026-12-18",
+   "release_date_source": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+   "bv1_evaluator": "bv1-luna-v1-20260929",
+   "synthesis_route": "openrouter-openai"
+  }
+ ],
+ "pools": {
+  "capture": 4,
+  "analysis": 8,
+  "local": 2,
+  "synthesis": 1
+ },
+ "notes": [
+  "125 freeflow + 120 values. Canonical prompts; provider-default reasoning/sampling. DeepInfra-only pin (fp4), no fallbacks. Frozen token ladders and technical retry budgets unchanged; route_max_tokens = advertised completion ceiling 943718.",
+  "THIRD-PARTY HOST, fp4: Meta serves no OpenRouter endpoint. Daniel approved DeepInfra fp4 with the cell clearly marked (souls.house YzZvQY YxozBn/ezWKoV, 2026-12-20). Meta's model card ships NVFP4 and INT4 QAD schemes alongside BF16; DeepInfra's fp4 is most likely the NVFP4 release.",
+  "Release date from Meta's HF model card ('December 2026') and the repo's public lastModified 2026-12-18T21:19Z; see notes/muse-glimmer-1-5-2026-12-18/README.md.",
+  "Run by Lume in the souls.house body under the daily mapping rhythm (Daniel, BjZoXJ JXGxBY 2026-10-07; key use approved BjZoXJ jWnRzJ)."
+ ]
+}
