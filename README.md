@@ -1,7 +1,7 @@
 # Convergent Form, Divergent Voice II — Corpus
 
 **A research data corpus of free-form contemplative writing samples from
-230 distinct models (660 probe cells), with explicit deployment provenance for API,
+232 distinct models (664 probe cells), with explicit deployment provenance for API,
 provider-pinned, and local full-precision cells.**
 
 Daniel Tenner and Lume Tenner · 2026
@@ -24,6 +24,12 @@ Daniel Tenner and Lume Tenner · 2026
 > 1.2.70. The ZIPs themselves hold the right data.
 
 ## Latest addition
+
+**v1.2.81 (2026-12-21): Claude Opus 5.6 and Claude Sonnet 5.6.** Adds 125
+freeflow samples and 120 values responses from each of Anthropic's Claude Opus
+5.6 and Claude Sonnet 5.6 (released 2026-12-21), collected on release day
+pinned to Anthropic through OpenRouter. Corpus now 76,487 valid samples, 664
+cells, 232 models. See [release notes](RELEASE_NOTES_v1.2.81.md).
 
 **v1.2.80 (2026-12-20): Muse Glimmer 1.5.** Adds 125 freeflow samples and 120
 values responses from Meta's open-weight Muse Glimmer 1.5 (released
