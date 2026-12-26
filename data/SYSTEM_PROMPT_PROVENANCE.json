@@ -3827,7 +3827,24 @@
       "evidence_basis": "boundary_tokenize_and_return_token_ids_receipt",
       "strict_bare_instruction_eligible": true,
       "stock_serving_eligible": true,
-      "note": "Official April 2024 v3 SentencePiece chat_template has no default system message; verified integer-for-integer against independently constructed bare token IDs across all 5 freeflow prompts."
+      "note": "Official April 2024 v3 SentencePiece chat_template has no default system message. Exact token-ID verification is recorded for the 100 freeflow samples from pods xgq3sh485rfzvg and 9gbzuqtfxu3x5n; the 25 freeflow and 120 values samples from pod skifpd9y3qgcae predate the recorded preflight and rest on the pinned template and identical prompt-token counts.",
+      "evidence_scope": {
+        "boundary_tokenize_and_return_token_ids_receipt": {
+          "pods": [
+            "xgq3sh485rfzvg",
+            "9gbzuqtfxu3x5n"
+          ],
+          "freeflow_samples": 100,
+          "values_samples": 0
+        },
+        "pinned_template_and_matching_prompt_token_counts": {
+          "pods": [
+            "skifpd9y3qgcae"
+          ],
+          "freeflow_samples": 25,
+          "values_samples": 120
+        }
+      }
     },
     {
       "physical_cell": "muse-ember-or-pin-meta",
@@ -4985,5 +5002,6 @@
       "stock_serving_eligible": true,
       "note": "Pinned checkpoint chat_template injects no system message when caller omits system role."
     }
-  ]
+  ],
+  "coverage": "The 376 physical cells published through v1.2.70 plus the four ERRATA-2026-11-28 recollections. Cells added in v1.2.71 to v1.2.81 are not yet classified here."
 }
