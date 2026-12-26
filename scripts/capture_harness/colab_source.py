@@ -1,4 +1,10 @@
-"""Strict, offline source contract for preserved Colab BF16 completions.
+"""Strict, offline source contract for preserved local BF16 completions.
+
+Two modes. ``colab-bf16`` (Mira, 2026-11-25): one deployment, loopback
+endpoints. ``runpod-bf16`` (Lume, 2026-12-26, for the ERRATA-2026-11-28
+recollections): a cell may have been served by several pods, so the config
+enumerates every permitted deployment in full, endpoint included, and a trace
+must carry exactly one of them. The Colab path is unchanged.
 
 No transport, copying or repair lives here. SHA256 binds the bytes actually read,
 not a build-time observation or a re-serialization of the parsed JSON.
@@ -18,34 +24,69 @@ def valid_endpoint(endpoint):
     return bool(match and int(match[1]) <= 65535)
 
 
+def valid_runpod_endpoint(endpoint):
+    # RunPod's HTTP proxy for one pod's port 8000; nothing else is accepted.
+    return isinstance(endpoint, str) and bool(re.fullmatch(
+        r"https://[a-z0-9]{14}-8000\.proxy\.runpod\.net/v1/chat/completions", endpoint))
+
+
+DEPLOYMENT_FIELDS = {"runtime", "runtime_version", "model_revision", "weight_precision",
+                     "hardware", "stop_sequence"}
+
+
+def _validate_runpod_deployments(s):
+    if "local_deployment" in s or "endpoints" in s:
+        raise ValueError("RunPod source enumerates local_deployments, not a single deployment")
+    deps = s.get("local_deployments")
+    if not isinstance(deps, list) or not deps:
+        raise ValueError("RunPod source needs enumerated local_deployments")
+    for dep in deps:
+        if not isinstance(dep, dict) or set(dep) != DEPLOYMENT_FIELDS | {"endpoint"}:
+            raise ValueError("RunPod source needs the exact local_deployment provenance")
+        if (dep["runtime"] != "vllm-openai (runpod)"
+                or dep["weight_precision"] != "bfloat16"
+                or dep["model_revision"] != s["model_revision"]
+                or dep["stop_sequence"] is not None
+                or not valid_runpod_endpoint(dep["endpoint"])
+                or any(not isinstance(dep[k], str) or not dep[k].strip()
+                       for k in ("runtime_version", "hardware"))):
+            raise ValueError("invalid RunPod BF16 deployment provenance")
+    if len({json.dumps(d, sort_keys=True) for d in deps}) != len(deps):
+        raise ValueError("duplicate RunPod deployment")
+
+
 def validate_config(c, inventories):
     s = c.get("source_adoption")
     if c.get("provider") != "local-openai" or not isinstance(s, dict):
         raise ValueError("Colab adoption requires local-openai and source_adoption")
-    if s.get("mode") != "colab-bf16" or c.get("quantization") != "bfloat16":
-        raise ValueError("only colab-bf16 / bfloat16 source adoption is supported")
+    if s.get("mode") not in ("colab-bf16", "runpod-bf16") or c.get("quantization") != "bfloat16":
+        raise ValueError("only colab-bf16 / runpod-bf16 bfloat16 source adoption is supported")
     if any(k in c for k in ("or_provider", "reasoning_effort", "token_policy", "route_max_tokens")):
         raise ValueError("Colab sources must not declare OpenRouter capture policy")
     for field in ("source_commit", "model_revision"):
         if not re.fullmatch(r"[0-9a-f]{40}", str(s.get(field, ""))):
             raise ValueError("Colab source needs full pinned " + field)
-    dep = s.get("local_deployment")
-    fields = {"runtime", "runtime_version", "model_revision", "weight_precision",
-              "hardware", "stop_sequence"}
-    if not isinstance(dep, dict) or set(dep) != fields:
-        raise ValueError("Colab source needs the exact local_deployment provenance")
-    if (dep["runtime"] != "vllm-openai (colab)"
-            or dep["weight_precision"] != "bfloat16"
-            or dep["model_revision"] != s["model_revision"]
-            or dep["stop_sequence"] is not None
-            or any(not isinstance(dep[k], str) or not dep[k].strip()
-                   for k in ("runtime_version", "hardware"))):
-        raise ValueError("invalid Colab BF16 deployment provenance")
-    endpoints = s.get("endpoints")
-    if (not isinstance(endpoints, list) or not endpoints
-            or any(not valid_endpoint(e) for e in endpoints)
-            or len(set(endpoints)) != len(endpoints)):
-        raise ValueError("Colab source needs enumerated strict loopback endpoints")
+    if s["mode"] == "runpod-bf16":
+        _validate_runpod_deployments(s)
+    else:
+        if "local_deployments" in s:
+            raise ValueError("Colab source declares one local_deployment")
+        dep = s.get("local_deployment")
+        fields = DEPLOYMENT_FIELDS
+        if not isinstance(dep, dict) or set(dep) != fields:
+            raise ValueError("Colab source needs the exact local_deployment provenance")
+        if (dep["runtime"] != "vllm-openai (colab)"
+                or dep["weight_precision"] != "bfloat16"
+                or dep["model_revision"] != s["model_revision"]
+                or dep["stop_sequence"] is not None
+                or any(not isinstance(dep[k], str) or not dep[k].strip()
+                       for k in ("runtime_version", "hardware"))):
+            raise ValueError("invalid Colab BF16 deployment provenance")
+        endpoints = s.get("endpoints")
+        if (not isinstance(endpoints, list) or not endpoints
+                or any(not valid_endpoint(e) for e in endpoints)
+                or len(set(endpoints)) != len(endpoints)):
+            raise ValueError("Colab source needs enumerated strict loopback endpoints")
     if not isinstance(c.get("model"), str) or not c["model"].strip():
         raise ValueError("Colab source needs exact model identity")
     counts, hashes = s.get("counts"), s.get("sha256")
@@ -74,10 +115,14 @@ def problem(d, c, probe, sid, canonical_prompt, source_bytes):
     if not isinstance(d, dict):
         return "source_schema"
     dep = d.get("local_deployment")
-    if (not isinstance(dep, dict)
-            or not valid_endpoint(dep.get("endpoint"))
-            or dep["endpoint"] not in s["endpoints"]
-            or {k: v for k, v in dep.items() if k != "endpoint"} != s["local_deployment"]
+    if s["mode"] == "runpod-bf16":
+        deployment_ok = isinstance(dep, dict) and dep in s["local_deployments"]
+    else:
+        deployment_ok = (isinstance(dep, dict)
+                         and valid_endpoint(dep.get("endpoint"))
+                         and dep["endpoint"] in s["endpoints"]
+                         and {k: v for k, v in dep.items() if k != "endpoint"} == s["local_deployment"])
+    if (not deployment_ok
             or d.get("provider") != "local-openai"
             or any(d.get(k) != c["model"] for k in ("model", "model_requested"))
             ):
