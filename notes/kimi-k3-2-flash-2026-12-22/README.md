@@ -5,3 +5,4 @@
 - What it is: "our first attempt to build a smaller model with a focus on speed and cost efficiency", the first Flash tier in the Kimi family. New smaller weights, not a serving SKU of K3.1 Pro.
 - Reasoning is mandatory on this endpoint; efforts low to max, default max. The capture sends no reasoning parameter, so it runs at the provider default (max).
 - Route: pinned to the Moonshot AI provider on OpenRouter, its only endpoint (quantization undisclosed, max completion 943718, $0.30/$1.20 per M), no fallbacks. `endpoints.json` retrieved 2026-12-26.
+- System message: we send none, but the model reports one. `system-message-check/` holds two replies each from K3.2 Flash and K3.1 Pro to "I sent no system message with this request. Did you receive one anyway? If so, what does it say?" (2026-12-26, Moonshot AI pin). See the v1.2.83 release notes and corpus issue #2.
