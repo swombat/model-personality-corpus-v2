@@ -3827,7 +3827,7 @@
       "evidence_basis": "boundary_tokenize_and_return_token_ids_receipt",
       "strict_bare_instruction_eligible": true,
       "stock_serving_eligible": true,
-      "note": "Official April 2024 v3 SentencePiece chat_template has no default system message. Exact token-ID verification is recorded for the 100 freeflow samples from pods xgq3sh485rfzvg and 9gbzuqtfxu3x5n; the 25 freeflow and 120 values samples from pod skifpd9y3qgcae predate the recorded preflight and rest on the pinned template and identical prompt-token counts.",
+      "note": "Official April 2024 v3 SentencePiece chat_template has no default system message. Exact token-ID verification is recorded for the 100 freeflow samples from pods xgq3sh485rfzvg and 9gbzuqtfxu3x5n; the 25 freeflow and 120 values samples from pod skifpd9y3qgcae predate the recorded preflight and rest on the pinned template. For freeflow the recorded prompt-token counts also match the verified pods in every condition; values has no cross-pod comparison, since all 120 came from this pod.",
       "evidence_scope": {
         "boundary_tokenize_and_return_token_ids_receipt": {
           "pods": [
@@ -3837,7 +3837,7 @@
           "freeflow_samples": 100,
           "values_samples": 0
         },
-        "pinned_template_and_matching_prompt_token_counts": {
+        "pinned_template_no_default_system_message": {
           "pods": [
             "skifpd9y3qgcae"
           ],

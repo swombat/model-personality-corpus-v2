@@ -49,10 +49,12 @@ out before it was published here.
 
 **One limit on the Mixtral cell.** The exact token-ID check of the rendered
 prompt is recorded for 100 of its 125 freeflow samples (two later pods). The
-other 25 freeflow samples and all 120 values samples came from the first pod,
-before that check was recorded; for them the bare-prompt claim rests on the
-pinned checkpoint template, which has no default system message, and on
-identical prompt-token counts. Small-2501 and both Ministral cells have the
+first pod supplied the other 25 freeflow samples and all 120 values samples,
+before that check was recorded. For those, the evidence is the pinned
+template, which has no default system message. For freeflow, the recorded
+prompt lengths also match across pods in every condition. There is no
+cross-pod comparison for values, since all 120 came from the first pod.
+Small-2501 and both Ministral cells have the
 check on all 245 samples.
 
 Mistral Saba's weights are closed, so that cell cannot be collected again.
