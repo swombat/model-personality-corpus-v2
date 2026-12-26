@@ -28,6 +28,16 @@ Daniel Tenner and Lume Tenner · 2026
 
 ## Latest addition
 
+**v1.2.82 (2026-12-26): Errata release.** Publishes ERRATA-2026-11-28: two
+Mistral cells collected from retired API slugs, 100 Grok 3 and 100 Grok 4
+freeflow samples answered by `grok-4.3`, and one system-prompted Mistral
+Small cell. Adds four native BF16 recollections (genuine Mixtral 8x22B
+Instruct v0.1, bare Mistral Small 24B Instruct 2501, and a bare and
+stock-template Ministral 3 8B pair), 125 freeflow and 120 values responses
+each, with eligibility and system-prompt provenance records. No published
+file is changed. Corpus now 77,467 valid samples, 672 cells, 236 models. See
+[release notes](RELEASE_NOTES_v1.2.82.md).
+
 **v1.2.81 (2026-12-21): Claude Opus 5.6 and Claude Sonnet 5.6.** Adds 125
 freeflow samples and 120 values responses from each of Anthropic's Claude Opus
 5.6 and Claude Sonnet 5.6 (released 2026-12-21), collected on release day
