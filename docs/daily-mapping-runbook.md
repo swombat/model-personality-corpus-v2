@@ -115,8 +115,8 @@ Map: a new model from a followed lab (new weights, or a new named release with
 its own default behaviour). Pinning a "-pro"/"-prime" endpoint is fine if it's a
 separately announced model.
 
-Skip, with a reason: image/audio generators, routers, `:batch`/`:free`
-duplicates, and pure serving variants of something already mapped
+Skip, with a reason: image/audio generators, routers, `:batch`/`:free`/`:tee`
+duplicates (the detector drops these itself), and pure serving variants of something already mapped
 (precedent: UltraSpeed and FlashX borrow their parent's score).
 Also skip same-model reasoning-mode SKUs ("Pro" = the same weights served in
 max-thinking mode). Daniel, 2026-10-07: "ignore models that are just the same

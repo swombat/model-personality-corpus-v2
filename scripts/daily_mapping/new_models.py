@@ -36,7 +36,8 @@ FOLLOWED_LABS = [
     "amazon",  # added 2026-12-02: Ergo 1.0 missed; Daniel asked (YZWzpe)
     "inception",  # added 2026-10-22: Mercury 2.5 was mapped by hand, Mercury 3 was missed (oewwDe)
 ]
-SKIP_SUFFIXES = (":free", ":batch", ":beta", ":extended", ":thinking", ":online", ":nitro", ":floor")
+SKIP_SUFFIXES = (":free", ":batch", ":beta", ":extended", ":thinking", ":online", ":nitro", ":floor",
+                 ":tee")  # confidential-compute hosting of the same weights; the base id is listed on its own
 
 
 def site_ids() -> set[str]:
