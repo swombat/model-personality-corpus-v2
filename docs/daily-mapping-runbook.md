@@ -280,8 +280,8 @@ fast-forward main:
    `aliases.tsv` row. No AA page: unscored, with an aliases row saying so.
 9. Tests: `~/state/tools/map-py/bin/python scripts/test_model_map.py`,
    `test_scoped_values.py`, `test_pricing.py`, `test_phase19_cards.py`
-   (that one failed on main before 2026-10-07; compare against main before
-   calling anything a regression). `npm run build`, then check
+   (all four pass on main since 2026-12-27; a failure is yours until shown
+   otherwise). `npm run build`, then check
    `dist/models/<slug>/index.html` for the strapline, price and ladder.
 10. Versions: next analysis version = highest of the latest tag and the
     release notes, +1 patch. `RELEASE_NOTES_vX.md` in the shape of v1.4.23
