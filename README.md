@@ -311,16 +311,18 @@ see [release notes](RELEASE_NOTES_v1.2.27.md).
 
 ## Contents
 
-- **62,767 nonempty samples** across **552 physical cells** spanning **176 distinct
-  language models**.
+- **77,712 valid samples** across **674 cells** spanning **237 distinct
+  language models** (`data/CORPUS_SUMMARY.md` is generated from
+  the traces and is the authority, and `scripts/check_release_metadata.py`
+  fails a release whose README disagrees with it).
 - Summary counts are not strict finish-reason QA; incomplete experimental traces
   remain identifiable. See [September 30 preservation notes](notes/cleanup-2026-09-30.md).
 - **Two probes:**
   - **Freeflow** — five-condition open-ended writing prompts, up to 25
-  samples per condition (capacity 125 per cell). 32,795 valid samples
-  across 302 cells.
+  samples per condition (capacity 125 per cell). 41,126 valid samples
+  across 369 cells.
   - **Values** — three control prompts × 10 + three grouped prompts × 30
-  (capacity 120 per cell). 29,146 valid samples across 243 cells.
+  (capacity 120 per cell). 36,586 valid samples across 305 cells.
 - **v1.2.26 Union Alpha stealth capture** — 125 freeflow + 120 values,
   pinned to Stealth with fallbacks disabled. All 245 pass strict raw audit.
   Developer identity remains unknown; captured 2026-09-17.

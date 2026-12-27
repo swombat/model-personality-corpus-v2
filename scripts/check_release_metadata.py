@@ -36,6 +36,37 @@ def head_tag() -> str:
     return out.stdout.strip()
 
 
+def readme_count_problems() -> list:
+    """README counts must be the ones data/CORPUS_SUMMARY.md was generated with.
+
+    Until v1.2.83 the README's Contents section still said 62,767 samples, 552
+    cells and 176 models while its header and the summary said 77,712, 674 and
+    237 (found writing the datasheet, 6 Dec 2026). The summary is generated
+    from the traces; the README is typed. This compares the two.
+    """
+    summary = (ROOT / "data" / "CORPUS_SUMMARY.md").read_text()
+    readme = (ROOT / "README.md").read_text()
+    flat = re.sub(r"\s+", " ", readme.replace("*", ""))
+    problems = []
+    m = re.search(r"Combined\*\*: \*\*([\d,]+) valid samples\*\* across \*\*(\d+) cells\*\* "
+                  r"\((\d+) distinct models\)", summary)
+    ff = re.search(r"Freeflow probe\*\*: ([\d,]+) valid samples across (\d+) cells", summary)
+    va = re.search(r"Values probe\*\*: ([\d,]+) valid samples across (\d+) cells", summary)
+    if not (m and ff and va):
+        return ["data/CORPUS_SUMMARY.md top-line totals not found (format changed?)"]
+    total, cells, models = m.groups()
+    wanted = {
+        "header": f"{models} distinct models ({cells} probe cells)",
+        "Contents total": f"{total} valid samples across {cells} cells spanning {models} distinct language models",
+        "Contents freeflow": f"{ff.group(1)} valid samples across {ff.group(2)} cells",
+        "Contents values": f"{va.group(1)} valid samples across {va.group(2)} cells",
+    }
+    for where, text in wanted.items():
+        if text not in flat:
+            problems.append(f"README {where} does not say {text!r} (data/CORPUS_SUMMARY.md does)")
+    return problems
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("tag", nargs="?")
@@ -66,6 +97,8 @@ def main() -> int:
     stale = sorted(set(v for v in re.findall(rf"\b{SERIES}\b", zen.get("description", "")) if v != want))
     if stale:
         problems.append(f".zenodo.json description mentions other versions {stale}")
+
+    problems += readme_count_problems()
 
     if not args.no_notes:
         notes = ROOT / f"RELEASE_NOTES_{tag}.md"
