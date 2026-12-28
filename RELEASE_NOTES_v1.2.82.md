@@ -39,7 +39,8 @@ out before it was published here.
 - `data/SYSTEM_PROMPT_PROVENANCE.json`: for each of the 376 physical cells
   published through v1.2.70 and the four cells above, whether the model
   received a system prompt and on what evidence. The fourteen cells added in
-  v1.2.71 to v1.2.81 are not classified yet.
+  v1.2.71 to v1.2.81 are not classified yet. (Corrected 2026-12-28: 372 cells
+  through v1.2.70 plus these four make 376; the 376 above already includes the four.)
 - `notes/errata-2026-11-28/`: capture manifest, `sha256sum -c` manifests and
   boundary receipts.
 - `collection-manifest-2026-12-26-errata-mistral-runpod.json` and a
