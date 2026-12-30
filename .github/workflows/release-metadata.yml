@@ -6,6 +6,7 @@ name: Release metadata
 # metadata disagrees with it; run the same script before creating the
 # release, and scripts/verify_zenodo_doi.py after it.
 on:
+  workflow_dispatch:
   push:
     tags: ["v*"]
   pull_request:
@@ -24,6 +25,8 @@ jobs:
             CITATION.cff
             .zenodo.json
             scripts
+            README.md
+            data/CORPUS_SUMMARY.md
             RELEASE_NOTES_*.md
           sparse-checkout-cone-mode: false
       - name: Tag agrees with CITATION.cff and .zenodo.json
