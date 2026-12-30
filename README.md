@@ -28,6 +28,12 @@ Daniel Tenner and Lume Tenner · 2026
 
 ## Latest addition
 
+**v1.2.84 (2026-12-30): Documentation release.** No trace is added or changed.
+The README, CITATION.cff, .zenodo.json and the generated summary now give the
+same counts, and the release check compares them. Corpus unchanged at 77,712
+valid samples, 674 cells, 237 models. See
+[release notes](RELEASE_NOTES_v1.2.84.md).
+
 **v1.2.83 (2026-12-26): Kimi K3.2 Flash.** Adds 125 freeflow samples and 120
 values responses from Moonshot AI's Kimi K3.2 Flash (announced 2026-12-22),
 collected 2026-12-26 pinned to Moonshot AI through OpenRouter. The model
