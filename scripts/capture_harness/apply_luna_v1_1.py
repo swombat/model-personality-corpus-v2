@@ -14,7 +14,7 @@ descendants are released.
 paths v1.1 would write, and fingerprints of the v1 records so they can be
 compared after the run.
 """
-import argparse, fcntl, hashlib, json, shutil, sqlite3, time
+import argparse, fcntl, hashlib, json, shutil, sqlite3, sys, time
 from pathlib import Path
 
 from engine import atomic, digest
@@ -44,6 +44,8 @@ def v1_records(worker, c, phase, sid):
 
 
 def apply(spec_path, directory, ids, reviewer, check_only=False, supersede=False, analysis_root=None):
+    if sys.flags.optimize:
+        raise RuntimeError("Refusing disabled Python assertion validators")
     import worker
 
     directory = Path(directory).resolve()

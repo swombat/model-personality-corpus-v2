@@ -16,7 +16,7 @@ bound to one variant only.
 
 --check writes nothing and makes no calls.
 """
-import argparse, fcntl, hashlib, json, sqlite3, time
+import argparse, fcntl, hashlib, json, sqlite3, sys, time
 from pathlib import Path
 
 from engine import digest
@@ -25,6 +25,8 @@ from apply_luna_v1_1 import tree_fingerprint
 
 
 def apply(spec_path, directory, ids, authorization, limit=2, check_only=False, arm=None):
+    if sys.flags.optimize:
+        raise RuntimeError("Refusing disabled Python assertion validators")
     import worker
 
     directory = Path(directory).resolve()

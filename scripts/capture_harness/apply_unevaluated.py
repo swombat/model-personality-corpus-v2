@@ -18,6 +18,8 @@ import unevaluated as UNEV
 
 
 def apply(spec_path, directory, ids, reviewer, check_only=False):
+    if sys.flags.optimize:
+        raise RuntimeError("Refusing disabled Python assertion validators")
     import worker
 
     directory = Path(directory).resolve()
@@ -53,13 +55,12 @@ def apply(spec_path, directory, ids, reviewer, check_only=False):
             atomic(path, receipt)
             receipts = json.dumps({str(path.resolve()): digest(path)})
             with db:
-                assert (
-                    db.execute(
-                        "UPDATE jobs SET state='done',reason=?,receipts=?,pid=NULL WHERE id=? AND state='blocked'",
-                        (UNEV.APPLIED_REASON, receipts, id),
-                    ).rowcount
-                    == 1
-                )
+                updated = db.execute(
+                    "UPDATE jobs SET state='done',reason=?,receipts=?,pid=NULL WHERE id=? AND state='blocked'",
+                    (UNEV.APPLIED_REASON, receipts, id),
+                ).rowcount
+                if updated != 1:
+                    raise RuntimeError(f"{id}: expected to close 1 blocked task, updated {updated}")
                 db.execute(
                     "INSERT INTO events VALUES(?,?,?,?)",
                     (

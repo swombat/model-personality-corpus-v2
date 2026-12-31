@@ -94,6 +94,8 @@ def candidates(c, phase, sid, src, row, V12):
 
 
 def apply(spec_path, directory, task_id, authorization=None, occurrence=None, check_only=False):
+    if sys.flags.optimize:
+        raise RuntimeError("Refusing disabled Python assertion validators")
     directory = Path(directory).resolve()
     db = sqlite3.connect(directory / "state.sqlite", timeout=30)
     try:

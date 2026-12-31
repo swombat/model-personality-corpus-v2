@@ -4,7 +4,7 @@ Reuses the stubbed run from test_ineligibility_flow: X_1 is blocked and its four
 attempts failed QA. Here its source is punctuated and one attempt came from a
 second arm, so ineligibility could not describe it. No network.
 """
-import json, sys, tempfile, unittest
+import json, subprocess, sys, tempfile, unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
@@ -83,6 +83,37 @@ class UnevaluatedTests(unittest.TestCase):
         f.sql("INSERT INTO events VALUES(9e12,?,'started','5')", (TASK,))
         with self.assertRaisesRegex(AssertionError, "history changed"):
             worker.ready(f.c, f.phase, True)
+
+    def test_refuses_optimised_python(self):
+        """-O strips asserts, so every tool must stop before any write. The driver
+        points the worker at the fixture's traces; without the guard,
+        apply_unevaluated closes this sample although an attempt passed."""
+        f = self.flow
+        self.attempt(self.targeted / "200.json", qa_pass=True, qa_reason=None)
+        rows = lambda: [[tuple(r) for r in f.engine.db.execute(f"SELECT * FROM {t}")] for t in ("jobs", "events")]
+        files = lambda: sorted(str(p) for p in f.phase.rglob("*"))
+        before = rows(), files()
+        driver = """if 1:
+            import sys
+            from pathlib import Path
+            here, traces, tool, function, spec, state, task = sys.argv[1:]
+            sys.path.insert(0, here)
+            import worker
+            worker.trace_path = lambda c, probe, sid: Path(traces) / probe / (sid + ".json")
+            ids = task if tool == "apply_bv1_offline" else [task]
+            getattr(__import__(tool), function)(spec, state, ids, "JVNzWJ:test")
+        """
+        here = Path(__file__).resolve().parents[1]
+        for tool in ("apply_unevaluated", "apply_ineligibility", "apply_luna_v1_1",
+                     "apply_bv1_targeted", "apply_bv1_offline", "recover_blocked"):
+            with self.subTest(tool):
+                r = subprocess.run([sys.executable, "-O", "-c", driver, str(here), str(f.traces), tool,
+                                    "recover" if tool == "recover_blocked" else "apply",
+                                    str(f.run / "spec.json"), str(f.run / "state"), TASK],
+                                   capture_output=True, text=True)
+                self.assertEqual((rows(), files()), before)
+                self.assertNotEqual(r.returncode, 0)
+                self.assertIn("Refusing disabled Python assertion validators", r.stderr)
 
     def test_refuses_passed_attempt(self):
         self.attempt(self.targeted / "200.json", qa_pass=True, qa_reason=None)

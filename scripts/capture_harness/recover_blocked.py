@@ -10,6 +10,8 @@ from engine import digest
 
 
 def recover(spec_path, directory, ids, authorization, limit=2):
+    if sys.flags.optimize:
+        raise RuntimeError("Refusing disabled Python assertion validators")
     directory = Path(directory).resolve()
     spec = json.loads(Path(spec_path).read_text())
     db = sqlite3.connect(directory / "state.sqlite", timeout=30)
