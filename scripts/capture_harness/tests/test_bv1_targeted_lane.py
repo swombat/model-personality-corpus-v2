@@ -251,6 +251,39 @@ class TargetedLaneTests(unittest.TestCase):
             self.lane(f)
         self.assertEqual(self.calls(f), 0)
 
+    def test_opener_arm_is_its_own_variant(self):
+        f = self.make()
+        arm = worker.LUNA_TARGETED_OPENER_ARM
+        (f.root / "analysis/freeflow/personality-eval-bv1/luna_v1_targeted_opener.py").write_text(
+            STUB.replace(worker.LUNA_TARGETED_ARM, arm).replace("TARGETED_CALLS", "OPENER_CALLS"))
+        self.phase_file(f, "FAIL_CALLS").write_text("1")
+        [first] = self.lane(f, limit=1)  # the original variant fails its one attempt
+        self.assertFalse(first["applied"])
+        kept = tree_fingerprint(Path(first["attempts"]))
+        [sel] = self.lane(f, auth="mira-test-opener", limit=1, arm=arm)
+        self.assertTrue(sel["applied"])
+        self.assertEqual(sel["arm"], arm)
+        self.assertIn("/arms/" + arm + "/outputs/", sel["output"])
+        self.assertNotEqual(sel["attempts"], first["attempts"])
+        self.assertEqual(tree_fingerprint(Path(first["attempts"])), kept)
+        self.assertEqual(self.calls(f), 1)  # no further call to the original variant
+        self.assertEqual(worker.bv1(f.c, f.phase, "X_1", True)["evaluator_arm"], arm)
+        with self.assertRaises(SystemExit) as e:  # the DAG never generates it
+            worker.bv1(f.c, f.phase, "X_1")
+        self.assertEqual(e.exception.code, 21)
+        with self.assertRaisesRegex(AssertionError, "another targeted variant"):
+            worker.bv1(f.c, f.phase, "X_1", validate=True, lane=True, targeted=True)
+        worker.synthesis(f.c, f.phase, False)
+        worker.ready(f.c, f.phase, False)
+        record = json.loads((f.phase / "ANALYSIS_READY.json").read_text())
+        self.assertEqual(record["bv1_variant_arms"], {"X_1": arm})
+
+    def test_unknown_arm_is_refused(self):
+        f = self.make()
+        with self.assertRaisesRegex(AssertionError, "unknown targeted variant"):
+            self.lane(f, arm=worker.LUNA_V11_ARM)
+        self.assertEqual(self.calls(f), 0)
+
     def test_refuses_dependency_blocked_task(self):
         f = self.make()
         f.engine.db.execute("UPDATE jobs SET reason='dependency blocked' WHERE id=?", (TASK,))

@@ -11,6 +11,9 @@ variant writes only to its own attempt, output and binding directories, and the
 task's receipts point at those files. Stops at the first valid result. Only
 dependency-blocked descendants are released.
 
+--arm picks a named variant of the note (worker.TARGETED_ARMS). A sample can be
+bound to one variant only.
+
 --check writes nothing and makes no calls.
 """
 import argparse, fcntl, hashlib, json, sqlite3, time
@@ -21,7 +24,7 @@ import ineligibility as INEL
 from apply_luna_v1_1 import tree_fingerprint
 
 
-def apply(spec_path, directory, ids, authorization, limit=2, check_only=False):
+def apply(spec_path, directory, ids, authorization, limit=2, check_only=False, arm=None):
     import worker
 
     directory = Path(directory).resolve()
@@ -42,7 +45,8 @@ def apply(spec_path, directory, ids, authorization, limit=2, check_only=False):
     has_table = db.execute("SELECT 1 FROM sqlite_master WHERE name='targeted_repairs'").fetchone() is not None
     lock = (directory / "repair.lock").open("a+")
     fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
-    arm = worker.LUNA_TARGETED_ARM
+    arm = arm or worker.LUNA_TARGETED_ARM
+    assert arm in worker.TARGETED_ARMS, "unknown targeted variant"
     results = []
     try:
         for id in ids:
@@ -120,7 +124,7 @@ def apply(spec_path, directory, ids, authorization, limit=2, check_only=False):
                 # variant's provenance and binding. Anything else (no sidecar, no
                 # binding) fails closed for review; generation is never re-entered
                 # here, because the worker would archive an unbound output and call.
-                worker.bv1(c, phase, sid, validate=True, lane=True, targeted=True)
+                worker.bv1(c, phase, sid, validate=True, lane=True, targeted=arm)
                 assert tree_fingerprint(v1_attempts) == before, "v1 attempts changed"
                 def attempts(event):
                     return [json.loads(d)["attempt"] for (d,) in db.execute(
@@ -140,9 +144,9 @@ def apply(spec_path, directory, ids, authorization, limit=2, check_only=False):
                     db.execute("INSERT INTO events VALUES(?,?,?,?)", (time.time(), id, "bv1_targeted_repair_started",
                                json.dumps({"arm": arm, "authorization": authorization, "attempt": used, "limit": allowance})))
                 try:
-                    row = worker.bv1(c, phase, sid, lane=True, targeted=True)
+                    row = worker.bv1(c, phase, sid, lane=True, targeted=arm)
                     assert row["evaluator_arm"] == arm
-                    worker.bv1(c, phase, sid, validate=True, lane=True, targeted=True)
+                    worker.bv1(c, phase, sid, validate=True, lane=True, targeted=arm)
                     error = None
                 except Exception as e:  # a failed evaluation: recorded, attempt kept, allowance charged
                     error = str(e)[:300]
@@ -172,6 +176,7 @@ if __name__ == "__main__":
     p.add_argument("--authorization", required=True)
     p.add_argument("--limit", type=int, default=2)
     p.add_argument("--check", action="store_true", help="dry run: no calls, writes nothing")
+    p.add_argument("--arm", help="targeted variant (default: bv1-luna-v1-targeted-20261016)")
     p.add_argument("ids", nargs="+")
     a = p.parse_args()
-    apply(a.spec, a.state, a.ids, a.authorization, a.limit, a.check)
+    apply(a.spec, a.state, a.ids, a.authorization, a.limit, a.check, a.arm)
