@@ -296,7 +296,12 @@ LUNA_TARGETED_ARM = "bv1-luna-v1-targeted-20261016"
 # The same lane with one more fixed line in the note, about sentences that open
 # with But/And/Yet (analysis luna_v1_targeted_opener.py; Mira jWdRLB 2026-12-31).
 LUNA_TARGETED_OPENER_ARM = "bv1-luna-v1-targeted-opener-20261231"
-TARGETED_ARMS = (LUNA_TARGETED_ARM, LUNA_TARGETED_OPENER_ARM)
+# v1.1's excerpt rule for a source whose only . ! ? are one trailing run of dots
+# (analysis luna_v1_1_trailing_dots.py; Mira YqZnDv 2026-12-31, Qwen3.8 Flash
+# VARY_3 only). It uses this lane because the dots keep the source out of v1.1
+# routing; the module itself refuses any other source.
+LUNA_TRAILING_DOTS_ARM = "bv1-luna-v1.1-trailing-dots-20261231"
+TARGETED_ARMS = (LUNA_TARGETED_ARM, LUNA_TARGETED_OPENER_ARM, LUNA_TRAILING_DOTS_ARM)
 # BV1-Luna v1.2 offline revalidation (analysis luna_v1_2.py, issue #1; Mira
 # eDbvxr/jRyQzQ 2026-11-10): never calls a model. A preserved v1 answer that
 # failed only quote_sentence_boundary is re-judged by the v1.2 validator and
@@ -309,10 +314,12 @@ _ARM_DIRS = {
     LUNA_V11_ARM: ("freeflow_bv1_luna_v1_1", "bv1_bindings_luna_v1_1"),
     LUNA_TARGETED_ARM: ("freeflow_bv1_luna_v1_targeted", "bv1_bindings_luna_v1_targeted"),
     LUNA_TARGETED_OPENER_ARM: ("freeflow_bv1_luna_v1_targeted_opener", "bv1_bindings_luna_v1_targeted_opener"),
+    LUNA_TRAILING_DOTS_ARM: ("freeflow_bv1_luna_v1_1_trailing_dots", "bv1_bindings_luna_v1_1_trailing_dots"),
     LUNA_V12_OFFLINE_ARM: ("freeflow_bv1_luna_v1_2_offline", "bv1_bindings_luna_v1_2_offline"),
 }
 _ARM_MODULES = {LUNA_ARM: "luna_v1.py", LUNA_V11_ARM: "luna_v1_1.py", LUNA_TARGETED_ARM: "luna_v1_targeted.py",
                  LUNA_TARGETED_OPENER_ARM: "luna_v1_targeted_opener.py",
+                 LUNA_TRAILING_DOTS_ARM: "luna_v1_1_trailing_dots.py",
                  LUNA_V12_OFFLINE_ARM: "luna_v1_2.py"}
 _LANE_ARMS = (LUNA_V11_ARM, *TARGETED_ARMS, LUNA_V12_OFFLINE_ARM)
 

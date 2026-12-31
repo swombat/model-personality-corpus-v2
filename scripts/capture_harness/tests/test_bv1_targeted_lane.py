@@ -278,6 +278,20 @@ class TargetedLaneTests(unittest.TestCase):
         record = json.loads((f.phase / "ANALYSIS_READY.json").read_text())
         self.assertEqual(record["bv1_variant_arms"], {"X_1": arm})
 
+    def test_trailing_dots_arm_is_its_own_variant(self):
+        f = self.make()
+        arm = worker.LUNA_TRAILING_DOTS_ARM
+        (f.root / "analysis/freeflow/personality-eval-bv1/luna_v1_1_trailing_dots.py").write_text(
+            STUB.replace(worker.LUNA_TARGETED_ARM, arm))
+        # Dots at the end change no sample's automatic route.
+        self.assertEqual(worker.sample_arm(f.c, "no stops here......"), worker.LUNA_ARM)
+        self.assertEqual(worker.sample_arm(f.c, "no stops here"), worker.LUNA_V11_ARM)
+        [sel] = self.lane(f, limit=1, arm=arm)
+        self.assertTrue(sel["applied"])
+        self.assertIn("/arms/" + arm + "/outputs/", sel["output"])
+        self.assertIn("bv1_bindings_luna_v1_1_trailing_dots", sel["binding"])
+        self.assertEqual(worker.bv1(f.c, f.phase, "X_1", True)["evaluator_arm"], arm)
+
     def test_unknown_arm_is_refused(self):
         f = self.make()
         with self.assertRaisesRegex(AssertionError, "unknown targeted variant"):
