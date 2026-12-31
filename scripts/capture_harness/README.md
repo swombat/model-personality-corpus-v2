@@ -261,3 +261,20 @@ cover the evaluated subset and say "BV1 analysis: N/125 freeflow samples
 evaluated" with the ineligible ids; `ANALYSIS_READY.json` carries `bv1` (the
 evaluated count), `bv1_expected` and `bv1_ineligible`. Raw counts and the values
 probe are unaffected. Status shows ineligible tasks in their own section.
+
+## BV1 unevaluated receipts (bv1-unevaluated-v1, 2026-12-31)
+
+*Unevaluated* is for a sample that could have been evaluated but never was:
+every preserved attempt, under every evaluator arm, failed QA, and the reviewer
+has closed it to further attempts. `apply_unevaluated.py SPEC --state DIR
+--reviewer REF TASK…` (`--check` first) writes `bv1_unevaluated/<sid>.json`
+listing each attempt with its arm and QA reason, and marks the task `done` with
+reason `unevaluated: …` plus an `unevaluated_applied` event. No output, binding
+or quotation is written, and no lane can evaluate the sample while the receipt
+stands. It is refused if any attempt passed or used another source, if any arm
+has an output or binding, or if the task isn't blocked on its own attempts.
+
+Coverage works as above. The shared `ineligible` list carries each sample's
+reason (`no_accepted_evaluation` here), and the card wording says "N had no
+evaluation that passed the evidence checks" instead of claiming no quotation was
+eligible. The model page must name the samples.

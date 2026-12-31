@@ -7,6 +7,7 @@ import argparse, csv, fcntl, hashlib, importlib.util, json, os, re, shutil, subp
 from pathlib import Path
 from engine import atomic, digest
 import ineligibility as INEL
+import unevaluated as UNEV
 import colab_source
 
 HERE = Path(__file__).resolve().parent
@@ -343,6 +344,15 @@ def bv1_paths(c, phase, arm=None):
     return phase / "freeflow_bv1", root / "outputs", phase / "bv1_bindings"
 
 
+def bv1_arm_paths(c, phase, sid):
+    """Every Luna arm's (attempts root, output, binding) for one sample."""
+    paths = {}
+    for arm in _ARM_DIRS:
+        out, outputs, bindings = bv1_paths(c, phase, arm)
+        paths[arm] = (out, outputs / c["label"] / (sid + ".md"), bindings / (sid + ".json"))
+    return paths
+
+
 def bv1(c, phase, sid, validate=False, lane=False, supersede=False, targeted=False, offline=False):
     root = Path(c["analysis_root"])
     m = module(
@@ -351,6 +361,16 @@ def bv1(c, phase, sid, validate=False, lane=False, supersede=False, targeted=Fal
     src = trace_path(c, "freeflow", sid)
     d, source_hash = read_trace(c, "freeflow", sid)
     assert raw_problem(d, c, "freeflow", sid) is None
+    unevaluated = UNEV.receipt_path(phase, sid)
+    if unevaluated.exists():
+        # A distinct outcome, never an evaluation: no API call, no output, and
+        # no lane may evaluate the sample while the receipt stands.
+        assert not lane, "task has an unevaluated receipt"
+        assert not INEL.receipt_path(phase, sid).exists(), "sample both ineligible and unevaluated"
+        UNEV.check(json.loads(unevaluated.read_text()), c, sid, src, bv1_arm_paths(c, phase, sid))
+        UNEV.check_applied(INEL.state_db_for(c), INEL.task_id(c, sid), unevaluated)
+        return {"sample_id": c["label"] + "/" + sid + ".json", "ineligible": True,
+                "reason": UNEV.REASON, "receipt_sha256": digest(unevaluated)}
     # A v1 record already made for this sample (an applied bv1-ineligibility-v1
     # receipt, or a bound v1 evaluation) stays v1: never rerouted or relabelled.
     # apply_luna_v1_1.py --supersede-ineligibility moves a receipt aside first.

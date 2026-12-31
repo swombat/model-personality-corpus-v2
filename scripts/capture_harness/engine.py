@@ -266,12 +266,12 @@ class Engine:
                 and not (r["reason"] or "").startswith("dependency ")
             ],
         }
-        # Ineligible BV1 samples are done (dependents may run) but are never
+        # Ineligible and unevaluated BV1 samples are done (dependents may run) but are never
         # evaluations; keep them visible as their own outcome.
         ineligible = [
             r["id"]
             for r in rows
-            if r["state"] == "done" and (r["reason"] or "").startswith("ineligible")
+            if r["state"] == "done" and (r["reason"] or "").startswith(("ineligible", "unevaluated"))
         ]
         if ineligible:
             summary["ineligible"] = ineligible
@@ -322,7 +322,7 @@ class Engine:
             f"- {r['id']}: {r['reason']}" for r in summary["blockers"]
         ]
         if ineligible:
-            lines += ["", "## Ineligible (no evaluation; disclosed)"] + [
+            lines += ["", "## Ineligible or unevaluated (no evaluation; disclosed)"] + [
                 f"- {i}" for i in ineligible
             ]
         (self.directory / "STATUS.md").write_text("\n".join(lines) + "\n")

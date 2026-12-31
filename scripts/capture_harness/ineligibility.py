@@ -148,7 +148,7 @@ def coverage(rows, expected_ids):
         "evaluated": len(evaluated),
         "evaluated_ids": sorted(evaluated),
         "ineligible": [
-            {"sample": i, "reason": REASON, "receipt_sha256": r["receipt_sha256"]}
+            {"sample": i, "reason": r.get("reason", REASON), "receipt_sha256": r["receipt_sha256"]}
             for i, r in sorted(zip(ids, rows), key=lambda p: p[0])
             if r.get("ineligible")
         ],
@@ -158,14 +158,25 @@ def coverage(rows, expected_ids):
 
 
 def header(cov) -> str:
-    """Card wording (Mira, 2026-10-08): name the BV1 subset, not the sample."""
-    ids = ", ".join(i["sample"] for i in cov["ineligible"])
-    n = len(cov["ineligible"])
-    return (
-        f"BV1 analysis: {cov['evaluated']}/{cov['expected']} freeflow samples evaluated. "
-        f"{n} had no quotation eligible under the BV1-Luna instruction ({ids}); "
-        "results describe the evaluable subset, and the exclusion is not claimed to be unbiased."
-    )
+    """Card wording (Mira, 2026-10-08): name the BV1 subset, not the sample.
+    `cov["ineligible"]` lists every sample left out; each entry's reason says
+    whether it was ineligible or unevaluated (unevaluated.py)."""
+    ineligible = [i["sample"] for i in cov["ineligible"] if i["reason"] == REASON]
+    unevaluated = [i["sample"] for i in cov["ineligible"] if i["reason"] != REASON]
+    parts = [f"BV1 analysis: {cov['evaluated']}/{cov['expected']} freeflow samples evaluated."]
+    if ineligible:
+        parts.append(
+            f"{len(ineligible)} had no quotation eligible under the BV1-Luna instruction "
+            f"({', '.join(ineligible)}); results describe the evaluable subset, "
+            "and the exclusion is not claimed to be unbiased."
+        )
+    if unevaluated:
+        parts.append(
+            f"{len(unevaluated)} had no evaluation that passed the evidence checks "
+            f"({', '.join(unevaluated)}); results describe the evaluated subset, "
+            "and the exclusion is not claimed to be unbiased."
+        )
+    return " ".join(parts)
 
 
 APPLIED_REASON = f"ineligible: {VERSION}"
