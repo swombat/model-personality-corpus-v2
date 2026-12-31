@@ -1,7 +1,7 @@
 # Convergent Form, Divergent Voice II — Corpus
 
 **A research data corpus of free-form contemplative writing samples from
-237 distinct models (674 probe cells), with explicit deployment provenance for API,
+240 distinct models (680 probe cells), with explicit deployment provenance for API,
 provider-pinned, and local full-precision cells.**
 
 Daniel Tenner and Lume Tenner · 2026
@@ -27,6 +27,12 @@ Daniel Tenner and Lume Tenner · 2026
 > - **2026-11-28 (`ERRATA-2026-11-28`):** Documents two retired Mistral API slugs captured via OpenRouter after vendor retirement (`mixtral-8x22b-instruct-or-pin-mistral`, `mistral-saba-or-pin-mistral`) and two direct xAI freeflow cells whose 2026-05-18 top-ups returned `grok-4.3` (`grok-3-16k`, `grok-4-16k`; [`data/MODEL_IDENTITY_CORRECTIONS.json`](data/MODEL_IDENTITY_CORRECTIONS.json)), adds system-prompt provenance for the 372 physical cells published through v1.2.70 and the four recollections (376 in all) ([`data/SYSTEM_PROMPT_PROVENANCE.json`](data/SYSTEM_PROMPT_PROVENANCE.json)), and adds four native BF16 RunPod captures (`Mixtral-8x22B-Instruct-v0.1`, bare `Mistral-Small-24B-Instruct-2501`, and a controlled bare vs stock-template `Ministral-3-8B-Instruct-2512` pair at `T=0.15`). All previously published files remain untouched at their original paths.
 
 ## Latest addition
+
+**v1.2.85 (2026-12-31): Qwen3.8 Max 0902, Qwen3.8 Flash and Ternary Bonsai 2
+9B.** Adds 125 freeflow samples and 120 values responses from each, collected
+2026-12-31 through OpenRouter: the two Qwens pinned to Alibaba, Ternary Bonsai
+2 9B on a third-party host (Darkbloom, int4). Corpus now 78,447 valid samples,
+680 cells, 240 models. See [release notes](RELEASE_NOTES_v1.2.85.md).
 
 **v1.2.84 (2026-12-30): Documentation release.** No trace is added or changed.
 The README, CITATION.cff, .zenodo.json and the generated summary now give the
@@ -317,7 +323,7 @@ see [release notes](RELEASE_NOTES_v1.2.27.md).
 
 ## Contents
 
-- **77,712 valid samples** across **674 cells** spanning **237 distinct
+- **78,447 valid samples** across **680 cells** spanning **240 distinct
   language models** (`data/CORPUS_SUMMARY.md` is generated from
   the traces and is the authority, and `scripts/check_release_metadata.py`
   fails a release whose README disagrees with it).
@@ -325,10 +331,10 @@ see [release notes](RELEASE_NOTES_v1.2.27.md).
   remain identifiable. See [September 30 preservation notes](notes/cleanup-2026-09-30.md).
 - **Two probes:**
   - **Freeflow** — five-condition open-ended writing prompts, up to 25
-  samples per condition (capacity 125 per cell). 41,126 valid samples
-  across 369 cells.
+  samples per condition (capacity 125 per cell). 41,501 valid samples
+  across 372 cells.
   - **Values** — three control prompts × 10 + three grouped prompts × 30
-  (capacity 120 per cell). 36,586 valid samples across 305 cells.
+  (capacity 120 per cell). 36,946 valid samples across 308 cells.
 - **v1.2.26 Union Alpha stealth capture** — 125 freeflow + 120 values,
   pinned to Stealth with fallbacks disabled. All 245 pass strict raw audit.
   Developer identity remains unknown; captured 2026-09-17.
