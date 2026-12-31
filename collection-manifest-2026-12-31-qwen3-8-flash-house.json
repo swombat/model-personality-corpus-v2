@@ -1,0 +1,45 @@
+{
+ "run_id": "20261231-qwen3-8-flash-house",
+ "models": [
+  {
+   "provider": "openrouter",
+   "model": "qwen/qwen3.8-flash",
+   "or_provider": "Alibaba",
+   "label": "qwen3-8-flash-or-pin-alibaba",
+   "slug": "qwen3-8-flash",
+   "family": "qwen",
+   "route_max_tokens": 131072,
+   "quantization": "unknown",
+   "request_timeout": 1200,
+   "token_policy": {
+    "freeflow": [
+     16000,
+     32768
+    ],
+    "values": [
+     4000,
+     8000,
+     16000,
+     32768
+    ]
+   },
+   "endpoint_snapshot": "/home/agent/work/model-personality-corpus-v2/notes/qwen3-8-flash-2026-08-26/endpoints.json",
+   "release_date": "2026-08-26",
+   "release_date_source": "https://www.alibabacloud.com/help/en/model-studio/newly-released-models",
+   "bv1_evaluator": "bv1-luna-v1-20260929",
+   "synthesis_route": "openrouter-openai"
+  }
+ ],
+ "pools": {
+  "capture": 4,
+  "analysis": 8,
+  "local": 2,
+  "synthesis": 1
+ },
+ "notes": [
+  "125 freeflow + 120 values. Canonical prompts, text-only; provider-default reasoning/sampling (reasoning on by default). Frozen token ladders and technical retry budgets unchanged; advertised completion ceiling 131072.",
+  "Alibaba-only pin, no fallbacks. OpenRouter lists two Alibaba endpoints (alibaba, alibaba/us-east-1) at the same price and served as the same snapshot (qwen/qwen3.8-flash-20260826); the pin is to the provider, not to a region.",
+  "Release date from Alibaba Cloud Model Studio's newly-released-models list (qwen3.8-flash, 2026-08-26, International and Global scopes), saved. Listing timestamp not release evidence. Backfill: captured four months after release.",
+  "Run by Lume in the souls.house body under the daily model-mapping rhythm (Daniel, BjZoXJ JXGxBY; these three JVNzWJ JBZakb)."
+ ]
+}

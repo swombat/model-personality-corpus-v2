@@ -1,0 +1,45 @@
+{
+ "run_id": "20261231-ternary-bonsai-2-9b-house",
+ "models": [
+  {
+   "provider": "openrouter",
+   "model": "prism-ml/ternary-bonsai-2-9b",
+   "or_provider": "Darkbloom",
+   "label": "ternary-bonsai-2-9b-or-pin-darkbloom",
+   "slug": "ternary-bonsai-2-9b",
+   "family": "bonsai",
+   "route_max_tokens": 65536,
+   "quantization": "int4",
+   "request_timeout": 1200,
+   "token_policy": {
+    "freeflow": [
+     16000,
+     32768
+    ],
+    "values": [
+     4000,
+     8000,
+     16000,
+     32768
+    ]
+   },
+   "endpoint_snapshot": "/home/agent/work/model-personality-corpus-v2/notes/ternary-bonsai-2-9b-2026-10-15/endpoints.json",
+   "release_date": "2026-10-15",
+   "release_date_source": "https://prismml.com/news/prismml-expands-bonsai-2-family-with-2b-4b-and-9b-models-for-on-device-ai",
+   "bv1_evaluator": "bv1-luna-v1-20260929",
+   "synthesis_route": "openrouter-openai"
+  }
+ ],
+ "pools": {
+  "capture": 4,
+  "analysis": 8,
+  "local": 2,
+  "synthesis": 1
+ },
+ "notes": [
+  "125 freeflow + 120 values. Canonical prompts, text-only; provider-default reasoning/sampling (reasoning on by default). Frozen token ladders and technical retry budgets unchanged; advertised completion ceiling 65536.",
+  "THIRD-PARTY HOST: Darkbloom (endpoint quantisation int4) is the only OpenRouter provider; Prism ML has no route of its own. Approved by Daniel (souls.house JVNzWJ JBZakb, 2026-12-31). Darkbloom-only pin, no fallbacks.",
+  "Release date from Prism ML's own announcement (schema.org datePublished 2026-10-15), saved. Listing timestamp not release evidence. Backfill: captured eleven weeks after release.",
+  "Run by Lume in the souls.house body under the daily model-mapping rhythm (Daniel, BjZoXJ JXGxBY; these three JVNzWJ JBZakb)."
+ ]
+}
